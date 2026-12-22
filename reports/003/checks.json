@@ -1,0 +1,534 @@
+{
+  "at": "2026-12-22T09:49:13.500584+08:00",
+  "checks": {
+    "002_protocol": {
+      "expected": 7,
+      "actual": 7,
+      "passed": true
+    },
+    "002_checks": {
+      "expected": 7,
+      "actual": 7,
+      "passed": true
+    },
+    "002_main_files": {
+      "expected": 9,
+      "actual": 9,
+      "passed": true
+    },
+    "002_independent_files": {
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    "source task hash": {
+      "expected": "59c29de0f7343a8feee69b74746e939ad7c77e4882b6c8b51a45bb2b9110fc48",
+      "actual": "59c29de0f7343a8feee69b74746e939ad7c77e4882b6c8b51a45bb2b9110fc48",
+      "passed": true
+    },
+    "snapshot differences": {
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    "synthetic": {
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    "length signs [equal,smaller,larger,+2,min,max,sum]": {
+      "expected": [
+        122,
+        945,
+        2773,
+        2383,
+        -25,
+        27,
+        3830
+      ],
+      "actual": [
+        122,
+        945,
+        2773,
+        2383,
+        -25,
+        27,
+        3830
+      ],
+      "passed": true
+    },
+    "generated_slots": {
+      "expected": 3840,
+      "actual": 3840,
+      "passed": true
+    },
+    "generated_balance": {
+      "expected": 3840,
+      "actual": 3840,
+      "passed": true
+    },
+    "generated_questions": {
+      "expected": 30,
+      "actual": 30,
+      "passed": true
+    },
+    "generated_global_histogram_matches_questions": {
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    "segments_slots": {
+      "expected": 3840,
+      "actual": 3840,
+      "passed": true
+    },
+    "segments_balance": {
+      "expected": 3840,
+      "actual": 3840,
+      "passed": true
+    },
+    "segments_questions": {
+      "expected": 30,
+      "actual": 30,
+      "passed": true
+    },
+    "segments_global_histogram_matches_questions": {
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    "valid slots": {
+      "expected": 3838,
+      "actual": 3838,
+      "passed": true
+    },
+    "excluded": {
+      "expected": 2,
+      "actual": 2,
+      "passed": true
+    },
+    "old tables, order, winners, ties, fees and cutoff": {
+      "expected": 15000,
+      "actual": 15000,
+      "passed": true
+    },
+    "old totals": {
+      "expected": {
+        "groups": 554289,
+        "cost": 3605600544,
+        "L": 13307,
+        "C": 13317,
+        "overflow": 15000
+      },
+      "actual": {
+        "overflow": 15000,
+        "L": 13307,
+        "C": 13317,
+        "groups": 554289,
+        "cost": 3605600544
+      },
+      "passed": true
+    },
+    "changes": {
+      "expected": {
+        "G": 49,
+        "H": 39,
+        "wrong_diff": 209,
+        "unchanged": 14703
+      },
+      "actual": {
+        "unchanged": 14703,
+        "wrong_diff": 209,
+        "G": 49,
+        "H": 39
+      },
+      "passed": true
+    },
+    "real brute": {
+      "expected": 27,
+      "actual": 27,
+      "passed": true
+    },
+    "brute max error": {
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    "key count": {
+      "expected": 15000,
+      "actual": 15000,
+      "passed": true
+    },
+    "questions with 500 trials": {
+      "expected": 30,
+      "actual": 30,
+      "passed": true
+    },
+    "pruning+cache+full": {
+      "expected": 15000,
+      "actual": 15000,
+      "passed": true
+    },
+    "independent direct,cache,full": {
+      "expected": {
+        "direct": 13780,
+        "full": 1208,
+        "cache": 12
+      },
+      "actual": {
+        "direct": 13780,
+        "full": 1208,
+        "cache": 12
+      },
+      "passed": true
+    },
+    "main rows": {
+      "expected": 15000,
+      "actual": 15000,
+      "passed": true
+    },
+    "independent rows": {
+      "expected": 15000,
+      "actual": 15000,
+      "passed": true
+    },
+    "consistent independent row, exact counts, scores, classification, fees and shares": {
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    "margin, J, zero ties, G and H violations": {
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    "H partition": {
+      "expected": 39,
+      "actual": 39,
+      "passed": true
+    },
+    "out of bounds": {
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    "public tables": {
+      "expected": [
+        30,
+        279,
+        240,
+        8,
+        240
+      ],
+      "actual": [
+        30,
+        279,
+        240,
+        8,
+        240
+      ],
+      "passed": true
+    },
+    "offline byte match": {
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    "exact aggregates and all leave-one-out max absolute error vs independent, tolerance 1e-10": {
+      "expected": 0,
+      "actual": 0.0,
+      "passed": true
+    },
+    "release vs independent exact totals and pp": {
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    "initial failure retained if any": {
+      "expected": false,
+      "actual": false,
+      "passed": true
+    }
+  },
+  "synthetic": {
+    "start": "2026-12-22T09:47:19.082530+08:00",
+    "end": "2026-12-22T09:47:19.272511+08:00",
+    "passed": true,
+    "tests": 3,
+    "seed": 1,
+    "hand": 4,
+    "random_pairs": 49,
+    "log": "6722f29849a46d57473a40c3e604c864e03587128efbf31db8d1e14234d22327"
+  },
+  "length": {
+    "start": "2026-12-22T09:47:24.096880+08:00",
+    "end": "2026-12-22T09:47:24.316674+08:00",
+    "stats": [
+      122,
+      945,
+      2773,
+      2383,
+      -25,
+      27,
+      3830
+    ],
+    "passed": true,
+    "slots": 3840,
+    "usable": 3838,
+    "missing": 3002
+  },
+  "main": {
+    "start": "2026-12-22T09:47:29.725936+08:00",
+    "finish": "2026-12-22T09:47:31.184464+08:00",
+    "categories": {
+      "unchanged": 14703,
+      "wrong_diff": 209,
+      "G": 49,
+      "H": 39
+    },
+    "calls": {
+      "direct": 13780,
+      "full": 1208,
+      "cache": 12
+    },
+    "seconds": {
+      "direct": 0.09936510038096458,
+      "full": 0.07796919927932322,
+      "cache": 0.00012260000221431255
+    }
+  },
+  "verification": {
+    "start": "2026-12-22T09:47:35.573887+08:00",
+    "end": "2026-12-22T09:47:38.252911+08:00",
+    "calls": {
+      "direct": 13780,
+      "full": 1208,
+      "cache": 12
+    },
+    "seconds": {
+      "direct": 0.09533849998842925,
+      "full": 0.20211630198173225,
+      "cache": 0.0001330000814050436
+    },
+    "available": {
+      "7": 783,
+      "5": 388,
+      "6": 606,
+      "4": 196,
+      "2": 2,
+      "3": 34
+    },
+    "enumerated": [
+      {
+        "qid": "16c9144e6f2e2d4e",
+        "trial": 5,
+        "n": 2,
+        "permutations": 2,
+        "error": 0
+      },
+      {
+        "qid": "3042f6ab1407c8e8",
+        "trial": 467,
+        "n": 2,
+        "permutations": 2,
+        "error": 0
+      },
+      {
+        "qid": "16c9144e6f2e2d4e",
+        "trial": 422,
+        "n": 3,
+        "permutations": 6,
+        "error": 0
+      },
+      {
+        "qid": "3042f6ab1407c8e8",
+        "trial": 57,
+        "n": 3,
+        "permutations": 6,
+        "error": 0
+      },
+      {
+        "qid": "3042f6ab1407c8e8",
+        "trial": 64,
+        "n": 3,
+        "permutations": 6,
+        "error": 0
+      },
+      {
+        "qid": "3042f6ab1407c8e8",
+        "trial": 79,
+        "n": 3,
+        "permutations": 6,
+        "error": 0
+      },
+      {
+        "qid": "3042f6ab1407c8e8",
+        "trial": 95,
+        "n": 3,
+        "permutations": 6,
+        "error": 0
+      },
+      {
+        "qid": "16c9144e6f2e2d4e",
+        "trial": 30,
+        "n": 4,
+        "permutations": 24,
+        "error": 0
+      },
+      {
+        "qid": "16c9144e6f2e2d4e",
+        "trial": 50,
+        "n": 4,
+        "permutations": 24,
+        "error": 0
+      },
+      {
+        "qid": "16c9144e6f2e2d4e",
+        "trial": 86,
+        "n": 4,
+        "permutations": 24,
+        "error": 0
+      },
+      {
+        "qid": "16c9144e6f2e2d4e",
+        "trial": 128,
+        "n": 4,
+        "permutations": 24,
+        "error": 0
+      },
+      {
+        "qid": "16c9144e6f2e2d4e",
+        "trial": 157,
+        "n": 4,
+        "permutations": 24,
+        "error": 0
+      },
+      {
+        "qid": "16c9144e6f2e2d4e",
+        "trial": 13,
+        "n": 5,
+        "permutations": 120,
+        "error": 0
+      },
+      {
+        "qid": "16c9144e6f2e2d4e",
+        "trial": 14,
+        "n": 5,
+        "permutations": 120,
+        "error": 0
+      },
+      {
+        "qid": "16c9144e6f2e2d4e",
+        "trial": 18,
+        "n": 5,
+        "permutations": 120,
+        "error": 0
+      },
+      {
+        "qid": "16c9144e6f2e2d4e",
+        "trial": 22,
+        "n": 5,
+        "permutations": 120,
+        "error": 0
+      },
+      {
+        "qid": "16c9144e6f2e2d4e",
+        "trial": 27,
+        "n": 5,
+        "permutations": 120,
+        "error": 0
+      },
+      {
+        "qid": "16c9144e6f2e2d4e",
+        "trial": 7,
+        "n": 6,
+        "permutations": 720,
+        "error": 0
+      },
+      {
+        "qid": "16c9144e6f2e2d4e",
+        "trial": 15,
+        "n": 6,
+        "permutations": 720,
+        "error": 0
+      },
+      {
+        "qid": "16c9144e6f2e2d4e",
+        "trial": 25,
+        "n": 6,
+        "permutations": 720,
+        "error": 0
+      },
+      {
+        "qid": "16c9144e6f2e2d4e",
+        "trial": 45,
+        "n": 6,
+        "permutations": 720,
+        "error": 0
+      },
+      {
+        "qid": "16c9144e6f2e2d4e",
+        "trial": 49,
+        "n": 6,
+        "permutations": 720,
+        "error": 0
+      },
+      {
+        "qid": "16c9144e6f2e2d4e",
+        "trial": 3,
+        "n": 7,
+        "permutations": 5040,
+        "error": 0
+      },
+      {
+        "qid": "16c9144e6f2e2d4e",
+        "trial": 6,
+        "n": 7,
+        "permutations": 5040,
+        "error": 0
+      },
+      {
+        "qid": "16c9144e6f2e2d4e",
+        "trial": 10,
+        "n": 7,
+        "permutations": 5040,
+        "error": 0
+      },
+      {
+        "qid": "16c9144e6f2e2d4e",
+        "trial": 16,
+        "n": 7,
+        "permutations": 5040,
+        "error": 0
+      },
+      {
+        "qid": "16c9144e6f2e2d4e",
+        "trial": 21,
+        "n": 7,
+        "permutations": 5040,
+        "error": 0
+      }
+    ]
+  },
+  "real_brute_permutations": 29554,
+  "counterexamples": {
+    "violations": 0,
+    "failed_versions": [],
+    "historical_unequal": 3718,
+    "segments_missing": 3002
+  },
+  "private_only": "Raw pairs, hidden labels, slot indexes, first-seen order, margin rivals, exact permutation counts, local mapping, sealed full traces and source files.",
+  "sha256": {
+    "TASK.md": "59c29de0f7343a8feee69b74746e939ad7c77e4882b6c8b51a45bb2b9110fc48",
+    "protocol.json": "3ec17577a9278aa59491d303a27757b8cd38faba3b90f2b08dc0bc71bacadeb2",
+    "inputs.json": "f8e322887bff028da98d12048d82e76b4af36a231ca4624374d402d508400bdf",
+    "metadata.csv": "3dad1eea9aff8ea114e17c92f0ed1b022cb20a99fc4482beb07eb073462b9f86",
+    "pool.csv": "09a6a8cb06e65a627d1b4f461c02208271caddddfc80d538f8370fa6b9d07cec",
+    "repeat.csv": "035a916207419b1553c84d6efce8bce9666fb62683947bf2c46e39b34e269df3",
+    "diagnostics.csv": "11adeeb1629e9f13c3232fc1a48568be19d37f73b66ae15cda241264c3654b98",
+    "strata.csv": "35b79e020d8e2e2a87260ca1114525b1354c8c8db19dd9b80b835240437305ae",
+    "contrasts.csv": "67fb33e8bd0a7b072f1cf4def41d0168fb0f90017893608ee5c0638c61f33f02",
+    "summary.csv": "2702eb1b4d4ba35b82473da7ef585d51e0bc0c129c329fbe382b260cd472066f",
+    "leave_one_out.csv": "0dfc05c5da16c75cc28c1fe94e53d1172565d9bf4f6e8084beb233fdf5536534"
+  }
+}

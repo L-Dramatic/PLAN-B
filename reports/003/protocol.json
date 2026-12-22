@@ -1,0 +1,70 @@
+{
+  "round": "PLAN-B 003 v1.0",
+  "task": "TASK.md 全文为唯一实验依据，以下为执行索引",
+  "start": "2026-12-22T09:38:36+08:00",
+  "frozen_at": "2026-12-22T09:47:18.929352+08:00",
+  "base": "0dc2571744be48fe51e8ff38b58500c34e58084a",
+  "experiment002": "9fbdfa73e6ba33a66f0e1e45847c54c5c0ed8357",
+  "hashes": {
+    "reports/003/TASK.md": "59c29de0f7343a8feee69b74746e939ad7c77e4882b6c8b51a45bb2b9110fc48",
+    "src/003/alternate.py": "a266e402c68b1b7b53408c26cddd9f1cf4ed8c80eda626dd100c22f84d488c3d",
+    "src/003/audit.py": "ef934e00a34856f978065d07649edca0c04df9bee1fdd0858ca2a7e48a9649ee",
+    "src/003/exact.py": "5bea840f871886e4e4e6fba2cc5748226fef65472dc18da1ae65a587e9287ccd",
+    "src/003/main.py": "902258b687e7230dcf5468a86e8d69e7021e9eab2f3c0fe876822e5651fe21b0",
+    "src/003/methods.py": "282f0fc88e62c75dd27e72f9344a52405e672da4d601611c6969b77f427c4ec0",
+    "src/003/original.py": "e680ce8e56981527f2b7fcfa8e5ffef94130a6ea5167005f712d33c071ee270d",
+    "src/003/rebuild.py": "b00d3c63c9e075b01460271e8d6cc80ab2451f4413da0aa596ae85fab6866ad4",
+    "src/003/release.py": "25e05e62ab2303d206c22c1924400b18077597de72f662ecd7493998809add9a",
+    "src/003/second.py": "7a3882aa5f4c5f3d37318733af2fe6d45b0cc0103723ed4f59547185b3e1c498",
+    "src/003/store.py": "cbb856c6410a3796ee19bf9e12246687d49110927c9479956170be98558d8383",
+    "src/003/synthetic.py": "41829617bc0ffcab26336f901cda25093fd31560cfa08ac4c7fe232e2d8640b4",
+    "src/003/verify.py": "4bbadad21ed29ea2d0f41075d9aaf46980570686895a17e88c1e12a809a497cb",
+    "tests/003/test_exact.py": "4e5d5910d7d3915fbf3e97fc251746a459ba1c81cf61bc8616e24c0e098ed636",
+    "reports/002/protocol.json": "2acdca0e84d5db293671a3c0aa8d2f89b936ab63c373e8e3f7874120af421024",
+    "reports/002/inputs.json": "240d98fab4c9ccbd1793bdb12c1e9b287e5bd5f043d4e15e8a1a3d82a299eb19",
+    "reports/002/checks.json": "bed005b95234ffa21ebb78755b639a455dc186eb05373d522099def58d64b6e0",
+    "reports/002/repeat.csv": "ab7e9dd02544558793eb91b02c706abb87c5643cf7e3c66e20af3fe8380c4577"
+  },
+  "generation_commit": "6209e79bd929df491f7e00d579b28eedc86ed539",
+  "generation": {
+    "generation/convert_to_jsonl.py": "ccf1e289707f1f7faba54c710bb036f6ebea22a47abe70991b7387e0a4e78f8b",
+    "generation/core/api.py": "2aa4fa2ba1264d43a5588b923531322960001270ce27b3334a16a51bd301c301",
+    "generation/core/io.py": "774affea6f66d208fcc67e742ab2e98d7e01496eecd5bca453fe2aa493db2d20",
+    "generation/generate.py": "616cad583f121f208fddd88c53b147b2d8206395dfb4acb675222959ef37155d",
+    "generation/regenerate.py": "7089d2dc87e0276be8916d1a77f44c485d0262959ca5568f4549776b44b7a76a"
+  },
+  "locks": {
+    "main": "5157c01253e481ac1d79d8499c7dd3a58d4a3e3886c598493097502c8ed8d2d7",
+    "independent": "ea2d8990fa91949f699ca349d219af5d3882cbc9702045c8074bd0f5c994efa8"
+  },
+  "zip": "7d1002a6d53cfa236451acddc12f62b55eeb1f7e3cab33c5c2b3e2625844c5f9",
+  "known": "002 F linear 13307, cubic 13317, changes 297 (49 G,39 H,209 wrong_diff). 744594 +29, b4d75d -19 (pool 34.38% to 51%, F 82.2% to 78.4%), rest 0. Also list 3042f6. Prior display match only. No holdout.",
+  "scope": "GPT-OSS-20B AIME 2025 self judge full 75% K1. Only locked original paid indices including repeats. a[1]+r[1], 250000 inclusive, first overflow excluded. 554289 groups 3605600544 tokens. No resampling, other continuations, MV or added conditions.",
+  "length_check": [
+    122,
+    945,
+    2773,
+    2383,
+    -25,
+    27,
+    3830
+  ],
+  "order": "freeze, synthetic gate, two independent ZIP first-entry metadata checks incl excluded slots and conservation, 002 ballots and costs, main lock, independent lock + exact check, public rebuild and lock, report, publish separately, stop",
+  "definitions": "TASK sections 3-7. c=p+r, d=paired agreement. L=c C=c+6d E=n*c+6pr. RND=uniform n! labelled positions including fixed points, exact integer binomial inversion, strict bounds and ordered margin+target cache. U=gold in top / top size, F=first in fixed parent-then-child order. Empty/absent score 0. Gold only post hoc.",
+  "primary": "U C-E pp: 100 x mean across 30 questions of 500-trial mean differences, all trials, exact Fraction signs.",
+  "additional": "C-RND C-L E-L, F for all four. Signed positive/negative masses. Remove each q, 29 equal means. Sign change includes zero, reversal strictly opposite. No p-values.",
+  "diagnosis": "ML=cg-cb J=cw+6dw-cb-6db>=0 MC=ML+6(dg-db)-J, check direct and ties. G dg>db, H dw>dg, H other iff g beats b in C by F. Missing competition NA. Pool once, mean shares and ratios of sums. Group by q, F case, repeated and both_unique separately.",
+  "random": "synthetic ONLY: Random(1) sequential 7 pairs each n=1..7, P then R choices ABCD, plus hand and edge cases. Real n<=7 first 5 per n sorted full qid/trial enumerate independently. All real computation deterministic.",
+  "gate": "Stop dependent work for any mismatch or resource limit. Preserve failures. Only confirmed implementation bugs may be repaired and refrozen. Exact scores and counts must agree for every row. Public tolerance 1e-10.",
+  "decision": "未完成 if insufficient evidence. U C-E<=0 当前条件未显示真实配对优于边际对照 (flag if strictly negative for every deletion). Else if C-E,C-RND,C-L all positive overall and every deletion 值得独立题集确认 (flag F reversal 依赖破平票规则). Else 增量依赖题目或对照. Always stop. No 004.",
+  "resources": "Local CPU <=4 logical, RAM <=8 GiB, disk increment <=2 GiB, cumulative wall <=7200s, new research downloads <=5 MiB fixed source only. stdlib, no GPU/inference/training/paid calls.",
+  "commands": [
+    "python src/003/synthetic.py",
+    "python src/003/audit.py",
+    "python src/003/main.py",
+    "python src/003/verify.py",
+    "python src/003/release.py",
+    "python src/003/rebuild.py"
+  ],
+  "measurement": "Local runpy wrapper for first five entries, affinity mask 15, process CPU and peak working set. Wrapper SHA256 cc2ba41f46cf3e1455e790e8de7a6c37f175ef1025717b2c4353b84390919d96"
+}
