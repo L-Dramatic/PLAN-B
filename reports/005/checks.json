@@ -1,0 +1,769 @@
+{
+ "time": "2026-12-22T20:39:24.519311+08:00",
+ "checks": {
+  "task": {
+   "expected": "20ef69c6ec10cc5d6642aa27b87fb235a2c033b81f062c9d84833bd37fd37338",
+   "actual": "20ef69c6ec10cc5d6642aa27b87fb235a2c033b81f062c9d84833bd37fd37338",
+   "passed": true,
+   "evidence": "TASK.md"
+  },
+  "historical binding": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "protocol history, all three Git anchors, 004 and 002 locks and all shards"
+  },
+  "sealed stages": {
+   "expected": [
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "actual": [
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "passed": true,
+   "evidence": "inputs.measured"
+  },
+  "synthetic": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "tests.log + test_votes.py including 11933 Cartesian pairs"
+  },
+  "shard count": {
+   "expected": 48,
+   "actual": 48,
+   "passed": true,
+   "evidence": "repeat files"
+  },
+  "release mismatches": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "release.lock.json"
+  },
+  "first failure present": {
+   "expected": false,
+   "actual": false,
+   "passed": true,
+   "evidence": "private error receipt"
+  },
+  "offline rebuild": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "public deterministic table match"
+  },
+  "all independent statistics and decisions": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "main + second seals"
+  },
+  "M14 pool": {
+   "expected": [
+    1920,
+    1920
+   ],
+   "actual": [
+    1920,
+    1920
+   ],
+   "passed": true,
+   "evidence": "pool + ZIP vs 004 admission"
+  },
+  "M14 full key group count": {
+   "expected": 30,
+   "actual": 30,
+   "passed": true,
+   "evidence": "pool"
+  },
+  "M14 archive pairs": {
+   "expected": 30,
+   "actual": 30,
+   "passed": true,
+   "evidence": "main + second"
+  },
+  "M14 WR stream, seed, positions, order and paid units matched to 004": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "main.run_one checks before per-question acceptance"
+  },
+  "M14 dual WR/NR exact replay rows": {
+   "expected": 120000,
+   "actual": 120000,
+   "passed": true,
+   "evidence": "verify.py full equality and ordered keys before acceptance"
+  },
+  "M14 Qstar": {
+   "expected": [
+    "03021d05c14f08d3",
+    "0752d63cb0db355c",
+    "088bef3840704ae0",
+    "16c9144e6f2e2d4e",
+    "282cc6ed5bc027aa",
+    "2c35a0b83004241d",
+    "3042f6ab1407c8e8",
+    "53af602d60ee16a5",
+    "66bdafd993cada84",
+    "66c88f9623a13324",
+    "6d9dfbf9a8b0ccf8",
+    "7445948573fac345",
+    "7e13fe7637940c5b",
+    "80ab06a824ca41bc",
+    "8cf677f4f57860c4",
+    "9039d6954f7fe275",
+    "939de4e7b2213571",
+    "96736897ff1e1fdd",
+    "a23cf244244b2af8",
+    "a8c2ff2137dda80b",
+    "a9d3ac82134318e9",
+    "b4d75dd46ef4dbd5",
+    "bdbc3b2f48482b39",
+    "bde1449fa5cc546d",
+    "e13cb542e0c079cc",
+    "ee699ecb2ee8db17",
+    "f658108a47445dec"
+   ],
+   "actual": [
+    "03021d05c14f08d3",
+    "0752d63cb0db355c",
+    "088bef3840704ae0",
+    "16c9144e6f2e2d4e",
+    "282cc6ed5bc027aa",
+    "2c35a0b83004241d",
+    "3042f6ab1407c8e8",
+    "53af602d60ee16a5",
+    "66bdafd993cada84",
+    "66c88f9623a13324",
+    "6d9dfbf9a8b0ccf8",
+    "7445948573fac345",
+    "7e13fe7637940c5b",
+    "80ab06a824ca41bc",
+    "8cf677f4f57860c4",
+    "9039d6954f7fe275",
+    "939de4e7b2213571",
+    "96736897ff1e1fdd",
+    "a23cf244244b2af8",
+    "a8c2ff2137dda80b",
+    "a9d3ac82134318e9",
+    "b4d75dd46ef4dbd5",
+    "bdbc3b2f48482b39",
+    "bde1449fa5cc546d",
+    "e13cb542e0c079cc",
+    "ee699ecb2ee8db17",
+    "f658108a47445dec"
+   ],
+   "passed": true,
+   "evidence": "pool fees pre-scoring"
+  },
+  "M14 paired delta coverage": {
+   "expected": 600,
+   "actual": 600,
+   "passed": true,
+   "evidence": "per-question U and F"
+  },
+  "M14 WR trials": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "public partitions checked by complete ordered range"
+  },
+  "M14 WR exhaustion I": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "budget vs pool"
+  },
+  "M14 WR fee I": {
+   "expected": 15000000000,
+   "actual": 15000000000,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "M14 WR exhaustion G": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "budget vs pool"
+  },
+  "M14 WR fee G": {
+   "expected": 15000000000,
+   "actual": 15000000000,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "M14 WR R out of bounds": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "bounds.csv"
+  },
+  "M14 anchor counts": {
+   "expected": [
+    541,
+    39
+   ],
+   "actual": [
+    541,
+    39
+   ],
+   "passed": true,
+   "evidence": "bounds.csv"
+  },
+  "M14 anchor pp <=1e-8": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "bounds.csv"
+  },
+  "M14 WR status cells": {
+   "expected": [
+    27,
+    60000
+   ],
+   "actual": [
+    27,
+    60000
+   ],
+   "passed": true,
+   "evidence": "transitions"
+  },
+  "M14 WR strict success violations": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "transitions"
+  },
+  "M14 WR direction tests": {
+   "expected": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "actual": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "passed": true,
+   "evidence": "decision"
+  },
+  "M14 WR exact vs displayed pp <=1e-10": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "summary"
+  },
+  "M14 NR trials": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "public partitions checked by complete ordered range"
+  },
+  "M14 NR exhaustion I": {
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "budget vs pool"
+  },
+  "M14 NR fee I": {
+   "expected": 15000000000,
+   "actual": 15000000000,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "M14 NR exhaustion G": {
+   "expected": 4000,
+   "actual": 4000,
+   "passed": true,
+   "evidence": "budget vs pool"
+  },
+  "M14 NR fee G": {
+   "expected": 15000000000,
+   "actual": 15000000000,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "M14 distinct slots per path": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "M14 NR R out of bounds": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "bounds.csv"
+  },
+  "M14 NR status cells": {
+   "expected": [
+    27,
+    60000
+   ],
+   "actual": [
+    27,
+    60000
+   ],
+   "passed": true,
+   "evidence": "transitions"
+  },
+  "M14 NR strict success violations": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "transitions"
+  },
+  "M14 NR direction tests": {
+   "expected": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "actual": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "passed": true,
+   "evidence": "decision"
+  },
+  "M14 NR exact vs displayed pp <=1e-10": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "summary"
+  },
+  "G20 pool": {
+   "expected": [
+    3839,
+    3838
+   ],
+   "actual": [
+    3839,
+    3838
+   ],
+   "passed": true,
+   "evidence": "pool + ZIP vs 004 admission"
+  },
+  "G20 full key group count": {
+   "expected": 30,
+   "actual": 30,
+   "passed": true,
+   "evidence": "pool"
+  },
+  "G20 archive pairs": {
+   "expected": 30,
+   "actual": 30,
+   "passed": true,
+   "evidence": "main + second"
+  },
+  "G20 WR stream, seed, positions, order and paid units matched to 004": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "main.run_one checks before per-question acceptance"
+  },
+  "G20 dual WR/NR exact replay rows": {
+   "expected": 120000,
+   "actual": 120000,
+   "passed": true,
+   "evidence": "verify.py full equality and ordered keys before acceptance"
+  },
+  "G20 Qstar": {
+   "expected": [
+    "03021d05c14f08d3",
+    "0752d63cb0db355c",
+    "088bef3840704ae0",
+    "16c9144e6f2e2d4e",
+    "282cc6ed5bc027aa",
+    "2c35a0b83004241d",
+    "3042f6ab1407c8e8",
+    "53af602d60ee16a5",
+    "66bdafd993cada84",
+    "66c88f9623a13324",
+    "6d9dfbf9a8b0ccf8",
+    "7445948573fac345",
+    "7e13fe7637940c5b",
+    "80ab06a824ca41bc",
+    "8cf677f4f57860c4",
+    "9039d6954f7fe275",
+    "939de4e7b2213571",
+    "96736897ff1e1fdd",
+    "a23cf244244b2af8",
+    "a8c2ff2137dda80b",
+    "a9d3ac82134318e9",
+    "b4d75dd46ef4dbd5",
+    "bdbc3b2f48482b39",
+    "bde1449fa5cc546d",
+    "e13cb542e0c079cc",
+    "e8cba557d2475095",
+    "ee699ecb2ee8db17",
+    "f658108a47445dec"
+   ],
+   "actual": [
+    "03021d05c14f08d3",
+    "0752d63cb0db355c",
+    "088bef3840704ae0",
+    "16c9144e6f2e2d4e",
+    "282cc6ed5bc027aa",
+    "2c35a0b83004241d",
+    "3042f6ab1407c8e8",
+    "53af602d60ee16a5",
+    "66bdafd993cada84",
+    "66c88f9623a13324",
+    "6d9dfbf9a8b0ccf8",
+    "7445948573fac345",
+    "7e13fe7637940c5b",
+    "80ab06a824ca41bc",
+    "8cf677f4f57860c4",
+    "9039d6954f7fe275",
+    "939de4e7b2213571",
+    "96736897ff1e1fdd",
+    "a23cf244244b2af8",
+    "a8c2ff2137dda80b",
+    "a9d3ac82134318e9",
+    "b4d75dd46ef4dbd5",
+    "bdbc3b2f48482b39",
+    "bde1449fa5cc546d",
+    "e13cb542e0c079cc",
+    "e8cba557d2475095",
+    "ee699ecb2ee8db17",
+    "f658108a47445dec"
+   ],
+   "passed": true,
+   "evidence": "pool fees pre-scoring"
+  },
+  "G20 paired delta coverage": {
+   "expected": 600,
+   "actual": 600,
+   "passed": true,
+   "evidence": "per-question U and F"
+  },
+  "G20 WR trials": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "public partitions checked by complete ordered range"
+  },
+  "G20 WR exhaustion I": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "budget vs pool"
+  },
+  "G20 WR fee I": {
+   "expected": 15000000000,
+   "actual": 15000000000,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "G20 WR exhaustion G": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "budget vs pool"
+  },
+  "G20 WR fee G": {
+   "expected": 15000000000,
+   "actual": 15000000000,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "G20 WR R out of bounds": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "bounds.csv"
+  },
+  "G20 anchor counts": {
+   "expected": [
+    1534,
+    134
+   ],
+   "actual": [
+    1534,
+    134
+   ],
+   "passed": true,
+   "evidence": "bounds.csv"
+  },
+  "G20 anchor pp <=1e-8": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "bounds.csv"
+  },
+  "G20 WR status cells": {
+   "expected": [
+    27,
+    60000
+   ],
+   "actual": [
+    27,
+    60000
+   ],
+   "passed": true,
+   "evidence": "transitions"
+  },
+  "G20 WR strict success violations": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "transitions"
+  },
+  "G20 WR direction tests": {
+   "expected": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "actual": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "passed": true,
+   "evidence": "decision"
+  },
+  "G20 WR exact vs displayed pp <=1e-10": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "summary"
+  },
+  "G20 NR trials": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "public partitions checked by complete ordered range"
+  },
+  "G20 NR exhaustion I": {
+   "expected": 4000,
+   "actual": 4000,
+   "passed": true,
+   "evidence": "budget vs pool"
+  },
+  "G20 NR fee I": {
+   "expected": 15000000000,
+   "actual": 15000000000,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "G20 NR exhaustion G": {
+   "expected": 2000,
+   "actual": 2000,
+   "passed": true,
+   "evidence": "budget vs pool"
+  },
+  "G20 NR fee G": {
+   "expected": 15000000000,
+   "actual": 15000000000,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "G20 distinct slots per path": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "G20 NR R out of bounds": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "bounds.csv"
+  },
+  "G20 NR status cells": {
+   "expected": [
+    27,
+    60000
+   ],
+   "actual": [
+    27,
+    60000
+   ],
+   "passed": true,
+   "evidence": "transitions"
+  },
+  "G20 NR strict success violations": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "transitions"
+  },
+  "G20 NR direction tests": {
+   "expected": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "actual": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "passed": true,
+   "evidence": "decision"
+  },
+  "G20 NR exact vs displayed pp <=1e-10": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "summary"
+  },
+  "blocks exact totals": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "blocks.csv"
+  },
+  "leave_one_out exact totals": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "leave_one_out.csv"
+  },
+  "diagnostics exact totals": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "diagnostics.csv"
+  },
+  "summary exact totals": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "summary.csv"
+  },
+  "sensitivity exact totals": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "sensitivity.csv"
+  }
+ },
+ "passed": true,
+ "rows": {
+  "diagnostics": 2400,
+  "sensitivity": 1288,
+  "transitions": 8680,
+  "margins": 2976,
+  "budget": 124,
+  "bounds": 124,
+  "summary": 80,
+  "blocks": 320,
+  "leave_one_out": 1440,
+  "examples": 29,
+  "decision": 24
+ },
+ "tests": {
+  "start": "2026-12-22T20:36:13.917926+08:00",
+  "end": "2026-12-22T20:36:14.737882+08:00",
+  "passed": true,
+  "tests": 4
+ },
+ "failure_count": 0,
+ "first_failure": null,
+ "repairs": [],
+ "comparison": "Native sequence, overflow, fees, paid slots, ordered vote tables, winners, exact U/F and bounds, signed moments, paired changes, stratification counts and decisions. Public rebuild checks every derived table.",
+ "private_only": "Labels, slot IDs, gold, complete original streams, NR orders, mapping, raw text and private archives. Public reproduction conditional on anonymous rows.",
+ "sha256": {
+  "blocks.csv": "1f5aa020bce9c263f627edc46566ebf1d341ac040a8ab18dbaade1b295f6a79d",
+  "bounds.csv": "7bd46ab1bde47757e90c2d7e9592b5dbf0b407b211e77cbd7da3d5bbf82314b9",
+  "budget.csv": "d7253cfae77a138fd3029b16187a06f323b1a1db6dcef82a48d8294a0d834915",
+  "decision.csv": "8512411072989282d68bcbbcbcd5ab8e9984d3574c8e4360e562d82c9412699e",
+  "diagnostics.csv": "c7bcec3fb905adf2b4e5024acc64531b62c264d1a4ff0cb3d6714abf09309089",
+  "examples.csv": "c7fc5b2df31ef9a1d0862591441bb74377976f66efc44355ae4beeceff600420",
+  "leave_one_out.csv": "0242c844afe91a3faf4175b77d5c1789b67e70f596191e41a361d1d5f82531cb",
+  "margins.csv": "4194dbbbbe63167af1db521e04060ca324c5d8db6fa4975a82f7d698294d0d70",
+  "pool.csv": "722019c392385be83ed2ffe91725df2f84f031445f5c9a0b6e5196d7fa39badf",
+  "repeat/G20-NR-b1-p1.csv": "b0298cfe0c7d343a5ee63422954f32294d692299154dac616204d9fc9d636567",
+  "repeat/G20-NR-b1-p2.csv": "0aa8d8a1d2e9981a9a6b8d91029d6d16684fd5c4b3058e55fabf3ec9dfc6fba3",
+  "repeat/G20-NR-b1-p3.csv": "82c7f2db0cc3284956457aaefcc590950b0e8d15891f33e1ad7e6bc5ffccb085",
+  "repeat/G20-NR-b2-p1.csv": "5526b7ca1e8b1e9938e13c60099462e5a6347c75bdd3d0a4d6accce00def82a1",
+  "repeat/G20-NR-b2-p2.csv": "27f5b3908b2e1effe2535c9716e162688dca8cb5a403a3480503dd56f6a3f7da",
+  "repeat/G20-NR-b2-p3.csv": "d6b2c6e1ae601306eb24065e463ac1a43cdba4fa39842c3957458d74dd99e0bf",
+  "repeat/G20-NR-b3-p1.csv": "a658b20603f34ae9e4b531563633cfc5b791da68d746b41583c53b9299b557fd",
+  "repeat/G20-NR-b3-p2.csv": "f19101f55472f8b42d2d8ada9b1b78f0ed3cd8a64c7310dfdbe5abf3965fa49a",
+  "repeat/G20-NR-b3-p3.csv": "31b993ec25ed134bbfcb4d7a34fcc8a65c83a2573c2b9eb788df10d71a4874fd",
+  "repeat/G20-NR-b4-p1.csv": "059695feec0476cf1a6467e6884def01fcfd834ed1dc34e48eef5c1d23494c46",
+  "repeat/G20-NR-b4-p2.csv": "4d6a6f6f70a0f612561807d563754380e572ca8c0c7de4b3c9641cab1ca65faf",
+  "repeat/G20-NR-b4-p3.csv": "8d3446287d0587abd4bde38c48f8c2c0fb4023a4ef93afdfc9b558689fc6e68f",
+  "repeat/G20-WR-b1-p1.csv": "67d929fb9ec488954d2cb0bc6bca738ec3e1758251d2e6f9b4ee48a40c03d390",
+  "repeat/G20-WR-b1-p2.csv": "c7e1aa3cea96c56ef9e3f75346cb5da496cdb75f0a92c6b9cfe809e4115209b6",
+  "repeat/G20-WR-b1-p3.csv": "88e8cb5df98e6502e13adaac98099dae2920c0056c146c97041e6484edb07f31",
+  "repeat/G20-WR-b2-p1.csv": "0446d04ba251ba80dc3b3181a0ea6ffbf1805ad632f7b1aeb343b86f5d6668a0",
+  "repeat/G20-WR-b2-p2.csv": "0724029d2e0523db9500150189f7f20f9b1d6f0dcfda4c9f977dd22eb2af9561",
+  "repeat/G20-WR-b2-p3.csv": "3c2a54834f99168c42c276fa205b269480e8db4a4d36cdd6cec52dadfbbe8aa1",
+  "repeat/G20-WR-b3-p1.csv": "154577281febfe8dd89aa7a8804d311d7c876323c966ee7fa5dc53651aa34801",
+  "repeat/G20-WR-b3-p2.csv": "78304b5a23afdc097809382dda6f135ef977e0ca97d6adf3f082a90027152dcb",
+  "repeat/G20-WR-b3-p3.csv": "9bdfa5925f81dc135bb149c88f08f5f4964b2bb079e3b1aef747dc757b059f7b",
+  "repeat/G20-WR-b4-p1.csv": "3498074dd6b6e173288a5d8ec212971492f8256dcb09b6c99c6988798bf775ab",
+  "repeat/G20-WR-b4-p2.csv": "5eca3f87e3df69e9731d5b99b5bd30dd9f85b920f32b6cdd5add7002b12d8341",
+  "repeat/G20-WR-b4-p3.csv": "59ff109f98532a0aedb79794057ea35f04f4dd31d208226696fc273e1f01c5ca",
+  "repeat/M14-NR-b1-p1.csv": "3e542b24ee59db93041158d699de18810a59a5350933a1ed36b7b3ebd6d67fa6",
+  "repeat/M14-NR-b1-p2.csv": "6f722f480b530b7e90c0b6b5735cddfcac1363482fbc768016d8e3483e31e4f7",
+  "repeat/M14-NR-b1-p3.csv": "8e35507d37d0421654132499685d2ac433d23dfc79f836809b5aa82b2753edd5",
+  "repeat/M14-NR-b2-p1.csv": "798931c09ab84e78f1217d3e5835025d4251e867a6fe42d863544ec5fb343ce8",
+  "repeat/M14-NR-b2-p2.csv": "24c8972126d26be3e3a346f51961c315a165160d5b2c748fd74eedf27f334cf0",
+  "repeat/M14-NR-b2-p3.csv": "555eff63afb73f651545796e44bd764f2e95f96e711140102a71f0b4bed33b48",
+  "repeat/M14-NR-b3-p1.csv": "ba26c64605bef95221319e84e00fbdc19ea16af863681bc5feb4affb145557c6",
+  "repeat/M14-NR-b3-p2.csv": "11a3f8d96d31c3288cbc76e3c0173d70d7b36ff8bb04d94ea18a97983c14b8de",
+  "repeat/M14-NR-b3-p3.csv": "cd3eda26426b50185f1e67f7e2350fc1053e7ed89013f9552837a14a274793fd",
+  "repeat/M14-NR-b4-p1.csv": "e3d8bc6debf2a748e4310cdbce23a74d7c347e7c2a600d28ba63a0029d81ef30",
+  "repeat/M14-NR-b4-p2.csv": "c88dbfe710978a5c142f20e6d244cdb4676e26b93e118ab6ca0ee44892446632",
+  "repeat/M14-NR-b4-p3.csv": "2293369e556bc789887f1d0357f095a049384669b4dccac05d4487c2cc3c0d15",
+  "repeat/M14-WR-b1-p1.csv": "d671c8fd4de1020c925343a2d5c32ef5427c3cbf05d2b88d35b80535907a022d",
+  "repeat/M14-WR-b1-p2.csv": "c1d550ec0d78c542f6f59f46a98d3d8b7c60e20c1ff476c16cb502684b0e48f4",
+  "repeat/M14-WR-b1-p3.csv": "cb71ae3676f7b58761683d9fec924e5bb9e92ceeda0a3f73ee42b3978d7d67f2",
+  "repeat/M14-WR-b2-p1.csv": "bac3b1b39d0811a80389bdb25138027161d8d14f38c202ff9f22f7ee46766356",
+  "repeat/M14-WR-b2-p2.csv": "f0199bdaedb0f4c4ff8f195069d6fe441cbad041f28d0cb417a0e2943e9008fb",
+  "repeat/M14-WR-b2-p3.csv": "074d2b67c03069ab73f8b0b419df3418c278770cddd64429d3113a2aedd5bd5d",
+  "repeat/M14-WR-b3-p1.csv": "1adc84201ac1eaa21dbc95642e3ab1e60e912c39c75c60365656170dfb080f38",
+  "repeat/M14-WR-b3-p2.csv": "9c747bf0d2a23698162b651e8fe18f7133b527b1cb99a657cf0f81915bd319d6",
+  "repeat/M14-WR-b3-p3.csv": "366e6f86d9e52b614c88bdb776f03cdeae6e3ce56d9e1474937b06965fde4e16",
+  "repeat/M14-WR-b4-p1.csv": "a053876157b637d0c5b18932e8dc0231a2306c363725f1ce1e5df55708da6880",
+  "repeat/M14-WR-b4-p2.csv": "eb23a61d4b941f0340fdd482d476a2f9680d7771fa81ee57ebe84a9d52399c6a",
+  "repeat/M14-WR-b4-p3.csv": "7cc0e4e4454c7b51e12c1040ac6bc469cadf551ccc3bf51a122e503c007fdbcb",
+  "sensitivity.csv": "e9cede8c3ba0ea984557e943f2ff0b6e4b940b6396da551cfb8a39132083e0d1",
+  "summary.csv": "91c793128de17159909e89fd6d4865dceebffeb82f0feaf2ef0cd18290195c1f",
+  "transitions.csv": "524d352f183b7ece87ed90e70c135a1e936512184dd0a949688f8c9028714310",
+  "protocol.json": "ef22d1fd53aaea2c397780890529258b706990f78216f3448c12f1f309e90a32",
+  "TASK.md": "20ef69c6ec10cc5d6642aa27b87fb235a2c033b81f062c9d84833bd37fd37338",
+  "inputs.json": "17251525b68b34bf1a8131ff218047b512503b437cebfc8de621f7b58ccd1c34"
+ }
+}

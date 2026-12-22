@@ -1,0 +1,151 @@
+{
+  "post_seal_format": true,
+  "source": "repeat WR and NR, frozen public_rows.arrays delta columns",
+  "checked_question_metrics": 1200,
+  "shards": [
+    {
+      "file": "M14-b1-p1.csv",
+      "bytes": 347020,
+      "rows": 5000,
+      "sha256": "40e5096f61da513947ea7c0a4cdf07cb678972dddf5d2f8504da863036623e5b"
+    },
+    {
+      "file": "M14-b2-p1.csv",
+      "bytes": 347948,
+      "rows": 5000,
+      "sha256": "f5da5ebc9b57e7ddab4c51a1fedfd5aaffb8305b4e85d8e4b675e62f746006d3"
+    },
+    {
+      "file": "M14-b3-p1.csv",
+      "bytes": 352560,
+      "rows": 5000,
+      "sha256": "0edd2948ade2b9f50c55d8a5cf5a259d3e69938c3683657365c55c4dc35765c9"
+    },
+    {
+      "file": "M14-b4-p1.csv",
+      "bytes": 352143,
+      "rows": 5000,
+      "sha256": "20a5986e73f9343be3b7da067540380d21015ea2a8c5a1851b32413a34a61475"
+    },
+    {
+      "file": "M14-b1-p2.csv",
+      "bytes": 342108,
+      "rows": 5000,
+      "sha256": "793c7253b487525c8b011a94d0ff394fd85b1cece602956cdf79d626ae8bbfa7"
+    },
+    {
+      "file": "M14-b2-p2.csv",
+      "bytes": 343779,
+      "rows": 5000,
+      "sha256": "d48d153f5f2cee7a239caeff399c03b146fb1b75692381339f4687426122ad94"
+    },
+    {
+      "file": "M14-b3-p2.csv",
+      "bytes": 349029,
+      "rows": 5000,
+      "sha256": "dbfbe885f7b267d4af32cab95229cdefdea6b2022ad7d420638630bf8928659d"
+    },
+    {
+      "file": "M14-b4-p2.csv",
+      "bytes": 348348,
+      "rows": 5000,
+      "sha256": "3f41260f55c1eecd0d2c480ee0a1183aea2fa6ce825ea71de9e4e4e97fa8df24"
+    },
+    {
+      "file": "M14-b1-p3.csv",
+      "bytes": 340629,
+      "rows": 5000,
+      "sha256": "f802bf1a62965b271b42126f87e58b42631f6be2fe57eb2c24033bfacc71084b"
+    },
+    {
+      "file": "M14-b2-p3.csv",
+      "bytes": 341681,
+      "rows": 5000,
+      "sha256": "d408bc5a283f0cb7934c60664416afb053769c180d18de640d2840eacdfbf40e"
+    },
+    {
+      "file": "M14-b3-p3.csv",
+      "bytes": 346766,
+      "rows": 5000,
+      "sha256": "7d183036638c78fc8be71f01107f311f26734e642c3d6d8ac9dc8b57e3bb77ac"
+    },
+    {
+      "file": "M14-b4-p3.csv",
+      "bytes": 346507,
+      "rows": 5000,
+      "sha256": "00efbbd0a5049ecdadf269f9bc68f3630ee14db645516d3dffa3c00d48449d78"
+    },
+    {
+      "file": "G20-b1-p1.csv",
+      "bytes": 334237,
+      "rows": 5000,
+      "sha256": "e311a185f8403b95105bf523e7a3588703dc095ef18731fe8fa7a88c90e713d5"
+    },
+    {
+      "file": "G20-b2-p1.csv",
+      "bytes": 335311,
+      "rows": 5000,
+      "sha256": "6eb548049c8eb19f2c3b9468a294c3f1c08348b7ea235f1c94ed6ac95705d462"
+    },
+    {
+      "file": "G20-b3-p1.csv",
+      "bytes": 340280,
+      "rows": 5000,
+      "sha256": "dde1b15f7cc18d149afebb207f299d36379c0934457dabdb639804764a0dcf03"
+    },
+    {
+      "file": "G20-b4-p1.csv",
+      "bytes": 340283,
+      "rows": 5000,
+      "sha256": "2ed05a61a111e4851cc9f297c9a06375d6586b951540efa7c4ff62a20328a2b3"
+    },
+    {
+      "file": "G20-b1-p2.csv",
+      "bytes": 335265,
+      "rows": 5000,
+      "sha256": "12ca21c5fb58443a3847747a36a37024402660f7c22375f62b30b9a73fc2e9c9"
+    },
+    {
+      "file": "G20-b2-p2.csv",
+      "bytes": 336408,
+      "rows": 5000,
+      "sha256": "b84a25d3f07865cfd7b3c0ab358473f9adfe4ee2a478dafaf6e8a1e9d6849ee1"
+    },
+    {
+      "file": "G20-b3-p2.csv",
+      "bytes": 341363,
+      "rows": 5000,
+      "sha256": "8bfc6d0e2ab4f2f510353f1b3723e2cb7e5b7a7bef2fc2a61789723128b8022c"
+    },
+    {
+      "file": "G20-b4-p2.csv",
+      "bytes": 341211,
+      "rows": 5000,
+      "sha256": "d94094b1a3b55bbefd87fa176786c2adfc67a015e56183de6e59aa42b63983bb"
+    },
+    {
+      "file": "G20-b1-p3.csv",
+      "bytes": 336496,
+      "rows": 5000,
+      "sha256": "36cc57500a6a3b0fc8eebb41d91dfbb589f7e392554e58fd91ebf4d5c6b899fc"
+    },
+    {
+      "file": "G20-b2-p3.csv",
+      "bytes": 337507,
+      "rows": 5000,
+      "sha256": "b4d34f6d3bad109e3f7a40460696d1d71cff05cd7b76815c92c1c7fab5d0a225"
+    },
+    {
+      "file": "G20-b3-p3.csv",
+      "bytes": 342438,
+      "rows": 5000,
+      "sha256": "b0d6902594a5a1e428a1bb07c9d03b2c304aa55259775128970e7211a34b2ceb"
+    },
+    {
+      "file": "G20-b4-p3.csv",
+      "bytes": 342494,
+      "rows": 5000,
+      "sha256": "25f6ebd4c81ae91b78c42aa9e24d3e972682fea347657bacffa527b950395233"
+    }
+  ]
+}

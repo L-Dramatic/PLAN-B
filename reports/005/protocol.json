@@ -1,0 +1,151 @@
+{
+ "round": "PLAN-B 005 v1.0",
+ "authority": "TASK.md sections 1-8 in full",
+ "start": "2026-12-22T20:29:02+08:00",
+ "frozen_at": "2026-12-22T20:36:13.225652+08:00",
+ "base": "5898bd7e73beca5cb1f70de6f06bebaa91f32a3e",
+ "experiment004": "45202b88c6a877f08dda7ca8edce5bfa431c162c",
+ "frozen": {
+  "reports/005/TASK.md": "20ef69c6ec10cc5d6642aa27b87fb235a2c033b81f062c9d84833bd37fd37338",
+  "src/005/alternate.py": "cf49aec03bccbce271e0418df85a1a4a6346c6dd302a9d2ed82cb0ccca5163d3",
+  "src/005/independent.py": "342cbde8370d0ae0ecb1199c2092a8455213ed99c0ff2c0da27854b4668e4253",
+  "src/005/main.py": "217ad33fbf901b933d7543ae8ebd2367c6b9cf2afea20015470a9051eec4e456",
+  "src/005/primary.py": "e054fb80532b9ee2c8b5d3772cd3e2f98102f8a35f8659f64d9bd054fb8ea4b2",
+  "src/005/public_rows.py": "1e162c7f27ef1b2c0fbb4d6f82db4335098ad05fc0f4b11debdf378e76e6e205",
+  "src/005/rebuild.py": "d6e8d6db27c37f5681660e09a2d21695d39b6a9adeb6b7bbcf0a9c9b69c2cf76",
+  "src/005/release.py": "b5f28774ccb2f78f403552b8d22fff1c6b6cd3c59e50dc99d34d8dc47a6dbc80",
+  "src/005/stats.py": "2a2e1b62db868ac80bd3c676435ac045c07d301c436d80336a40967065ecde62",
+  "src/005/store.py": "c293c6322bed001f9ec0651a7867993bf8931d731e83933ebbb433f2f41a7845",
+  "src/005/synthetic.py": "f889399bfbcf416efd2dba7ac913413e199e5e251667e6440438cc21d9022196",
+  "src/005/verify.py": "68ff7722000f0acd2bd3ff3ca53f47af1b32bfe27c7f7a045a7e5d42904d7f74",
+  "tests/005/test_votes.py": "f14658bb123f954cb9f229a4d7afa22add09079c280061c6116212768ddfb537"
+ },
+ "history": {
+  "anchors": {
+   "protocol.json": "64ad9ec2efcbbc734c1003565e7272dec7fac3ae289f1eefaac432f36cb27b9b",
+   "inputs.json": "9cd35a868f6337cf6784e8d232599bfe7c11b414673496a2e05804c8c8ad4d3f",
+   "checks.json": "dec1a8a5e2a11ff6bc689fb3ed27cecb00ca60d8ba8d0eec7ac86139ad7055d9"
+  },
+  "verified_shards": 25,
+  "hashes": 37,
+  "locked_counts": {
+   "admission.lock.json": 1,
+   "main.lock.json": 62,
+   "members.lock.json": 1,
+   "release.lock.json": 36,
+   "second.lock.json": 62,
+   "tests.lock.json": 2
+  },
+  "locks": {
+   "admission.lock.json": {
+    "time": "2026-12-22T19:56:09.208978+08:00",
+    "sha256": "328cf4b295f4c021b1a7a30a99656cc22f8e2d90e00c826c8f01f3ee853acb0c"
+   },
+   "main.lock.json": {
+    "time": "2026-12-22T19:56:33.243797+08:00",
+    "sha256": "cb2f73c6bdffc252c20c3c27a5e0da20e479d1373362e6fa9bd00cd837b4aac7"
+   },
+   "members.lock.json": {
+    "time": "2026-12-22T19:56:08.844681+08:00",
+    "sha256": "1b12f8a44a2772b630178d04a7559d61cc85dcc737c05ecb5f928ebc7d9a93f3"
+   },
+   "release.lock.json": {
+    "time": "2026-12-22T19:57:30.627729+08:00",
+    "sha256": "b376c0e4444f195ad8a69f090e48a4ea92392844248814207eeede73c966f4c8"
+   },
+   "second.lock.json": {
+    "time": "2026-12-22T19:57:11.705588+08:00",
+    "sha256": "d75801ece2ed67e3d977c9d6a4b0102affd529321008697953f2139d1d058f97"
+   },
+   "tests.lock.json": {
+    "time": "2026-12-22T19:56:03.429876+08:00",
+    "sha256": "7c3a3bb59a6f43c6707b5e6e935d748dff3d1429d40fa9d6b7e9035f89da155b"
+   }
+  },
+  "mapping_lock": "5157c01253e481ac1d79d8499c7dd3a58d4a3e3886c598493097502c8ed8d2d7",
+  "mapping": "facaeb7a937cbcb4456a56f68967850e2e56ceff9008eef371829fced7ec4388",
+  "zip": {
+   "bytes": 74934915,
+   "sha256": "7d1002a6d53cfa236451acddc12f62b55eeb1f7e3cab33c5c2b3e2625844c5f9",
+   "entries": 131
+  },
+  "members": {
+   "M14": [
+    {
+     "name": "data-self-judge/Ministral-3-14B-Reasoning-2512_aime2025_jsonl/_init.jsonl",
+     "bytes": 414071,
+     "crc32": 2136551660,
+     "sha256": "4c38a40d58e650b0892c08075c007aa0ac26c23160dae80ad0732cdbf7d96ab7"
+    },
+    {
+     "name": "data-self-judge/Ministral-3-14B-Reasoning-2512_aime2025_jsonl/_rm25pct_full_x1.jsonl",
+     "bytes": 798458,
+     "crc32": 1930537720,
+     "sha256": "9e83ffcae519ea8efd42145042e75c31a11d36451f4e54c4df1c3250efe54723"
+    }
+   ],
+   "G20": [
+    {
+     "name": "data-self-judge/gpt-oss-20b_aime2025_jsonl/_init.jsonl",
+     "bytes": 801582,
+     "crc32": 2770552425,
+     "sha256": "65afc5b26abf6cee8a36448206d3565a1a68ed0cb26c31c6be197a2bdd9c4072"
+    },
+    {
+     "name": "data-self-judge/gpt-oss-20b_aime2025_jsonl/_rm25pct_full_x3.jsonl",
+     "bytes": 3028848,
+     "crc32": 1855381819,
+     "sha256": "f7ab621ec6d95ba3fab2415f772f6142def525130a1e04a8e3d338b5ca4f9538"
+    }
+   ]
+  }
+ },
+ "prior": "001 未完成，002 已核缓存，003 配对增量依赖题目或对照。004 AIME 2025 both models same 30 questions, 75%, full K1, B=250000. M14/G20 U L-I +4.859935/+0.276299 pp, L-P +5.715126/+0.903011, three negative questions each; top-three post hoc 81.61%/90.25%. M14 hits 10,7,9 to 23,20,14 of 64; G20 744594 continuation worse, combined better. Known algebraic bounds below, M14 WR L-R unknown sign, G20 overall U known positive. Exploratory, no holdout.",
+ "bounds": {
+  "M14": [
+   50.479621032,
+   58.808606008,
+   541,
+   39
+  ],
+  "G20": [
+   85.112564815,
+   87.568263468,
+   1534,
+   134
+  ]
+ },
+ "primary": "M14 WR U L-R. Null no stable positive increment. G20 separate reference only. Exact strings. No new sampling. Each 30 x 2000 archived keys per model WR and paired NR, four consecutive 500 blocks. No pooling.",
+ "input": "Locked 004 admission, main gz; separate ind gz with original ZIP four members first continuation only. Validate 002 mapping, aligned keys/gold and costs, all 004 references and W subset V. No WR RNG. Freeze A=sum parent W and H=sum whole W, Qstar A>250000 before scoring.",
+ "seed": "m=0 M14,1 G20. j zero-based sorted integer problem_num. t=1..2000. Validate 40000000+1000000m+10000j+t. NR only: first distinct W slots in full archived stream including overflow plus Fisher-Yates on ascending missing integer slots with Random(50000000+1000000m+10000j+t). Verify native shuffle.",
+ "cutoff": "I parent fee on W, G full group on W, B=250000 inclusive. Stop at first excess, exhaustion and exact exhaustion separate. Empty scores zero, no dropped trials. G prefix I. NR prefixes dedup WR paid.",
+ "vote": "I parent I path. P,R,L full G costs; P parent only, R child only in native order, L parent then child. First finalize integer votes and sets, then U=gold in top/top size, F first top. Both identities and paired differences per key.",
+ "diagnostics": "TASK 6 all strata and bounds, integer signs. Winner state W=unique correct,T=tied correct,Z=not in top. Joint loss reverse of ZZW: WWZ; also show all 27 cells. Extremes sorted signed U L-R per question then qid, examples earliest qid/trial. Margin cells include empties. Bounds use only G_n P L, no actual R. Anchor tolerance 1e-8 pp.",
+ "stats": "L-R L-P L-I R-I P-I R-P and methods I P R L, within-key NR-WR. Exact sums and arithmetic means by 2000 then equal 30, pp=100 mean. MCSE 100 sqrt(sum within-question paired sample variances / (#questions^2 * T)), T=2000, 500 for blocks. No significance tests.",
+ "criteria": "For each model/regime/pair: U overall, 30 U deletions by ascending qid, 4 U blocks, F overall. 36 strict same sign else unstable or zero. First break relative to U overall. Sensitivity only if WR and NR stable same sign and Qstar nonempty, WR/NR U/F Qstar same strict sign. L-R and L-P stable positive to beat both sides, add L-I for budget. Only joint three positive and sensitive passes worth independent confirmation. R better if L-R negative, inspect R-I. NR never changes WR.",
+ "stop": "Stop affected analysis on conflict, coverage/test/lock failure or caps. Only confirmed implementation fixes with evidence and refreeze. Always stop after delivery. No extra experiments, 006 or historical reruns.",
+ "limits": "<=4 logical CPU mask 15, <=8 GiB total memory, <=2 GiB new disk, <=7200s cumulative wall, zero fee, no network except repository Git, no GPU/training/inference/judging/install/download.",
+ "environment": [
+  "Windows",
+  "11",
+  "AMD64",
+  "CPython",
+  "3.14.0",
+  "stdlib"
+ ],
+ "commands": [
+  "python -u .private/005/measure.py synthetic",
+  "python -u .private/005/measure.py main",
+  "python -u .private/005/measure.py verify",
+  "python -u .private/005/measure.py release",
+  "python -u .private/005/measure.py rebuild"
+ ],
+ "entrypoints": [
+  "python src/005/synthetic.py",
+  "python src/005/main.py",
+  "python src/005/verify.py",
+  "python src/005/release.py",
+  "python src/005/rebuild.py"
+ ],
+ "wrapper": "b38db2a649b22885ed2cfc5b9cb9f1e741801d7035094b6ce2a4f6610f7016a4"
+}
