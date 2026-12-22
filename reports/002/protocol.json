@@ -1,0 +1,138 @@
+{
+  "project": "PLAN-B 002 v1.0 / 2026-12-22",
+  "question": "用 x3 原槽位第一个续答恢复表 16 和 17 指定缺项，独立判定表 26 ALL。无新方法、置换或在线检验。",
+  "base": "a9ff1951d8551adb4903978afaa24f8f571a9095",
+  "prior_result": "ed7af61be11eb706e6167c76949a2283d0b03a32",
+  "frozen_at": "2026-12-22T09:01:59.990644+08:00",
+  "frozen": {
+    "reports/002/TASK.md": "f147f1936f5d6aada1f442935098d6d0af0c152299d98d0cd1c103d5056a1055",
+    "src/002/independent.py": "40c771f5d94f796a32bcb1f9bf140f6acf7e1c4ac1d2478d8d08c7f549bd5d6f",
+    "src/002/rebuild.py": "7c491bcc2c871b6328db6e5ab5ceaeb64826d5b1bf74e9eeed91c63ead0d61f8",
+    "src/002/reconcile.py": "aba0e9c1b0fafe4da2a2d97b51d2d9b65b1c16f33c9b9dad4ff27c4f9c5878ff",
+    "src/002/replay.py": "e8ee15bfda4825fb437be8c1d91224ccbdbdfa758989be73734d5b9adc4d5015",
+    "src/002/storage.py": "ad83fc1ff15f0af20d2a7aee232c6e500497267bc8108d00349a1e3e62d91b55",
+    "tests/002/test_pc.py": "af12ab594e0f27d6a7f914a811b1f1b6d69be0dcc4b2b2fe5ab2ca42a3e287d7"
+  },
+  "prior": {
+    "protocol.json": "7fa85bd62947ca6a2860eab9180c9629febf1105da951661e63e3902baebe7d4",
+    "inputs.json": "5a3d209f1efd0e5634765074f86d3b0fa5f8af0e2fcb33d2a84ea1166d82baca",
+    "checks.json": "0f86b57ca99fc8741d5835184bf11bdfbb04e1ef631c9b7996992a9e4b1e2c08",
+    "TASK.md": "2e417ac4fa04cfc5bbfd2d0ebad8a231d7858c14a259713fd1eced8703a045ff",
+    "diagnostics.csv": "424c51bb3e2bfa2dcb5c4c493d0b1df011799f924e83ff6073be5d5c421e801a",
+    "repeat.csv": "22d645d258940dd37b04b7d896cc8726f9306892bde868dff9043eae197a1712",
+    "summary.csv": "1977a2741b03814b069b0c8cbc164cff74e0ab2e40a2e5700b3d373086d6bc3a",
+    "REPORT.md": "f742be846f0f3f8871d477c7eaeb4e33f0221ed7ba28f82d227da1242f080155"
+  },
+  "runtime": {
+    "system": "Windows",
+    "arch": "AMD64",
+    "python": "3.14.0",
+    "numpy": "2.3.5",
+    "blas_threads": 1
+  },
+  "exposure": "已知 001 公开的作者目标、MV 及题级事后观察。001 仅检查 x3 目录元数据，当前项目未发现既往 x3 解读或运行。本轮非盲测，目标只对账。",
+  "commands": {
+    "tests": "python tests/002/test_pc.py",
+    "main": "python src/002/replay.py",
+    "independent": "python src/002/independent.py",
+    "reference": "python src/002/reconcile.py",
+    "offline": "python src/002/rebuild.py"
+  },
+  "limits": {
+    "logical_cores": 4,
+    "memory_GiB": 8,
+    "disk_GiB": 2,
+    "wall_hours": 2,
+    "research_download_MiB": 100
+  },
+  "inputs": "arXiv 2605.07654v2 D.5 G.3 与表 16/17/26；Zenodo 20082164 v1；analysis@6209e79bd929df491f7e00d579b28eedc86ed539",
+  "zip_sha256": "7d1002a6d53cfa236451acddc12f62b55eeb1f7e3cab33c5c2b3e2625844c5f9",
+  "inventory": {
+    "member_count": 131,
+    "uncompressed": 472354608,
+    "max_size": 13040725,
+    "flags": [
+      0
+    ],
+    "duplicate_paths": 0,
+    "unsafe_paths": 0,
+    "x1": 0,
+    "x3": 1,
+    "semantic": 0
+  },
+  "plain_sha256": "65afc5b26abf6cee8a36448206d3565a1a68ed0cb26c31c6be197a2bdd9c4072",
+  "reference_sha256": "7f40c008c2d0077c9b2ceffa853cc3dd8b00185ddb583150f4fb51c4d6827cdb",
+  "members": [
+    "data-self-judge/gpt-oss-20b_aime2025_jsonl/_init.jsonl",
+    "data-self-judge/gpt-oss-20b_aime2025_jsonl/_rm25pct_full_x3.jsonl",
+    "data-self-judge/gpt-oss-20b_aime2025_jsonl/wmv_result.json"
+  ],
+  "cell": "GPT-OSS-20B × AIME 2025，self-judge，删除25%，保留75%，full，K=1。无独立 x1 或 semantic，指定 x3 唯一。",
+  "identity": "problem_num 两侧唯一、集合相同、金标同值同字符串类型。比较未过滤父项槽数、顺序、答案、token 与首项 reg[4]。身份或内部配对歧义停，跨文件差异不重排，未解降级。001 清单与映射仅核验后复用，否则新随机匿名键，跨轮 NA。",
+  "first": "仅使用 x3 自身父项与原槽位 regen_answers[i][:1]，先截再筛，首项无效不递补。额外续答只计形状及长度。排除父项优先，其次首条。守恒检查分开已知成本及未知项。",
+  "T16": "双端答案非 None、非 PARSE_FAILED，长度正数。原答案与金标转字符串；CC CW WC WS WO 互斥。C=CC+CW 与 W=WC+WS+WO 均正的题上等权求 CC/C 和 WS/W，再相减。频率分数逐正负比较，同分半分，宏 AUROC 对照 (1+D)/2。零分母 NA。",
+  "T26": "独立判定。N 最大普通初答槽数，初答和/数核对 42851308/3840。第二字段存在且非空，ALL 计全部新 token 为主，FIRST 仅原索引0，VALID 仅入池每组一次。全池均值 int(round(mean))。后两者不替代 ALL。",
+  "Q": 30,
+  "T": 500,
+  "seed": 45,
+  "grid_max": 10000000,
+  "budget": 250000,
+  "PC": "双端长度数值 int 后正，答案规则同上但金标留原类型。完整组原序不去重。唯一 Random(45) 试次外层，初答插入序内层。每题 choices 有放回 max(10000000//最小整组成本,1)，完整消耗，仅计250000。空池保留不抽，不通过。整组成本为初答全长加新长度，等额接纳，首超额即停。",
+  "votes": "共用轨迹、一致票1、分歧各1/2及1/8，父后子，首见破平票。无答案零成本计错，票和费用锁定后比较金标。acc 为每题正确数/500后等权，ci=2 sqrt(sum(p(1-p))/(500*30^2))。费用与组数同序。MV 仅复核001公开表，绝不逐试次对齐。",
+  "diagnostics": "六类双对、G、H、双错同/异、双空守恒；G-H=C-L。按0/1/2/3+与 L/C 平票掩码分层，<=2 禁翻转。存首二差、同答与严格翻转。MV 错误降序固定前五，全长 qid 连接。仅目标、分母、公式成立核查任务第6节条件界，均不得作为生成输入。",
+  "top5_prefixes": [
+    "3042f6",
+    "6d9dfb",
+    "744594",
+    "e13cb5",
+    "b4d75d"
+  ],
+  "paper": {
+    "rC": "87.8",
+    "rW": "42.6",
+    "D": "45.2",
+    "auc": "0.726",
+    "mv_acc": "0.881",
+    "L_acc": "0.887",
+    "C_acc": "0.888",
+    "mv_ci": "0.002",
+    "L_ci": "0.002",
+    "C_ci": "0.002",
+    "N": "128",
+    "init": "11159",
+    "ALL": "3598"
+  },
+  "format": "比例乘100后 .1f 对照表16前三项，其余比例 .3f。按 Python 二进制浮点就近舍入，正中取偶。",
+  "meta": {
+    "n_problems": 30,
+    "n_init_generations": 128,
+    "n_trials": 500
+  },
+  "precision": {
+    "acc": 6,
+    "ci": 6,
+    "mean_tokens": 1,
+    "n_samples": 1
+  },
+  "reference": {
+    "L": {
+      "acc": 0.887133,
+      "ci": 0.002335,
+      "mean_tokens": 240373.4,
+      "n_samples": 37.0
+    },
+    "C": {
+      "acc": 0.8878,
+      "ci": 0.002439,
+      "mean_tokens": 240373.4,
+      "n_samples": 37.0
+    }
+  },
+  "check": "冻结后先合成测试，主回放锁定后再独立整数核验，再只读指定 x1 汇总两方法250000，再公开统计重建。离散完全一致，未舍入绝对差<=1e-10，保留首反例。不得用已知结果生成或修正数据。",
+  "decision": "核心通过须 16、17 主项、附加、精确核对、30题、独立与公开核验均通过且无未解冲突。主项合而其他待解为论文显示吻合，仍待核验。有效计算主项不合为未复现。输入不足、身份不明、核验失败、超限或阻断为未完成。表26仅 N、初答、ALL、分母均合才通过，跨轮映射另判。",
+  "stop": "任一资源将超限或版本冲突立即停。仅一轮正式 PC，不重跑 MV。只有确证实现错误可原规则原预算修复并保留版本与证据。无额外条件、随机流、推理、GPU、付费、依赖、调参、显著性检验或003。",
+  "pretest_revision": {
+    "previous": "3e71fd3e3b1fee9a3a80f42c69cffcb324fef0ef966f04480b0d5fc76b41b7ce",
+    "reason": "合成样例 c 到 z 和 d 到 None 两处均为父答案差异。初版断言漏计后一处，8/9。仅更正断言 1 为 2。未打开 x3，执行代码、指标、阈值与试次不变。"
+  }
+}

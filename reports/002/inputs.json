@@ -1,0 +1,162 @@
+{
+  "local": {
+    "cross": true,
+    "tests": true,
+    "independent": true,
+    "order_and_winners": true,
+    "unique_gold_keys": true,
+    "lengths_verified": true
+  },
+  "audit": {
+    "opened": "2026-12-22T09:02:06.109367+08:00",
+    "member": "data-self-judge/gpt-oss-20b_aime2025_jsonl/_rm25pct_full_x3.jsonl",
+    "x3_sha256": "f7ab621ec6d95ba3fab2415f772f6142def525130a1e04a8e3d338b5ca4f9538",
+    "x3_bytes": 3028848,
+    "keys": 30,
+    "same_order": true,
+    "duplicates": 0,
+    "gold_type": "str",
+    "cross": true,
+    "source": "65afc5b26abf6cee8a36448206d3565a1a68ed0cb26c31c6be197a2bdd9c4072"
+  },
+  "reference": {
+    "meta": {
+      "n_problems": 30,
+      "n_init_generations": 128,
+      "n_trials": 500
+    },
+    "L": {
+      "acc": 0.887133,
+      "ci": 0.002335,
+      "mean_tokens": 240373.4,
+      "n_samples": 37.0
+    },
+    "L_matches": 1,
+    "C": {
+      "acc": 0.8878,
+      "ci": 0.002439,
+      "mean_tokens": 240373.4,
+      "n_samples": 37.0
+    },
+    "C_matches": 1
+  },
+  "reference_opened": "2026-12-22T09:02:48.234212+08:00",
+  "reference_sha256": "7f40c008c2d0077c9b2ceffa853cc3dd8b00185ddb583150f4fb51c4d6827cdb",
+  "prior_manifest": "56f57fe3478efe4bd7be1f466d779d6c5acf627a41dba75cb023cf3d0c4ddc7b",
+  "prior_checks": {
+    "protocol.json": "7fa85bd62947ca6a2860eab9180c9629febf1105da951661e63e3902baebe7d4",
+    "inputs.json": "5a3d209f1efd0e5634765074f86d3b0fa5f8af0e2fcb33d2a84ea1166d82baca",
+    "checks.json": "0f86b57ca99fc8741d5835184bf11bdfbb04e1ef631c9b7996992a9e4b1e2c08",
+    "TASK.md": "2e417ac4fa04cfc5bbfd2d0ebad8a231d7858c14a259713fd1eced8703a045ff",
+    "diagnostics.csv": "424c51bb3e2bfa2dcb5c4c493d0b1df011799f924e83ff6073be5d5c421e801a",
+    "repeat.csv": "22d645d258940dd37b04b7d896cc8726f9306892bde868dff9043eae197a1712",
+    "summary.csv": "1977a2741b03814b069b0c8cbc164cff74e0ab2e40a2e5700b3d373086d6bc3a",
+    "REPORT.md": "f742be846f0f3f8871d477c7eaeb4e33f0221ed7ba28f82d227da1242f080155"
+  },
+  "source_sha256": {
+    "api.txt": "b8832d603e5f0060a89de7953f6d976735fea5960e1203de13640e7c7ec24697",
+    "paper.html": "a2c8699edf0cf16d82311dbd9594192e79ffdd004335a71870e499dbc21981fe",
+    "analysis/paper/_utils.py": "06ee3608547752a36512e4e0189ecc3edd8bf1086f7931a4d1d530bb5c8664da",
+    "analysis/paper/table_token_stats.py": "b2616d9e5a2ad5b6f4804a9dbda5d142dbddf008fc6b16b9e12e167eb54a35d3",
+    "analysis/paper/table_transition.py": "47c0697707da937f060c39358e97169d99ed9c62483414b0586c18be11cd2c8a",
+    "analysis/wmv/eval.py": "4546394b96635c82f41118ad5003fa3769d10b9f47162b39ff3ad4a1ea86e89f",
+    "analysis/wmv/jsonl_loader.py": "bccb7cd376c9ba66f18dfa2d27072d33026a700d4def95abe7a7742d93477f53",
+    "analysis/wmv/voters.py": "5e53fbb6f767f004b9dcd393d6b7d8ba4239193c47eab3dd9f5ad65ea94e3df5",
+    "analysis/wmv.py": "e05863ed1e2b4e332800613e123ba234c63066ef249ebe555e06d7860f105f02"
+  },
+  "paper": "https://arxiv.org/html/2605.07654v2",
+  "code": "https://github.com/naoto-iwase/prefix-consistency/tree/6209e79bd929df491f7e00d579b28eedc86ed539/analysis",
+  "zip": {
+    "doi": "10.5281/zenodo.20082164",
+    "version": 1,
+    "api": "https://zenodo.org/api/records/20082164",
+    "license": "cc-by-4.0",
+    "url": "https://zenodo.org/records/20082164/files/prefix-consistency-data.zip?download=1",
+    "size": 74934915,
+    "md5": "2fcde28e57db47790599e73ad890c5df",
+    "sha256": "7d1002a6d53cfa236451acddc12f62b55eeb1f7e3cab33c5c2b3e2625844c5f9"
+  },
+  "protocol_sha256": "2acdca0e84d5db293671a3c0aa8d2f89b936ab63c373e8e3f7874120af421024",
+  "frozen": {
+    "reports/002/TASK.md": "f147f1936f5d6aada1f442935098d6d0af0c152299d98d0cd1c103d5056a1055",
+    "src/002/independent.py": "40c771f5d94f796a32bcb1f9bf140f6acf7e1c4ac1d2478d8d08c7f549bd5d6f",
+    "src/002/rebuild.py": "7c491bcc2c871b6328db6e5ab5ceaeb64826d5b1bf74e9eeed91c63ead0d61f8",
+    "src/002/reconcile.py": "aba0e9c1b0fafe4da2a2d97b51d2d9b65b1c16f33c9b9dad4ff27c4f9c5878ff",
+    "src/002/replay.py": "e8ee15bfda4825fb437be8c1d91224ccbdbdfa758989be73734d5b9adc4d5015",
+    "src/002/storage.py": "ad83fc1ff15f0af20d2a7aee232c6e500497267bc8108d00349a1e3e62d91b55",
+    "tests/002/test_pc.py": "af12ab594e0f27d6a7f914a811b1f1b6d69be0dcc4b2b2fe5ab2ca42a3e287d7"
+  },
+  "runtime": {
+    "system": "Windows",
+    "arch": "AMD64",
+    "python": "3.14.0",
+    "numpy": "2.3.5",
+    "blas_threads": 1
+  },
+  "commands": {
+    "tests": "python tests/002/test_pc.py",
+    "main": "python src/002/replay.py",
+    "independent": "python src/002/independent.py",
+    "reference": "python src/002/reconcile.py",
+    "offline": "python src/002/rebuild.py"
+  },
+  "exposure": "已知 001 公开的作者目标、MV 及题级事后观察。001 仅检查 x3 目录元数据，当前项目未发现既往 x3 解读或运行。本轮非盲测，目标只对账。",
+  "limits": {
+    "logical_cores": 4,
+    "memory_GiB": 8,
+    "disk_GiB": 2,
+    "wall_hours": 2,
+    "research_download_MiB": 100
+  },
+  "inventory": {
+    "member_count": 131,
+    "uncompressed": 472354608,
+    "max_size": 13040725,
+    "flags": [
+      0
+    ],
+    "duplicate_paths": 0,
+    "unsafe_paths": 0,
+    "x1": 0,
+    "x3": 1,
+    "semantic": 0
+  },
+  "locks": {
+    "main": {
+      "at": "2026-12-22T09:02:11.429412+08:00",
+      "sha256": "5157c01253e481ac1d79d8499c7dd3a58d4a3e3886c598493097502c8ed8d2d7"
+    },
+    "independent": {
+      "at": "2026-12-22T09:02:23.709654+08:00",
+      "sha256": "ea2d8990fa91949f699ca349d219af5d3882cbc9702045c8074bd0f5c994efa8"
+    }
+  },
+  "resources": {
+    "research_download_bytes": 0,
+    "generated_tokens": 0,
+    "GPU": 0,
+    "paid": 0,
+    "wall_start_conservative": "2026-12-22T08:54:45+08:00",
+    "before_reconciliation": "2026-12-22T09:02:47.988791+08:00",
+    "private_bytes_before_reconciliation": 19490406,
+    "execution": "Windows affinity 15, BLAS single thread, entry points via runpy",
+    "steps": {
+      "replay": {
+        "start": "2026-12-22T09:02:05.890707+08:00",
+        "status": "ok",
+        "seconds": 5.613383800024167,
+        "cpu": 5.34375,
+        "peak_working_set": 108040192,
+        "logical_cores": 4
+      },
+      "independent": {
+        "start": "2026-12-22T09:02:19.823436+08:00",
+        "status": "ok",
+        "seconds": 3.90961710002739,
+        "cpu": 3.921875,
+        "peak_working_set": 98222080,
+        "logical_cores": 4
+      }
+    }
+  }
+}

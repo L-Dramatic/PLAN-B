@@ -1,0 +1,1853 @@
+{
+  "checked_at": "2026-12-22T09:03:48.522148+08:00",
+  "checks": [
+    {
+      "check": "pretest v1",
+      "expected": 9,
+      "actual": 8,
+      "passed": false,
+      "evidence": "protocol.json#pretest_revision",
+      "reason": "合成样例父答案有两处差异，原断言漏计空值，已修复且冻结后重测"
+    },
+    {
+      "check": "final synthetic",
+      "expected": 9,
+      "actual": 9,
+      "passed": true,
+      "evidence": "tests/002/test_pc.py",
+      "reason": null
+    },
+    {
+      "check": "001 locked mapping + full public qid",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "evidence": "inputs.json#audit",
+      "reason": null
+    },
+    {
+      "check": "SHA, size and ZIP structure",
+      "expected": {
+        "member_count": 131,
+        "uncompressed": 472354608,
+        "max_size": 13040725,
+        "flags": [
+          0
+        ],
+        "duplicate_paths": 0,
+        "unsafe_paths": 0,
+        "x1": 0,
+        "x3": 1,
+        "semantic": 0
+      },
+      "actual": {
+        "member_count": 131,
+        "uncompressed": 472354608,
+        "max_size": 13040725,
+        "flags": [
+          0
+        ],
+        "duplicate_paths": 0,
+        "unsafe_paths": 0,
+        "x1": 0,
+        "x3": 1,
+        "semantic": 0
+      },
+      "passed": true,
+      "evidence": "protocol.json / inputs.json",
+      "reason": null
+    },
+    {
+      "check": "unique question keys, same typed gold",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "evidence": "inputs.json#local",
+      "reason": null
+    },
+    {
+      "check": "init_slots",
+      "expected": 3840,
+      "actual": 3840,
+      "passed": true,
+      "evidence": "diagnostics.csv",
+      "reason": null
+    },
+    {
+      "check": "parents",
+      "expected": 3840,
+      "actual": 3840,
+      "passed": true,
+      "evidence": "diagnostics.csv",
+      "reason": null
+    },
+    {
+      "check": "regen_slots",
+      "expected": 3840,
+      "actual": 3840,
+      "passed": true,
+      "evidence": "diagnostics.csv",
+      "reason": null
+    },
+    {
+      "check": "arity3",
+      "expected": 3840,
+      "actual": 3840,
+      "passed": true,
+      "evidence": "diagnostics.csv",
+      "reason": null
+    },
+    {
+      "check": "meta_present",
+      "expected": 3840,
+      "actual": 3840,
+      "passed": true,
+      "evidence": "diagnostics.csv",
+      "reason": null
+    },
+    {
+      "check": "length_gap",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "diagnostics.csv",
+      "reason": null
+    },
+    {
+      "check": "answer_mismatch",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "diagnostics.csv",
+      "reason": null
+    },
+    {
+      "check": "token_mismatch",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "diagnostics.csv",
+      "reason": null
+    },
+    {
+      "check": "missing_slots",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "diagnostics.csv",
+      "reason": null
+    },
+    {
+      "check": "meta_mismatch",
+      "expected": 0,
+      "actual": 3718,
+      "passed": false,
+      "evidence": "diagnostics.csv",
+      "reason": "首续答 reg[4] 与同槽父长度存在未解冲突"
+    },
+    {
+      "check": "set_diff",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "diagnostics.csv",
+      "reason": null
+    },
+    {
+      "check": "empty_pool",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "diagnostics.csv",
+      "reason": null
+    },
+    {
+      "check": "ALL n",
+      "expected": 11520,
+      "actual": 11520,
+      "passed": true,
+      "evidence": "diagnostics.csv",
+      "reason": null
+    },
+    {
+      "check": "init sum,n",
+      "expected": [
+        42851308,
+        3840
+      ],
+      "actual": [
+        42851308.0,
+        3840
+      ],
+      "passed": true,
+      "evidence": "diagnostics.csv",
+      "reason": null
+    },
+    {
+      "check": "slot conservation",
+      "expected": 3840,
+      "actual": 3840,
+      "passed": true,
+      "evidence": "diagnostics.csv",
+      "reason": null
+    },
+    {
+      "check": "cost conservation",
+      "expected": 56894890,
+      "actual": 56894890,
+      "passed": true,
+      "evidence": "diagnostics.csv",
+      "reason": null
+    },
+    {
+      "check": "six classes",
+      "expected": 15000,
+      "actual": 15000,
+      "passed": true,
+      "evidence": "repeat.csv",
+      "reason": null
+    },
+    {
+      "check": "G-H",
+      "expected": 10,
+      "actual": 10,
+      "passed": true,
+      "evidence": "repeat.csv",
+      "reason": null
+    },
+    {
+      "check": "changed winners",
+      "expected": 297,
+      "actual": 297,
+      "passed": true,
+      "evidence": "repeat.csv",
+      "reason": null
+    },
+    {
+      "check": "at most 2 distinct answers",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "strata.csv",
+      "reason": null
+    },
+    {
+      "check": "independent differences / plain hash",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / x3 hash",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / unique",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / order",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / coverage",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / size",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / gold",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / pool",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / pool size",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / CC",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / CW",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / WC",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / WS",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / WO",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / denominators",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / init_sum",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / init_n",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / ALL_sum",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / ALL_n",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / FIRST_sum",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / FIRST_n",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / VALID_sum",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / VALID_n",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / question AUC",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / AUC identity",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / RNG prior",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / trace vs repeat",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / draw count",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / paid order",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / overflow",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / insertion",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / order and diversity",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / parent_cost",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / regen_cost",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / cost",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / groups",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / L scores",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / L winner",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / L tie and gap",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / C scores",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / C winner",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / C tie and gap",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / L correct",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / C correct",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / case",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / switch flags",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / binary invariant",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / RNG final",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / end of log",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / L hits",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / C hits",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / metric set",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "independent differences / unrounded",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "src/002/independent.py / local_counts",
+      "reason": null
+    },
+    {
+      "check": "Qstar independent",
+      "expected": "<=1e-10",
+      "actual": 0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "Qstar public",
+      "expected": "<=1e-10",
+      "actual": 0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "N independent",
+      "expected": "<=1e-10",
+      "actual": 0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "N public",
+      "expected": "<=1e-10",
+      "actual": 0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "rC independent",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "rC public",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "rW independent",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "rW public",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "auc independent",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "auc public",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "D independent",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "D public",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "init independent",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "init public",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "ALL independent",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "ALL public",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "FIRST independent",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "FIRST public",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "VALID independent",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "VALID public",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "L_acc independent",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "L_acc public",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "L_ci independent",
+      "expected": "<=1e-10",
+      "actual": 4.336808689942018e-19,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "L_ci public",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "C_acc independent",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "C_acc public",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "C_ci independent",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "C_ci public",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "cost independent",
+      "expected": "<=1e-10",
+      "actual": 2.9103830456733704e-11,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "cost public",
+      "expected": "<=1e-10",
+      "actual": 2.9103830456733704e-11,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "groups independent",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "groups public",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "parent_cost independent",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "parent_cost public",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "regen_cost independent",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "regen_cost public",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "mv_acc public",
+      "expected": "<=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "mv_ci public",
+      "expected": "<=1e-10",
+      "actual": 4.336808689942018e-19,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "rC display",
+      "expected": "87.8",
+      "actual": "87.8",
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "rW display",
+      "expected": "42.6",
+      "actual": "42.6",
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "D display",
+      "expected": "45.2",
+      "actual": "45.2",
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "auc display",
+      "expected": "0.726",
+      "actual": "0.726",
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "mv_acc display",
+      "expected": "0.881",
+      "actual": "0.881",
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "L_acc display",
+      "expected": "0.887",
+      "actual": "0.887",
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "C_acc display",
+      "expected": "0.888",
+      "actual": "0.888",
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "mv_ci display",
+      "expected": "0.002",
+      "actual": "0.002",
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "L_ci display",
+      "expected": "0.002",
+      "actual": "0.002",
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "C_ci display",
+      "expected": "0.002",
+      "actual": "0.002",
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "N display",
+      "expected": "128",
+      "actual": "128",
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "init display",
+      "expected": "11159",
+      "actual": "11159",
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "ALL display",
+      "expected": "3598",
+      "actual": "3598",
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "meta",
+      "expected": {
+        "n_problems": 30,
+        "n_init_generations": 128,
+        "n_trials": 500
+      },
+      "actual": {
+        "n_problems": 30,
+        "n_init_generations": 128,
+        "n_trials": 500
+      },
+      "passed": true,
+      "evidence": "inputs.json",
+      "reason": null
+    },
+    {
+      "check": "L target multiplicity",
+      "expected": 1,
+      "actual": 1,
+      "passed": true,
+      "evidence": "inputs.json",
+      "reason": null
+    },
+    {
+      "check": "L acc",
+      "expected": [
+        0.887133,
+        0.887133
+      ],
+      "actual": [
+        0.887133,
+        0.887133
+      ],
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "L ci",
+      "expected": [
+        0.002335,
+        0.002335
+      ],
+      "actual": [
+        0.002335,
+        0.002335
+      ],
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "L mean_tokens",
+      "expected": [
+        240373.4,
+        240373.4
+      ],
+      "actual": [
+        240373.4,
+        240373.4
+      ],
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "L n_samples",
+      "expected": [
+        37.0,
+        37.0
+      ],
+      "actual": [
+        37.0,
+        37.0
+      ],
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "C target multiplicity",
+      "expected": 1,
+      "actual": 1,
+      "passed": true,
+      "evidence": "inputs.json",
+      "reason": null
+    },
+    {
+      "check": "C acc",
+      "expected": [
+        0.8878,
+        0.8878
+      ],
+      "actual": [
+        0.8878,
+        0.8878
+      ],
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "C ci",
+      "expected": [
+        0.002439,
+        0.002439
+      ],
+      "actual": [
+        0.002439,
+        0.002439
+      ],
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "C mean_tokens",
+      "expected": [
+        240373.4,
+        240373.4
+      ],
+      "actual": [
+        240373.4,
+        240373.4
+      ],
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "C n_samples",
+      "expected": [
+        37.0,
+        37.0
+      ],
+      "actual": [
+        37.0,
+        37.0
+      ],
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "check": "conditional L_correct",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "evidence": "public_result.conditional",
+      "reason": null
+    },
+    {
+      "check": "conditional L_delta",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "evidence": "public_result.conditional",
+      "reason": null
+    },
+    {
+      "check": "conditional L_top5",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "evidence": "public_result.conditional",
+      "reason": null
+    },
+    {
+      "check": "conditional C_correct",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "evidence": "public_result.conditional",
+      "reason": null
+    },
+    {
+      "check": "conditional C_delta",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "evidence": "public_result.conditional",
+      "reason": null
+    },
+    {
+      "check": "conditional C_top5",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "evidence": "public_result.conditional",
+      "reason": null
+    },
+    {
+      "check": "conditional rest",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "evidence": "public_result.conditional",
+      "reason": null
+    },
+    {
+      "check": "conditional net",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "evidence": "public_result.conditional",
+      "reason": null
+    },
+    {
+      "check": "conditional bound",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "evidence": "public_result.conditional",
+      "reason": null
+    },
+    {
+      "check": "conditional L1",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "evidence": "public_result.conditional",
+      "reason": null
+    },
+    {
+      "check": "conditional G",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "evidence": "public_result.conditional",
+      "reason": null
+    },
+    {
+      "check": "conditional H",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "evidence": "public_result.conditional",
+      "reason": null
+    },
+    {
+      "check": "core",
+      "expected": "核心复现通过",
+      "actual": "论文显示吻合，仍待核验",
+      "passed": false,
+      "evidence": "REPORT.md",
+      "reason": "配对元数据未解，保留降级判定"
+    },
+    {
+      "check": "table26",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    }
+  ],
+  "local_counts": {
+    "plain hash": 1,
+    "x3 hash": 1,
+    "unique": 2,
+    "order": 1,
+    "coverage": 1,
+    "size": 1,
+    "gold": 30,
+    "pool": 30,
+    "pool size": 30,
+    "CC": 30,
+    "CW": 30,
+    "WC": 30,
+    "WS": 30,
+    "WO": 30,
+    "denominators": 30,
+    "init_sum": 30,
+    "init_n": 30,
+    "ALL_sum": 30,
+    "ALL_n": 30,
+    "FIRST_sum": 30,
+    "FIRST_n": 30,
+    "VALID_sum": 30,
+    "VALID_n": 30,
+    "question AUC": 26,
+    "AUC identity": 1,
+    "RNG prior": 500,
+    "trace vs repeat": 15000,
+    "draw count": 15000,
+    "paid order": 15000,
+    "overflow": 15000,
+    "insertion": 15000,
+    "order and diversity": 15000,
+    "parent_cost": 15000,
+    "regen_cost": 15000,
+    "cost": 15000,
+    "groups": 15000,
+    "L scores": 15000,
+    "L winner": 15000,
+    "L tie and gap": 15000,
+    "C scores": 15000,
+    "C winner": 15000,
+    "C tie and gap": 15000,
+    "L correct": 15000,
+    "C correct": 15000,
+    "case": 15000,
+    "switch flags": 15000,
+    "binary invariant": 4385,
+    "RNG final": 1,
+    "end of log": 1,
+    "L hits": 30,
+    "C hits": 30,
+    "metric set": 1,
+    "unrounded": 18
+  },
+  "public_result": {
+    "core": "论文显示吻合，仍待核验",
+    "table26": true,
+    "three_tables": false,
+    "paper": {
+      "rC": true,
+      "rW": true,
+      "D": true,
+      "auc": true,
+      "mv_acc": true,
+      "L_acc": true,
+      "C_acc": true,
+      "mv_ci": true,
+      "L_ci": true,
+      "C_ci": true,
+      "N": true,
+      "init": true,
+      "ALL": true
+    },
+    "high_precision": {
+      "meta": true,
+      "L_acc": true,
+      "L_ci": true,
+      "L_mean_tokens": true,
+      "L_n_samples": true,
+      "C_acc": true,
+      "C_ci": true,
+      "C_mean_tokens": true,
+      "C_n_samples": true
+    },
+    "metrics": {
+      "Qstar": 26,
+      "rC": 0.87792916758857,
+      "rW": 0.42633201798941095,
+      "D": 0.45159714959915903,
+      "auc": 0.7257985747995795,
+      "N": 128,
+      "init": 11159.194791666667,
+      "ALL": 3598.1296875,
+      "FIRST": 3657.1828125,
+      "VALID": 3654.9671704012508,
+      "L_acc": 0.8871333333333333,
+      "L_ci": 0.0023354809164519226,
+      "C_acc": 0.8878,
+      "C_ci": 0.002439242140957355,
+      "mv_acc": 0.8809333333333333,
+      "mv_ci": 0.0023267946478650265,
+      "cost": 240373.3696,
+      "parent_cost": 182255.2708,
+      "regen_cost": 58118.0988,
+      "groups": 36.9526
+    },
+    "lengths": {
+      "init": [
+        42851308.0,
+        3840
+      ],
+      "ALL": [
+        41450454.0,
+        11520
+      ],
+      "FIRST": [
+        14043582.0,
+        3840
+      ],
+      "VALID": [
+        14027764.0,
+        3838
+      ]
+    },
+    "cells": {
+      "CC": 2658,
+      "CW": 193,
+      "WC": 152,
+      "WS": 373,
+      "WO": 462,
+      "C": 2851,
+      "W": 987,
+      "paired": 3838,
+      "parents": 3840,
+      "pool": 3838,
+      "drop_parent": 1,
+      "drop_first": 1
+    },
+    "pairing_conflicts": 3718,
+    "binary_counterexamples": 0,
+    "totals": {
+      "both_ok": 13268,
+      "G": 49,
+      "H": 39,
+      "wrong_same": 1435,
+      "wrong_diff": 209,
+      "none": 0,
+      "trials": 15000,
+      "L_ok": 13307,
+      "C_ok": 13317,
+      "switch": 297,
+      "strict_switch": 87,
+      "L_tie": 667,
+      "C_tie": 479,
+      "cost": 3605600544,
+      "groups": 554289,
+      "unique_slots": 430665,
+      "parent_cost": 2733829062,
+      "regen_cost": 871771482,
+      "agree": 517117,
+      "strict_agree": 129,
+      "strict_groups": 680,
+      "strict_L_gap": 130,
+      "strict_C_gap": 383
+    },
+    "cohorts": {
+      "top5": {
+        "mv_errors": 1760,
+        "L": 73,
+        "C": 83
+      },
+      "rest": {
+        "mv_errors": 26,
+        "L": 20,
+        "C": 20
+      },
+      "full": {
+        "mv_errors": 1786,
+        "L": 93,
+        "C": 103
+      }
+    },
+    "conditional": {
+      "V": {
+        "L": 153407,
+        "C": 167341
+      },
+      "Vdiff": 13934,
+      "lower": 13829.68125,
+      "L1": 58,
+      "tests": {
+        "L_correct": true,
+        "L_delta": true,
+        "L_top5": true,
+        "C_correct": true,
+        "C_delta": true,
+        "C_top5": true,
+        "rest": true,
+        "net": true,
+        "bound": true,
+        "L1": true,
+        "G": true,
+        "H": true
+      }
+    },
+    "strata": [
+      {
+        "diversity": "0",
+        "tie_LC": "00",
+        "trials": 0,
+        "switch": 0,
+        "both_ok": 0,
+        "G": 0,
+        "H": 0,
+        "wrong_same": 0,
+        "wrong_diff": 0,
+        "none": 0,
+        "agree": 0,
+        "groups": 0,
+        "strict_agree": 0,
+        "strict_groups": 0,
+        "strict_L_gap": 0,
+        "strict_C_gap": 0
+      },
+      {
+        "diversity": "0",
+        "tie_LC": "10",
+        "trials": 0,
+        "switch": 0,
+        "both_ok": 0,
+        "G": 0,
+        "H": 0,
+        "wrong_same": 0,
+        "wrong_diff": 0,
+        "none": 0,
+        "agree": 0,
+        "groups": 0,
+        "strict_agree": 0,
+        "strict_groups": 0,
+        "strict_L_gap": 0,
+        "strict_C_gap": 0
+      },
+      {
+        "diversity": "0",
+        "tie_LC": "01",
+        "trials": 0,
+        "switch": 0,
+        "both_ok": 0,
+        "G": 0,
+        "H": 0,
+        "wrong_same": 0,
+        "wrong_diff": 0,
+        "none": 0,
+        "agree": 0,
+        "groups": 0,
+        "strict_agree": 0,
+        "strict_groups": 0,
+        "strict_L_gap": 0,
+        "strict_C_gap": 0
+      },
+      {
+        "diversity": "0",
+        "tie_LC": "11",
+        "trials": 0,
+        "switch": 0,
+        "both_ok": 0,
+        "G": 0,
+        "H": 0,
+        "wrong_same": 0,
+        "wrong_diff": 0,
+        "none": 0,
+        "agree": 0,
+        "groups": 0,
+        "strict_agree": 0,
+        "strict_groups": 0,
+        "strict_L_gap": 0,
+        "strict_C_gap": 0
+      },
+      {
+        "diversity": "1",
+        "tie_LC": "00",
+        "trials": 2539,
+        "switch": 0,
+        "both_ok": 2539,
+        "G": 0,
+        "H": 0,
+        "wrong_same": 0,
+        "wrong_diff": 0,
+        "none": 0,
+        "agree": 217854,
+        "groups": 217854,
+        "strict_agree": 0,
+        "strict_groups": 0,
+        "strict_L_gap": 0,
+        "strict_C_gap": 0
+      },
+      {
+        "diversity": "1",
+        "tie_LC": "10",
+        "trials": 0,
+        "switch": 0,
+        "both_ok": 0,
+        "G": 0,
+        "H": 0,
+        "wrong_same": 0,
+        "wrong_diff": 0,
+        "none": 0,
+        "agree": 0,
+        "groups": 0,
+        "strict_agree": 0,
+        "strict_groups": 0,
+        "strict_L_gap": 0,
+        "strict_C_gap": 0
+      },
+      {
+        "diversity": "1",
+        "tie_LC": "01",
+        "trials": 0,
+        "switch": 0,
+        "both_ok": 0,
+        "G": 0,
+        "H": 0,
+        "wrong_same": 0,
+        "wrong_diff": 0,
+        "none": 0,
+        "agree": 0,
+        "groups": 0,
+        "strict_agree": 0,
+        "strict_groups": 0,
+        "strict_L_gap": 0,
+        "strict_C_gap": 0
+      },
+      {
+        "diversity": "1",
+        "tie_LC": "11",
+        "trials": 0,
+        "switch": 0,
+        "both_ok": 0,
+        "G": 0,
+        "H": 0,
+        "wrong_same": 0,
+        "wrong_diff": 0,
+        "none": 0,
+        "agree": 0,
+        "groups": 0,
+        "strict_agree": 0,
+        "strict_groups": 0,
+        "strict_L_gap": 0,
+        "strict_C_gap": 0
+      },
+      {
+        "diversity": "2",
+        "tie_LC": "00",
+        "trials": 1846,
+        "switch": 0,
+        "both_ok": 1846,
+        "G": 0,
+        "H": 0,
+        "wrong_same": 0,
+        "wrong_diff": 0,
+        "none": 0,
+        "agree": 109171,
+        "groups": 110814,
+        "strict_agree": 0,
+        "strict_groups": 0,
+        "strict_L_gap": 0,
+        "strict_C_gap": 0
+      },
+      {
+        "diversity": "2",
+        "tie_LC": "10",
+        "trials": 0,
+        "switch": 0,
+        "both_ok": 0,
+        "G": 0,
+        "H": 0,
+        "wrong_same": 0,
+        "wrong_diff": 0,
+        "none": 0,
+        "agree": 0,
+        "groups": 0,
+        "strict_agree": 0,
+        "strict_groups": 0,
+        "strict_L_gap": 0,
+        "strict_C_gap": 0
+      },
+      {
+        "diversity": "2",
+        "tie_LC": "01",
+        "trials": 0,
+        "switch": 0,
+        "both_ok": 0,
+        "G": 0,
+        "H": 0,
+        "wrong_same": 0,
+        "wrong_diff": 0,
+        "none": 0,
+        "agree": 0,
+        "groups": 0,
+        "strict_agree": 0,
+        "strict_groups": 0,
+        "strict_L_gap": 0,
+        "strict_C_gap": 0
+      },
+      {
+        "diversity": "2",
+        "tie_LC": "11",
+        "trials": 0,
+        "switch": 0,
+        "both_ok": 0,
+        "G": 0,
+        "H": 0,
+        "wrong_same": 0,
+        "wrong_diff": 0,
+        "none": 0,
+        "agree": 0,
+        "groups": 0,
+        "strict_agree": 0,
+        "strict_groups": 0,
+        "strict_L_gap": 0,
+        "strict_C_gap": 0
+      },
+      {
+        "diversity": "3+",
+        "tie_LC": "00",
+        "trials": 9922,
+        "switch": 87,
+        "both_ok": 8820,
+        "G": 25,
+        "H": 14,
+        "wrong_same": 1015,
+        "wrong_diff": 48,
+        "none": 0,
+        "agree": 188902,
+        "groups": 220891,
+        "strict_agree": 129,
+        "strict_groups": 680,
+        "strict_L_gap": 130,
+        "strict_C_gap": 383
+      },
+      {
+        "diversity": "3+",
+        "tie_LC": "10",
+        "trials": 214,
+        "switch": 140,
+        "both_ok": 13,
+        "G": 17,
+        "H": 18,
+        "wrong_same": 61,
+        "wrong_diff": 105,
+        "none": 0,
+        "agree": 319,
+        "groups": 1518,
+        "strict_agree": 0,
+        "strict_groups": 0,
+        "strict_L_gap": 0,
+        "strict_C_gap": 0
+      },
+      {
+        "diversity": "3+",
+        "tie_LC": "01",
+        "trials": 26,
+        "switch": 26,
+        "both_ok": 0,
+        "G": 3,
+        "H": 7,
+        "wrong_same": 0,
+        "wrong_diff": 16,
+        "none": 0,
+        "agree": 59,
+        "groups": 191,
+        "strict_agree": 0,
+        "strict_groups": 0,
+        "strict_L_gap": 0,
+        "strict_C_gap": 0
+      },
+      {
+        "diversity": "3+",
+        "tie_LC": "11",
+        "trials": 453,
+        "switch": 44,
+        "both_ok": 50,
+        "G": 4,
+        "H": 0,
+        "wrong_same": 359,
+        "wrong_diff": 40,
+        "none": 0,
+        "agree": 812,
+        "groups": 3021,
+        "strict_agree": 0,
+        "strict_groups": 0,
+        "strict_L_gap": 0,
+        "strict_C_gap": 0
+      }
+    ]
+  },
+  "metadata_delta": {
+    "equal": 122,
+    "less": 945,
+    "greater": 2773,
+    "affected_questions": 30,
+    "min": -25,
+    "max": 27,
+    "delta_sum": 3830,
+    "plus_two": 2383
+  },
+  "missing": "NA 表示不适用或无次名。未解决项保留 false，见 reason。",
+  "evidence": "本地原始核验只公开差异计数与摘要，字段字典见 REPORT.md。",
+  "private_test_log_hashes": [
+    "06d7fd33c41378fc6e19c88cc87b4a74ecb6281b852f1d1c2438035909a37680",
+    "24e26a8954b3ea25f0b8223c02a47726864a06332783a2863307a7728b1754c3"
+  ],
+  "reconcile_resources": {
+    "start": "2026-12-22T09:02:48.079113+08:00",
+    "status": "ok",
+    "seconds": 0.4720530000049621,
+    "cpu": 0.515625,
+    "peak_working_set": 98209792,
+    "logical_cores": 4
+  },
+  "sha256": {
+    "TASK.md": "f147f1936f5d6aada1f442935098d6d0af0c152299d98d0cd1c103d5056a1055",
+    "protocol.json": "2acdca0e84d5db293671a3c0aa8d2f89b936ab63c373e8e3f7874120af421024",
+    "inputs.json": "240d98fab4c9ccbd1793bdb12c1e9b287e5bd5f043d4e15e8a1a3d82a299eb19",
+    "summary.csv": "11b89c892335f1318264274fbac6d42b48e3ef142542008aa58a49801f557305",
+    "diagnostics.csv": "f59dff6fe1d311053b2b034b86bcbdebbcbc4a84e2dcbc28b059a8324e7dc594",
+    "repeat.csv": "ab7e9dd02544558793eb91b02c706abb87c5643cf7e3c66e20af3fe8380c4577",
+    "strata.csv": "275c6cb2bb8b00a35fb1de27f0d20c2c0e5b9cdcdb1b7f3ff3d87c8c2800c065"
+  }
+}
