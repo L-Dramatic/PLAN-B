@@ -1,0 +1,20 @@
+metric,table,role,paper,computed,independent,public,author,paper_display,delta_paper_raw,delta_author_raw,delta_independent,delta_public,paper_match,author_match,denominator,status
+rC,16,required,87.8,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,blocked_missing_x1
+rW,16,required,42.6,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,blocked_missing_x1
+D,16,required,45.2,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,blocked_missing_x1
+AUROC,16,additional,0.726,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,blocked_missing_x1
+mv_acc,17,required,0.881,0.8809333333333333,0.8809333333333333,0.8809333333333333,0.880933,0.881,-6.666666666665932e-05,3.33333333379926e-07,0.0,0.0,1,1,30 x 500,verified
+linear_acc,17,required,0.887,NA,NA,NA,0.887133,NA,NA,NA,NA,NA,NA,NA,NA,blocked_missing_x1
+cubic_acc,17,required,0.888,NA,NA,NA,0.887800,NA,NA,NA,NA,NA,NA,NA,NA,blocked_missing_x1
+mv_ci,17,additional,0.002,0.0023267946478650265,0.002326794647865027,0.0023267946478650265,0.002327,0.002,0.0003267946478650264,-2.053521349736076e-07,-4.336808689942018e-19,0.0,1,1,30 x 500,verified
+linear_ci,17,additional,0.002,NA,NA,NA,0.002335,NA,NA,NA,NA,NA,NA,NA,NA,blocked_missing_x1
+cubic_ci,17,additional,0.002,NA,NA,NA,0.002439,NA,NA,NA,NA,NA,NA,NA,NA,blocked_missing_x1
+N,26,required,128,128,128,128,NA,128,0.0,NA,0,0,1,NA,30 questions,verified
+init,26,required,11159,11159.194791666667,11159.194791666667,11159.194791666667,NA,11159,0.19479166666678793,NA,0.0,0.0,1,NA,3840 lengths,verified
+regen,26,required,3598,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,blocked_missing_x1
+mv_mean_tokens,17,reconcile,NA,242587.52186666665,242587.52186666668,242587.52186666668,242587.5,NA,NA,0.02186666664783843,-2.9103830456733704e-11,-2.9103830456733704e-11,NA,1,30 x 500,verified
+mv_n_samples,17,reconcile,NA,48.10246666666667,48.102466666666665,48.102466666666665,48.1,NA,NA,0.002466666666670392,7.105427357601002e-15,7.105427357601002e-15,NA,1,30 x 500,verified
+linear_mean_tokens,17,reconcile,NA,NA,NA,NA,240373.4,NA,NA,NA,NA,NA,NA,NA,NA,blocked_missing_x1
+linear_n_samples,17,reconcile,NA,NA,NA,NA,37.0,NA,NA,NA,NA,NA,NA,NA,NA,blocked_missing_x1
+cubic_mean_tokens,17,reconcile,NA,NA,NA,NA,240373.4,NA,NA,NA,NA,NA,NA,NA,NA,blocked_missing_x1
+cubic_n_samples,17,reconcile,NA,NA,NA,NA,37.0,NA,NA,NA,NA,NA,NA,NA,NA,blocked_missing_x1

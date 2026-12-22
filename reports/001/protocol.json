@@ -1,0 +1,124 @@
+{
+  "task": "PLAN-B 001 v1.0 / 2026-12-22 / 从初答和续答逐条重建论文表 16、17、26 指定格",
+  "source": "arXiv:2605.07654v2 D.5 G.3; Zenodo 20082164 v1; analysis@6209e79bd929df491f7e00d579b28eedc86ed539",
+  "frozen_at": "2026-12-22T08:09:59.396206+08:00",
+  "base": "fd3755abe3df53f8b2a2ede8141442f95c91ef82",
+  "frozen": {
+    "reports/001/TASK.md": "2e417ac4fa04cfc5bbfd2d0ebad8a231d7858c14a259713fd1eced8703a045ff",
+    "src/001/independent.py": "735e138d3ca7b8545d2f7ade19ff09668aa8d0191d51120537cb200f5566099d",
+    "src/001/rebuild.py": "9b2a6ba6bf3729181f3c3902aa11cb4ebc5a6d545f9d605faf1181d22bc06f81",
+    "src/001/reference.py": "f6a8c813b7c5c72849e57fe2a7506706f5a66ab87895b607883106a5c68f4534",
+    "src/001/replay.py": "b30861800fac06c6e13a8b1c23a2009914521ef06534fb36b5fbb922aeec9046",
+    "tests/001/test_replay.py": "781c12b780b3d808dbd82eb29f2377e495ab5a9d64371c5caf56420d54345821"
+  },
+  "source_sha256": {
+    "api.txt": "b8832d603e5f0060a89de7953f6d976735fea5960e1203de13640e7c7ec24697",
+    "paper.html": "a2c8699edf0cf16d82311dbd9594192e79ffdd004335a71870e499dbc21981fe",
+    "analysis/paper/_utils.py": "06ee3608547752a36512e4e0189ecc3edd8bf1086f7931a4d1d530bb5c8664da",
+    "analysis/paper/table_token_stats.py": "b2616d9e5a2ad5b6f4804a9dbda5d142dbddf008fc6b16b9e12e167eb54a35d3",
+    "analysis/paper/table_transition.py": "47c0697707da937f060c39358e97169d99ed9c62483414b0586c18be11cd2c8a",
+    "analysis/wmv/eval.py": "4546394b96635c82f41118ad5003fa3769d10b9f47162b39ff3ad4a1ea86e89f",
+    "analysis/wmv/jsonl_loader.py": "bccb7cd376c9ba66f18dfa2d27072d33026a700d4def95abe7a7742d93477f53",
+    "analysis/wmv/voters.py": "5e53fbb6f767f004b9dcd393d6b7d8ba4239193c47eab3dd9f5ad65ea94e3df5",
+    "analysis/wmv.py": "e05863ed1e2b4e332800613e123ba234c63066ef249ebe555e06d7860f105f02"
+  },
+  "zip_sha256": "7d1002a6d53cfa236451acddc12f62b55eeb1f7e3cab33c5c2b3e2625844c5f9",
+  "zip_md5": "2fcde28e57db47790599e73ad890c5df",
+  "cell": {
+    "model": "GPT-OSS-20B",
+    "benchmark": "AIME 2025",
+    "judge": "self",
+    "tau": 0.75,
+    "remove_pct": 25,
+    "scope": "full",
+    "K": 1
+  },
+  "members": {
+    "plain": "data-self-judge/gpt-oss-20b_aime2025_jsonl/_init.jsonl",
+    "semantic": null,
+    "regen": null,
+    "reference": "data-self-judge/gpt-oss-20b_aime2025_jsonl/wmv_result.json"
+  },
+  "selection": {
+    "required": "*_rm25pct_full_x1.jsonl",
+    "matches": 0,
+    "x3_name_only": "_rm25pct_full_x3.jsonl",
+    "action": "必要 x1 缺失，整轮未完成。只运行独立可算的 MV 与表 26 初答侧。禁止回退或以汇总补项。"
+  },
+  "questions": 30,
+  "trials": 500,
+  "budget": 250000,
+  "grid_max": 10000000,
+  "sample_grid_max": 1,
+  "seeds": {
+    "mv": 42,
+    "pc": 45
+  },
+  "unused_streams": [
+    "pc"
+  ],
+  "sampling": "各流只初始化一次 random.Random。trial 外层、题内层，MV 按 sorted(init_data.items())，PC 依 init 插入序。原槽位顺序。有放回 choices(range(len(pool)),k=max(grid_max//最小正成本,1))，65536 分块完整消耗。只给 budget 计分。",
+  "filter": "MV 优先 semantic 否则普通 init。答案非 None 且非 PARSE_FAILED，数值长度转 int 后 >0。答案只转 str，金标保持原类型，赢家锁定后比较。整题缺失或空池停止完整声明，不更换分母。",
+  "pairing": "problem_num 唯一，先核两侧题、金标、未过滤槽位答案和长度。PC 用续答文件自身父项与原槽位第一个续答，双端有效入池，完整费用两段之和。两种 PC 共序列与截止，不能把 MV 与 PC 当同组。缺文件不配对。",
+  "voting": "MV 1 票，PC 一致 1 票，分歧按父后子各给 1/2 或 1/8。等额纳入，首个超额立即停，首见破平票。空预算无答案、计错、已付 0。",
+  "aggregation": "每题正确数/500，30 题等权。ci=2*sqrt(sum(p*(1-p))/(500*30**2))，仅固定池重放误差。组数和已付 token 同样先题内平均。",
+  "T16": "按原槽位，数值长度原值 >0，双端可用，答案金标字符串。CC CW WC WS WO 互斥，C=CC+CW,W=WC+WS+WO 均正的题等权均值 CC/C 与 WS/W，D 先相减，AUROC=(1+D)/2。",
+  "T26": "普通初答和 x1 续答各取第二字段非 None 的全池和/条数，续答仅新生成长度，int(round(mean))。N 为最大初答数组长度。",
+  "paper": {
+    "rC": "87.8",
+    "rW": "42.6",
+    "D": "45.2",
+    "AUROC": "0.726",
+    "mv_acc": "0.881",
+    "linear_acc": "0.887",
+    "cubic_acc": "0.888",
+    "mv_ci": "0.002",
+    "linear_ci": "0.002",
+    "cubic_ci": "0.002",
+    "N": "128",
+    "init": "11159",
+    "regen": "3598"
+  },
+  "format": "rC/rW/D 乘 100 用 .1f，投票比例、ci 和 AUROC 用 .3f，Python 二进制浮点最近偶数。附加核验 AUROC、三项 ci 单列。",
+  "meta": {
+    "n_problems": 30,
+    "n_init_generations": 128,
+    "n_trials": 500
+  },
+  "precision": {
+    "acc": 6,
+    "ci": 6,
+    "mean_tokens": 1,
+    "n_samples": 1
+  },
+  "reconciliation": "先锁定自算输出、命令和摘要，再打开只读汇总，仅取 meta 与 token_budget 下 shared standard_mv、rm25pct_full_x1 prefix_linear/prefix_cubic 的 250000 条目。无自算项不作通过判断。",
+  "verification": "独立重建池、长度和可用统计，复核槽位、截止、赢家、正确性、票数、平票、成本和单位数。离散严格相等，未舍入绝对误差 <=1e-10。独立从公开表复算。失败保留首例。",
+  "decision": {
+    "通过": "30题、三表、附加、独立核验、测试、对账逐项一致且无未解冲突",
+    "论文精度吻合，仍待核验": "论文吻合而高精度、附加或配对未解决",
+    "未复现": "输入符合，独立计算一致，论文显示有差异",
+    "未完成": "必要输入缺失、完整性不符、核验失败或资源权限受阻，优先，完成可独立部分后停止"
+  },
+  "exclusions": "无额外预算、模型、数据、留出、置换、推理、GPU、付费、其他条件、额外扫描或下一轮。不得试种子、调参或增补样本。",
+  "limits": {
+    "logical_cpu": 4,
+    "memory_GiB": 8,
+    "disk_GiB": 3,
+    "download_MiB": 500,
+    "wall_hours": 4
+  },
+  "runtime": {
+    "python": "3.14.0",
+    "numpy": "2.3.5",
+    "system": "Windows",
+    "arch": "AMD64",
+    "blas_threads": 1
+  },
+  "commands": {
+    "tests": "python tests/001/test_replay.py",
+    "main": "python src/001/replay.py",
+    "independent": "python src/001/independent.py",
+    "reference": "python src/001/reference.py",
+    "offline": "python src/001/rebuild.py"
+  }
+}

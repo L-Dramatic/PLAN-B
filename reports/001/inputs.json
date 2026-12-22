@@ -1,0 +1,135 @@
+{
+  "task_sha256": "2e417ac4fa04cfc5bbfd2d0ebad8a231d7858c14a259713fd1eced8703a045ff",
+  "protocol_sha256": "7fa85bd62947ca6a2860eab9180c9629febf1105da951661e63e3902baebe7d4",
+  "frozen_at": "2026-12-22T08:09:59.396206+08:00",
+  "paper": "https://arxiv.org/html/2605.07654v2",
+  "code": "https://github.com/naoto-iwase/prefix-consistency/tree/6209e79bd929df491f7e00d579b28eedc86ed539/analysis",
+  "source_sha256": {
+    "api.txt": "b8832d603e5f0060a89de7953f6d976735fea5960e1203de13640e7c7ec24697",
+    "paper.html": "a2c8699edf0cf16d82311dbd9594192e79ffdd004335a71870e499dbc21981fe",
+    "analysis/paper/_utils.py": "06ee3608547752a36512e4e0189ecc3edd8bf1086f7931a4d1d530bb5c8664da",
+    "analysis/paper/table_token_stats.py": "b2616d9e5a2ad5b6f4804a9dbda5d142dbddf008fc6b16b9e12e167eb54a35d3",
+    "analysis/paper/table_transition.py": "47c0697707da937f060c39358e97169d99ed9c62483414b0586c18be11cd2c8a",
+    "analysis/wmv/eval.py": "4546394b96635c82f41118ad5003fa3769d10b9f47162b39ff3ad4a1ea86e89f",
+    "analysis/wmv/jsonl_loader.py": "bccb7cd376c9ba66f18dfa2d27072d33026a700d4def95abe7a7742d93477f53",
+    "analysis/wmv/voters.py": "5e53fbb6f767f004b9dcd393d6b7d8ba4239193c47eab3dd9f5ad65ea94e3df5",
+    "analysis/wmv.py": "e05863ed1e2b4e332800613e123ba234c63066ef249ebe555e06d7860f105f02"
+  },
+  "zenodo": {
+    "doi": "10.5281/zenodo.20082164",
+    "version": 1,
+    "api": "https://zenodo.org/api/records/20082164",
+    "license": "cc-by-4.0",
+    "url": "https://zenodo.org/records/20082164/files/prefix-consistency-data.zip?download=1",
+    "size": 74934915,
+    "md5": "2fcde28e57db47790599e73ad890c5df",
+    "sha256": "7d1002a6d53cfa236451acddc12f62b55eeb1f7e3cab33c5c2b3e2625844c5f9",
+    "inventory": {
+      "members": 131,
+      "uncompressed_bytes": 472354608,
+      "cell_file_count": 6,
+      "matches": {
+        "_init.jsonl": 1,
+        "_init_semantic.jsonl": 0,
+        "_rm25pct_full_x1.jsonl": 0,
+        "_rm25pct_full_x3.jsonl": 1,
+        "/wmv_result.json": 1
+      },
+      "readme_sha256": "0fab10ec1ca0e61883e4edba8944e9b4e8310230315b5f63833c2920872804f3"
+    }
+  },
+  "members": {
+    "plain": "data-self-judge/gpt-oss-20b_aime2025_jsonl/_init.jsonl",
+    "semantic": null,
+    "regen": null,
+    "reference": "data-self-judge/gpt-oss-20b_aime2025_jsonl/wmv_result.json"
+  },
+  "plain_sha256": "65afc5b26abf6cee8a36448206d3565a1a68ed0cb26c31c6be197a2bdd9c4072",
+  "reference": {
+    "meta": {
+      "n_problems": 30,
+      "n_init_generations": 128,
+      "n_trials": 500
+    },
+    "sha256": "7f40c008c2d0077c9b2ceffa853cc3dd8b00185ddb583150f4fb51c4d6827cdb",
+    "entries": {
+      "standard_mv": {
+        "acc": 0.880933,
+        "ci": 0.002327,
+        "mean_tokens": 242587.5,
+        "n_samples": 48.1
+      },
+      "prefix_linear": {
+        "acc": 0.887133,
+        "ci": 0.002335,
+        "mean_tokens": 240373.4,
+        "n_samples": 37.0
+      },
+      "prefix_cubic": {
+        "acc": 0.8878,
+        "ci": 0.002439,
+        "mean_tokens": 240373.4,
+        "n_samples": 37.0
+      }
+    },
+    "opened_after_lock": "2026-12-22T08:10:38.936965+08:00"
+  },
+  "environment": {
+    "python": "3.14.0",
+    "numpy": "2.3.5",
+    "system": "Windows",
+    "arch": "AMD64",
+    "blas_threads": 1
+  },
+  "commands": {
+    "tests": "python tests/001/test_replay.py",
+    "main": "python src/001/replay.py",
+    "independent": "python src/001/independent.py",
+    "reference": "python src/001/reference.py",
+    "offline": "python src/001/rebuild.py"
+  },
+  "execution": "正式步骤在本地以 Python runpy 运行同一入口，外层计时、记录峰值工作集和亲和性，四核掩码 15、BLAS 单线程。未运行第三方代码。",
+  "locks": {
+    "time": "2026-12-22T08:10:19.108797+08:00",
+    "self_sha256": "11dc5e3fd8d8a14f67e3414e94ffb398cd72747d8757c3e1e0aee8e1de3e2154",
+    "manifest_sha256": "56f57fe3478efe4bd7be1f466d779d6c5acf627a41dba75cb023cf3d0c4ddc7b",
+    "independent_sha256": "5b3767f5c4beb1775889b132a7b42d342825aae887ccdb380a17a0ef520f8150"
+  },
+  "resources": {
+    "steps": {
+      "replay": {
+        "start": "2026-12-22T08:10:12.114326+08:00",
+        "status": "ok",
+        "seconds": 7.048871399951167,
+        "cpu": 6.921875,
+        "peak_working_set": 108105728,
+        "logical_cores": 4
+      },
+      "independent": {
+        "start": "2026-12-22T08:10:26.744458+08:00",
+        "status": "ok",
+        "seconds": 3.819367800024338,
+        "cpu": 3.859375,
+        "peak_working_set": 46329856,
+        "logical_cores": 4
+      },
+      "reference": {
+        "start": "2026-12-22T08:10:38.763098+08:00",
+        "status": "ok",
+        "seconds": 0.17931829998269677,
+        "cpu": 0.21875,
+        "peak_working_set": 97988608,
+        "logical_cores": 4
+      }
+    },
+    "known_download_payload_bytes": 146801010,
+    "interrupted_download_bytes": 69110360,
+    "download_note": "含残包、完整包、论文 HTML、官方元数据与七份分析源码。小型错误响应、网页核读、Git 和协议开销未逐字节计量。",
+    "private_bytes_at_packaging": 167973983,
+    "generated_tokens": 0,
+    "gpu": 0,
+    "paid": 0,
+    "wall_start_conservative": "2026-12-22T08:00:00+08:00",
+    "packaged_at": "2026-12-22T08:11:47.503275+08:00"
+  }
+}

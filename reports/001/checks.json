@@ -1,0 +1,683 @@
+{
+  "status": "未完成",
+  "partial_verdict": {
+    "N_paper": true,
+    "init_paper": true,
+    "mv_acc_paper": true,
+    "mv_acc_reference": true,
+    "mv_ci_paper": true,
+    "mv_ci_reference": true,
+    "mv_mean_tokens_reference": true,
+    "mv_n_samples_reference": true,
+    "meta": true
+  },
+  "checks": [
+    {
+      "name": "archive_md5",
+      "expected": "2fcde28e57db47790599e73ad890c5df",
+      "actual": "2fcde28e57db47790599e73ad890c5df",
+      "passed": true,
+      "evidence": "inputs.json",
+      "reason": null
+    },
+    {
+      "name": "archive_bytes",
+      "expected": 74934915,
+      "actual": 74934915,
+      "passed": true,
+      "evidence": "inputs.json",
+      "reason": null
+    },
+    {
+      "name": "_init.jsonl",
+      "expected": 1,
+      "actual": 1,
+      "passed": true,
+      "evidence": "inputs.json#zenodo.inventory",
+      "reason": null
+    },
+    {
+      "name": "_init_semantic.jsonl",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "inputs.json#zenodo.inventory",
+      "reason": null
+    },
+    {
+      "name": "_rm25pct_full_x1.jsonl",
+      "expected": 1,
+      "actual": 0,
+      "passed": false,
+      "evidence": "inputs.json#zenodo.inventory",
+      "reason": "指定 x1 文件缺失"
+    },
+    {
+      "name": "/wmv_result.json",
+      "expected": 1,
+      "actual": 1,
+      "passed": true,
+      "evidence": "inputs.json#zenodo.inventory",
+      "reason": null
+    },
+    {
+      "name": "self_locked_before_reference",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "evidence": "inputs.json#locks",
+      "reason": null
+    },
+    {
+      "name": "test_cases",
+      "expected": 10,
+      "actual": 10,
+      "passed": true,
+      "evidence": "tests/001/test_replay.py",
+      "reason": null
+    },
+    {
+      "name": "metadata",
+      "expected": {
+        "n_problems": 30,
+        "n_init_generations": 128,
+        "n_trials": 500
+      },
+      "actual": {
+        "n_problems": 30,
+        "n_init_generations": 128,
+        "n_trials": 500
+      },
+      "passed": true,
+      "evidence": "inputs.json#reference",
+      "reason": null
+    },
+    {
+      "name": "audit",
+      "expected": [
+        30,
+        0,
+        {
+          "str": 30
+        }
+      ],
+      "actual": [
+        30,
+        0,
+        {
+          "str": 30
+        }
+      ],
+      "passed": true,
+      "evidence": "REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "C+W, pairing, gold, slots, tokens, PC pools, transitions and continuation lengths",
+      "expected": "30 questions",
+      "actual": null,
+      "passed": false,
+      "evidence": "inputs.json#zenodo.inventory",
+      "reason": "无 x1，无法逐槽核验"
+    },
+    {
+      "name": "linear winner, tie, votes, correctness, cost, units",
+      "expected": 15000,
+      "actual": null,
+      "passed": false,
+      "evidence": "repeat.csv",
+      "reason": "无 x1，未执行"
+    },
+    {
+      "name": "cubic winner, tie, votes, correctness, cost, units",
+      "expected": 15000,
+      "actual": null,
+      "passed": false,
+      "evidence": "repeat.csv",
+      "reason": "无 x1，未执行"
+    },
+    {
+      "name": "independent:raw hash",
+      "expected": 1,
+      "actual": 1,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:unique",
+      "expected": 1,
+      "actual": 1,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:keys",
+      "expected": 1,
+      "actual": 1,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:Q",
+      "expected": 1,
+      "actual": 1,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:repeat coverage",
+      "expected": 1,
+      "actual": 1,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:slots",
+      "expected": 30,
+      "actual": 30,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:length_sum",
+      "expected": 30,
+      "actual": 30,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:length_n",
+      "expected": 30,
+      "actual": 30,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:pool",
+      "expected": 30,
+      "actual": 30,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:pool size",
+      "expected": 30,
+      "actual": 30,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:excluded",
+      "expected": 30,
+      "actual": 30,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:unknown",
+      "expected": 30,
+      "actual": 30,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:rng prior",
+      "expected": 500,
+      "actual": 500,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:sequence",
+      "expected": 15000,
+      "actual": 15000,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:draw count",
+      "expected": 15000,
+      "actual": 15000,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:sample prefix",
+      "expected": 15000,
+      "actual": 15000,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:boundary",
+      "expected": 15000,
+      "actual": 15000,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:stop cost",
+      "expected": 15000,
+      "actual": 15000,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:winner",
+      "expected": 15000,
+      "actual": 15000,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:votes",
+      "expected": 15000,
+      "actual": 15000,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:correct",
+      "expected": 15000,
+      "actual": 15000,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:tie",
+      "expected": 15000,
+      "actual": 15000,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:fee",
+      "expected": 15000,
+      "actual": 15000,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:units",
+      "expected": 15000,
+      "actual": 15000,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:rng final",
+      "expected": 1,
+      "actual": 1,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:eof",
+      "expected": 1,
+      "actual": 1,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:metric keys",
+      "expected": 1,
+      "actual": 1,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "independent:unrounded",
+      "expected": 6,
+      "actual": 6,
+      "passed": true,
+      "evidence": "src/001/independent.py + REPORT.md",
+      "reason": null
+    },
+    {
+      "name": "N independent",
+      "expected": "absolute error <=1e-10",
+      "actual": 0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "name": "N public",
+      "expected": "absolute error <=1e-10",
+      "actual": 0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "name": "init independent",
+      "expected": "absolute error <=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "name": "init public",
+      "expected": "absolute error <=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "name": "mv_acc independent",
+      "expected": "absolute error <=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "name": "mv_acc public",
+      "expected": "absolute error <=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "name": "mv_ci independent",
+      "expected": "absolute error <=1e-10",
+      "actual": 4.336808689942018e-19,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "name": "mv_ci public",
+      "expected": "absolute error <=1e-10",
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "name": "mv_mean_tokens independent",
+      "expected": "absolute error <=1e-10",
+      "actual": 2.9103830456733704e-11,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "name": "mv_mean_tokens public",
+      "expected": "absolute error <=1e-10",
+      "actual": 2.9103830456733704e-11,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "name": "mv_n_samples independent",
+      "expected": "absolute error <=1e-10",
+      "actual": 7.105427357601002e-15,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "name": "mv_n_samples public",
+      "expected": "absolute error <=1e-10",
+      "actual": 7.105427357601002e-15,
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "name": "rC paper",
+      "expected": "87.8",
+      "actual": null,
+      "passed": false,
+      "evidence": "summary.csv",
+      "reason": "无 x1，未核"
+    },
+    {
+      "name": "rW paper",
+      "expected": "42.6",
+      "actual": null,
+      "passed": false,
+      "evidence": "summary.csv",
+      "reason": "无 x1，未核"
+    },
+    {
+      "name": "D paper",
+      "expected": "45.2",
+      "actual": null,
+      "passed": false,
+      "evidence": "summary.csv",
+      "reason": "无 x1，未核"
+    },
+    {
+      "name": "AUROC paper",
+      "expected": "0.726",
+      "actual": null,
+      "passed": false,
+      "evidence": "summary.csv",
+      "reason": "无 x1，未核"
+    },
+    {
+      "name": "mv_acc paper",
+      "expected": "0.881",
+      "actual": "0.881",
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "name": "mv_acc author",
+      "expected": "0.880933",
+      "actual": "0.880933",
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "name": "linear_acc paper",
+      "expected": "0.887",
+      "actual": null,
+      "passed": false,
+      "evidence": "summary.csv",
+      "reason": "无 x1，未核"
+    },
+    {
+      "name": "linear_acc author",
+      "expected": "0.887133",
+      "actual": null,
+      "passed": false,
+      "evidence": "summary.csv",
+      "reason": "无 x1，未核"
+    },
+    {
+      "name": "cubic_acc paper",
+      "expected": "0.888",
+      "actual": null,
+      "passed": false,
+      "evidence": "summary.csv",
+      "reason": "无 x1，未核"
+    },
+    {
+      "name": "cubic_acc author",
+      "expected": "0.887800",
+      "actual": null,
+      "passed": false,
+      "evidence": "summary.csv",
+      "reason": "无 x1，未核"
+    },
+    {
+      "name": "mv_ci paper",
+      "expected": "0.002",
+      "actual": "0.002",
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "name": "mv_ci author",
+      "expected": "0.002327",
+      "actual": "0.002327",
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "name": "linear_ci paper",
+      "expected": "0.002",
+      "actual": null,
+      "passed": false,
+      "evidence": "summary.csv",
+      "reason": "无 x1，未核"
+    },
+    {
+      "name": "linear_ci author",
+      "expected": "0.002335",
+      "actual": null,
+      "passed": false,
+      "evidence": "summary.csv",
+      "reason": "无 x1，未核"
+    },
+    {
+      "name": "cubic_ci paper",
+      "expected": "0.002",
+      "actual": null,
+      "passed": false,
+      "evidence": "summary.csv",
+      "reason": "无 x1，未核"
+    },
+    {
+      "name": "cubic_ci author",
+      "expected": "0.002439",
+      "actual": null,
+      "passed": false,
+      "evidence": "summary.csv",
+      "reason": "无 x1，未核"
+    },
+    {
+      "name": "N paper",
+      "expected": "128",
+      "actual": "128",
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "name": "init paper",
+      "expected": "11159",
+      "actual": "11159",
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "name": "regen paper",
+      "expected": "3598",
+      "actual": null,
+      "passed": false,
+      "evidence": "summary.csv",
+      "reason": "无 x1，未核"
+    },
+    {
+      "name": "mv_mean_tokens author",
+      "expected": "242587.5",
+      "actual": "242587.5",
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "name": "mv_n_samples author",
+      "expected": "48.1",
+      "actual": "48.1",
+      "passed": true,
+      "evidence": "summary.csv",
+      "reason": null
+    },
+    {
+      "name": "linear_mean_tokens author",
+      "expected": "240373.4",
+      "actual": null,
+      "passed": false,
+      "evidence": "summary.csv",
+      "reason": "无 x1，未核"
+    },
+    {
+      "name": "linear_n_samples author",
+      "expected": "37.0",
+      "actual": null,
+      "passed": false,
+      "evidence": "summary.csv",
+      "reason": "无 x1，未核"
+    },
+    {
+      "name": "cubic_mean_tokens author",
+      "expected": "240373.4",
+      "actual": null,
+      "passed": false,
+      "evidence": "summary.csv",
+      "reason": "无 x1，未核"
+    },
+    {
+      "name": "cubic_n_samples author",
+      "expected": "37.0",
+      "actual": null,
+      "passed": false,
+      "evidence": "summary.csv",
+      "reason": "无 x1，未核"
+    },
+    {
+      "name": "public rows",
+      "expected": [
+        30,
+        15000
+      ],
+      "actual": [
+        30,
+        15000
+      ],
+      "passed": true,
+      "evidence": "src/001/rebuild.py",
+      "reason": null
+    }
+  ],
+  "missing": "NA 或 null 表示未计算或无对应参照。因缺输入而未核验列为 false，非数值不符。",
+  "dictionary": "REPORT.md#字段字典",
+  "sha256": {
+    "summary.csv": "1977a2741b03814b069b0c8cbc164cff74e0ab2e40a2e5700b3d373086d6bc3a",
+    "diagnostics.csv": "424c51bb3e2bfa2dcb5c4c493d0b1df011799f924e83ff6073be5d5c421e801a",
+    "repeat.csv": "22d645d258940dd37b04b7d896cc8726f9306892bde868dff9043eae197a1712",
+    "inputs.json": "5a3d209f1efd0e5634765074f86d3b0fa5f8af0e2fcb33d2a84ea1166d82baca",
+    "protocol.json": "7fa85bd62947ca6a2860eab9180c9629febf1105da951661e63e3902baebe7d4"
+  }
+}
