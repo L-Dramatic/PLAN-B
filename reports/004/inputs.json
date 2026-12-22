@@ -1,0 +1,307 @@
+{
+  "audited": "2026-12-22T19:58:42.243843+08:00",
+  "protocol": "64ad9ec2efcbbc734c1003565e7272dec7fac3ae289f1eefaac432f36cb27b9b",
+  "start": "2026-12-22T19:48:45+08:00",
+  "frozen_at": "2026-12-22T19:56:02.881541+08:00",
+  "base": "a6d2b27824bb6486e37d7533495168a20c6447b4",
+  "historical": "e17629d39dc67732120a7c5f36cabe7616003686",
+  "known": "M14 Table 3 MV/L/C 0.508/0.556/0.564 selected with prior knowledge. G20 about .881/.887/.888; 003 C-E U +0.035556 pp, F -0.020000, not stable. 667 L ties, 94.19% of E-L U gain. No holdout. No historical thresholds.",
+  "source": "Zenodo 20082164 v1, author revision 6209e79bd929df491f7e00d579b28eedc86ed539; no downloads.",
+  "environment": [
+    "Windows",
+    "11",
+    "AMD64",
+    "CPython",
+    "3.14.0",
+    "standard library only"
+  ],
+  "commands": [
+    "python -u .private/004/measure.py synthetic",
+    "python -u .private/004/measure.py storage",
+    "python -u .private/004/measure.py main",
+    "python -u .private/004/measure.py verify",
+    "python -u .private/004/measure.py release",
+    "python -u .private/004/measure.py rebuild"
+  ],
+  "limits": "Stop at any result. Local <=4 logical CPU (mask 15), 8 GiB RAM, 2 GiB incremental disk, 7200s wall incl debugging, <=5 MiB source/paper only, zero fee. No GPU, training, inference, new data, tuning, added conditions, reruns of historical streams or 005.",
+  "resources": {
+    "measured": {
+      "synthetic": {
+        "start": "2026-12-22T19:56:03.174988+08:00",
+        "status": "ok",
+        "seconds": 0.2682399000041187,
+        "cpu": 0.234375,
+        "peak_working_set": 33058816,
+        "logical_cores": 4
+      },
+      "storage": {
+        "start": "2026-12-22T19:56:08.721083+08:00",
+        "status": "ok",
+        "seconds": 0.1309704000595957,
+        "cpu": 0.203125,
+        "peak_working_set": 30842880,
+        "logical_cores": 4
+      },
+      "main": {
+        "start": "2026-12-22T19:56:08.957492+08:00",
+        "status": "ok",
+        "seconds": 24.649545400054194,
+        "cpu": 23.8125,
+        "peak_working_set": 54054912,
+        "logical_cores": 4
+      },
+      "verify": {
+        "start": "2026-12-22T19:56:33.702299+08:00",
+        "status": "ok",
+        "seconds": 38.38566399994306,
+        "cpu": 37.890625,
+        "peak_working_set": 71118848,
+        "logical_cores": 4
+      },
+      "release": {
+        "start": "2026-12-22T19:57:16.124964+08:00",
+        "status": "ok",
+        "seconds": 14.708540400024503,
+        "cpu": 14.28125,
+        "peak_working_set": 300601344,
+        "logical_cores": 4
+      },
+      "rebuild": {
+        "start": "2026-12-22T19:57:30.959360+08:00",
+        "status": "ok",
+        "seconds": 6.2526436999905854,
+        "cpu": 6.1875,
+        "peak_working_set": 114667520,
+        "logical_cores": 4
+      }
+    },
+    "wall": 84.39560380007606,
+    "cpu": 82.609375,
+    "peak_bytes": 300601344,
+    "bytes_at_audit": {
+      ".private/004": 163005576,
+      "reports/004": 30963963,
+      "src/004": 138941,
+      "tests/004": 16005
+    },
+    "gpu": 0,
+    "fee": 0,
+    "new_research_download_bytes": 0,
+    "inference": 0
+  },
+  "zip": {
+    "bytes": 74934915,
+    "sha256": "7d1002a6d53cfa236451acddc12f62b55eeb1f7e3cab33c5c2b3e2625844c5f9",
+    "entries": 131
+  },
+  "member_binding": {
+    "M14": [
+      {
+        "name": "data-self-judge/Ministral-3-14B-Reasoning-2512_aime2025_jsonl/_init.jsonl",
+        "bytes": 414071,
+        "crc32": 2136551660,
+        "sha256": "4c38a40d58e650b0892c08075c007aa0ac26c23160dae80ad0732cdbf7d96ab7"
+      },
+      {
+        "name": "data-self-judge/Ministral-3-14B-Reasoning-2512_aime2025_jsonl/_rm25pct_full_x1.jsonl",
+        "bytes": 798458,
+        "crc32": 1930537720,
+        "sha256": "9e83ffcae519ea8efd42145042e75c31a11d36451f4e54c4df1c3250efe54723"
+      }
+    ],
+    "G20": [
+      {
+        "name": "data-self-judge/gpt-oss-20b_aime2025_jsonl/_init.jsonl",
+        "bytes": 801582,
+        "crc32": 2770552425,
+        "sha256": "65afc5b26abf6cee8a36448206d3565a1a68ed0cb26c31c6be197a2bdd9c4072"
+      },
+      {
+        "name": "data-self-judge/gpt-oss-20b_aime2025_jsonl/_rm25pct_full_x3.jsonl",
+        "bytes": 3028848,
+        "crc32": 1855381819,
+        "sha256": "f7ab621ec6d95ba3fab2415f772f6142def525130a1e04a8e3d338b5ca4f9538"
+      }
+    ]
+  },
+  "locks": {
+    "admission.lock.json": {
+      "time": "2026-12-22T19:56:09.208978+08:00",
+      "sha256": "328cf4b295f4c021b1a7a30a99656cc22f8e2d90e00c826c8f01f3ee853acb0c"
+    },
+    "main.lock.json": {
+      "time": "2026-12-22T19:56:33.243797+08:00",
+      "sha256": "cb2f73c6bdffc252c20c3c27a5e0da20e479d1373362e6fa9bd00cd837b4aac7"
+    },
+    "members.lock.json": {
+      "time": "2026-12-22T19:56:08.844681+08:00",
+      "sha256": "1b12f8a44a2772b630178d04a7559d61cc85dcc737c05ecb5f928ebc7d9a93f3"
+    },
+    "release.lock.json": {
+      "time": "2026-12-22T19:57:30.627729+08:00",
+      "sha256": "b376c0e4444f195ad8a69f090e48a4ea92392844248814207eeede73c966f4c8"
+    },
+    "second.lock.json": {
+      "time": "2026-12-22T19:57:11.705588+08:00",
+      "sha256": "d75801ece2ed67e3d977c9d6a4b0102affd529321008697953f2139d1d058f97"
+    },
+    "tests.lock.json": {
+      "time": "2026-12-22T19:56:03.429876+08:00",
+      "sha256": "7c3a3bb59a6f43c6707b5e6e935d748dff3d1429d40fa9d6b7e9035f89da155b"
+    }
+  },
+  "shards": [
+    {
+      "file": "pool.csv",
+      "rows": 60,
+      "bytes": 7072,
+      "sha256": "737caca63b7fade58684deeb92f8b05bea3c2b0e45318039b1e2910172869909"
+    },
+    {
+      "file": "repeat/M14-b1-p1.csv",
+      "rows": 5000,
+      "bytes": 1264072,
+      "sha256": "9a4b8d586cb6e71623e2d1c1c2c735506cffb7bd528fc60480c8b4cb9390b0f7"
+    },
+    {
+      "file": "repeat/M14-b2-p1.csv",
+      "rows": 5000,
+      "bytes": 1265235,
+      "sha256": "f634fec4b1c9e8ab988797a84e40d2c95dfa0f0eb5899a9f8651b490ad38e5d5"
+    },
+    {
+      "file": "repeat/M14-b3-p1.csv",
+      "rows": 5000,
+      "bytes": 1270389,
+      "sha256": "ea23f3490d44e46c902258c546d1cc78dfe6d83abdd3c08e0530cedfacc3637a"
+    },
+    {
+      "file": "repeat/M14-b4-p1.csv",
+      "rows": 5000,
+      "bytes": 1270468,
+      "sha256": "89534ec85d38ec2148bb4a7a3b63f5408f2e5ed7f7d6e325058276c280cb42a4"
+    },
+    {
+      "file": "repeat/M14-b1-p2.csv",
+      "rows": 5000,
+      "bytes": 1264418,
+      "sha256": "ddcf710682781d4b0d7f6699060a2c41102e679ae45ebb4ac77f52f451bebad7"
+    },
+    {
+      "file": "repeat/M14-b2-p2.csv",
+      "rows": 5000,
+      "bytes": 1265388,
+      "sha256": "12c66f205681890e91f6a2975d66e6b3389be38cb6e3d739696d0828db512f6d"
+    },
+    {
+      "file": "repeat/M14-b3-p2.csv",
+      "rows": 5000,
+      "bytes": 1270341,
+      "sha256": "4457c26a39d4af1bcdc2481ff8ef57450ced995d9b67990905dcbe6ba536a1eb"
+    },
+    {
+      "file": "repeat/M14-b4-p2.csv",
+      "rows": 5000,
+      "bytes": 1270505,
+      "sha256": "0b5afc958088adc02bae10229d25a90413b942516350b58c487e20ff8296d5bc"
+    },
+    {
+      "file": "repeat/M14-b1-p3.csv",
+      "rows": 5000,
+      "bytes": 1265564,
+      "sha256": "588b0613744a250aced0bca6a91ec6b36912e0c53871a1ab0e3878b3b1272042"
+    },
+    {
+      "file": "repeat/M14-b2-p3.csv",
+      "rows": 5000,
+      "bytes": 1266533,
+      "sha256": "278fa0c7555594b074b82897d137a43b7552ec7b2073496d5a1b1397a2d68a99"
+    },
+    {
+      "file": "repeat/M14-b3-p3.csv",
+      "rows": 5000,
+      "bytes": 1271448,
+      "sha256": "94094c8eaf32d35b178c838c0c139dd9462a8ca0eede75c3c10e3eb099276ae3"
+    },
+    {
+      "file": "repeat/M14-b4-p3.csv",
+      "rows": 5000,
+      "bytes": 1271892,
+      "sha256": "94fcc778c203af2c9e8a82158ef84cd7473a833741e83e3b43a673957b88e079"
+    },
+    {
+      "file": "repeat/G20-b1-p1.csv",
+      "rows": 5000,
+      "bytes": 1265659,
+      "sha256": "b941f4022fb4ebc199ae614f9ef679aea8c28456ff0fc28eada8b8b5903c9bdf"
+    },
+    {
+      "file": "repeat/G20-b2-p1.csv",
+      "rows": 5000,
+      "bytes": 1266826,
+      "sha256": "f0871938b821235e3d9c74bb0727cf2de9d85f3a96ae2df021faad8c371afbb5"
+    },
+    {
+      "file": "repeat/G20-b3-p1.csv",
+      "rows": 5000,
+      "bytes": 1271714,
+      "sha256": "8d1dee97d0c2363d852e1eb30e7afba102b082c0423b0d8440d2b68f5cdd9e87"
+    },
+    {
+      "file": "repeat/G20-b4-p1.csv",
+      "rows": 5000,
+      "bytes": 1272027,
+      "sha256": "9767859a980dadcbc0aaef1e74191658abb6ed7c4cff7bfbce83caa2b388ef5c"
+    },
+    {
+      "file": "repeat/G20-b1-p2.csv",
+      "rows": 5000,
+      "bytes": 1267418,
+      "sha256": "6f397ed679e029f9384e7066fe802643da8ca783bfe8f79f449ff64eb3aef5ed"
+    },
+    {
+      "file": "repeat/G20-b2-p2.csv",
+      "rows": 5000,
+      "bytes": 1268540,
+      "sha256": "df16dd595ba2bd7b81fcdf70862848682cec1bb4da8bb420b81904d379bdd706"
+    },
+    {
+      "file": "repeat/G20-b3-p2.csv",
+      "rows": 5000,
+      "bytes": 1273280,
+      "sha256": "2af931faff4d9095f1f000613ce07c3da18e5b48fc0f04b828dfaba59b8bfc0a"
+    },
+    {
+      "file": "repeat/G20-b4-p2.csv",
+      "rows": 5000,
+      "bytes": 1273604,
+      "sha256": "f75e7cf70ddc100c1762268825e84e0fbc6c772f8f96c846a3f6cfdfcbf50bd2"
+    },
+    {
+      "file": "repeat/G20-b1-p3.csv",
+      "rows": 5000,
+      "bytes": 1263919,
+      "sha256": "c998aa80a542021f933726483d9925e25a4b79ecf14b3254fe62a40a2ad530e5"
+    },
+    {
+      "file": "repeat/G20-b2-p3.csv",
+      "rows": 5000,
+      "bytes": 1264907,
+      "sha256": "420a6813d4983fb77377c35302bf6e859c94df2adf4dedea5c94531f5499cb07"
+    },
+    {
+      "file": "repeat/G20-b3-p3.csv",
+      "rows": 5000,
+      "bytes": 1270284,
+      "sha256": "a17391df2600ded2e0e9e188e4523d404cd49d7f65e441e128391eced40cabb0"
+    },
+    {
+      "file": "repeat/G20-b4-p3.csv",
+      "rows": 5000,
+      "bytes": 1269948,
+      "sha256": "23b9520a5b49398b66247e667ab155ac6489b00485e9501da126ba8debfeec94"
+    }
+  ],
+  "scope": "No holdout. Only listed input members, first continuation per slot. No other answers used. No marker, stored ballot or other setting opened.",
+  "attribution": "Iwase, Ichihara, Quamar, Komiyama. Zenodo v1 DOI 10.5281/zenodo.20082164. CC BY 4.0 metadata. Anonymous derived statistics only."
+}

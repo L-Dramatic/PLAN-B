@@ -1,5 +1,5 @@
 # PLAN-B 当前状态
 
-[003 唯一任务原件](reports/003/TASK.md) · [冻结协议](reports/003/protocol.json) · [报告与复核入口](reports/003/REPORT.md)
+[004 唯一任务原件](reports/004/TASK.md) · [冻结协议](reports/004/protocol.json) · [报告与复核入口](reports/004/REPORT.md)
 
-003 已完成并停止，等待 ChatGPT 独立科研复核。保留 001 未完成及 002 原判。没有当前获准执行的实验，未授权 004。
+004 已完成，停止等待 ChatGPT 独立科研复核。001 至 003 保留原判。当前无待执行实验，005 未获授权。

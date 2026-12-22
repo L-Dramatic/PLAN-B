@@ -1,0 +1,348 @@
+{
+  "audited": "2026-12-22T19:58:42.299831+08:00",
+  "checks": {
+    "original": {
+      "expected": "b9cceff2304478d8b139b6f4436bf256a9311e7fb83d87330f719422a15b1b0c",
+      "actual": "b9cceff2304478d8b139b6f4436bf256a9311e7fb83d87330f719422a15b1b0c",
+      "passed": true,
+      "evidence": "TASK.md"
+    },
+    "read-only snapshot differences": {
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "protocol.json"
+    },
+    "prior 003 SHA discrepancies": {
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "003/checks.json"
+    },
+    "mapping anchor": {
+      "expected": "facaeb7a937cbcb4456a56f68967850e2e56ceff9008eef371829fced7ec4388",
+      "actual": "facaeb7a937cbcb4456a56f68967850e2e56ceff9008eef371829fced7ec4388",
+      "passed": true,
+      "evidence": "002 main lock"
+    },
+    "synthetic tests": {
+      "expected": 5,
+      "actual": 5,
+      "passed": true,
+      "evidence": "synthetic log"
+    },
+    "synthetic gate": {
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "evidence": "tests.lock.json"
+    },
+    "stages": {
+      "expected": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "actual": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "passed": true,
+      "evidence": "inputs.json"
+    },
+    "member anchors": {
+      "expected": 4,
+      "actual": 4,
+      "passed": true,
+      "evidence": "sealed members"
+    },
+    "cross-model key and gold mismatches": {
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "sorted admission + secondary identity checks"
+    },
+    "first failure": {
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "evidence": "stage logs"
+    },
+    "public file hash mismatch": {
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "release.lock.json"
+    },
+    "shards": {
+      "expected": 24,
+      "actual": 24,
+      "passed": true,
+      "evidence": "repeat/"
+    },
+    "offline derived tables": {
+      "expected": 9,
+      "actual": 9,
+      "passed": true,
+      "evidence": "rebuild.py"
+    },
+    "G20 V and W": {
+      "expected": [
+        3839,
+        3838
+      ],
+      "actual": [
+        3839,
+        3838
+      ],
+      "passed": true,
+      "evidence": "pool.csv"
+    },
+    "G20 003 pool matches": {
+      "expected": 30,
+      "actual": 30,
+      "passed": true,
+      "evidence": "003/pool.csv"
+    },
+    "M14 questions": {
+      "expected": 30,
+      "actual": 30,
+      "passed": true,
+      "evidence": "pool.csv"
+    },
+    "M14 empty V or W": {
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "pool.csv"
+    },
+    "M14 partition errors": {
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "pool.csv"
+    },
+    "M14 conservation + missing": {
+      "expected": 1920,
+      "actual": 1920,
+      "passed": true,
+      "evidence": "pool.csv + two raw checks"
+    },
+    "M14 paired keys": {
+      "expected": 60000,
+      "actual": 60000,
+      "passed": true,
+      "evidence": "shards verified for full key and order"
+    },
+    "M14 independent q files": {
+      "expected": 30,
+      "actual": 30,
+      "passed": true,
+      "evidence": "second.lock.json"
+    },
+    "M14 complete row comparisons": {
+      "expected": 60000,
+      "actual": 60000,
+      "passed": true,
+      "evidence": "verify.py exact comparison before recording each question"
+    },
+    "M14 synthetic-sized ordered pairs on real records": {
+      "expected": 264,
+      "actual": 264,
+      "passed": true,
+      "evidence": "metrics.summarize first two keys"
+    },
+    "M14 off-diagonal count U": {
+      "expected": 119940000,
+      "actual": 119940000,
+      "passed": true,
+      "evidence": "coverage.csv"
+    },
+    "M14 exact net formulas and block coverage": {
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "evidence": "metrics.py, recount.py, release.py, rebuild.py"
+    },
+    "M14 max display error <=1e-10": {
+      "expected": 0,
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv vs diagnostics.csv"
+    },
+    "M14 deletion checks": {
+      "expected": 840,
+      "actual": 840,
+      "passed": true,
+      "evidence": "release vs independent per-question exact scores"
+    },
+    "M14 decision": {
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "passed": true,
+      "evidence": "decision.csv vs main and second locks"
+    },
+    "G20 questions": {
+      "expected": 30,
+      "actual": 30,
+      "passed": true,
+      "evidence": "pool.csv"
+    },
+    "G20 empty V or W": {
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "pool.csv"
+    },
+    "G20 partition errors": {
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "evidence": "pool.csv"
+    },
+    "G20 conservation + missing": {
+      "expected": 3840,
+      "actual": 3840,
+      "passed": true,
+      "evidence": "pool.csv + two raw checks"
+    },
+    "G20 paired keys": {
+      "expected": 60000,
+      "actual": 60000,
+      "passed": true,
+      "evidence": "shards verified for full key and order"
+    },
+    "G20 independent q files": {
+      "expected": 30,
+      "actual": 30,
+      "passed": true,
+      "evidence": "second.lock.json"
+    },
+    "G20 complete row comparisons": {
+      "expected": 60000,
+      "actual": 60000,
+      "passed": true,
+      "evidence": "verify.py exact comparison before recording each question"
+    },
+    "G20 synthetic-sized ordered pairs on real records": {
+      "expected": 264,
+      "actual": 264,
+      "passed": true,
+      "evidence": "metrics.summarize first two keys"
+    },
+    "G20 off-diagonal count U": {
+      "expected": 119940000,
+      "actual": 119940000,
+      "passed": true,
+      "evidence": "coverage.csv"
+    },
+    "G20 exact net formulas and block coverage": {
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "evidence": "metrics.py, recount.py, release.py, rebuild.py"
+    },
+    "G20 max display error <=1e-10": {
+      "expected": 0,
+      "actual": 0.0,
+      "passed": true,
+      "evidence": "summary.csv vs diagnostics.csv"
+    },
+    "G20 deletion checks": {
+      "expected": 840,
+      "actual": 840,
+      "passed": true,
+      "evidence": "release vs independent per-question exact scores"
+    },
+    "G20 decision": {
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "passed": true,
+      "evidence": "decision.csv vs main and second locks"
+    }
+  },
+  "passed": true,
+  "tests": {
+    "start": "2026-12-22T19:56:03.424830+08:00",
+    "end": "2026-12-22T19:56:03.429590+08:00",
+    "passed": true,
+    "tests": 5
+  },
+  "rows": {
+    "budget": 62,
+    "diagnostics": 2280,
+    "ties": 992,
+    "coverage": 992,
+    "loss": 124,
+    "summary": 76,
+    "blocks": 304,
+    "leave_one_out": 1680,
+    "decision": 2
+  },
+  "first_disagreement": null,
+  "repairs": [],
+  "comparison": "All trial fields incl seed, full stream, paid duplicates, cutoff position/index/fee, votes, order, winners and exact inputs for U and F equal. All per-question exact sums, positive masses, squares, matched cells, cross contributions and proportions, net blocks and decisions compared.",
+  "private_only": "Mapping, raw first pairs, labels, slots, order, RNG replay and exact winner sets. Public aggregates verified conditional on released rows.",
+  "sha256": {
+    "blocks.csv": "f6ba4d6a1910cf17924a9baab9a99dc0c671af03f7f593a221b53b0dd801ae1b",
+    "budget.csv": "8293cea3a77fed7c09b7e70a1a49012dfbebe3db783e4f6fe0df708e1dd3fe7b",
+    "coverage.csv": "7c58f676be13278cc1dfc5c7426c37c5979702c84d86fe67348e76e3365bb170",
+    "decision.csv": "e98f88fe50298ecf2c9d18684a9545ff961a81e639cdc47e9fa8e5430cefb9ff",
+    "diagnostics.csv": "f2209bbb00c27c2c37d2f2555d558575f333b4f0e926359818fcebed2af495c8",
+    "leave_one_out.csv": "d64f6c2c541003773eea0e7475af2d71d6b2a777da731bcf662ca84dcf29e04e",
+    "loss.csv": "49a0d0bf1a65575150c6b5f8138188b2571d43c0f5080b7c1172112235a25e0d",
+    "pool.csv": "737caca63b7fade58684deeb92f8b05bea3c2b0e45318039b1e2910172869909",
+    "summary.csv": "3f061677cbfa598af624e71235e083c6d88254d72e6b292ab4868c8b868206e5",
+    "ties.csv": "05dd5ba4d630e64f506e85a537dc75724d17e73caeec93f30ff98c05b711c735",
+    "repeat/G20-b1-p1.csv": "b941f4022fb4ebc199ae614f9ef679aea8c28456ff0fc28eada8b8b5903c9bdf",
+    "repeat/G20-b1-p2.csv": "6f397ed679e029f9384e7066fe802643da8ca783bfe8f79f449ff64eb3aef5ed",
+    "repeat/G20-b1-p3.csv": "c998aa80a542021f933726483d9925e25a4b79ecf14b3254fe62a40a2ad530e5",
+    "repeat/G20-b2-p1.csv": "f0871938b821235e3d9c74bb0727cf2de9d85f3a96ae2df021faad8c371afbb5",
+    "repeat/G20-b2-p2.csv": "df16dd595ba2bd7b81fcdf70862848682cec1bb4da8bb420b81904d379bdd706",
+    "repeat/G20-b2-p3.csv": "420a6813d4983fb77377c35302bf6e859c94df2adf4dedea5c94531f5499cb07",
+    "repeat/G20-b3-p1.csv": "8d1dee97d0c2363d852e1eb30e7afba102b082c0423b0d8440d2b68f5cdd9e87",
+    "repeat/G20-b3-p2.csv": "2af931faff4d9095f1f000613ce07c3da18e5b48fc0f04b828dfaba59b8bfc0a",
+    "repeat/G20-b3-p3.csv": "a17391df2600ded2e0e9e188e4523d404cd49d7f65e441e128391eced40cabb0",
+    "repeat/G20-b4-p1.csv": "9767859a980dadcbc0aaef1e74191658abb6ed7c4cff7bfbce83caa2b388ef5c",
+    "repeat/G20-b4-p2.csv": "f75e7cf70ddc100c1762268825e84e0fbc6c772f8f96c846a3f6cfdfcbf50bd2",
+    "repeat/G20-b4-p3.csv": "23b9520a5b49398b66247e667ab155ac6489b00485e9501da126ba8debfeec94",
+    "repeat/M14-b1-p1.csv": "9a4b8d586cb6e71623e2d1c1c2c735506cffb7bd528fc60480c8b4cb9390b0f7",
+    "repeat/M14-b1-p2.csv": "ddcf710682781d4b0d7f6699060a2c41102e679ae45ebb4ac77f52f451bebad7",
+    "repeat/M14-b1-p3.csv": "588b0613744a250aced0bca6a91ec6b36912e0c53871a1ab0e3878b3b1272042",
+    "repeat/M14-b2-p1.csv": "f634fec4b1c9e8ab988797a84e40d2c95dfa0f0eb5899a9f8651b490ad38e5d5",
+    "repeat/M14-b2-p2.csv": "12c66f205681890e91f6a2975d66e6b3389be38cb6e3d739696d0828db512f6d",
+    "repeat/M14-b2-p3.csv": "278fa0c7555594b074b82897d137a43b7552ec7b2073496d5a1b1397a2d68a99",
+    "repeat/M14-b3-p1.csv": "ea23f3490d44e46c902258c546d1cc78dfe6d83abdd3c08e0530cedfacc3637a",
+    "repeat/M14-b3-p2.csv": "4457c26a39d4af1bcdc2481ff8ef57450ced995d9b67990905dcbe6ba536a1eb",
+    "repeat/M14-b3-p3.csv": "94094c8eaf32d35b178c838c0c139dd9462a8ca0eede75c3c10e3eb099276ae3",
+    "repeat/M14-b4-p1.csv": "89534ec85d38ec2148bb4a7a3b63f5408f2e5ed7f7d6e325058276c280cb42a4",
+    "repeat/M14-b4-p2.csv": "0b5afc958088adc02bae10229d25a90413b942516350b58c487e20ff8296d5bc",
+    "repeat/M14-b4-p3.csv": "94fcc778c203af2c9e8a82158ef84cd7473a833741e83e3b43a673957b88e079",
+    "protocol.json": "64ad9ec2efcbbc734c1003565e7272dec7fac3ae289f1eefaac432f36cb27b9b",
+    "TASK.md": "b9cceff2304478d8b139b6f4436bf256a9311e7fb83d87330f719422a15b1b0c",
+    "inputs.json": "9cd35a868f6337cf6784e8d232599bfe7c11b414673496a2e05804c8c8ad4d3f"
+  }
+}

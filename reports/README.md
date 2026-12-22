@@ -5,8 +5,9 @@
 | PLAN-B 001 | [v1.0](001/TASK.md) · [冻结协议](001/protocol.json) | [001-v1.0 初答侧](001/REPORT.md) · [核验](001/checks.json) | 缺 x1，整轮未完成。MV 和初答长度已独立复算，待研究复核 |
 | PLAN-B 002 | [v1.0](002/TASK.md) · [冻结协议](002/protocol.json) | [002-v1.0 首续答](002/REPORT.md) · [核验](002/checks.json) | 16、17 数值吻合，父长度元数据待核。26 通过。待研究复核 |
 | PLAN-B 003 | [v1.0](003/TASK.md) · [冻结协议](003/protocol.json) | [003-v1.0 配对诊断](003/REPORT.md) · [核验](003/checks.json) | 长度口径补证及双实现核验通过。增量依赖题目或对照，待独立复核 |
+| PLAN-B 004 | [v1.0](004/TASK.md) · [冻结协议](004/protocol.json) | [004-v1.0 预算分解](004/REPORT.md) · [核验](004/checks.json) | 两格固定池内续写合票均稳定占优，待独立科研复核 |
 
-用 `git log -1 --format=%H -- reports/003/REPORT.md` 查询 003 结果提交。002 结果提交为 `9fbdfa73e6ba33a66f0e1e45847c54c5c0ed8357`。001 结果提交为 `ed7af61be11eb706e6167c76949a2283d0b03a32`。按授权建立逐轮目录，管理和纯对话提交单独识别。
+用 `git log -1 --format=%H -- reports/004/REPORT.md` 查询 004 结果提交。003 结果提交为 `e17629d39dc67732120a7c5f36cabe7616003686`。002 结果提交为 `9fbdfa73e6ba33a66f0e1e45847c54c5c0ed8357`。001 结果提交为 `ed7af61be11eb706e6167c76949a2283d0b03a32`。按授权建立逐轮目录，管理和纯对话提交单独识别。
 
 ## 每轮复核清单
 

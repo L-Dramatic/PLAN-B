@@ -1,0 +1,93 @@
+{
+  "round": "PLAN-B 004 v1.0",
+  "authority": "TASK.md in full, sections 1–8",
+  "start": "2026-12-22T19:48:45+08:00",
+  "frozen_at": "2026-12-22T19:56:02.881541+08:00",
+  "base": "a6d2b27824bb6486e37d7533495168a20c6447b4",
+  "experiment003": "e17629d39dc67732120a7c5f36cabe7616003686",
+  "frozen": {
+    "reports/004/TASK.md": "b9cceff2304478d8b139b6f4436bf256a9311e7fb83d87330f719422a15b1b0c",
+    "src/004/alternate.py": "8185804d75587f39f46bfa34bdb8b1e6a59201b0c800f5477c5beb67ffda84d6",
+    "src/004/main.py": "ff68277c38a12fb0f4519e94517e420782ce6d1b7179dcb469f9121bc70391f0",
+    "src/004/metrics.py": "d30150459923459d0f0a0be790ef535404fe38714b0cc7acd44f04f2c1c87866",
+    "src/004/primary.py": "48ab7bc2cdaef428aba659c84a92b04c6a1e24163f3a192727349d16071de0e0",
+    "src/004/rebuild.py": "94b3547921b3ed872fbd4952da80fa90c5af8d6eb440c75784fe91f78368d519",
+    "src/004/recount.py": "f4f4195a23f6dc7d9ad73b34d43bb408b635fe3e0c828b443e726119acc9c9d3",
+    "src/004/release.py": "2bd5ef632eb849de59d4fb29cf326f21c98fcbb65923e438cbec956ba8165c47",
+    "src/004/storage.py": "02ac5b4567efb7922a55fd6b8b6384e39adc0044ba93043c33ea24cc9188a837",
+    "src/004/synthetic.py": "81b0045173606774bedf0e754bcda940b867ebf68a9f6280ae225875b065f231",
+    "src/004/verify.py": "455a675ed6e77e5202a1a1264384ad6e42542ab61d1eedb89b2a391fb64c003b",
+    "tests/004/test_budget.py": "a0a68dcca1851f0c82e165eefe9c08aae289b551a005121d471739179d707001",
+    "reports/002/inputs.json": "240d98fab4c9ccbd1793bdb12c1e9b287e5bd5f043d4e15e8a1a3d82a299eb19",
+    "reports/003/pool.csv": "09a6a8cb06e65a627d1b4f461c02208271caddddfc80d538f8370fa6b9d07cec",
+    "reports/003/checks.json": "3697c1ce0cbfc8dd1e1511390b41bb23558cedf8a1509e2ebd88476ff4bbd249",
+    "reports/003/protocol.json": "3ec17577a9278aa59491d303a27757b8cd38faba3b90f2b08dc0bc71bacadeb2",
+    "reports/003/TASK.md": "59c29de0f7343a8feee69b74746e939ad7c77e4882b6c8b51a45bb2b9110fc48",
+    "reports/003/REPORT.md": "4915c6ef3a9eaa786633fc77474924c62a5c3209dcd38c5c5d0e8ecfd68427b0"
+  },
+  "zip": "7d1002a6d53cfa236451acddc12f62b55eeb1f7e3cab33c5c2b3e2625844c5f9",
+  "members": {
+    "M14": [
+      {
+        "name": "data-self-judge/Ministral-3-14B-Reasoning-2512_aime2025_jsonl/_init.jsonl",
+        "bytes": 414071,
+        "crc32": 2136551660
+      },
+      {
+        "name": "data-self-judge/Ministral-3-14B-Reasoning-2512_aime2025_jsonl/_rm25pct_full_x1.jsonl",
+        "bytes": 798458,
+        "crc32": 1930537720
+      }
+    ],
+    "G20": [
+      {
+        "name": "data-self-judge/gpt-oss-20b_aime2025_jsonl/_init.jsonl",
+        "bytes": 801582,
+        "crc32": 2770552425
+      },
+      {
+        "name": "data-self-judge/gpt-oss-20b_aime2025_jsonl/_rm25pct_full_x3.jsonl",
+        "bytes": 3028848,
+        "crc32": 1855381819
+      }
+    ]
+  },
+  "mapping_lock": "5157c01253e481ac1d79d8499c7dd3a58d4a3e3886c598493097502c8ed8d2d7",
+  "known": "M14 Table 3 MV/L/C 0.508/0.556/0.564 selected with prior knowledge. G20 about .881/.887/.888; 003 C-E U +0.035556 pp, F -0.020000, not stable. 667 L ties, 94.19% of E-L U gain. No holdout. No historical thresholds.",
+  "source": "Zenodo 20082164 v1, author revision 6209e79bd929df491f7e00d579b28eedc86ed539; no downloads.",
+  "gate": "Archive SHA256 and member names/sizes/CRC fixed before tests. After synthetic success hash only these four members and seal SHA256 before parsing. Exact answer comparison, 30 unique int keys per model, string gold, aligned original slots, locked 002 mapping, G20 SHA plus V=3839 W=3838 and 003 per-pool anchors. Nonnegative conserved metadata where present. Stop on material mismatch or empty V/W.",
+  "selection": "AIME 2025 exact match, full rm25pct, K=1. Original first continuation before filtering, no replacement. V valid parent, W both. Non-null, non PARSE_FAILED, finite numeric cost int>0. Cost only second fields. No semantic or markers.",
+  "seed": "CPython Random(40000000+1000000*m+10000*j+t); M14=0 G20=1. j=0..29 sorted integer problem_num. t=1..2000. Ascending V with replacement via randrange(len(V)); cap 100000. One real stream per trial plus deterministic verification only.",
+  "cutoff": "250000 inclusive. M charges parents on V, I parents on restricted W subsequence, G whole groups on same W stream. First excess closes each path permanently. Keep duplicates and empty trials. G prefix I. M=I when V=W.",
+  "methods": "M I P parent counts, P on G parent order still pays G costs. L=c, C=c+6d, T=lex(c,pr), E=nc+6pr on G. Parent then child order. U uniform top, F first top, no answer=0. No gold before vote.",
+  "primary": "M14 U L-I percentage points, equal mean of 30 per-question 2000-trial means. G20 separate. 120000 rows. Exact rational signs.",
+  "contrasts": "I-M P-I L-P L-I C-L L-M C-M C-I D=(L-I)-(C-L) T-L E-T C-E, U/F. Both telescoping identities. MCSE from within-question paired sample variance /1999 then 100 sqrt(sum variances / (900*2000)). No independent-pair SE for cross.",
+  "coverage": "00,01,10,11 paired; S11 S01 S10 signed unconditional contributions per TASK 6.1 plus loss identity. Cross TASK 6.2 off-diagonal only, 2000*1999 ordered pairs per question, no materialization. First two sorted keys each model first 12 trials check 132 each.",
+  "criteria": "Execution requires two complete exact runs, all anchors, identity and offline rebuild <=1e-10. Else affected model incomplete. Per model U L-I overall, each 29-question deletion and four consecutive 500-trial blocks, F overall L-I and U overall L-M all strictly positive => 续写合票在该条件下稳定占优, all negative => 独立初答在该条件下稳定占优, else 方向或稳健性不足. 11 robust iff stable positive and paired+cross U S11 positive overall and all deletions. D claim iff overall U and F positive and all U deletions positive. No p values or pooling.",
+  "limits": "Stop at any result. Local <=4 logical CPU (mask 15), 8 GiB RAM, 2 GiB incremental disk, 7200s wall incl debugging, <=5 MiB source/paper only, zero fee. No GPU, training, inference, new data, tuning, added conditions, reruns of historical streams or 005.",
+  "environment": [
+    "Windows",
+    "11",
+    "AMD64",
+    "CPython",
+    "3.14.0",
+    "standard library only"
+  ],
+  "commands": [
+    "python src/004/synthetic.py",
+    "python src/004/storage.py",
+    "python src/004/main.py",
+    "python src/004/verify.py",
+    "python src/004/release.py",
+    "python src/004/rebuild.py"
+  ],
+  "measured": [
+    "python -u .private/004/measure.py synthetic",
+    "python -u .private/004/measure.py storage",
+    "python -u .private/004/measure.py main",
+    "python -u .private/004/measure.py verify",
+    "python -u .private/004/measure.py release",
+    "python -u .private/004/measure.py rebuild"
+  ],
+  "wrapper": "c260088dd642b35ab43eea85d913092caf7be5424a92fbb031867709a26a4473"
+}
