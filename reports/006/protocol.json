@@ -1,0 +1,184 @@
+{
+ "round": "PLAN-B 006 v1.0",
+ "base": "270321788a5df557e1e675ed16f33c437f0718c6",
+ "experiment005": "d71559ebd35245bd904f78cd0fb753858067bfdd",
+ "authority": "TASK.md in full, sections 1-8",
+ "start": "2026-12-22T21:11:30+08:00",
+ "history": {
+  "anchors": {
+   "protocol.json": "ef22d1fd53aaea2c397780890529258b706990f78216f3448c12f1f309e90a32",
+   "inputs.json": "17251525b68b34bf1a8131ff218047b512503b437cebfc8de621f7b58ccd1c34",
+   "checks.json": "5734635a05057c3d7a547356484c39dc7ee16ee36acaf4dbf4b8ce5a8b012364"
+  },
+  "verified_shards": 49,
+  "hashes": 63,
+  "locked_counts": {
+   "main.lock.json": 62,
+   "pool.lock.json": 1,
+   "release.lock.json": 62,
+   "second.lock.json": 62,
+   "tests.lock.json": 2
+  },
+  "locks": {
+   "main.lock.json": {
+    "time": "2026-12-22T20:37:08.817183+08:00",
+    "sha256": "db784500ae69c8006dc31aa07c4ca052e2b432fa74016fb18d2281e47c428591"
+   },
+   "pool.lock.json": {
+    "time": "2026-12-22T20:36:19.901434+08:00",
+    "sha256": "b351cda2c3128f90bbdc189fbacb35b6fb461b90f7bcdfc61077638bc953fa4e"
+   },
+   "release.lock.json": {
+    "time": "2026-12-22T20:38:54.084343+08:00",
+    "sha256": "a233ba8ffac4047bbc0588aec9e009b78888e8bd1e362c4766cade9d39b7b4e5"
+   },
+   "second.lock.json": {
+    "time": "2026-12-22T20:38:14.493786+08:00",
+    "sha256": "f953b9a7115237fba7bff3242cfa34b1456a867861a677ef85e15b0eaa18ff64"
+   },
+   "tests.lock.json": {
+    "time": "2026-12-22T20:36:14.738496+08:00",
+    "sha256": "765d4025e0a17262dbc715e63476e5b5d07024b1ced43d50632e5ec016727b51"
+   }
+  },
+  "mapping_lock": "5157c01253e481ac1d79d8499c7dd3a58d4a3e3886c598493097502c8ed8d2d7",
+  "mapping": "facaeb7a937cbcb4456a56f68967850e2e56ceff9008eef371829fced7ec4388",
+  "zip": {
+   "bytes": 74934915,
+   "sha256": "7d1002a6d53cfa236451acddc12f62b55eeb1f7e3cab33c5c2b3e2625844c5f9",
+   "entries": 131
+  },
+  "admission_lock": "328cf4b295f4c021b1a7a30a99656cc22f8e2d90e00c826c8f01f3ee853acb0c"
+ },
+ "selection": {
+  "M14": [
+   {
+    "name": "data-self-judge/Ministral-3-14B-Reasoning-2512_brumo_jsonl/_init.jsonl",
+    "bytes": 432062,
+    "crc32": 3111080794
+   },
+   {
+    "name": "data-self-judge/Ministral-3-14B-Reasoning-2512_brumo_jsonl/_rm25pct_full_x1.jsonl",
+    "bytes": 832710,
+    "crc32": 669483547
+   }
+  ],
+  "G20": [
+   {
+    "name": "data-self-judge/gpt-oss-20b_brumo_jsonl/_init.jsonl",
+    "bytes": 838080,
+    "crc32": 4273015677
+   },
+   {
+    "name": "data-self-judge/gpt-oss-20b_brumo_jsonl/_rm25pct_full_x3.jsonl",
+    "bytes": 3127184,
+    "crc32": 2552419512
+   }
+  ]
+ },
+ "prior": "，写入冻结协议\n\n001 未完成，002 复现有后续长度补证，003 的额外配对增量依赖题目与对照。004 在 AIME 2025 上发现等权合票 L 相对同池独立初答 I 有正增益。005 直接控制了初答和续答的费用。M14 的 L−R 在 WR/NR 为 +0.115556/−0.282938 个百分点，未确认稳定增益。G20 对应 +1.288840/+1.218669。M14 的 R−I 为 +4.744379/+4.691387，事后排名前三题占净增 96.18%/102.67%。\n\n005 复核后提出的探索性发现如下。R 平票时改为完整合票 J，其余保持 R。J−R 在 M14 WR/NR 为 +0.422534/+0.379754，在 G20 为 +1.096876/+1.134721 个百分点。G20 收益大部分来自续答全互异的平票，M14 主要来自最高票至少两票的平票。X 的代数界见第 5 节。AIME 只用于核实这些推导，不得作为新题确认。\n\n[原论文 v2](https://arxiv.org/html/2605.07654v2) 的表 3、表 17 已报告 250k 的 BRUMO 2025 上 Standard MV / PC-linear / PC-cubic 约为 M14 的 0.669 / 0.675 / 0.686，G20 的 0.901 / 0.903 / 0.903。附录图 8 已讨论 M14 在 BRUMO 上续答边际正确率较高。不能称完全盲测。新题用于确认 X 与 R 的新比较，不追逐原表显示值。附录 G、D.6 和[作者配置](https://github.com/naoto-iwase/prefix-consistency/blob/6209e79bd929df491f7e00d579b28eedc86ed539/generation/core/config.py)表明 BRUMO 的等价答案由模型判等，AIME 为精确匹配。两题集差异不可归为单一原因。",
+ "frozen": {
+  "reports/006/TASK.md": "32eed837a45eff42caa576959c982ac3a150d1e8c59fc8b63e637e16deaeff2c",
+  "src/006/admit.py": "e7f87022d99aeb01ec24f5ed04c0681273b87744e5016d0ad5628d6c698cc9ee",
+  "src/006/alternate.py": "a565f0bd15fe36c189818f785669c3ed0a6807bc8df20cc694c0f353181a9347",
+  "src/006/bind.py": "ee47303108f75048886b8966c247a99adbec0aa878eb185b360d53e21835a1da",
+  "src/006/execute.py": "dfd6d3894558f074f372530475a4f7d3f1665fdd19709b9718c75452e77ba6fb",
+  "src/006/independent.py": "f0df3bdce4bd67ab07401afd89f7d9c6c9aeb817076a67a29f7b4341e01996f1",
+  "src/006/new1.py": "3a4ab3a521463903f306437ae503e7a52da57b5b97b6439e225ba529d83b7aba",
+  "src/006/new2.py": "c9d38c46c635a6c649e32905f21963953d1b191bd45d983fff5a599f25407d42",
+  "src/006/old1.py": "cfa38031a07ab0a126425764e5a14850a117521037bee5a48ec176c2ff5be697",
+  "src/006/old2.py": "eb6d3a25a3dfefcabb436422c1b791c421365a9f21586f16a40bc6ee5c17376f",
+  "src/006/primary.py": "9118d23501d03e49c11f7bcbd323329cf39a7f664d604de38bfcbf86005730bf",
+  "src/006/public_rows.py": "3ee52d1033fa4aa713a3fedca1d2b69f0131eef189119b1ba2af63d79740e8c5",
+  "src/006/rebuild.py": "8f8e6ff38ef8cb74a91214018a6cf68e3d41a406d0001a0d1319d80c33da8537",
+  "src/006/release.py": "d7b9eb4ea653e5ded58f69a3d0f5da1e8542c21b6d39c50f3a154d4cf035da33",
+  "src/006/stats.py": "cfce23711b2b1b98aa6aa558cb51349a5f3bb72c0dfc995d169494135cd6ee80",
+  "src/006/store.py": "b76016e6d27cf3fc02596f67434f0cc4a9355f03cbf20b8e491ceb175318da1d",
+  "src/006/synthetic.py": "d4597c4da45cb245604acef7942d100405628d9b7ceaa4ebc723431e86e501ea",
+  "tests/006/test006.py": "1cc4248af42a7430f8f9117431bb9a3ad21825e4f6dd3cb4ef1cc714dde41bea"
+ },
+ "wrapper": "e47ee54dd0e4415bdfbeaa97ccef9cf0a4a55c848f3dcdf1bf1a0bf289b30af3",
+ "input": "Zenodo 20082164 v1 .private/001/prefix-consistency-data.zip. Only named members. First continuation index 0 before filtering, 75% full. str exact. W subset V. Local 005 main and ind- ballots, labels .private/004/admission.json, .private/002/mapping.json. No old RNG. New random disjoint qids.",
+ "anchors": {
+  "M14WR": [
+   7916,
+   64,
+   319,
+   0.375317,
+   0.674438,
+   0.259761,
+   0.558882,
+   0.422534
+  ],
+  "M14NR": [
+   7898,
+   314,
+   312,
+   0.397018,
+   0.648953,
+   0.679956,
+   0.931891,
+   0.379754
+  ],
+  "G20WR": [
+   5023,
+   4089,
+   233,
+   0.987567,
+   1.106282,
+   -0.301274,
+   -0.182558,
+   1.096876
+  ],
+  "G20NR": [
+   5364,
+   4711,
+   272,
+   1.022707,
+   1.165385,
+   -0.195962,
+   -0.053284,
+   1.134721
+  ]
+ },
+ "anchors_order": "ties,all distinct,unresolved,X-R lo hi,X-L lo hi,J-R. 1e-6 pp. Other displays 1e-10. Exact fractions.",
+ "primary": "BRUMO 2025 M14 WR U X-R stable positive? G20 separate, AIME historical verification only. Neither blind nor pooled.",
+ "sample": "m=0 M14,1 G20. j zero-based sorted integer key. t=1..2000. WR Random(60000000+1000000m+10000j+t).randrange over ascending V, retain W, cap 100000 raw. NR first unique W incl overrun then ascending unseen shuffled with same seed +10000000.",
+ "budget": "250000 inclusive. I parent G both on W. Stop first excess. Charge both to all G votes. Exhaustion iff NR A or H <= cap. Qstar A>cap fixed before scoring.",
+ "methods": "I P R L J X C per TASK 3, J uses R only if unique, X max (r,p) order R, C p+r+6d. U uniform credit F native first. Zero empty. No labels before decisions.",
+ "metrics": "X-R J-R J-X L-J L-R X-L X-I X-C L-I R-I C-I. Paired NR-WR. Exact within-key then 2000 then equal 30. MCSE per TASK 6. Four layers and candidate subcases. Rescue/loss X vs L inclusion on R ties. Top three per signed direction, rest, ties by qid then trial.",
+ "criteria": "36 strict signs U full + 30 U deletions + 4 x 500 U blocks + F full within regime. Both stable and nonempty Qstar U/F in each same sign for sensitivity. M14 WR X-R primary. Both positive passes needed for both-model support. M14 X vs R L I C must all pass positive sensitivity for candidate.",
+ "stop": "Stop affected cell on conflict, incomplete validation, caps. Shared errors stop related work. Only documented fixes with new freeze. No tuning, inference, added data, tests of significance, extra experiments or 007.",
+ "limits": "<=4 logical CPU mask 15, <=8 GiB total memory, <=2 GiB new disk, <=7200s cumulative wall, zero fee, no network except repository Git, no GPU/training/inference/judging/install/download.",
+ "environment": [
+  "Windows",
+  "11",
+  "AMD64",
+  "CPython",
+  "3.14.0",
+  "stdlib"
+ ],
+ "commands": [
+  "python -u .private/006/measure.py synthetic",
+  "python -u .private/006/measure.py bind",
+  "python -u .private/006/measure.py old1",
+  "python -u .private/006/measure.py old2",
+  "python -u .private/006/measure.py admit",
+  "python -u .private/006/measure.py new1",
+  "python -u .private/006/measure.py new2",
+  "python -u .private/006/measure.py release",
+  "python -u .private/006/measure.py rebuild"
+ ],
+ "entrypoints": [
+  "python src/006/synthetic.py",
+  "python src/006/bind.py",
+  "python src/006/old1.py",
+  "python src/006/old2.py",
+  "python src/006/admit.py",
+  "python src/006/new1.py",
+  "python src/006/new2.py",
+  "python src/006/release.py",
+  "python src/006/rebuild.py"
+ ],
+ "frozen_at": "2026-12-22T21:19:27.149117+08:00"
+}

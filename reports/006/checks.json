@@ -1,0 +1,1061 @@
+{
+ "time": "2026-12-22T21:26:34.074277+08:00",
+ "checks": {
+  "task": {
+   "expected": "32eed837a45eff42caa576959c982ac3a150d1e8c59fc8b63e637e16deaeff2c",
+   "actual": "32eed837a45eff42caa576959c982ac3a150d1e8c59fc8b63e637e16deaeff2c",
+   "passed": true,
+   "evidence": "TASK.md"
+  },
+  "historical binding": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "protocol history, all three Git anchors, 005, 004 and 002 locks and all shards"
+  },
+  "sealed stages": {
+   "expected": [
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "actual": [
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "passed": true,
+   "evidence": "inputs.measured"
+  },
+  "synthetic": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "tests.log + test006.py including 11933 Cartesian pairs"
+  },
+  "old shard count": {
+   "expected": 48,
+   "actual": 48,
+   "passed": true,
+   "evidence": "archive_check files"
+  },
+  "shard count": {
+   "expected": 48,
+   "actual": 48,
+   "passed": true,
+   "evidence": "repeat files"
+  },
+  "release mismatches": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "release.lock.json"
+  },
+  "first failure present": {
+   "expected": false,
+   "actual": false,
+   "passed": true,
+   "evidence": "private error receipt"
+  },
+  "offline rebuild": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "public deterministic table match"
+  },
+  "AIME independent statistics and decisions": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "stage 1+2 seals"
+  },
+  "AIME M14 full key group count": {
+   "expected": 30,
+   "actual": 30,
+   "passed": true,
+   "evidence": "stats"
+  },
+  "AIME M14 dual WR/NR exact rows": {
+   "expected": 120000,
+   "actual": 120000,
+   "passed": true,
+   "evidence": "execute.py full equality incl. order before statistics"
+  },
+  "AIME M14 paired delta coverage": {
+   "expected": 868,
+   "actual": 868,
+   "passed": true,
+   "evidence": "U and F"
+  },
+  "AIME M14 WR trials": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "complete ordered range"
+  },
+  "AIME M14 WR anchor counts": {
+   "expected": [
+    7916,
+    64,
+    319
+   ],
+   "actual": [
+    7916,
+    64,
+    319
+   ],
+   "passed": true,
+   "evidence": "bounds.csv"
+  },
+  "AIME M14 WR interval and J-R max pp error <=1e-6": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "bounds and summary"
+  },
+  "AIME M14 WR X out of bounds": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "bounds.csv"
+  },
+  "AIME M14 WR unresolved distribution": {
+   "expected": 319,
+   "actual": 319,
+   "passed": true,
+   "evidence": "uncertain.csv"
+  },
+  "AIME M14 WR exact vs displayed pp <=1e-10": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "summary"
+  },
+  "AIME M14 WR layer": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "candidates"
+  },
+  "AIME M14 WR case": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "candidates"
+  },
+  "AIME M14 NR trials": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "complete ordered range"
+  },
+  "AIME M14 NR anchor counts": {
+   "expected": [
+    7898,
+    314,
+    312
+   ],
+   "actual": [
+    7898,
+    314,
+    312
+   ],
+   "passed": true,
+   "evidence": "bounds.csv"
+  },
+  "AIME M14 NR interval and J-R max pp error <=1e-6": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "bounds and summary"
+  },
+  "AIME M14 NR X out of bounds": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "bounds.csv"
+  },
+  "AIME M14 NR unresolved distribution": {
+   "expected": 312,
+   "actual": 312,
+   "passed": true,
+   "evidence": "uncertain.csv"
+  },
+  "AIME M14 NR exact vs displayed pp <=1e-10": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "summary"
+  },
+  "AIME M14 NR layer": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "candidates"
+  },
+  "AIME M14 NR case": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "candidates"
+  },
+  "AIME G20 full key group count": {
+   "expected": 30,
+   "actual": 30,
+   "passed": true,
+   "evidence": "stats"
+  },
+  "AIME G20 dual WR/NR exact rows": {
+   "expected": 120000,
+   "actual": 120000,
+   "passed": true,
+   "evidence": "execute.py full equality incl. order before statistics"
+  },
+  "AIME G20 paired delta coverage": {
+   "expected": 868,
+   "actual": 868,
+   "passed": true,
+   "evidence": "U and F"
+  },
+  "AIME G20 WR trials": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "complete ordered range"
+  },
+  "AIME G20 WR anchor counts": {
+   "expected": [
+    5023,
+    4089,
+    233
+   ],
+   "actual": [
+    5023,
+    4089,
+    233
+   ],
+   "passed": true,
+   "evidence": "bounds.csv"
+  },
+  "AIME G20 WR interval and J-R max pp error <=1e-6": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "bounds and summary"
+  },
+  "AIME G20 WR X out of bounds": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "bounds.csv"
+  },
+  "AIME G20 WR unresolved distribution": {
+   "expected": 233,
+   "actual": 233,
+   "passed": true,
+   "evidence": "uncertain.csv"
+  },
+  "AIME G20 WR exact vs displayed pp <=1e-10": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "summary"
+  },
+  "AIME G20 WR layer": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "candidates"
+  },
+  "AIME G20 WR case": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "candidates"
+  },
+  "AIME G20 NR trials": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "complete ordered range"
+  },
+  "AIME G20 NR anchor counts": {
+   "expected": [
+    5364,
+    4711,
+    272
+   ],
+   "actual": [
+    5364,
+    4711,
+    272
+   ],
+   "passed": true,
+   "evidence": "bounds.csv"
+  },
+  "AIME G20 NR interval and J-R max pp error <=1e-6": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "bounds and summary"
+  },
+  "AIME G20 NR X out of bounds": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "bounds.csv"
+  },
+  "AIME G20 NR unresolved distribution": {
+   "expected": 272,
+   "actual": 272,
+   "passed": true,
+   "evidence": "uncertain.csv"
+  },
+  "AIME G20 NR exact vs displayed pp <=1e-10": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "summary"
+  },
+  "AIME G20 NR layer": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "candidates"
+  },
+  "AIME G20 NR case": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "candidates"
+  },
+  "BRUMO independent statistics and decisions": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "stage 1+2 seals"
+  },
+  "BRUMO M14 full key group count": {
+   "expected": 30,
+   "actual": 30,
+   "passed": true,
+   "evidence": "stats"
+  },
+  "BRUMO M14 dual WR/NR exact rows": {
+   "expected": 120000,
+   "actual": 120000,
+   "passed": true,
+   "evidence": "execute.py full equality incl. order before statistics"
+  },
+  "BRUMO M14 pool slots": {
+   "expected": 1920,
+   "actual": 1920,
+   "passed": true,
+   "evidence": "pool"
+  },
+  "BRUMO M14 Qstar": {
+   "expected": [
+    "026c7555d9f3e32d",
+    "098100928e4e2b63",
+    "0dc58a54616d059f",
+    "15cffb564fcc7b56",
+    "1bd0c2e96cb1727a",
+    "2e48ba9a44a19b07",
+    "3085692a9a727966",
+    "38a1d4e8adf81251",
+    "5b4974aa1073e8b6",
+    "67ad14aeb366c3fa",
+    "7936d39b958c322e",
+    "79ed70f646360b8a",
+    "7b0b36c80bbb23ea",
+    "7bf5674706c6f05a",
+    "9585fecefd1776b4",
+    "a4a90eaaadf9e7ee",
+    "a8a9c1727641f7c9",
+    "aa2ed7e8cbc499c2",
+    "b1f0823e96617123",
+    "be63d0ca43ff5d96",
+    "c93383b915c25a14",
+    "cd1858eda12af717",
+    "d7e7a9d990ff18dc",
+    "e574c8c1a89d23ca",
+    "e65726d6fbfc43f6",
+    "f8cc378a35a910a4"
+   ],
+   "actual": [
+    "026c7555d9f3e32d",
+    "098100928e4e2b63",
+    "0dc58a54616d059f",
+    "15cffb564fcc7b56",
+    "1bd0c2e96cb1727a",
+    "2e48ba9a44a19b07",
+    "3085692a9a727966",
+    "38a1d4e8adf81251",
+    "5b4974aa1073e8b6",
+    "67ad14aeb366c3fa",
+    "7936d39b958c322e",
+    "79ed70f646360b8a",
+    "7b0b36c80bbb23ea",
+    "7bf5674706c6f05a",
+    "9585fecefd1776b4",
+    "a4a90eaaadf9e7ee",
+    "a8a9c1727641f7c9",
+    "aa2ed7e8cbc499c2",
+    "b1f0823e96617123",
+    "be63d0ca43ff5d96",
+    "c93383b915c25a14",
+    "cd1858eda12af717",
+    "d7e7a9d990ff18dc",
+    "e574c8c1a89d23ca",
+    "e65726d6fbfc43f6",
+    "f8cc378a35a910a4"
+   ],
+   "passed": true,
+   "evidence": "fees pre-scoring"
+  },
+  "BRUMO M14 paired delta coverage": {
+   "expected": 1116,
+   "actual": 1116,
+   "passed": true,
+   "evidence": "U and F"
+  },
+  "BRUMO M14 WR trials": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "complete ordered range"
+  },
+  "BRUMO M14 WR exhaustion I": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "budget vs pool"
+  },
+  "BRUMO M14 WR fee I": {
+   "expected": 15000000000,
+   "actual": 15000000000,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "BRUMO M14 WR exhaustion G": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "budget vs pool"
+  },
+  "BRUMO M14 WR fee G": {
+   "expected": 15000000000,
+   "actual": 15000000000,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "BRUMO M14 WR direction tests": {
+   "expected": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "actual": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "passed": true,
+   "evidence": "decision"
+  },
+  "BRUMO M14 WR X out of bounds": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "bounds.csv"
+  },
+  "BRUMO M14 WR unresolved distribution": {
+   "expected": 173,
+   "actual": 173,
+   "passed": true,
+   "evidence": "uncertain.csv"
+  },
+  "BRUMO M14 WR exact vs displayed pp <=1e-10": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "summary"
+  },
+  "BRUMO M14 WR layer": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "candidates"
+  },
+  "BRUMO M14 WR case": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "candidates"
+  },
+  "BRUMO M14 NR trials": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "complete ordered range"
+  },
+  "BRUMO M14 NR exhaustion I": {
+   "expected": 8000,
+   "actual": 8000,
+   "passed": true,
+   "evidence": "budget vs pool"
+  },
+  "BRUMO M14 NR fee I": {
+   "expected": 15000000000,
+   "actual": 15000000000,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "BRUMO M14 NR exhaustion G": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "budget vs pool"
+  },
+  "BRUMO M14 NR fee G": {
+   "expected": 15000000000,
+   "actual": 15000000000,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "BRUMO M14 distinct slots per path": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "BRUMO M14 NR direction tests": {
+   "expected": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "actual": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "passed": true,
+   "evidence": "decision"
+  },
+  "BRUMO M14 NR X out of bounds": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "bounds.csv"
+  },
+  "BRUMO M14 NR unresolved distribution": {
+   "expected": 124,
+   "actual": 124,
+   "passed": true,
+   "evidence": "uncertain.csv"
+  },
+  "BRUMO M14 NR exact vs displayed pp <=1e-10": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "summary"
+  },
+  "BRUMO M14 NR layer": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "candidates"
+  },
+  "BRUMO M14 NR case": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "candidates"
+  },
+  "BRUMO G20 full key group count": {
+   "expected": 30,
+   "actual": 30,
+   "passed": true,
+   "evidence": "stats"
+  },
+  "BRUMO G20 dual WR/NR exact rows": {
+   "expected": 120000,
+   "actual": 120000,
+   "passed": true,
+   "evidence": "execute.py full equality incl. order before statistics"
+  },
+  "BRUMO G20 pool slots": {
+   "expected": 3840,
+   "actual": 3840,
+   "passed": true,
+   "evidence": "pool"
+  },
+  "BRUMO G20 Qstar": {
+   "expected": [
+    "026c7555d9f3e32d",
+    "0dc58a54616d059f",
+    "15cffb564fcc7b56",
+    "1bd0c2e96cb1727a",
+    "2e48ba9a44a19b07",
+    "3085692a9a727966",
+    "38a1d4e8adf81251",
+    "5b4974aa1073e8b6",
+    "6399aa521813ca3c",
+    "67ad14aeb366c3fa",
+    "7936d39b958c322e",
+    "79ed70f646360b8a",
+    "7b0b36c80bbb23ea",
+    "7bf5674706c6f05a",
+    "9585fecefd1776b4",
+    "a4a90eaaadf9e7ee",
+    "a8a9c1727641f7c9",
+    "b1f0823e96617123",
+    "be63d0ca43ff5d96",
+    "c93383b915c25a14",
+    "cd1858eda12af717",
+    "d7e7a9d990ff18dc",
+    "e574c8c1a89d23ca",
+    "e65726d6fbfc43f6",
+    "f8cc378a35a910a4"
+   ],
+   "actual": [
+    "026c7555d9f3e32d",
+    "0dc58a54616d059f",
+    "15cffb564fcc7b56",
+    "1bd0c2e96cb1727a",
+    "2e48ba9a44a19b07",
+    "3085692a9a727966",
+    "38a1d4e8adf81251",
+    "5b4974aa1073e8b6",
+    "6399aa521813ca3c",
+    "67ad14aeb366c3fa",
+    "7936d39b958c322e",
+    "79ed70f646360b8a",
+    "7b0b36c80bbb23ea",
+    "7bf5674706c6f05a",
+    "9585fecefd1776b4",
+    "a4a90eaaadf9e7ee",
+    "a8a9c1727641f7c9",
+    "b1f0823e96617123",
+    "be63d0ca43ff5d96",
+    "c93383b915c25a14",
+    "cd1858eda12af717",
+    "d7e7a9d990ff18dc",
+    "e574c8c1a89d23ca",
+    "e65726d6fbfc43f6",
+    "f8cc378a35a910a4"
+   ],
+   "passed": true,
+   "evidence": "fees pre-scoring"
+  },
+  "BRUMO G20 paired delta coverage": {
+   "expected": 1116,
+   "actual": 1116,
+   "passed": true,
+   "evidence": "U and F"
+  },
+  "BRUMO G20 WR trials": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "complete ordered range"
+  },
+  "BRUMO G20 WR exhaustion I": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "budget vs pool"
+  },
+  "BRUMO G20 WR fee I": {
+   "expected": 15000000000,
+   "actual": 15000000000,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "BRUMO G20 WR exhaustion G": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "budget vs pool"
+  },
+  "BRUMO G20 WR fee G": {
+   "expected": 15000000000,
+   "actual": 15000000000,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "BRUMO G20 WR direction tests": {
+   "expected": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "actual": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "passed": true,
+   "evidence": "decision"
+  },
+  "BRUMO G20 WR X out of bounds": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "bounds.csv"
+  },
+  "BRUMO G20 WR unresolved distribution": {
+   "expected": 139,
+   "actual": 139,
+   "passed": true,
+   "evidence": "uncertain.csv"
+  },
+  "BRUMO G20 WR exact vs displayed pp <=1e-10": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "summary"
+  },
+  "BRUMO G20 WR layer": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "candidates"
+  },
+  "BRUMO G20 WR case": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "candidates"
+  },
+  "BRUMO G20 NR trials": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "complete ordered range"
+  },
+  "BRUMO G20 NR exhaustion I": {
+   "expected": 10000,
+   "actual": 10000,
+   "passed": true,
+   "evidence": "budget vs pool"
+  },
+  "BRUMO G20 NR fee I": {
+   "expected": 15000000000,
+   "actual": 15000000000,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "BRUMO G20 NR exhaustion G": {
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "budget vs pool"
+  },
+  "BRUMO G20 NR fee G": {
+   "expected": 15000000000,
+   "actual": 15000000000,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "BRUMO G20 distinct slots per path": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "BRUMO G20 NR direction tests": {
+   "expected": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "actual": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "passed": true,
+   "evidence": "decision"
+  },
+  "BRUMO G20 NR X out of bounds": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "bounds.csv"
+  },
+  "BRUMO G20 NR unresolved distribution": {
+   "expected": 149,
+   "actual": 149,
+   "passed": true,
+   "evidence": "uncertain.csv"
+  },
+  "BRUMO G20 NR exact vs displayed pp <=1e-10": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "summary"
+  },
+  "BRUMO G20 NR layer": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "candidates"
+  },
+  "BRUMO G20 NR case": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "candidates"
+  },
+  "blocks exact totals": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "blocks.csv"
+  },
+  "leave_one_out exact totals": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "leave_one_out.csv"
+  },
+  "diagnostics exact totals": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "diagnostics.csv"
+  },
+  "summary exact totals": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "summary.csv"
+  },
+  "sensitivity exact totals": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "sensitivity.csv"
+  }
+ },
+ "passed": true,
+ "rows": {
+  "diagnostics": 7680,
+  "sensitivity": 4056,
+  "strata": 7936,
+  "intersections": 13888,
+  "candidates": 2728,
+  "budget": 248,
+  "bounds": 248,
+  "uncertain": 319,
+  "summary": 256,
+  "blocks": 1024,
+  "leave_one_out": 4800,
+  "examples": 875,
+  "decision": 44
+ },
+ "tests": {
+  "start": "2026-12-22T21:19:27.947889+08:00",
+  "end": "2026-12-22T21:19:29.381720+08:00",
+  "passed": true,
+  "tests": 5
+ },
+ "failure_count": 0,
+ "first_failure": null,
+ "repairs": [],
+ "comparison": "Native sequence, overflow, fees, paid slots, ordered vote tables, winners, exact U/F and bounds, signed moments, paired changes, stratification counts and decisions. Public rebuild checks every derived table.",
+ "private_only": "Labels, slot IDs, gold, complete original streams, NR orders, mapping, raw text and private archives. Public reproduction conditional on anonymous rows.",
+ "sha256": {
+  "archive_check/G20-NR-b1-p1.csv": "3d879575c1cbbd93262a0f36dc37fd86c4ef439cd5f1e344a1cfa20f809f32d4",
+  "archive_check/G20-NR-b1-p2.csv": "fa6c642eff9ce08a57363ae989e45ce3c65c851ef2243524576168450c4650ac",
+  "archive_check/G20-NR-b1-p3.csv": "2267878940d8f5ddd93ec0eb4c5e08c0017d1462408d54d535103b2e722ee776",
+  "archive_check/G20-NR-b2-p1.csv": "9e95b60a54c32c7a1af0ba4de35451b3a743865d19f04d7ad6d433759b6e6789",
+  "archive_check/G20-NR-b2-p2.csv": "c8c3476342002d931e3ebb52bf2724df719b61f5437e2589b925f3bd1e6e94c9",
+  "archive_check/G20-NR-b2-p3.csv": "a5411558377b95e0012a3c6c6b35e8492cbc59b423e6b5baa387d7ef7be88861",
+  "archive_check/G20-NR-b3-p1.csv": "c0ae61b7498aef75a58071b0bc12dce153714c7b6ab129d45ad040540ef29c89",
+  "archive_check/G20-NR-b3-p2.csv": "5f977dfa91e20909ff8bbe636afc97c74444ae7d9eddaa82a538c4d66f9bf90e",
+  "archive_check/G20-NR-b3-p3.csv": "c523ed7714c63d82fc1da16b4f623294a985f7a64c4cc1f940daca63154af12e",
+  "archive_check/G20-NR-b4-p1.csv": "099481d65feccc17a7345b2c42836ad918919829d0103e667aa147a64711724e",
+  "archive_check/G20-NR-b4-p2.csv": "cbcb6ccc660ca5d9c58f69ccf5a8c29f6dd8f0eba5e04f2657aad9f4a552a8b0",
+  "archive_check/G20-NR-b4-p3.csv": "4b5b5c0fdf53560ac2abddcf94c3514ddd1360da8b2e54c0de53c861adc24e72",
+  "archive_check/G20-WR-b1-p1.csv": "bdedd84aa656adc051ed65c7cfd95710ebead3cbfe6c6674949048df9dd19f9a",
+  "archive_check/G20-WR-b1-p2.csv": "02650af37d9478280d264b289a2116a97dc28e6e8297caed087fa64e40f1b43a",
+  "archive_check/G20-WR-b1-p3.csv": "d299f8310cbacd7ec1da06dcb842ea662f29be78e510c056bfdb0665eb30492c",
+  "archive_check/G20-WR-b2-p1.csv": "af3c265f5ae21e8a6d0f9afe6f916690c4bed982729daec5b04dd8ac656e118f",
+  "archive_check/G20-WR-b2-p2.csv": "9f4324f9184ec3beb575b6d61432832d34e4618ab42b40d89d962d77dde50835",
+  "archive_check/G20-WR-b2-p3.csv": "c14c29191949d567b3c680f461d3ed31827aa022b77644c91eadf8594ab9b3f5",
+  "archive_check/G20-WR-b3-p1.csv": "564d8a007babf93cac3f7ad829516e71e6884f35d2af2b466dc1b3deba2f9d67",
+  "archive_check/G20-WR-b3-p2.csv": "f44fa4850c0570f29e3415eea3856cf8d0a9d7940f8fc2441fa9b74a6bf4f3b5",
+  "archive_check/G20-WR-b3-p3.csv": "895ac0c2a90006e6f0f86b0a38344a0b51126a8312f4491ec9dd943c19351daa",
+  "archive_check/G20-WR-b4-p1.csv": "bbc26f7d6569e7d264fb89c79bf01241e7126778b9293f7d9939f0259913e544",
+  "archive_check/G20-WR-b4-p2.csv": "04b4ba40e4c9c572aee0cf87b2e82ab8c570f9d9b9e103052904a91ad40fbdee",
+  "archive_check/G20-WR-b4-p3.csv": "e803cfbea0b27d93ab42e6011f8752360902f28c9c589f82d20ea942b4a97dda",
+  "archive_check/M14-NR-b1-p1.csv": "bfbc6a578eb95d7a4c5c8ffa715340c2fee1e225c1705be4d7a219afbfd3f5b6",
+  "archive_check/M14-NR-b1-p2.csv": "318c8104fa02cca8809afaeb8800b4fa170df04f92a9fc62c179d552438f6779",
+  "archive_check/M14-NR-b1-p3.csv": "8bf2a12a1fcc74d72baac3317bb9bf5224eb29105ad60842184af7d56b225128",
+  "archive_check/M14-NR-b2-p1.csv": "70456bf6655b7fd7d447930dc2fe5904459b597cafb52adfc47c191ccd3b5b40",
+  "archive_check/M14-NR-b2-p2.csv": "21d4922a6b35eceb35fdf0d89d98bd41cc0d4c0d93e92b9b78ef8e8a3885a92a",
+  "archive_check/M14-NR-b2-p3.csv": "10a5d7e39fae510dfe4a8dfb749da0ffae2cf6118b32ffbbe7d9436d58fbf54e",
+  "archive_check/M14-NR-b3-p1.csv": "c9d5ad3d51003565c1d2a3c041c1aa3bbefc4ddb6c9b6b6dd8e2f940f9a0ba69",
+  "archive_check/M14-NR-b3-p2.csv": "9137d5ca3e3544aa5100992e0c55c7981817be78629e511e2133c7db9b213dc6",
+  "archive_check/M14-NR-b3-p3.csv": "e2bda68786b0607c673df249c4ec648abe709fda9681412ff50442e8567ac21b",
+  "archive_check/M14-NR-b4-p1.csv": "b675a05050c904e057cadced7e754c95e5b49f5fa569857fe28e437330a036a5",
+  "archive_check/M14-NR-b4-p2.csv": "bc25e7d92b229d555b172683f5a8e03b2587a99c7a91b51e513d94126c0dc439",
+  "archive_check/M14-NR-b4-p3.csv": "1d3875873989a9c403dd36cee4b8ed7d6d8c624bf37a5f965041829f67c60022",
+  "archive_check/M14-WR-b1-p1.csv": "871bf82dc6a00b643e48171de308f644fffd97cfab867046f1c413da96609012",
+  "archive_check/M14-WR-b1-p2.csv": "e488fe30662f8b62f334fb649f47d37ca56ed4e64dbeb4586d8344815b5791b2",
+  "archive_check/M14-WR-b1-p3.csv": "746d1d5aae0a7432c8dfd6a94163f8d88ad82e702db79e84ed785a425b6ed274",
+  "archive_check/M14-WR-b2-p1.csv": "8793ea1f8a167f7e321d3e01e92f17ff24784c1b17c9d989c5b01a42688b7277",
+  "archive_check/M14-WR-b2-p2.csv": "7a00681ba0e1822dda8630b3fb8a786104c1a6489c713337fceab03b709de7da",
+  "archive_check/M14-WR-b2-p3.csv": "72c82056ba7eca81f842a1b0d96b13ab809dd89dd264ce7d14fcf8267cf31272",
+  "archive_check/M14-WR-b3-p1.csv": "82bfcdc9a67871e28821b55849f76107d98bdaa958e50d2d6bb5494fff0c7c23",
+  "archive_check/M14-WR-b3-p2.csv": "ba3a24f62ed0db8c9044c8978277b62dac04593412e5273b2b241c81224a1542",
+  "archive_check/M14-WR-b3-p3.csv": "0b897c2a5838b4ccd0ae935f163b0680e1840608c00275b5050b2f7c7c80e38e",
+  "archive_check/M14-WR-b4-p1.csv": "451aaaa1c7c6245a924aa203fee9c047c43798b3d5223ac7f76421590d6e9380",
+  "archive_check/M14-WR-b4-p2.csv": "0cd4b564cf0095af54d1ee4283b893f8f02b04477af666b9e4e27dc461cf0bc1",
+  "archive_check/M14-WR-b4-p3.csv": "4f896933d5edc505d5eb6d62df4a65bd8732c80a589aa719d76992535090d215",
+  "blocks.csv": "65c4cf9c48b51c2219f62c07c17bc802bc68cc45fc2e52da2bc0180491e1cb87",
+  "bounds.csv": "74cf414ddeb7f9721bdbf0c3e4a7c31849ffd2228b6b012cda40ed9f28eeb448",
+  "budget.csv": "78d8925eb0f4f4fc775f906ceabc6df55a150fee0b1836ad46c19196584c3d08",
+  "candidates.csv": "1a705277ea7abe5c8fc6f54bcc262056e2c37e61df36fd2e00084d7f8b8c6225",
+  "decision.csv": "47240a496d136067f10866bafde588cfa4bae3b6534429aa34d3e2abcc9ca295",
+  "diagnostics.csv": "b9108b517c7ca685863c3d048d3ed05f1de73c17c527c99e5337300eb64edf9b",
+  "examples.csv": "12f68c405e26a38daaaae72fd2f9c8a306df5566f0ec1c51d0d97984b6afc7cf",
+  "intersections.csv": "d14ad245968c95294db6a9d66f79e65344f043ed42367bb05796c7c1c31eae80",
+  "leave_one_out.csv": "4846581318c1a6e417f15a920ca5c587aa7e0e416a37786d62aa0b18825b3737",
+  "pool.csv": "4495acac6700a56d456abbef852697d6832fcc348b817a0f5c55f1e88d571f01",
+  "repeat/G20-NR-b1-p1.csv": "f778a7015405f2f85006f677c715ef6c5cffe905a638c74d158833d6ec2cfc70",
+  "repeat/G20-NR-b1-p2.csv": "f7cbca7d89376dc5f0b49a75720d2f954808a994665b4155a52db3a4ec179805",
+  "repeat/G20-NR-b1-p3.csv": "9872425e04d17337953cbea7f310713340a565462c607a9f4312b33eec2c4fe9",
+  "repeat/G20-NR-b2-p1.csv": "33d169f8a5e29942cf93fac8dd3bcd9773314f5fe8b70aa23ca20e5e18604b5c",
+  "repeat/G20-NR-b2-p2.csv": "f0ff921dad3ea16587dcfc1576ff834083651248782dc3da62b4b6aa4978a2a2",
+  "repeat/G20-NR-b2-p3.csv": "5ffe1911235a3d3eda9527f394efa410bf383b805ed967247eec5f85eb0856a5",
+  "repeat/G20-NR-b3-p1.csv": "86b8c71a76ca495f128307aa008014c6e7595407fbec30d391db3e51a0306521",
+  "repeat/G20-NR-b3-p2.csv": "48130568f3bc9059cab1853da46c4e51187670a673459153919bec14f4e91f49",
+  "repeat/G20-NR-b3-p3.csv": "6a93f7380be0bf3b3af27a72e7fbd127cd4831ace9ab84e70c6e34765fc62dc4",
+  "repeat/G20-NR-b4-p1.csv": "f5db484ad34abebe8d2bec9a28fb200e337db86343a2c259088d071d86ee74cd",
+  "repeat/G20-NR-b4-p2.csv": "4ff3228a163facd26ecd753ca29865c327bdb696a36bb2bd10e710ac7c75f6ab",
+  "repeat/G20-NR-b4-p3.csv": "48fe50c7140edf70e1dbff6a4f5b18ca037beac2561ac97536ec4cd4a6a3ab76",
+  "repeat/G20-WR-b1-p1.csv": "4bedb3b1a64e6fa4a23644c664e6d78c49aa5bf914d0207b808fb4c54d6f2c6f",
+  "repeat/G20-WR-b1-p2.csv": "3bc2534cc1c1d16028d68a9b70ad03138ee1ee570694c4eba00485ef6082cfd4",
+  "repeat/G20-WR-b1-p3.csv": "7c43102df586966c14e81c5d2c8f1840eaedbc133abf1f55c096e6f8865101d6",
+  "repeat/G20-WR-b2-p1.csv": "75825f98572682512fb11e07dc14d6d2274212f3dbdf65978dd21d0ea05a8a4e",
+  "repeat/G20-WR-b2-p2.csv": "3093e8ed72d74b81f60c11a11bc27209093939b66029f80e322df00c53373326",
+  "repeat/G20-WR-b2-p3.csv": "93fcef9d9f976d086ea5c54038b218dc420eee4940d032dcb048a11869383c1a",
+  "repeat/G20-WR-b3-p1.csv": "491530e287f3bc10fd14cebfa24ce4a8789baad1183eedeaa67a5536164c1ea5",
+  "repeat/G20-WR-b3-p2.csv": "2e379edb1d61ef15c03e13e1f7f2dfb6734acbc5dd62571b88565dc130fbe8bb",
+  "repeat/G20-WR-b3-p3.csv": "f4a33221faff7686e80056dc12a60db3406cf7cb80fc2a83f138536c1f53ebe6",
+  "repeat/G20-WR-b4-p1.csv": "40e7bf79c243a106baee59126119bc19442078eb7af09ae7c0a6289daa482a73",
+  "repeat/G20-WR-b4-p2.csv": "1288c44c6760b0fd29bbd89995323ec4dbc322c7bd4c85858e20a12abf5b7645",
+  "repeat/G20-WR-b4-p3.csv": "18e8cfe2e101736bbf6a892db4e282d8d9509bcd092f637b7048972f0d27dbbf",
+  "repeat/M14-NR-b1-p1.csv": "7fe0e96d760571b5baafc4631ed085c3de375d02daca1413a9909de58c850393",
+  "repeat/M14-NR-b1-p2.csv": "9be4a9806effe723f5ca93576b30ef739aff72c87f8fd6b654e8144c55ea7bfc",
+  "repeat/M14-NR-b1-p3.csv": "a4772b0b2399f8432e132c74aa63aa1a8f19a78cf283d89fe60c35d02a94ae0c",
+  "repeat/M14-NR-b2-p1.csv": "5ef30f0670299b337461c8d920d7b94a9c78a1f633af0125ee26413184f7abd8",
+  "repeat/M14-NR-b2-p2.csv": "e9151687e4803f1d3bcab8bc14a60420364c600592559a7f90620622810ca189",
+  "repeat/M14-NR-b2-p3.csv": "f5ca34f69ba4e4653e636aacad1bfe261edd68aaba1dd10fad0846ff87936f0d",
+  "repeat/M14-NR-b3-p1.csv": "29a12b52402e502131db36df391cf065dc834501a148b16d18f14947bce7ea8a",
+  "repeat/M14-NR-b3-p2.csv": "72b233c8da3fc1f9ba49290bf41f4cab8e8fe933800d5c4e5e0a56840ef536c8",
+  "repeat/M14-NR-b3-p3.csv": "8ad133d367facfa9f19973db65979d0de7b93b62450037238abd531f8553da7d",
+  "repeat/M14-NR-b4-p1.csv": "f5bbb3452a38fa5631da06fab31a456461668bb12a1d4c7c2d49400d9db5b445",
+  "repeat/M14-NR-b4-p2.csv": "8ac05fbe33e7ebd00f1a41c71c7f6ba5e7b0112db95e092bf0820f5ea94c9c94",
+  "repeat/M14-NR-b4-p3.csv": "2fb4a1d35aa368e6653203031025f64f2ededd9fb6444058e6f91920c27235bf",
+  "repeat/M14-WR-b1-p1.csv": "326889d348982a66a24c74b0d657251ca9dc7f950cf6a17702a1c17f3d6f9afe",
+  "repeat/M14-WR-b1-p2.csv": "12099e7ed3e32f236fe66f134e17da65bfad8ba85c39e8239548a1d35351f8d9",
+  "repeat/M14-WR-b1-p3.csv": "83331d145d5feb336402e88bdd93ad63d5a2760ff86bec42f856bdd6153fe968",
+  "repeat/M14-WR-b2-p1.csv": "f0b70fef01fe4cda96a2e27bba48d94bf1a5cac32f6c58f6cc5c267c36c40a39",
+  "repeat/M14-WR-b2-p2.csv": "70499aae93036a6646eef3811e1e74877e2c34e8ba340684352ab4c9fa5b4af6",
+  "repeat/M14-WR-b2-p3.csv": "b7c2e9907a0605886f12cf245051dea6d275dea87ac69f45ab3c70b60f538a15",
+  "repeat/M14-WR-b3-p1.csv": "9592345b1205a4af310720652bc71f727039a0a53fe909d589e0bd73c7310cc9",
+  "repeat/M14-WR-b3-p2.csv": "a4849cc673002bc121961522dc227a67b81a59d81cf9137e6bcb4ca6b69e70f6",
+  "repeat/M14-WR-b3-p3.csv": "cdb249038d81d10562f947988765c19e75b446fc5353c819b04f0d5b32651e85",
+  "repeat/M14-WR-b4-p1.csv": "177abd69cc733ed3dacd50e1213ae5b733508164bae4fc351521b44acdd3f641",
+  "repeat/M14-WR-b4-p2.csv": "5abce69dc7ab270f1b897cdaccd09155215f41c5b6aa23cb40d1d6be6e66bd1f",
+  "repeat/M14-WR-b4-p3.csv": "6b6cae98bfdf5083ff84f52831929b7e87f29f8686835fb0c64cee1ea4ce2e62",
+  "sensitivity.csv": "e73c879a56990b328e2f524c7d1b0cb8fbaae5845a652200d1b35a1a94e91698",
+  "strata.csv": "f4621de39256ea3621fc48677a8eedcfcdb082d8d7dc3115984d3cf8331f8df8",
+  "summary.csv": "32b1acf908fd03934e5fb3b958545b0b0ea2c62692e728a8afc0b78dec32a886",
+  "uncertain.csv": "ba6ad99d111c2079413ef0e7479fd24dca8375ec80ad5fcbe46069c30ffc464a",
+  "protocol.json": "93d3cdc3b78ed39bb956152a79e5bb4ce34ef609d85e7472ad282e8f009391f3",
+  "TASK.md": "32eed837a45eff42caa576959c982ac3a150d1e8c59fc8b63e637e16deaeff2c",
+  "inputs.json": "0c89485f294bbda88a287fdd15a8651fc660751da02a19ee2d62749dedb7a768"
+ }
+}
