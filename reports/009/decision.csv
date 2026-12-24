@@ -1,0 +1,2 @@
+delta,delta_pp,direction,positive_folds,positive_sides,loo_pos,loo_zero,loo_neg,minimum,maximum,D_over_S,threshold,folds,sides,deletions,price,beats_M,beats_E,beats_R,beats_14,passed,failures
+-7711/312000,-0.024714743589743588,-1,1,0,0,0,200,-14983/413920,-683/413920,582168102524066/580601730514375,False,False,False,False,True,False,True,True,True,False,threshold|folds|sides|deletions|beats_M

@@ -1,0 +1,151 @@
+{
+ "round": "PLAN-B 009 v1.0",
+ "base": "004eb75bf50671b668625396a967382409c9005a",
+ "start": "2026-12-25T04:11:50+08:00",
+ "authority": "TASK.md in full, sections 1-8",
+ "prior": "目的和决定\n\nPLAN-B 关注 LLM 推理时的计算分配，目标是发现能经受 ICML 审稿的研究问题。008 已获研究负责人独立复核。BRUMO M14 的两条初答一致性与费用高低组成四个状态，固定 I/C/L 最佳和 AIME 学到的表同为 68.714794%，主格 H、G、W 都为零。G20 的 G 为 −0.211602 个百分点。停止该规则族。007 同答归属暂停。旧缓存还存在可用池及答案归并依赖离线信息的限制。此次切换到另一篇工作，001–008 一律只读。\n\n**唯一问题**　在控制训练票数、轨迹、可见状态和评价采样数后，用另一组互不重叠的 32 票生成训练目标，能否比用本组最终 32 票生成目标，更准确地选出值得从 8 票追加到 32 票的题？\n\n- 依据是 [Dai 等，Small RL Controller, Large Language Model，第 4.6 节与表 2](https://aclanthology.org/2026.emnlp-main.1670.pdf)。作者训练自适应采样控制器，默认 Running Majority 用若采满 32 票的赢家作为目标，并与 128 票和真实答案比较。原文报告的排序属于原控制器和原评测条件。\n- 009 复现代码的投票、奖励、打乱及基础策略。另做一个**预先指定的两阶段简化实验**。同一批 32 票同时决定赢家和评价目标时，改票天然会被奖励。必须检验是否真的使新题上的预算分配变差。相反，分离组也可能引入噪声，使排名更差。两种结果都保留。\n- 本轮只做公开训练池内的按题交叉验证，不训练 PPO，不声称复现论文表 2 数值，不将代理差距当成方法收益。跨题分配与带符号纠错已有 [Wang 等人的相关研究](https://arxiv.org/abs/2612.10487)。Codex 负责实现、核验及交付，研究取舍由研究者与 ChatGPT 完成。",
+ "upstream": "RunpengDai/RL-Guided-Adaptive-Sampling",
+ "rev": "bec3c220b7cff337efa1bcba308318e74365eb7f",
+ "transfers": [
+  {
+   "name": "README.md",
+   "channel": "raw",
+   "status": 200,
+   "bytes": 5398,
+   "sha256": "e36c43934911fdbd0c83ed3a29921aece8828f3407233721f25031773249e0f5",
+   "time": "2026-12-25T04:12:32.144495+08:00"
+  },
+  {
+   "name": "env.py",
+   "channel": "raw",
+   "status": 200,
+   "bytes": 7785,
+   "sha256": "6a95792e0c99f20b2fecee5b24673871720f62f45bc8f4f4fd7f4b57a1bbee0b",
+   "time": "2026-12-25T04:12:33.710981+08:00"
+  },
+  {
+   "name": "algorithm.py",
+   "channel": "raw",
+   "status": 200,
+   "bytes": 2796,
+   "sha256": "ac23ab2ef31955d78d8305c5c5b7b2b48647a3bcb40b62215edc6ebb35e842e0",
+   "time": "2026-12-25T04:12:35.474715+08:00"
+  },
+  {
+   "name": "evaluate_scaling.py",
+   "channel": "raw",
+   "status": 200,
+   "bytes": 33782,
+   "sha256": "cf1fba14a42c90f1c5ccd22ea7020e82eb4ddcccf5b3fd823e6f3358e6e511f0",
+   "time": "2026-12-25T04:12:36.471565+08:00"
+  },
+  {
+   "name": "run_eval.sh",
+   "channel": "raw",
+   "status": 200,
+   "bytes": 6211,
+   "sha256": "da559219e0963e682b57973b02cea3dcf8be26c7abd7890cbbea3ed0eb4249ab",
+   "time": "2026-12-25T04:12:37.746536+08:00"
+  },
+  {
+   "name": "train.py",
+   "channel": "raw",
+   "status": 200,
+   "bytes": 9256,
+   "sha256": "5b60c1dbc003806faa285f1c230f5e8c28d902437d75df8c97333a675818130c",
+   "time": "2026-12-25T04:12:38.502533+08:00"
+  },
+  {
+   "name": "data/README.md",
+   "channel": "raw",
+   "status": 200,
+   "bytes": 4228,
+   "sha256": "5e3839a26214f8b0e957c350736c5a2dcee517b7de77675a925658c675134498",
+   "time": "2026-12-25T04:12:39.322825+08:00"
+  },
+  {
+   "name": "data/data_processing.py",
+   "channel": "raw",
+   "status": 200,
+   "bytes": 6299,
+   "sha256": "8f98c109e353d06ebe20a40b6ba716a74376b00363b3e65bbcf8674ec8d1e1eb",
+   "time": "2026-12-25T04:12:40.347681+08:00"
+  },
+  {
+   "name": "data/detailed_refine.py",
+   "channel": "raw",
+   "status": 200,
+   "bytes": 12235,
+   "sha256": "2a33546cc981cbc90beb345581503dd8e2731486eae1e115bcf32fcbe49c8fee",
+   "time": "2026-12-25T04:12:42.790563+08:00"
+  },
+  {
+   "name": "LICENSE",
+   "channel": "raw",
+   "status": 404,
+   "bytes": 14,
+   "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+   "time": "2026-12-25T04:12:43.528933+08:00"
+  },
+  {
+   "name": "raw_data/Qwen3-4B-Instruct-2507/DAPO-Math-17k-Processed/processed.json",
+   "channel": "raw",
+   "status": 200,
+   "bytes": 715112,
+   "sha256": "d5fe37295c0ea2eb24d61f3d159d3e78aa3a7779b802f8239bceb678ef173f38",
+   "time": "2026-12-25T04:12:45.165247+08:00"
+  }
+ ],
+ "blob": "57deee98f14a032c7ab047f5baf47216243b9011",
+ "data_sha256": "d5fe37295c0ea2eb24d61f3d159d3e78aa3a7779b802f8239bceb678ef173f38",
+ "size": 715112,
+ "frozen": {
+  "reports/009/TASK.md": "85532102c7e863897bf95c0bd9b52b638bf5dac665cfb87623334eeec383c800",
+  "src/009/alternate.py": "8821434755ac43e11355c0a045068eec81f1fd42f8941bc6ee442b1eb2676318",
+  "src/009/primary.py": "0e6bcdf0efcf0129cd9fc987c2d95b02577e3a3b46737859cba94d971d7ed4f8",
+  "src/009/rebuild.py": "d53c2cf2568cce18b5e65572a13f9dd2f8f54c500e8198b10cda132900d9e031",
+  "src/009/release.py": "ed3639fc816fe61a70beb3b57c778005ebe652651ea57e1c209f2f5b2c95eb3a",
+  "src/009/score.py": "3da630e9f619fd6c1db0a9f65bb6894ddc044354f7a02b8a763f59e8287546af",
+  "src/009/stages.py": "51feb0995ba3cc49ab95b541e83b3a0c860250fa8129d844e4d32bdedc43bbd0",
+  "src/009/store.py": "4eb105c7752a2f46aa5eb372013bdf5e4fb3abb0079d3fbcbbc4b5f3f456887f",
+  "src/009/synthetic.py": "98507f83ff1551a7e698eb12c88367bf582ddb868ebda03f93f3db1eb9d9db06",
+  "src/009/verify.py": "7c29952573be1bf46f9c0ed039b5fee86a484fa0f05b8d58953aff8d3c0ac44c",
+  "tests/009/test009.py": "76dfc9317e14f36dd45badcd25447abd775fdb4e97bed7ea0272cefb1b9522ad"
+ },
+ "wrapper": "5d663725aa3ed00a6de08331c1389b527aaff5c35ee1e63b225a7d1d4d9adcb1",
+ "environment": [
+  "Windows",
+  "11",
+  "AMD64",
+  "CPython",
+  "3.14.0",
+  "numpy 2.3.5",
+  "scipy 1.16.3",
+  "mask=15, BLAS/OMP/MKL=1"
+ ],
+ "input": "One DAPO training JSON only, expected 200 x 128, str equality. No held-out or other data. Split off labels until ALL full and deletion actions locked. Random private anonymous names, no role in ranking.",
+ "split": "SHA256 UTF8 PLAN-B-009/fold/v1| plus whitespace-collapsed question, sort ascending zero-based rank mod 5. RandomState(seed) once per seed 0..99, original 200 rows each shuffle new arange(128). A first 32 B next 32 disjoint. Remaining 64 only integrity and posthoc gold presence.",
+ "baseline": "TASK 4.2. First registered tie SC8/14/32, ASC exact binomial >19/20 at 2..32, ESC nonoverlap 5 incl last 2. End rewards +/-1, delta 2d-0.18. No PPO.",
+ "model": "X=A then B, 8-vote partition only. Mean dS and dD per h over 32000 rows on 160 other questions, pooled fallback. Use exact fractions. S/D descending, M margin ascending, E product ascending, R 1/4. 10 slots among 40, boundary r/m. 560 samples incl SC14. All 200 deletions refit with original folds, n/4 per batch incl 39/4. No new draws.",
+ "primary": "Delta=100 mean over 200 questions of D-S accuracy difference after averaging 100 seeds and both sides. 40000 paired rows, 1000 batches. Tokens from static lengths. D vs M/E/R/14, five folds, two sides, four blocks (0..24 etc), 200 refit deletions, movement and mechanical decompositions. Exact counts and fractions, 1e-10 display.",
+ "criteria": "冻结主判、失败及停止\n\n以下是本项目在看结果前制定的投入标准，不代表统计显著性或会议门槛。只看一个主比较，全部按未舍入数判定。\n\n- 数据、动作、样本数、独立数值核验任一不通过，标为计算或证据不完整。不得据此判断科学假设。每批 560 票、每法平均 14 票是强制不变量，限 S/D/M/E/R/SC14。\n- 若 $\\Delta<+0.50$ 个百分点，停止当前替换方案。若 $\\Delta\\le0$，另明确记录方向。0.50 个百分点约合这 200 题上平均多答对 1 道。无论是否过线，均保留预定诊断。不能改用相对百分比、调票数、挑折或用代理奖励代替。\n- 只有 Δ 达线、至少 4/5 折严格正、A/B 分侧均严格正、全部 200 次删除后 Δ 严格正、D 的总体准确率分别严格高于 M/E/R/SC14、D 的总期望 token 不超过 S 的 102%，全部满足才标记“值得讨论独立确认”。另对每个简单基线列出 token 差，若 D 更贵须直说，禁止声称相同 token 预算获胜。\n- 任一条件失败，记录具体未过项并停止此配置。达标也仅说明一个开发池上的两阶段代理有进一步研究价值。不能据此断言 PPO 受损、原论文结论错误、伪标签机制普遍成立、具备方法创新或适合投稿。不要自行实施独立确认。",
+ "limits": "权限、版本和资源\n\n1. 仅在 [L-Dramatic/PLAN-B](https://github.com/L-Dramatic/PLAN-B) 的 main 工作。先查 `git status -sb`、分支、`git remote -v`、`git remote get-url --push --all origin`、远端 main、待推历史及未完成回执。读 `AGENTS.md`、`DIALOGUE_SYNC.md`、`reports/README.md`，运行 `python tools/archive.py status`。先看最新脱敏对话，再看 `HANDOFF.md`、`CODEX_NEXT.md`、008 报告和判据。已核对的对话版为 `004eb75bf50671b668625396a967382409c9005a`，008 实验版为 `4b84500e86b21c71049c1ebe8444d442c0b06b92`。纯对话变更核实后可继续。出现已做的 009、历史冲突或未知待推提交，先核断点，禁止覆盖或重复试验。\n2. 将本任务书原字节归档到 `reports/009/TASK.md`，比对 SHA-256。更新任务入口。新建 `src/009/`、`tests/009/`、`reports/009/`、已忽略的 `.private/009/`。团队外部复核报告、独立审查脚本、提示词和 ZIP 不进实验提交。\n3. 本机 CPU 至多 4 逻辑核，总内存 8 GiB，新增磁盘 1 GiB。实现、调试、运行合计墙钟 2 小时，费用 0 元。可用标准库和本地已装 NumPy、SciPy。无需安装包、权重、GPU、API、推理、模型训练或新生成。若无 NumPy 可用下述等价随机数实现。只准 PLAN-B 同步和下一节指定的匿名只读公开访问，外部总下载上限 10 MiB。优先用已核验缓存。不可下载整库或使用论文仓库的二进制缓存、pickle、外部脚本执行、WandB 或账户令牌。\n4. 不读本项目旧 ZIP、私有回放、未用留出、其他模型、其他 DAPO 版本、AIME、HMMT 或其他评测数据。不得自行加模型、题、分支、轮数、样本、随机种子、状态、价格、阈值或标签。不得改成最有利的预算比。任何结果均止于 009，禁止启动 010。\n5. 本任务不授权改动外部仓库。下载失败只可用同一提交同一路径的 GitHub raw 或只读 Contents 通道核实。禁止镜像替代、降低校验、绕过访问限制。超限、身份不符、输入缺损、未解释差异时停在相关步骤，保全证据及可独立完成的工作。确定的实现错误可留档原版、错误、接触过的数据、影响与原因，在原预算内修复并重新冻结。假设、规则和判据不变。",
+ "diagnostics": "TASK 5.3. Positive/negative top five shares of same sign mass and signed net. Examples first in fold,seed,side,anonymous order per type and movement. Empty string and No separate. Literal None/null/NaN/N/A/NA diagnostic only, unchanged. Extra duplicate occurrences after first per 32, winner repeats in prefix. No new rules.",
+ "commands": [
+  "python -u .private/009/measure.py synthetic",
+  "python -u .private/009/measure.py stages",
+  "python -u .private/009/measure.py score",
+  "python -u .private/009/measure.py verify",
+  "python -u .private/009/measure.py release",
+  "python -u .private/009/measure.py rebuild"
+ ],
+ "entrypoints": [
+  "python src/009/synthetic.py",
+  "python src/009/stages.py",
+  "python src/009/score.py",
+  "python src/009/verify.py",
+  "python src/009/release.py",
+  "python src/009/rebuild.py"
+ ],
+ "frozen_at": "2026-12-25T04:18:35.810356+08:00"
+}

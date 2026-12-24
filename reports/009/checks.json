@@ -1,0 +1,302 @@
+{
+ "passed": true,
+ "scope": "numerical and execution checks, not scientific acceptance",
+ "checks": [
+  {
+   "test": "task bytes",
+   "expected": "85532102c7e863897bf95c0bd9b52b638bf5dac665cfb87623334eeec383c800",
+   "actual": "85532102c7e863897bf95c0bd9b52b638bf5dac665cfb87623334eeec383c800",
+   "evidence": "protocol.json",
+   "passed": true
+  },
+  {
+   "test": "upstream blob",
+   "expected": "57deee98f14a032c7ab047f5baf47216243b9011",
+   "actual": "57deee98f14a032c7ab047f5baf47216243b9011",
+   "evidence": "inputs.json",
+   "passed": true
+  },
+  {
+   "test": "synthetic groups passed",
+   "expected": 7,
+   "actual": 7,
+   "evidence": "tests/009/test009.py",
+   "passed": true
+  },
+  {
+   "test": "tests before parsing, all actions before gold",
+   "expected": true,
+   "actual": true,
+   "evidence": "inputs.json",
+   "passed": true
+  },
+  {
+   "test": "unique questions",
+   "expected": 200,
+   "actual": 200,
+   "evidence": "input.lock.json",
+   "passed": true
+  },
+  {
+   "test": "shuffle permutations",
+   "expected": 20000,
+   "actual": 20000,
+   "evidence": "states.lock.json and verify.py",
+   "passed": true
+  },
+  {
+   "test": "pilot unique keys",
+   "expected": 40000,
+   "actual": 40000,
+   "evidence": "pilot/",
+   "passed": true
+  },
+  {
+   "test": "repeat unique keys",
+   "expected": 40000,
+   "actual": 40000,
+   "evidence": "repeat/",
+   "passed": true
+  },
+  {
+   "test": "deleted decisions compared (S and D)",
+   "expected": 15920000,
+   "actual": 15920000,
+   "evidence": "actions.lock.json and verify.py",
+   "passed": true
+  },
+  {
+   "test": "training state rows",
+   "expected": 110,
+   "actual": 110,
+   "evidence": "train_states.csv",
+   "passed": true
+  },
+  {
+   "test": "batches at exactly 560 for all six",
+   "expected": 1000,
+   "actual": 1000,
+   "evidence": "batches.csv",
+   "passed": true
+  },
+  {
+   "test": "full and refit training tables",
+   "expected": 1005,
+   "actual": 1005,
+   "evidence": "training.lock.json and verify.py",
+   "passed": true
+  },
+  {
+   "test": "independent raw, shuffle, votes, fees, training, boundaries and deletion weights",
+   "expected": "ok",
+   "actual": "ok",
+   "evidence": "src/009/verify.py",
+   "passed": true
+  },
+  {
+   "test": "independent groups matched",
+   "expected": 1212,
+   "actual": 1212,
+   "evidence": "src/009/release.py",
+   "passed": true
+  },
+  {
+   "test": "deletion effects",
+   "expected": 200,
+   "actual": 200,
+   "evidence": "leave_one_out.csv",
+   "passed": true
+  },
+  {
+   "test": "independent exact delta",
+   "expected": "-7711/312000",
+   "actual": "-7711/312000",
+   "evidence": "decision.csv",
+   "passed": true
+  },
+  {
+   "test": "numeric agreement on threshold",
+   "expected": false,
+   "actual": false,
+   "evidence": "decision.csv",
+   "passed": true
+  },
+  {
+   "test": "numeric agreement on folds",
+   "expected": false,
+   "actual": false,
+   "evidence": "decision.csv",
+   "passed": true
+  },
+  {
+   "test": "numeric agreement on sides",
+   "expected": false,
+   "actual": false,
+   "evidence": "decision.csv",
+   "passed": true
+  },
+  {
+   "test": "numeric agreement on deletions",
+   "expected": false,
+   "actual": false,
+   "evidence": "decision.csv",
+   "passed": true
+  },
+  {
+   "test": "numeric agreement on price",
+   "expected": true,
+   "actual": true,
+   "evidence": "decision.csv",
+   "passed": true
+  },
+  {
+   "test": "numeric agreement on beats_M",
+   "expected": false,
+   "actual": false,
+   "evidence": "decision.csv",
+   "passed": true
+  },
+  {
+   "test": "numeric agreement on beats_E",
+   "expected": true,
+   "actual": true,
+   "evidence": "decision.csv",
+   "passed": true
+  },
+  {
+   "test": "numeric agreement on beats_R",
+   "expected": true,
+   "actual": true,
+   "evidence": "decision.csv",
+   "passed": true
+  },
+  {
+   "test": "numeric agreement on beats_14",
+   "expected": true,
+   "actual": true,
+   "evidence": "decision.csv",
+   "passed": true
+  },
+  {
+   "test": "screen agreement",
+   "expected": false,
+   "actual": false,
+   "evidence": "decision.csv",
+   "passed": true
+  },
+  {
+   "test": "11 summary files reconstructed from public shards",
+   "expected": "ok",
+   "actual": "ok",
+   "evidence": "src/009/rebuild.py",
+   "passed": true
+  }
+ ],
+ "synthetic": {
+  "passed": true,
+  "time": "2026-12-25T04:18:40.339605+08:00",
+  "cases": [
+   "shuffle vectors and disjoint halves",
+   "ASC strict threshold, all feasible counts, SciPy",
+   "fixed prefixes, first occurrence vs ID, unanimity, distinct, No, empty, ESC last window",
+   "swapped proxy, absent label, negative D, rewards, change decomposition",
+   "reduced equality, boundary six with three slots, all ties and fractional deletion quota",
+   "held fold, support and fallback, constant assignments and zero contrast",
+   "held labels, future votes and fees, other half, anonymous relabel invariance"
+  ]
+ },
+ "screening": {
+  "delta": "-7711/312000",
+  "delta_pp": "-0.024714743589743588",
+  "direction": "-1",
+  "positive_folds": "1",
+  "positive_sides": "0",
+  "loo_pos": "0",
+  "loo_zero": "0",
+  "loo_neg": "200",
+  "minimum": "-14983/413920",
+  "maximum": "-683/413920",
+  "D_over_S": "582168102524066/580601730514375",
+  "threshold": "False",
+  "folds": "False",
+  "sides": "False",
+  "deletions": "False",
+  "price": "True",
+  "beats_M": "False",
+  "beats_E": "True",
+  "beats_R": "True",
+  "beats_14": "True",
+  "passed": "False",
+  "failures": "threshold|folds|sides|deletions|beats_M"
+ },
+ "differences": 0,
+ "first_error": null,
+ "execution_failures": [],
+ "corrections": [],
+ "exact": "integer or rational",
+ "display_tolerance": 1e-10,
+ "unverified": [
+  "PPO and paper Table 2",
+  "held-out evaluation",
+  "online latency or generation",
+  "upstream label correctness",
+  "upstream license not established",
+  "scientific review"
+ ],
+ "sha256": {
+  "baselines.csv": "326a5fe78eb79056565d900da6392d36c9a98785a92c55abe86a02075c6cab51",
+  "batches.csv": "e8b25ebc0cc6246d173f781c5aaf1fa9a59b29d068af7ed12b1965fb61036bfd",
+  "contributors.csv": "0879bca79523c0876ba459ab44230afa0e1ed800b64f548360586e42d1d7dbd5",
+  "decision.csv": "384636c0c6ca3e87c0160a086669d6205064d0bae047e6a3021e2ee9cbccc250",
+  "diagnostics.csv": "4b4a777fa64137b0125b3b84b16e798e34a9e2fb9b1ba5a19176b1546d019f43",
+  "examples.csv": "918ea167c8746be76ab0d24fcacc536f3872c3119a3b3135877961e9d80b1aaf",
+  "folds.csv": "2c2cbfbfe2843dbfb17aca74eb12c4bcb445e9d9cdfc0401258d2e2552defefc",
+  "inputs.json": "611c4074278259689113c8d75e9d4addb30f80e26781e68041dacee5378b4335",
+  "leave_one_out.csv": "74af3ce1b8cd940d72f297c3aa06138e76ca7998efd214c85411770a56f6b8ba",
+  "pilot/f0-b0.csv": "84aadc63c3f2fc481aabe9ec0cf9c0849101f9a4686ec3e9ebae2f4d2d41417c",
+  "pilot/f0-b1.csv": "35711a20351caf695077073db5c6b8564c4725b833186d78e38cab92097c19c6",
+  "pilot/f0-b2.csv": "a19fa546cc08e1aebf9293312f691c3787dfe5d7808d8d9ad66f205410c7ff47",
+  "pilot/f0-b3.csv": "d5ad9348a43e5a9fe9927ddbf6d2f339361fcc96e93bdc8f2157b91a8b39279a",
+  "pilot/f1-b0.csv": "feda36530e61246cbcc4218ee1a1591d31d82bc85aba9acee27639106554aa88",
+  "pilot/f1-b1.csv": "bf3d8204504736e6204a6659a0f1c9fc67d805cf041e3e679330773c6c0fad5e",
+  "pilot/f1-b2.csv": "43c4ea1bb49e11583aeda5137b595ed9d170c7433c686168778912ad39727160",
+  "pilot/f1-b3.csv": "41f7fda7b932fb197179efb3077bdbf62632b300c9dd239f0b24e31c7c51da0d",
+  "pilot/f2-b0.csv": "5f946255007fd794d760c6081d9c1fcd63e9d09fd463181ceef42da774585809",
+  "pilot/f2-b1.csv": "010be116fe5c4f374176be1fddac563466b3d5c440783720824e7b81df188249",
+  "pilot/f2-b2.csv": "bb53ce07d933c7bfa7a8445cbf4ddf71bad627ad16be2c040558eb93b69f6b8a",
+  "pilot/f2-b3.csv": "819940a655ee2a319a78ecedb4d8f2491c9abe919f416468c6433a58b986ad47",
+  "pilot/f3-b0.csv": "aade7043f1a482005506dac9f28f1d3e5566c7ae1a96bff78cc631f029c17f72",
+  "pilot/f3-b1.csv": "f79ac7675a123d93bd92ffd597730bfdcaee52717d6d2e5b1a5fd82b51bc9795",
+  "pilot/f3-b2.csv": "29b1e9b727ab0d130abd576608e8bf87392fe75bb4671cb3be3cd2e6dc671988",
+  "pilot/f3-b3.csv": "f44e7a8033243b2fe8636b14b95d8ef8b3704c65236081ed7e07e27178b5efa9",
+  "pilot/f4-b0.csv": "d439d0b14bd310b4f10f845bab696ad7138e3b56a1892d6d49f9478f22dc5ef0",
+  "pilot/f4-b1.csv": "a66ea379eefc6be2fc5f37c97e1d751ff8b5d4629bafb3e84915b77e82bb8a5b",
+  "pilot/f4-b2.csv": "003d551e6ea1c038c04349f43da47f39e976c5cb7eb21c503888d4cb612dcc8d",
+  "pilot/f4-b3.csv": "8d5ba23e9e228efc01ce57519ca39ae1be2c1c52ced286a4fd1c4c8967be644f",
+  "protocol.json": "7083976235153e0e32a8f8837775fe9192b44debf22625cf3a53f5cd66e42bc8",
+  "question_pairs.csv": "08cf8891d0799e1e13324e4c07f555e63cd61334fc6de8908f8c9cf46d82cab0",
+  "repeat/f0-b0.csv": "53505a6e9b8ea7b6656b8583e20ae915a5eb0d54a7101fee19a060f8febdb3af",
+  "repeat/f0-b1.csv": "210de422fa0c438a21d05f9058a15cbf60abc76972719fda3e4da041076f810e",
+  "repeat/f0-b2.csv": "1414710e2892e38653ab8e7a4c6b5c7b79f40c3961269d443c9baf37eb0a3511",
+  "repeat/f0-b3.csv": "fde2e3f18f23f9c265bfbef109cf177ffe9b2e6c024c8258ab583df96c98c397",
+  "repeat/f1-b0.csv": "92c48dfc9324cf148e730f5a195bd472d102b09d668ff1b047c7879c1204c98b",
+  "repeat/f1-b1.csv": "3f5e83f73f9291bafbe9a1d3b2372f9a2fad1f96261dd4c3d9246fc2b41ae264",
+  "repeat/f1-b2.csv": "86bdae6f383fc4889f881896f19ea7547a76eb6b8c1a19cd6105b1124adaefb6",
+  "repeat/f1-b3.csv": "b7ec34095485978854625e206e9ac601af69d1653c2732f56731192d51ad2d3e",
+  "repeat/f2-b0.csv": "69a1c7a28ef4be0c4bb93bc4e9b43db3dc4425c3be8f75e25fa235c62c5ac171",
+  "repeat/f2-b1.csv": "be684e30a1ddb3da42c0f35f9c4aa1aa818f9cdc52f0309c27fc952f535af5c1",
+  "repeat/f2-b2.csv": "4b84b7cb057a98641567c51c065e46e08390c5142d22005d987dda1b165b803a",
+  "repeat/f2-b3.csv": "93f4a0767bcc8578f6971352346e51cfb4eb54b763ddc29b126733b768a0ce2b",
+  "repeat/f3-b0.csv": "9b8a2bc30ce54990633c5d7cdb6b6374bb174b02f40e50ab94233440d3451f24",
+  "repeat/f3-b1.csv": "7d39d78d71bab1bcfedfea7881ca8d6041ebb66f53509bce7c4e92c57d1e8537",
+  "repeat/f3-b2.csv": "ba8d11c9a78e327fc260735b01dd9ba56a2394deaa0fd7a0f0b13b087f386809",
+  "repeat/f3-b3.csv": "71fc691d43d437ceb27d2615a2f91ce42a64972d03084e6b1db5257eb470e01e",
+  "repeat/f4-b0.csv": "9cd786b7d6f9d420e0c283053bc83dc8c158a56d716cfd9431636ebf62133a34",
+  "repeat/f4-b1.csv": "f6812a619d94124cca51e9add2c0b3f57917f9704074acbacfa1f3c6a3737d9a",
+  "repeat/f4-b2.csv": "01e6201d0eafd8377fc27ca60e752de4eee9154d60274cf19e75b34bd58de425",
+  "repeat/f4-b3.csv": "5ee253c43a7235fd93817226a6a46eeda9dfb0ea2c2f9d1a0570a946f2616120",
+  "summary.csv": "a1b1aad3845cc3be8a309feb895889bc6174aeca3c37b2941be5e341cff55fe1",
+  "TASK.md": "85532102c7e863897bf95c0bd9b52b638bf5dac665cfb87623334eeec383c800",
+  "train_states.csv": "2e2cc6f9ecf9f3304481788adc93c41a02a02e6e9f886485be40d357304b923b"
+ }
+}
