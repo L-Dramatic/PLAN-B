@@ -8,9 +8,10 @@
 | PLAN-B 004 | [v1.0](004/TASK.md) · [冻结协议](004/protocol.json) | [004-v1.0 预算分解](004/REPORT.md) · [核验](004/checks.json) | 两格固定池内续写合票均稳定占优，研究者已告知完成独立科研复核 |
 | PLAN-B 005 | [v1.0](005/TASK.md) · [冻结协议](005/protocol.json) | [005-v1.0 初答票诊断](005/REPORT.md) · [核验](005/checks.json) | L−R 在 M14 方向不稳，在 G20 稳定为正。研究者已告知完成独立复核 |
 | PLAN-B 006 | [v1.0](006/TASK.md) · [冻结协议](006/protocol.json) | [006-v1.0 平票排序](006/REPORT.md) · [核验](006/checks.json) | 两模型 X−R 通过正向敏感性检查，X 未通过通用方法判据。研究者已告知完成独立复核 |
-| PLAN-B 007 | [v1.0](007/TASK.md) · [冻结协议](007/protocol.json) | [007-v1.0 同答归属](007/REPORT.md) · [核验](007/checks.json) | M14 的 C−Z 稳定正，固定删三题后转负，暂停扩展。待科研复核 |
+| PLAN-B 007 | [v1.0](007/TASK.md) · [冻结协议](007/protocol.json) | [007-v1.0 同答归属](007/REPORT.md) · [核验](007/checks.json) | M14 的 C−Z 稳定正，固定删三题后转负，暂停扩展。研究者已告知完成独立复核 |
+| PLAN-B 008 | [v1.0](008/TASK.md) · [冻结协议](008/protocol.json) | [008-v1.0 两次初答与预算分配](008/REPORT.md) · [核验](008/checks.json) | M14 主格 H、G、W 均为零，按预设停止。待独立科研复核 |
 
-用 `git log -1 --format=%H -- reports/007/REPORT.md` 查询 007 结果提交。006 结果提交为 `c9135554ddebf753971ca9c4fa050d6bb21744ad`。005 结果提交为 `d71559ebd35245bd904f78cd0fb753858067bfdd`。004 结果提交为 `45202b88c6a877f08dda7ca8edce5bfa431c162c`。003 结果提交为 `e17629d39dc67732120a7c5f36cabe7616003686`。002 结果提交为 `9fbdfa73e6ba33a66f0e1e45847c54c5c0ed8357`。001 结果提交为 `ed7af61be11eb706e6167c76949a2283d0b03a32`。按授权建立逐轮目录，管理和纯对话提交单独识别。
+用 `git log -1 --format=%H -- reports/008/REPORT.md` 查询 008 结果提交。007 结果提交为 `d576d4c72895fe6538670bc0de0fb185b427b895`。006 结果提交为 `c9135554ddebf753971ca9c4fa050d6bb21744ad`。005 结果提交为 `d71559ebd35245bd904f78cd0fb753858067bfdd`。004 结果提交为 `45202b88c6a877f08dda7ca8edce5bfa431c162c`。003 结果提交为 `e17629d39dc67732120a7c5f36cabe7616003686`。002 结果提交为 `9fbdfa73e6ba33a66f0e1e45847c54c5c0ed8357`。001 结果提交为 `ed7af61be11eb706e6167c76949a2283d0b03a32`。按授权建立逐轮目录，管理和纯对话提交单独识别。
 
 ## 每轮复核清单
 

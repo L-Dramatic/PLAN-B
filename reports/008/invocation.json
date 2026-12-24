@@ -1,0 +1,20 @@
+{
+ "time": "2026-12-25T03:03:32.721173+08:00",
+ "protocol": "dc5e649df0db37f21f3ee92617e1a2df8da313893e61e858c3527b61c05d0c80",
+ "original_wrapper": "86081caa2bc4b2be71587e589ab9b3f43a782932fa9ae35f147728a516a6ade7",
+ "first_error": "4afe7c1ea778e96bdb7d183870a3906110ac9d418af44e42ae9b9a46a0d505a5",
+ "failed": {
+  "start": "2026-12-25T03:03:16.090335+08:00",
+  "status": "error",
+  "seconds": 0.0274898000061512,
+  "cpu": 0.078125,
+  "peak_working_set": 22908928,
+  "logical_cores": 4
+ },
+ "reason": "FileNotFoundError before opening the first public shard. runpy inherited the stage name rebuild as a positional root. No input file missing.",
+ "remedy": "Omit the stage argument. Only the measurement wrapper changes. Original retained, no change to code, inputs, tables, choices, scoring or thresholds.",
+ "new_wrapper": "c3ebd0d452cd88a6eda08049043ed3ef0d2026b82bbe0397dcdd727ae6741bdc",
+ "command": "python -u .private/008/measure_public.py",
+ "equivalent": "python src/008/rebuild.py",
+ "release": "9109399da6525eb038c60be113f3578f978f3cd511839b6dae3d7a6729c9e502"
+}
