@@ -1,0 +1,832 @@
+{
+ "time": "2026-12-25T02:12:27.623144+08:00",
+ "checks": {
+  "task": {
+   "expected": "acefb2881a1c7c0a5c52643bcac5740e700228c0d4f4176abeb6b38fd8be3e57",
+   "actual": "acefb2881a1c7c0a5c52643bcac5740e700228c0d4f4176abeb6b38fd8be3e57",
+   "passed": true,
+   "evidence": "original attachment and TASK.md"
+  },
+  "historical binding": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "protocol history, Git objects, BRUMO locks and public shards"
+  },
+  "stages": {
+   "expected": [
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "actual": [
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "passed": true,
+   "evidence": "inputs.resources"
+  },
+  "synthetic": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "test007.py including 4877 pairs, 12218 reachable, 11933 E bounds, examples and n=203"
+  },
+  "shards": {
+   "expected": 96,
+   "actual": 96,
+   "passed": true,
+   "evidence": "inputs.shards"
+  },
+  "shard coverage": {
+   "expected": 240000,
+   "actual": 240000,
+   "passed": true,
+   "evidence": "release + public ordered range"
+  },
+  "release mismatches": {
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "release.lock.json"
+  },
+  "error files": {
+   "expected": [],
+   "actual": [],
+   "passed": true,
+   "evidence": "private receipt"
+  },
+  "offline rebuild": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "all anonymous histograms with 006 public gold counts and all derived tables"
+  },
+  "dual moments": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "stats and independent"
+  },
+  "dual decisions": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "stats and independent"
+  },
+  "M14 verified questions": {
+   "expected": 30,
+   "actual": 30,
+   "passed": true,
+   "evidence": "verify"
+  },
+  "M14 Qstar": {
+   "expected": 26,
+   "actual": 26,
+   "passed": true,
+   "evidence": "pool"
+  },
+  "M14 verified candidates": {
+   "expected": 1156522,
+   "actual": 1156522,
+   "passed": true,
+   "evidence": "verify full integers and sets vs public count"
+  },
+  "M14WR rows": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "006 full public join and independent per-candidate comparison"
+  },
+  "M14WR fee I": {
+   "expected": 15000000000,
+   "actual": 15000000000,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "M14WR fee G": {
+   "expected": 15000000000,
+   "actual": 15000000000,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "M14WR maximum n": {
+   "expected": 76,
+   "actual": 76,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "M14WR anchor counts": {
+   "expected": [
+    499,
+    49885,
+    105,
+    46
+   ],
+   "actual": [
+    499,
+    49885,
+    105,
+    46
+   ],
+   "passed": true,
+   "evidence": "bounds"
+  },
+  "M14WR prior interval and common contribution tolerance": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "bounds"
+  },
+  "M14WR C-L prior": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "summary"
+  },
+  "M14WR rest27 counts": {
+   "expected": [
+    31,
+    46
+   ],
+   "actual": [
+    31,
+    46
+   ],
+   "passed": true,
+   "evidence": "bounds"
+  },
+  "M14WR rest27 interval tolerance": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "bounds"
+  },
+  "M14WR rest27 C-L prior": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "sensitivity"
+  },
+  "M14WR signs": {
+   "expected": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "actual": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "passed": true,
+   "evidence": "decision"
+  },
+  "M14WR L_tie": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "strata vs summary"
+  },
+  "M14WR common": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "strata vs summary"
+  },
+  "M14WR same": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "strata vs summary"
+  },
+  "M14WR small": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "strata vs summary"
+  },
+  "M14WR LE": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "changes vs summary"
+  },
+  "M14WR EZ": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "changes vs summary"
+  },
+  "M14WR ZC": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "changes vs summary"
+  },
+  "M14WR LC": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "changes vs summary"
+  },
+  "M14NR rows": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "006 full public join and independent per-candidate comparison"
+  },
+  "M14NR fee I": {
+   "expected": 15000000000,
+   "actual": 15000000000,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "M14NR fee G": {
+   "expected": 15000000000,
+   "actual": 15000000000,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "M14NR maximum n": {
+   "expected": 63,
+   "actual": 63,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "M14NR anchor counts": {
+   "expected": [
+    396,
+    51525,
+    88,
+    26
+   ],
+   "actual": [
+    396,
+    51525,
+    88,
+    26
+   ],
+   "passed": true,
+   "evidence": "bounds"
+  },
+  "M14NR prior interval and common contribution tolerance": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "bounds"
+  },
+  "M14NR C-L prior": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "summary"
+  },
+  "M14NR rest27 counts": {
+   "expected": [
+    19,
+    26
+   ],
+   "actual": [
+    19,
+    26
+   ],
+   "passed": true,
+   "evidence": "bounds"
+  },
+  "M14NR rest27 interval tolerance": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "bounds"
+  },
+  "M14NR rest27 C-L prior": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "sensitivity"
+  },
+  "M14NR signs": {
+   "expected": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "actual": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "passed": true,
+   "evidence": "decision"
+  },
+  "M14NR L_tie": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "strata vs summary"
+  },
+  "M14NR common": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "strata vs summary"
+  },
+  "M14NR same": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "strata vs summary"
+  },
+  "M14NR small": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "strata vs summary"
+  },
+  "M14NR LE": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "changes vs summary"
+  },
+  "M14NR EZ": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "changes vs summary"
+  },
+  "M14NR ZC": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "changes vs summary"
+  },
+  "M14NR LC": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "changes vs summary"
+  },
+  "G20 verified questions": {
+   "expected": 30,
+   "actual": 30,
+   "passed": true,
+   "evidence": "verify"
+  },
+  "G20 Qstar": {
+   "expected": 25,
+   "actual": 25,
+   "passed": true,
+   "evidence": "pool"
+  },
+  "G20 verified candidates": {
+   "expected": 676303,
+   "actual": 676303,
+   "passed": true,
+   "evidence": "verify full integers and sets vs public count"
+  },
+  "G20WR rows": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "006 full public join and independent per-candidate comparison"
+  },
+  "G20WR fee I": {
+   "expected": 15000000000,
+   "actual": 15000000000,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "G20WR fee G": {
+   "expected": 15000000000,
+   "actual": 15000000000,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "G20WR maximum n": {
+   "expected": 203,
+   "actual": 203,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "G20WR anchor counts": {
+   "expected": [
+    268,
+    56995,
+    5,
+    15
+   ],
+   "actual": [
+    268,
+    56995,
+    5,
+    15
+   ],
+   "passed": true,
+   "evidence": "bounds"
+  },
+  "G20WR prior interval and common contribution tolerance": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "bounds"
+  },
+  "G20WR C-L prior": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "summary"
+  },
+  "G20WR signs": {
+   "expected": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "actual": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "passed": true,
+   "evidence": "decision"
+  },
+  "G20WR L_tie": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "strata vs summary"
+  },
+  "G20WR common": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "strata vs summary"
+  },
+  "G20WR same": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "strata vs summary"
+  },
+  "G20WR small": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "strata vs summary"
+  },
+  "G20WR LE": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "changes vs summary"
+  },
+  "G20WR EZ": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "changes vs summary"
+  },
+  "G20WR ZC": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "changes vs summary"
+  },
+  "G20WR LC": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "changes vs summary"
+  },
+  "G20NR rows": {
+   "expected": 60000,
+   "actual": 60000,
+   "passed": true,
+   "evidence": "006 full public join and independent per-candidate comparison"
+  },
+  "G20NR fee I": {
+   "expected": 15000000000,
+   "actual": 15000000000,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "G20NR fee G": {
+   "expected": 15000000000,
+   "actual": 15000000000,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "G20NR maximum n": {
+   "expected": 128,
+   "actual": 128,
+   "passed": true,
+   "evidence": "budget"
+  },
+  "G20NR anchor counts": {
+   "expected": [
+    217,
+    57286,
+    6,
+    9
+   ],
+   "actual": [
+    217,
+    57286,
+    6,
+    9
+   ],
+   "passed": true,
+   "evidence": "bounds"
+  },
+  "G20NR prior interval and common contribution tolerance": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "bounds"
+  },
+  "G20NR C-L prior": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "summary"
+  },
+  "G20NR signs": {
+   "expected": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "actual": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "passed": true,
+   "evidence": "decision"
+  },
+  "G20NR L_tie": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "strata vs summary"
+  },
+  "G20NR common": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "strata vs summary"
+  },
+  "G20NR same": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "strata vs summary"
+  },
+  "G20NR small": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "strata vs summary"
+  },
+  "G20NR LE": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "changes vs summary"
+  },
+  "G20NR EZ": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "changes vs summary"
+  },
+  "G20NR ZC": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "changes vs summary"
+  },
+  "G20NR LC": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "changes vs summary"
+  },
+  "blocks exact totals": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "blocks.csv"
+  },
+  "leave_one_out exact totals": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "leave_one_out.csv"
+  },
+  "diagnostics exact totals": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "diagnostics.csv"
+  },
+  "summary exact totals": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "summary.csv"
+  },
+  "sensitivity exact totals": {
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "sensitivity.csv"
+  }
+ },
+ "passed": true,
+ "rows": {
+  "diagnostics": 3120,
+  "changes": 624,
+  "budget": 124,
+  "removed": 192,
+  "summary": 104,
+  "strata": 512,
+  "bounds": 128,
+  "examples": 32,
+  "blocks": 416,
+  "sensitivity": 128,
+  "leave_one_out": 1920,
+  "decision": 32
+ },
+ "tests": {
+  "start": "2026-12-25T02:08:22.076221+08:00",
+  "end": "2026-12-25T02:08:23.092828+08:00",
+  "passed": true,
+  "tests": 5
+ },
+ "failure_count": 0,
+ "first_failure": null,
+ "repairs": [],
+ "comparison": "Same 006 source. Complete integer H, N, p, r, d, scores, original order, top sets, U/F, 006 fields, costs, changes, moments, blocks, signs, replay and concentration decisions. Public rebuild reuses pure derivative math, independently aggregates all rows.",
+ "private_only": "Answer labels, slot ids and sequence, gold, private original grouping, full integers and mapping. Public order-free verification does not prove first occurrence.",
+ "sha256": {
+  "blocks.csv": "4a72e4a041c2529459dfb8a8cecf764d5ed5788fc43853bfabcfac5be3a30bf0",
+  "bounds.csv": "620d8ccb1f86bcab24f088ebfe914d396e7b3b2e8fe306e19e55bec14b6f70da",
+  "budget.csv": "0dbefa7accccb44dc02cb1750ee0f5d4e0005cb67b108ba8ce3db4fbb680434b",
+  "changes.csv": "eafb81c65a09f4d550fd22a00999f74994a8c2a38335c061f164096416fefe0a",
+  "decision.csv": "8150bbe0772a12b6c3ba80507caea0f12a87c659dbb9eff2a44ebb170715a628",
+  "diagnostics.csv": "31072b0e78ec8b720f9b67cd55e2b5a88c9d8468d5eee16e23c687173f5a96a1",
+  "examples.csv": "6d2364d15c99e955e80ca3c00ef45b14659c060019373eef79454958f06e90a0",
+  "leave_one_out.csv": "fa8516345dd28a444c1bf0a301969c7188f2d63955e644fc6f45dbae4d9a25e6",
+  "removed.csv": "f41f8a80430e795e010dae62fec98f6ede37299f90f5db48093223ff64a3e8d3",
+  "repeat/G20-NR-b1-p1-a.csv": "5ed46f68819db844f9985d02f8cd9791ae58adabc74de12ae4208a045da005ae",
+  "repeat/G20-NR-b1-p1-b.csv": "8a127c450bb006ceac90c5f9b6b0764dada5cbdcd6606c02a2f1cfe4485ea1b8",
+  "repeat/G20-NR-b1-p2-a.csv": "471c88b996908845da535c5b746bb4cd12a16d6459cc23c8c7be18d2497b9e02",
+  "repeat/G20-NR-b1-p2-b.csv": "2dcd767a7654d3f8036ece8977f2ed6e1f7254be57aabd52e23f63b9ca82d7e7",
+  "repeat/G20-NR-b1-p3-a.csv": "3f89f587954b1184b1992d82464ad3dd642cd8253da8e5f0740d821f304efdac",
+  "repeat/G20-NR-b1-p3-b.csv": "ca91978e063424dff04e89bcb03aed1ab1fda28768dc6dd89d688d26f409ca09",
+  "repeat/G20-NR-b2-p1-a.csv": "2c539b95360d2214de0daa5728876faf6fd9a77046a92f51e476245e4a845e59",
+  "repeat/G20-NR-b2-p1-b.csv": "ddd0caf869262d37caa4aad364ad1117f7fbfc8342d927f6debb260bb4a35f37",
+  "repeat/G20-NR-b2-p2-a.csv": "a073c83663b147e94f4c41a8189554d4d86584941677c671471bb77c158f9400",
+  "repeat/G20-NR-b2-p2-b.csv": "a09802eee2162d05342ea395cfb2d420674b9a0340df3e77ce57c3ba166586f5",
+  "repeat/G20-NR-b2-p3-a.csv": "908dca1c1ac3184aa173c565e5fd22e8f6083fba5819aee726bad0c205c59c1f",
+  "repeat/G20-NR-b2-p3-b.csv": "c8847f29808bc84b69b6a88d2ec1b69248a5490e4eee796cd332051c39df2dc8",
+  "repeat/G20-NR-b3-p1-a.csv": "a18ed2aeb17ff2fa462158acd3af8138dad22f5dcc6e320900df138dc682a430",
+  "repeat/G20-NR-b3-p1-b.csv": "f2f64395452b54df9b3e3cccb36d5a98f8c21c11c5e4a645769554c646a949d5",
+  "repeat/G20-NR-b3-p2-a.csv": "427537dc208d93dfde186886e47b06a4f4f30decb960da1d65e5bb9dbe8f4d3a",
+  "repeat/G20-NR-b3-p2-b.csv": "8344555ce824c195c6b64e91719be9577a7829e785ca5289a2af6dcde1135db6",
+  "repeat/G20-NR-b3-p3-a.csv": "027872843b16bd3731b626ab6ee89d9bc5d1e29a7ea9a90cce0bc6529cd63fd2",
+  "repeat/G20-NR-b3-p3-b.csv": "d37fd8e65dbaec48917ac46b86bb7198be7f96e0ba0b3d559dcd9269d2c7b621",
+  "repeat/G20-NR-b4-p1-a.csv": "3f6ddffe0e55a110e2425600aaee92982691be43903b2a1dd59a61dfbb8d95ca",
+  "repeat/G20-NR-b4-p1-b.csv": "5d4970b146d1c2c28f25cae16b0bac6589699a1e6fe431f567162aae816ad47a",
+  "repeat/G20-NR-b4-p2-a.csv": "44b004a40de9c760141d307ecb5672783866364ad8c73d22fa204eba737dbeb9",
+  "repeat/G20-NR-b4-p2-b.csv": "56642725cefa545fca495aa03decb1f1a987bfb253e5acf6117e6c6160f7b60a",
+  "repeat/G20-NR-b4-p3-a.csv": "bc6e3a9dcd4e4bcd7fff3406884f43d9ad06de87e12e4772c3983dd75b42d30e",
+  "repeat/G20-NR-b4-p3-b.csv": "c9da4fd732e00e0d3c5633a726ecccce3565990c6565f6b19b61559f9f2c5d11",
+  "repeat/G20-WR-b1-p1-a.csv": "4d86f01b4674042d6d3f8640765271876183393eed4eda54e65c45b260894240",
+  "repeat/G20-WR-b1-p1-b.csv": "1d0625a6fff8019d3024cea8abb099484138f5f995585d4aff6736b918278f92",
+  "repeat/G20-WR-b1-p2-a.csv": "5877ce1535e7bc15dbac3728653b85144face5fff521dfc27b9ea275d2cf6d4b",
+  "repeat/G20-WR-b1-p2-b.csv": "c23f5b4fedeefe1a410ef96e09e92e1d8743251c36901738548d8b72211c49eb",
+  "repeat/G20-WR-b1-p3-a.csv": "8565f4d14606842149bc5ab59dc6cccd59fecb3bd2d0d215389099e2583f1604",
+  "repeat/G20-WR-b1-p3-b.csv": "b85242002b015be33c946e3259e5b134fd96f19e3c0ed81f2d4a9f4284a8183c",
+  "repeat/G20-WR-b2-p1-a.csv": "7c0ff583cc41130437f0b1eff755c106c7d800ce30f8ac97236acbeb888a264c",
+  "repeat/G20-WR-b2-p1-b.csv": "f36e1b743c3e02a61b8791d73deb2f566893098e6eff6f58089a3e0e2c18f998",
+  "repeat/G20-WR-b2-p2-a.csv": "e4d3c95ed73b3c7ed826d7e5cf51936151d0386260e15b480705efb5b18d1ae9",
+  "repeat/G20-WR-b2-p2-b.csv": "73f9e3f53c58caae054e2ae361b8fb75fee4ce1eed6e9ac405de46553d998785",
+  "repeat/G20-WR-b2-p3-a.csv": "92f61dfd752093a5429d5ae881e0f30b068960e15b08e11751602be4243b89c8",
+  "repeat/G20-WR-b2-p3-b.csv": "3109e3625207d003a999c311444eddd78f641ec8ea1fbc1007380dd54656c0e0",
+  "repeat/G20-WR-b3-p1-a.csv": "edcccd38c21a267f9ba120eadd76d6e73f53b3add4e8439dc5039a2a3f124896",
+  "repeat/G20-WR-b3-p1-b.csv": "c96cd32f29723d8d8fafb3d073bc21340d61dbc7dd8ffb2543b0e5b37a907c62",
+  "repeat/G20-WR-b3-p2-a.csv": "b142a56d6fc01f71b0e9beee4b684c732f2d2dc29f84b11b8630292114bb2478",
+  "repeat/G20-WR-b3-p2-b.csv": "083f3e80d7f15d8502648139454e8a2ab236ac01abc3145185cde0fd444064b2",
+  "repeat/G20-WR-b3-p3-a.csv": "fce93f9e376112d5db724731ac0e615a767d2b75eb8ce90fdc32fe7705b3bcdb",
+  "repeat/G20-WR-b3-p3-b.csv": "8630813587accf9d7b987f2524898d969658b892876587a485b81e2394b8ea82",
+  "repeat/G20-WR-b4-p1-a.csv": "048530b77fd30b582807f19fcf0d8e32778618e75803d2f51abd9e1a3ef830b2",
+  "repeat/G20-WR-b4-p1-b.csv": "4ce0f8fe5e9b90fbd1e0847eb4843c25be39ba40b911c26bb86cf84e880de810",
+  "repeat/G20-WR-b4-p2-a.csv": "21e088481d95cfaa32394c49e37bb38b17fadc39011063e84b47c535788a5fd2",
+  "repeat/G20-WR-b4-p2-b.csv": "8a954d830c57e08bf4d6a194e8bfdaecd729e232c219b223d43a4c329d7f1a81",
+  "repeat/G20-WR-b4-p3-a.csv": "ce55ee4fb21d6ce44abff2db940bb2d872eb5ff021e4cfeccdc489f4a6e0e182",
+  "repeat/G20-WR-b4-p3-b.csv": "f544185d0c9c5297bee05b2832b0eeb04d34c3e203f728fbee55dafb2911daba",
+  "repeat/M14-NR-b1-p1-a.csv": "1f52b1beb78e10bd3b09f14dc14a6f83eba595a3e11aeaaf0b4ebeff0b4fd659",
+  "repeat/M14-NR-b1-p1-b.csv": "ae04d6e512f055d6d8cfd692fbfeaa8f24f001574d66595b000bc794bda49bb8",
+  "repeat/M14-NR-b1-p2-a.csv": "1674434f99da66f41a874ce7c7b0983846873da5fc288d4e493ebeefaa0c33e7",
+  "repeat/M14-NR-b1-p2-b.csv": "b1393b5d2350c1a59fb8ad0818cc2b76b9f5722dab54805b412c99cadde47d09",
+  "repeat/M14-NR-b1-p3-a.csv": "c692205bc0619bff365d3c6822d644600d90ee6b6e1fcd09d6b3d0663b9b3247",
+  "repeat/M14-NR-b1-p3-b.csv": "3cc2a095d894d525aae1f93f518b817f51934042e6ee94400e5d7b4b2f8aa4ec",
+  "repeat/M14-NR-b2-p1-a.csv": "fa427c840492b356b4b8d7387a7109fd2ed9dcea4c02d3a62d662113db03ed58",
+  "repeat/M14-NR-b2-p1-b.csv": "98e5dbc5891dbd2a5631f7b9182c8d715b6aed2318e2fa4565ac8c34a92fe7ef",
+  "repeat/M14-NR-b2-p2-a.csv": "9ddff2d7547f88f5be1a622943ce141d7f678e869328d2a6a1da24315a1209c7",
+  "repeat/M14-NR-b2-p2-b.csv": "fdd002d0a6b6ad06c0d1046dd985e335bfcb26f2113b01026d565262160d9461",
+  "repeat/M14-NR-b2-p3-a.csv": "e5921d6acb7a907eca7495c814be9f662c895f24ef62b10c4c7813f3b83b470c",
+  "repeat/M14-NR-b2-p3-b.csv": "b189906de7d5279d9fdf25bee69cb0d787626d141e0708d85c48293b043d0b41",
+  "repeat/M14-NR-b3-p1-a.csv": "38ae0d964d1b0bb2e540b725aee7b6cf9d490747ee73930274fa1e9482909956",
+  "repeat/M14-NR-b3-p1-b.csv": "7e03f24c7d84854ce4842f404388093468363e21f027d4aa5df1dce49553ca85",
+  "repeat/M14-NR-b3-p2-a.csv": "e05e2cc44521a6a5016c7dc812fc2b09318fb81b0a97163361cecfa2710bfce3",
+  "repeat/M14-NR-b3-p2-b.csv": "82d24963b4a5b8bd14e28f8551e640ada5c1eb96135365bb92c98a385a48faa4",
+  "repeat/M14-NR-b3-p3-a.csv": "33d8cb4cb7bb5642aae0446a6032447fcfcafc02f065d675ce1ae627f74c98de",
+  "repeat/M14-NR-b3-p3-b.csv": "6f803bcc9a11b449cefd58ead7f6a58c667d9cb80f0d9bf8650f5c0ba7a15282",
+  "repeat/M14-NR-b4-p1-a.csv": "52aeeb63c9ce305b17b3bd96ebe75de134cf46f1e21a4e74d845fccdb56d2908",
+  "repeat/M14-NR-b4-p1-b.csv": "5ab2d35f7ca65aa897c8dafe3d03259e866e28810f1c9aa83c4e9f263613da12",
+  "repeat/M14-NR-b4-p2-a.csv": "74177ffd561686dafd2ad269cb3cc59eb27910bd9d05fc5d4fac93ea9fc4c2e9",
+  "repeat/M14-NR-b4-p2-b.csv": "4236b9dcf77fc55a6542fe56c60f72c411e701669a3753eac44ec0b151258158",
+  "repeat/M14-NR-b4-p3-a.csv": "23685e13f72b0e9f5bb2341e13193f8f8cd1a452ddcfa7f8614290206bd56c0c",
+  "repeat/M14-NR-b4-p3-b.csv": "3d59915856278b63cf33c12aaaaf992dec88192d327de7f11448d7e2db00374f",
+  "repeat/M14-WR-b1-p1-a.csv": "39c62fe297ed8fcb38a3f6cbd39ece580ca35333a8da979afd58fadacedf5134",
+  "repeat/M14-WR-b1-p1-b.csv": "cdb5e62f9bc9052d20e56296f4faabfb98fd5f6590b0624b3a52b07f58abe2e0",
+  "repeat/M14-WR-b1-p2-a.csv": "3336a10b2e548ea3352198511793b3c6e05e018d0713eaf73a1dc37b741e686a",
+  "repeat/M14-WR-b1-p2-b.csv": "5ce37a3f15434860867cc70413ac14bd18caadceeb356047425ffc328b14bdcd",
+  "repeat/M14-WR-b1-p3-a.csv": "9563942382e5b346f6e2bc55045f79c502e8f028bf4952d197b476f50cbec30d",
+  "repeat/M14-WR-b1-p3-b.csv": "97bc64dcb52aba78e10da346c2531735bfae662f83d14cdb5d7572915d8e6794",
+  "repeat/M14-WR-b2-p1-a.csv": "d53a56114ffd767aa8c199f801c4b2e577e76b923b9846db84d41417b21f0fa9",
+  "repeat/M14-WR-b2-p1-b.csv": "4ae9866cb28fd257c14c0acef2e10fa533bba5b151ab9e09d4447b31b320fc79",
+  "repeat/M14-WR-b2-p2-a.csv": "1d33d6e418424bb2395778a83d1c7d31be21401a11972450b49b99b8779a090f",
+  "repeat/M14-WR-b2-p2-b.csv": "a3bc24f6e24f6eed2bebed6f21d6b0e68f31b1a54713dda8852cd34d155955c4",
+  "repeat/M14-WR-b2-p3-a.csv": "ca9147b7775b131dc69a863c04849f97096c5a238ff23587ab41548bdd2b0957",
+  "repeat/M14-WR-b2-p3-b.csv": "cdcd40af04cf4b703e421a7ca69bafd7d0948bbf9d9a02ffd2b44b16655c58ba",
+  "repeat/M14-WR-b3-p1-a.csv": "592c9018eef865d6e48e245ca5efac70005733da3c6f0ba71fad39099970318d",
+  "repeat/M14-WR-b3-p1-b.csv": "17727f4d13232b5915ea19ee4472723fec79f79672bc20282bb6bfc1a7401932",
+  "repeat/M14-WR-b3-p2-a.csv": "8fe02ebb0b06fe405e16b0cdd1e82063e3ccb078b0254385f20b3c22734ba5bf",
+  "repeat/M14-WR-b3-p2-b.csv": "7ed5728008e4b225f2fad0ae6125b5cdd77dcebdbeb763ea552c262b0c69ccbe",
+  "repeat/M14-WR-b3-p3-a.csv": "358025768ccd6ceff75c2970f11ab569ddfcf937e0892a4ef30f6b0cadee4582",
+  "repeat/M14-WR-b3-p3-b.csv": "cba5f94c11acd78819f50db214100ea0767619ae7677008c23ae68229112d80f",
+  "repeat/M14-WR-b4-p1-a.csv": "ececebcd651f1d181c2a7fde3de15f6964d3566151783339d138820ece9f79fe",
+  "repeat/M14-WR-b4-p1-b.csv": "3e1e0822083b98ad3d55a280a6901dc563478be8ec44804b9de0e4a6fd5867ff",
+  "repeat/M14-WR-b4-p2-a.csv": "7ddaba37ec918fcad6b3aa46c687c7f44f8e9e946026913efdc8e37060bbee82",
+  "repeat/M14-WR-b4-p2-b.csv": "6db2551dae6b11d580d5ed3d0c380138b9433df533c5dd7b07e5af4895cab1b5",
+  "repeat/M14-WR-b4-p3-a.csv": "9b6ad1f756f43d594e4838ed5a88d1443cefd88587cfcbf7b13ae233bf6ac02f",
+  "repeat/M14-WR-b4-p3-b.csv": "620817fd7bf3b279f2bf0f15cdfca0b91054c831345e1dc718ee3615952079fa",
+  "sensitivity.csv": "dc6987bff00b350a38e388411f733f649b055296bfe1ade3f93b632ff0fd19d5",
+  "strata.csv": "49a9ee6c9fe94433c0f1099b0efbf3f02cc42c08431a33fdda1c5e9f9ce32276",
+  "summary.csv": "ec468acb61aca22baac4b02fb75652a55343c86295fc6fd0c6de7b92a0c1e2e1",
+  "protocol.json": "6454292e242232eee7bbd1c45b79ed7504236db03729402458c19510ad9d62be",
+  "TASK.md": "acefb2881a1c7c0a5c52643bcac5740e700228c0d4f4176abeb6b38fd8be3e57",
+  "inputs.json": "840f250858e6670e9a7d2651f2819acc73be5a5629766605f33380513329e1fc"
+ }
+}
