@@ -1,0 +1,336 @@
+{
+ "passed": true,
+ "scope": "execution and independent numerical checks",
+ "checks": [
+  {
+   "test": "original task bytes",
+   "expected": "d85e54cf1b5d4b9030cda9eb6beb211c593ad4ffd1e94148c01f172917c7e9b1",
+   "actual": "d85e54cf1b5d4b9030cda9eb6beb211c593ad4ffd1e94148c01f172917c7e9b1",
+   "evidence": "protocol.json",
+   "passed": true
+  },
+  {
+   "test": "old anchors, locks, shards",
+   "expected": [
+    4,
+    6,
+    40
+   ],
+   "actual": [
+    4,
+    6,
+    40
+   ],
+   "evidence": "inputs.json",
+   "passed": true
+  },
+  {
+   "test": "integer_pairs",
+   "expected": 289,
+   "actual": 289,
+   "evidence": "tests/010/test010.py",
+   "passed": true
+  },
+  {
+   "test": "partial_patterns",
+   "expected": 21845,
+   "actual": 21845,
+   "evidence": "tests/010/test010.py",
+   "passed": true
+  },
+  {
+   "test": "binary_paths",
+   "expected": 65536,
+   "actual": 65536,
+   "evidence": "tests/010/test010.py",
+   "passed": true
+  },
+  {
+   "test": "engines",
+   "expected": 2,
+   "actual": 2,
+   "evidence": "tests/010/test010.py",
+   "passed": true
+  },
+  {
+   "test": "methods",
+   "expected": 5,
+   "actual": 5,
+   "evidence": "tests/010/test010.py",
+   "passed": true
+  },
+  {
+   "test": "tests before decoding then schedule before labels",
+   "expected": true,
+   "actual": true,
+   "evidence": "inputs.json",
+   "passed": true
+  },
+  {
+   "test": "009 rows, N, correct, W, stop4, stop32",
+   "expected": [
+    40000,
+    413661,
+    30802,
+    3667956927,
+    23143,
+    5594
+   ],
+   "actual": [
+    40000,
+    413661,
+    30802,
+    3667956927,
+    23143,
+    5594
+   ],
+   "evidence": "scored.lock.json",
+   "passed": true
+  },
+  {
+   "test": "per-row winner, stop, correctness, fees, paired keys vs 009",
+   "expected": "ok",
+   "actual": "ok",
+   "evidence": "src/010/score.py",
+   "passed": true
+  },
+  {
+   "test": "full event streams exactly matched plus direct checks",
+   "expected": 20,
+   "actual": 20,
+   "evidence": "verify.lock.json",
+   "passed": true
+  },
+  {
+   "test": "independent event/slot/visible-state, cancellation, area, dominance checks",
+   "expected": "ok",
+   "actual": "ok",
+   "evidence": "src/010/verify.py",
+   "passed": true
+  },
+  {
+   "test": "unique keys",
+   "expected": 40000,
+   "actual": 40000,
+   "evidence": "repeat/",
+   "passed": true
+  },
+  {
+   "test": "S0 per-row stop, winner and correctness preserved",
+   "expected": 40000,
+   "actual": 40000,
+   "evidence": "repeat/",
+   "passed": true
+  },
+  {
+   "test": "B per-row stop, winner and correctness preserved",
+   "expected": 40000,
+   "actual": 40000,
+   "evidence": "repeat/",
+   "passed": true
+  },
+  {
+   "test": "B all issues safe and no extra work or cancellation",
+   "expected": 40000,
+   "actual": 40000,
+   "evidence": "repeat/",
+   "passed": true
+  },
+  {
+   "test": "P per-row stop, winner and correctness preserved",
+   "expected": 40000,
+   "actual": 40000,
+   "evidence": "repeat/",
+   "passed": true
+  },
+  {
+   "test": "P all issues safe and no extra work or cancellation",
+   "expected": 40000,
+   "actual": 40000,
+   "evidence": "repeat/",
+   "passed": true
+  },
+  {
+   "test": "G per-row stop, winner and correctness preserved",
+   "expected": 40000,
+   "actual": 40000,
+   "evidence": "repeat/",
+   "passed": true
+  },
+  {
+   "test": "G all issues safe and no extra work or cancellation",
+   "expected": 40000,
+   "actual": 40000,
+   "evidence": "repeat/",
+   "passed": true
+  },
+  {
+   "test": "Q per-row stop, winner and correctness preserved",
+   "expected": 40000,
+   "actual": 40000,
+   "evidence": "repeat/",
+   "passed": true
+  },
+  {
+   "test": "per-row speculative extra token accounting",
+   "expected": 40000,
+   "actual": 40000,
+   "evidence": "speculation.csv",
+   "passed": true
+  },
+  {
+   "test": "late required starts and slower trajectories",
+   "expected": 0,
+   "actual": 0,
+   "evidence": "transitions.csv",
+   "passed": true
+  },
+  {
+   "test": "independent primary ratio",
+   "expected": "16331617500/1401353461",
+   "actual": "16331617500/1401353461",
+   "evidence": "decision.csv",
+   "passed": true
+  },
+  {
+   "test": "independent nearest ranks, totals, strata, all deletions, concentration",
+   "expected": "ok",
+   "actual": "ok",
+   "evidence": "src/010/release.py",
+   "passed": true
+  },
+  {
+   "test": "agreement on main",
+   "expected": true,
+   "actual": true,
+   "evidence": "decision.csv",
+   "passed": true
+  },
+  {
+   "test": "agreement on folds",
+   "expected": true,
+   "actual": true,
+   "evidence": "decision.csv",
+   "passed": true
+  },
+  {
+   "test": "agreement on sides",
+   "expected": true,
+   "actual": true,
+   "evidence": "decision.csv",
+   "passed": true
+  },
+  {
+   "test": "agreement on questions",
+   "expected": true,
+   "actual": true,
+   "evidence": "decision.csv",
+   "passed": true
+  },
+  {
+   "test": "agreement on deletion",
+   "expected": true,
+   "actual": true,
+   "evidence": "decision.csv",
+   "passed": true
+  },
+  {
+   "test": "public rebuild nine tables byte exact",
+   "expected": "ok",
+   "actual": "ok",
+   "evidence": "src/010/rebuild.py",
+   "passed": true
+  }
+ ],
+ "synthetic": {
+  "time": "2026-12-25T05:03:15.171213+08:00",
+  "passed": true,
+  "integer_pairs": 289,
+  "partial_patterns": 21845,
+  "compressed": 95,
+  "completions": 4555,
+  "binary_paths": 65536,
+  "engines": 2,
+  "methods": 5,
+  "examples": [
+   "first hit and forced cap",
+   "31 stop",
+   "new labels, No, ties and zero times",
+   "simultaneous returns and wasted cancellations",
+   "blocked head",
+   "arrival order wrong winner",
+   "unsafe arbitrary history",
+   "rename, gold, unseen, gap"
+  ]
+ },
+ "screening": {
+  "P_T": "1401353461",
+  "G_T": "1238037286",
+  "gain": "163316175",
+  "R": "16331617500/1401353461",
+  "R_display": "11.654174306848914",
+  "factor": "1401353461/1238037286",
+  "folds_positive": "5",
+  "sides_positive": "2",
+  "questions_positive": "131",
+  "loo_min": "7708695650/680174853",
+  "loo_max": "8135599050/686069123",
+  "loo_positive": "200",
+  "top5_share": "40926089/163316175",
+  "rest195_R": "12239008600/1201396549",
+  "main": "True",
+  "folds": "True",
+  "sides": "True",
+  "questions": "True",
+  "deletion": "True",
+  "passed": "True",
+  "failures": "none"
+ },
+ "exact": "integers and rational numbers",
+ "display_tolerance": 1e-10,
+ "first_error": null,
+ "differences": 0,
+ "failures": [],
+ "repairs": [],
+ "unverified": [
+  "new questions or models",
+  "independent scientific review",
+  "real GPU latency, KV, batching, contention, cancellation and reproducibility",
+  "original gold correctness",
+  "upstream redistribution rights"
+ ],
+ "sha256": {
+  "decision.csv": "b0e81e27f8bfaa505be5350d7e399a42f8674812d9cff0702e2bcc4e7fdfb64a",
+  "examples.csv": "7ec0eac1ecdd3a47a5671c0490f7f7b5bf6d60ff9130cfe403c9a8c12ec1e029",
+  "inputs.json": "ece2f30b439eacf117290ac9f1012076cc344ee9365abbe76f185a19edfe01cc",
+  "leave_one_out.csv": "aa6e19e08d046c43587a21d65d61b90a4011480767fa5d288a0dc0e239c30540",
+  "mechanism.csv": "ed1f1421aaa06f82a6dff38b3bfef023ea4ceb4115796a3a320e6410d05dcfaf",
+  "protocol.json": "3c7ba08b0ef0b8fb4b9d7bff8ceb7d7652d8eac8bedf45444c893a04e5cea6fa",
+  "question_pairs.csv": "a56e5f3f7ae3101bc4e664bf9dd30eab6dd391c419bb2c5b01f930d82fe0f5d0",
+  "repeat/f0-b0.csv": "8c5979400553aba97e036e0c644439d1fb2d2f134dd9af2a141e0a55ad0bf3f3",
+  "repeat/f0-b1.csv": "f1e6876e7de1c5c1c1a6e6702d54b75e3b16b2581f614df9c837701cc5003fb1",
+  "repeat/f0-b2.csv": "4135b23b5e86092fa4371156a1eeb67ff2357189d790afbf417d1ae6c7c43df8",
+  "repeat/f0-b3.csv": "43dc0f0ee812ec53647c559470dff1924f1125104e1fa51e60824efec28f239a",
+  "repeat/f1-b0.csv": "29154c849286632e06f3290540024e5e032bdb9398cec494ea361cf5cfc5c3cd",
+  "repeat/f1-b1.csv": "3b036c4c640e45098a2ee5ff449ff39122a7c35fe85491e499ae84e051cde9c7",
+  "repeat/f1-b2.csv": "549e04c3b92917f89ac8fb1d58b6fd17c3bf0dbe510dc83e2b1eebd7a6680bf7",
+  "repeat/f1-b3.csv": "d9630c0c8d02c65232eec8e65af887e7e98b302262f407ac5dec55889603b67d",
+  "repeat/f2-b0.csv": "437807904e5756a55fc1e41bbc612a10d796db668ed20d29d991b0036d71e37a",
+  "repeat/f2-b1.csv": "31241dc78c25ea7c71854fd28f9b1cd844cb5d6bd36273ba4712c5195106afa6",
+  "repeat/f2-b2.csv": "a26551f349972c23492ddf55a64652c990d39a8ab544ea7d231a5826f327911c",
+  "repeat/f2-b3.csv": "2c331ecf630a19b40b70fc041231e254f5f50a74b38e3f95507300ae64c81c77",
+  "repeat/f3-b0.csv": "e54f7ee036fa2518ce978a5e39235afbd29600ab46158e73f5ed13e2760c0fec",
+  "repeat/f3-b1.csv": "774e5e6ae18e5986cf7fa23fc94e5809638d6905695dcf87988aa31464572809",
+  "repeat/f3-b2.csv": "e8f1005ad6581d3cfc1a5b5bdc83824556bac1ce0cb5caa543f690ca9eb992f3",
+  "repeat/f3-b3.csv": "85ada31570b3bc0ebb14b57ec48e27931eb206ab22015f61292601df33f2cef4",
+  "repeat/f4-b0.csv": "cedad227c0ceadd098e5c4b1fc2c7acb69eff923fdaea942f9764243f8852dbf",
+  "repeat/f4-b1.csv": "a903422f456f86bcb79b217ce9effa2d47d94aa201cf28f50b1887bd999f02d4",
+  "repeat/f4-b2.csv": "b81879ed748d5c00ee5507514f22f02b4ab242412c3c28ec7070a53836f10455",
+  "repeat/f4-b3.csv": "bb6d4ed662210e965ba985e2789bb2d0ddc5824c7bcb005bb226f100c981044b",
+  "speculation.csv": "5fa164069772ed65c8d860d33b72762be03c0c2cc33002d8542d57314717c132",
+  "strata.csv": "df2f8ffe2aad66345a97bd8bb2275c33911ac92340ae3cfbe436ef9255f0f79a",
+  "summary.csv": "7c885f5423d0e86b9fcd26d92be79c97d7a7afaca785ac01985240556bb70853",
+  "TASK.md": "d85e54cf1b5d4b9030cda9eb6beb211c593ad4ffd1e94148c01f172917c7e9b1",
+  "transitions.csv": "8067ee109acdde11c2f4ff5c31f4d21e9f59ab68ec6e37a476ebadeb55239574"
+ }
+}
