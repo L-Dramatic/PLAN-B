@@ -1,0 +1,415 @@
+{
+ "protocol": "e56a43fe40dfe7b2609ef704fcda224678e18028e92d14d7d8ebf532e1d373c9",
+ "base": "546392cbd34263fcd97d27937dad9f35c6a56e8a",
+ "download": {
+  "files": {
+   "H4": {
+    "url": "https://raw.githubusercontent.com/RunpengDai/RL-Guided-Adaptive-Sampling/bec3c220b7cff337efa1bcba308318e74365eb7f/raw_data/Qwen3-4B-Instruct-2507/hmmt_feb_2025/processed.json",
+    "contents": "https://api.github.com/repos/RunpengDai/RL-Guided-Adaptive-Sampling/contents/raw_data/Qwen3-4B-Instruct-2507/hmmt_feb_2025?ref=bec3c220b7cff337efa1bcba308318e74365eb7f",
+    "verified": "2026-12-25T05:51:43.193021+08:00",
+    "size": 118690,
+    "git_blob": "7ef59bc8f59bbdf7fcd29881f3fe9b173eec6d8e",
+    "contents_blob": "7ef59bc8f59bbdf7fcd29881f3fe9b173eec6d8e",
+    "sha256": "6c5a901f16cb01e788861a3eb301a0f5b7914c72b0f3863f9e49cadeb9736b68"
+   },
+   "A4": {
+    "url": "https://raw.githubusercontent.com/RunpengDai/RL-Guided-Adaptive-Sampling/bec3c220b7cff337efa1bcba308318e74365eb7f/raw_data/Qwen3-4B-Instruct-2507/APO_AIME24/processed.json",
+    "contents": "https://api.github.com/repos/RunpengDai/RL-Guided-Adaptive-Sampling/contents/raw_data/Qwen3-4B-Instruct-2507/APO_AIME24?ref=bec3c220b7cff337efa1bcba308318e74365eb7f",
+    "verified": "2026-12-25T05:51:45.555755+08:00",
+    "size": 108770,
+    "git_blob": "3b3dd6058caeaa64051b2079444effc452245fa8",
+    "contents_blob": "3b3dd6058caeaa64051b2079444effc452245fa8",
+    "sha256": "6dc9ac41b13d39491f7340f76c4b0e5769bb60b04506205205df0b4fc44fa3dc"
+   },
+   "H1": {
+    "url": "https://raw.githubusercontent.com/RunpengDai/RL-Guided-Adaptive-Sampling/bec3c220b7cff337efa1bcba308318e74365eb7f/raw_data/Qwen3-1.7B/hmmt_feb_2025/processed.json",
+    "contents": "https://api.github.com/repos/RunpengDai/RL-Guided-Adaptive-Sampling/contents/raw_data/Qwen3-1.7B/hmmt_feb_2025?ref=bec3c220b7cff337efa1bcba308318e74365eb7f",
+    "verified": "2026-12-25T05:51:47.809077+08:00",
+    "size": 121254,
+    "git_blob": "38170fd8ad11f0aacef00b7ae0e6b8d000006b2d",
+    "contents_blob": "38170fd8ad11f0aacef00b7ae0e6b8d000006b2d",
+    "sha256": "f86ec3852e6b6ef93d79c2d0a7ce3a9afc91579438fb86ec31745e09965221d8"
+   },
+   "A1": {
+    "url": "https://raw.githubusercontent.com/RunpengDai/RL-Guided-Adaptive-Sampling/bec3c220b7cff337efa1bcba308318e74365eb7f/raw_data/Qwen3-1.7B/APO_AIME24/processed.json",
+    "contents": "https://api.github.com/repos/RunpengDai/RL-Guided-Adaptive-Sampling/contents/raw_data/Qwen3-1.7B/APO_AIME24?ref=bec3c220b7cff337efa1bcba308318e74365eb7f",
+    "verified": "2026-12-25T05:51:50.070225+08:00",
+    "size": 111794,
+    "git_blob": "4f76d5232a2c945dc605fa3d79bb29ddc6ac3635",
+    "contents_blob": "4f76d5232a2c945dc605fa3d79bb29ddc6ac3635",
+    "sha256": "7c64099d5f1501d98c78b3ee080b7068106ed5b14c9e66c5d0acb1276933ee37"
+   }
+  },
+  "requests": [
+   {
+    "url": "https://api.github.com/repos/RunpengDai/RL-Guided-Adaptive-Sampling/contents/raw_data/Qwen3-4B-Instruct-2507/hmmt_feb_2025?ref=bec3c220b7cff337efa1bcba308318e74365eb7f",
+    "at": "2026-12-25T05:51:14.935733+08:00",
+    "trial": 0,
+    "status": 403,
+    "bytes": 280,
+    "end": "2026-12-25T05:51:15.588702+08:00"
+   },
+   {
+    "url": "https://api.github.com/repos/RunpengDai/RL-Guided-Adaptive-Sampling/contents/raw_data/Qwen3-4B-Instruct-2507/hmmt_feb_2025?ref=bec3c220b7cff337efa1bcba308318e74365eb7f",
+    "at": "2026-12-25T05:51:40.255183+08:00",
+    "trial": 0,
+    "status": 200,
+    "bytes": 1370,
+    "end": "2026-12-25T05:51:41.712627+08:00"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/RunpengDai/RL-Guided-Adaptive-Sampling/bec3c220b7cff337efa1bcba308318e74365eb7f/raw_data/Qwen3-4B-Instruct-2507/hmmt_feb_2025/processed.json",
+    "at": "2026-12-25T05:51:41.736694+08:00",
+    "trial": 0,
+    "status": 200,
+    "bytes": 118690,
+    "end": "2026-12-25T05:51:43.148077+08:00"
+   },
+   {
+    "url": "https://api.github.com/repos/RunpengDai/RL-Guided-Adaptive-Sampling/contents/raw_data/Qwen3-4B-Instruct-2507/APO_AIME24?ref=bec3c220b7cff337efa1bcba308318e74365eb7f",
+    "at": "2026-12-25T05:51:43.217000+08:00",
+    "trial": 0,
+    "status": 200,
+    "bytes": 1352,
+    "end": "2026-12-25T05:51:44.061745+08:00"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/RunpengDai/RL-Guided-Adaptive-Sampling/bec3c220b7cff337efa1bcba308318e74365eb7f/raw_data/Qwen3-4B-Instruct-2507/APO_AIME24/processed.json",
+    "at": "2026-12-25T05:51:44.086846+08:00",
+    "trial": 0,
+    "status": 200,
+    "bytes": 108770,
+    "end": "2026-12-25T05:51:45.470896+08:00"
+   },
+   {
+    "url": "https://api.github.com/repos/RunpengDai/RL-Guided-Adaptive-Sampling/contents/raw_data/Qwen3-1.7B/hmmt_feb_2025?ref=bec3c220b7cff337efa1bcba308318e74365eb7f",
+    "at": "2026-12-25T05:51:45.571593+08:00",
+    "trial": 0,
+    "status": 200,
+    "bytes": 1298,
+    "end": "2026-12-25T05:51:46.374871+08:00"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/RunpengDai/RL-Guided-Adaptive-Sampling/bec3c220b7cff337efa1bcba308318e74365eb7f/raw_data/Qwen3-1.7B/hmmt_feb_2025/processed.json",
+    "at": "2026-12-25T05:51:46.399374+08:00",
+    "trial": 0,
+    "status": 200,
+    "bytes": 121254,
+    "end": "2026-12-25T05:51:47.763276+08:00"
+   },
+   {
+    "url": "https://api.github.com/repos/RunpengDai/RL-Guided-Adaptive-Sampling/contents/raw_data/Qwen3-1.7B/APO_AIME24?ref=bec3c220b7cff337efa1bcba308318e74365eb7f",
+    "at": "2026-12-25T05:51:47.830736+08:00",
+    "trial": 0,
+    "status": 200,
+    "bytes": 1280,
+    "end": "2026-12-25T05:51:48.603891+08:00"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/RunpengDai/RL-Guided-Adaptive-Sampling/bec3c220b7cff337efa1bcba308318e74365eb7f/raw_data/Qwen3-1.7B/APO_AIME24/processed.json",
+    "at": "2026-12-25T05:51:48.632311+08:00",
+    "trial": 0,
+    "status": 200,
+    "bytes": 111794,
+    "end": "2026-12-25T05:51:49.986792+08:00"
+   }
+  ],
+  "bytes": 466088
+ },
+ "paired": {
+  "cells": {
+   "H4": {
+    "questions": 30,
+    "slots": 3840,
+    "special": {
+     "empty": 0,
+     "No": 1,
+     "ERR": 1,
+     "zero": 0
+    },
+    "permutation_sha256": "4604a169b10ae433c6d64f7d5e81c262265e3deaa0e50493fa93e1d697cb4d3d",
+    "bytes": 384000,
+    "overlap": 0
+   },
+   "A4": {
+    "questions": 30,
+    "slots": 3840,
+    "special": {
+     "empty": 0,
+     "No": 0,
+     "ERR": 3,
+     "zero": 0
+    },
+    "permutation_sha256": "4604a169b10ae433c6d64f7d5e81c262265e3deaa0e50493fa93e1d697cb4d3d",
+    "bytes": 384000,
+    "overlap": 0
+   },
+   "H1": {
+    "questions": 30,
+    "slots": 3840,
+    "special": {
+     "empty": 0,
+     "No": 0,
+     "ERR": 114,
+     "zero": 0
+    },
+    "permutation_sha256": "4604a169b10ae433c6d64f7d5e81c262265e3deaa0e50493fa93e1d697cb4d3d",
+    "bytes": 384000,
+    "overlap": 0
+   },
+   "A1": {
+    "questions": 30,
+    "slots": 3840,
+    "special": {
+     "empty": 0,
+     "No": 0,
+     "ERR": 108,
+     "zero": 0
+    },
+    "permutation_sha256": "4604a169b10ae433c6d64f7d5e81c262265e3deaa0e50493fa93e1d697cb4d3d",
+    "bytes": 384000,
+    "overlap": 0
+   }
+  },
+  "overlaps": {
+   "H4_A4": 0,
+   "H4_H1": 30,
+   "H4_A1": 0,
+   "H4_009": 0,
+   "A4_H1": 0,
+   "A4_A1": 30,
+   "A4_009": 0,
+   "H1_A1": 0,
+   "H1_009": 0,
+   "A1_009": 0,
+   "H_A": 0
+  },
+  "errors": {},
+  "prior_count": 200
+ },
+ "locks": {
+  "aggregate.lock.json": {
+   "sha256": "b5b5055f36ff711237e89215451036aa9cd882da8c740dca79dfb9a670855b2c",
+   "at": "2026-12-25T05:52:41.338493+08:00"
+  },
+  "download.lock.json": {
+   "sha256": "e2c1dd7fd7962f59b299223a170a7b858362ab97c43f89daf553be53b6f4ee61",
+   "at": "2026-12-25T05:51:50.071366+08:00"
+  },
+  "paired.lock.json": {
+   "sha256": "ab4bf162b4031a9f09eb612c9dccaf00f5e2d915c638dce60b3a3398b4885826",
+   "at": "2026-12-25T05:51:53.991468+08:00"
+  },
+  "release.lock.json": {
+   "sha256": "f3cbd0203cce9ab816883e55bb9bbfcb47cd32b5d21ecadcd39d201be98ee21c",
+   "at": "2026-12-25T05:52:43.113348+08:00"
+  },
+  "schedule.lock.json": {
+   "sha256": "f3dee8817f939a92f05fd2ac11b6d895ec7a22ee513958b2942122d9b31d66c3",
+   "at": "2026-12-25T05:52:03.347401+08:00"
+  },
+  "tests.lock.json": {
+   "sha256": "70881f0eead3ae17d7a4644589c7e7167eb0df06b132e42b94f429f9393d7ba8",
+   "at": "2026-12-25T05:50:51.464251+08:00"
+  },
+  "verify.lock.json": {
+   "sha256": "6c39a463a65e8712a309507d827a13050f2d71802e3decaba6a42fc1e907678f",
+   "at": "2026-12-25T05:52:38.826301+08:00"
+  }
+ },
+ "prior_question_check": "d5fe37295c0ea2eb24d61f3d159d3e78aa3a7779b802f8239bceb678ef173f38",
+ "shards": [
+  {
+   "file": "repeat/A1-b0.csv",
+   "rows": 1500,
+   "bytes": 331554,
+   "sha256": "d2f0660ccfe2e5fd479c1b55d7ecd0b71989da4259aa833fc3791c885181daf9"
+  },
+  {
+   "file": "repeat/A1-b1.csv",
+   "rows": 1500,
+   "bytes": 332154,
+   "sha256": "2c55a09ae9bb8f9667be2b4c9f712e8459eac725f2fa29199b5c302203747ed9"
+  },
+  {
+   "file": "repeat/A1-b2.csv",
+   "rows": 1500,
+   "bytes": 333292,
+   "sha256": "70d529efa10565f1a249496229c7354cb876968085a1e6433792d89f18a0dabb"
+  },
+  {
+   "file": "repeat/A1-b3.csv",
+   "rows": 1500,
+   "bytes": 332136,
+   "sha256": "d4bd3d209316d01750bbd783a58904ade7295fa88d2421d7f454e66d5c1fc0c7"
+  },
+  {
+   "file": "repeat/A4-b0.csv",
+   "rows": 1500,
+   "bytes": 308352,
+   "sha256": "f1a40c8ca19e70e5f3b66e3f8b209d268a9fcf148b71526f787f25f5634893f4"
+  },
+  {
+   "file": "repeat/A4-b1.csv",
+   "rows": 1500,
+   "bytes": 310110,
+   "sha256": "44003277625f1912ad02cc8c81bc9f186f49821a6aae0d949d2739f2bcd3dc08"
+  },
+  {
+   "file": "repeat/A4-b2.csv",
+   "rows": 1500,
+   "bytes": 308888,
+   "sha256": "e5560be788c92356c5ad37f4ad48c1dd10419a51817c23e4a7530a3d422823b6"
+  },
+  {
+   "file": "repeat/A4-b3.csv",
+   "rows": 1500,
+   "bytes": 309545,
+   "sha256": "0a214ee9c921e4da2f3e835b3424ad5d1c267c3f39c51c38a9b81e80cece39e7"
+  },
+  {
+   "file": "repeat/H1-b0.csv",
+   "rows": 1500,
+   "bytes": 336799,
+   "sha256": "84a0299cdb0a7e0b0e1d432122fd85a60e848e6b470b9191c20ef275ae125dec"
+  },
+  {
+   "file": "repeat/H1-b1.csv",
+   "rows": 1500,
+   "bytes": 337130,
+   "sha256": "0e7aab6f302e5e9928bc73f7a7789a21368bb13e8be24e8d2855e94f9e72a31e"
+  },
+  {
+   "file": "repeat/H1-b2.csv",
+   "rows": 1500,
+   "bytes": 337849,
+   "sha256": "f9940fae2218d1afa42071feff0f54d3fa7b9fb4d1c885115575430d971bdc8c"
+  },
+  {
+   "file": "repeat/H1-b3.csv",
+   "rows": 1500,
+   "bytes": 337564,
+   "sha256": "963c25801e7a96ef16878a5d3b435b8bd0c1b0598217df793bbdda04b9e3d0a0"
+  },
+  {
+   "file": "repeat/H4-b0.csv",
+   "rows": 1500,
+   "bytes": 321499,
+   "sha256": "10a3c6b04fd96f4bb32b296764cd929ec5009b7cd2043e3c4d661c876317781c"
+  },
+  {
+   "file": "repeat/H4-b1.csv",
+   "rows": 1500,
+   "bytes": 322531,
+   "sha256": "df3cf170ea79dd413309fd8c5d10ce6c114bf80e548f5d30c0b0257cb9ec5089"
+  },
+  {
+   "file": "repeat/H4-b2.csv",
+   "rows": 1500,
+   "bytes": 322709,
+   "sha256": "4a8560bc6aabf4ce48a7d4b129f90fd03206fdd91b7d6884065f936ab9f26f99"
+  },
+  {
+   "file": "repeat/H4-b3.csv",
+   "rows": 1500,
+   "bytes": 322575,
+   "sha256": "a597beed60c1a5320237a8e68281e8ae7dfe8af587140f85d2fa9547981c7266"
+  }
+ ],
+ "commands": [
+  "python -B src/011/synthetic.py",
+  "python -B src/011/download.py",
+  "python -B src/011/pair.py",
+  "python -B src/011/schedule.py",
+  "python -B src/011/verify.py",
+  "python -B src/011/aggregate.py",
+  "python -B src/011/release.py",
+  "python -B src/011/rebuild.py"
+ ],
+ "transport": "Anonymous HTTP 403 before any raw file. Existing GitHub authentication for same Contents requests only. No redirect. Raw transport anonymous.",
+ "timing": {
+  "aggregate": {
+   "start": "2026-12-25T05:52:39.103986+08:00",
+   "status": "ok",
+   "seconds": 2.243312600068748,
+   "cpu": 2.15625,
+   "peak_working_set": 30040064,
+   "logical_cores": 4
+  },
+  "anonymous": {
+   "start": "2026-12-25T05:51:14.590197+08:00",
+   "status": "error",
+   "seconds": 1.0185482001397759,
+   "cpu": 0.234375,
+   "peak_working_set": 32645120,
+   "logical_cores": 4
+  },
+  "download": {
+   "start": "2026-12-25T05:51:39.993440+08:00",
+   "status": "ok",
+   "seconds": 10.130022699944675,
+   "cpu": 0.359375,
+   "peak_working_set": 36810752,
+   "logical_cores": 4
+  },
+  "pair": {
+   "start": "2026-12-25T05:51:53.378667+08:00",
+   "status": "ok",
+   "seconds": 0.7091532000340521,
+   "cpu": 0.453125,
+   "peak_working_set": 38776832,
+   "logical_cores": 4
+  },
+  "rebuild": {
+   "start": "2026-12-25T05:52:43.338129+08:00",
+   "status": "ok",
+   "seconds": 1.4411456000525504,
+   "cpu": 1.515625,
+   "peak_working_set": 44679168,
+   "logical_cores": 4
+  },
+  "release": {
+   "start": "2026-12-25T05:52:41.442764+08:00",
+   "status": "ok",
+   "seconds": 1.795289799803868,
+   "cpu": 1.515625,
+   "peak_working_set": 47783936,
+   "logical_cores": 4
+  },
+  "schedule": {
+   "start": "2026-12-25T05:51:54.189045+08:00",
+   "status": "ok",
+   "seconds": 9.266485299915075,
+   "cpu": 8.984375,
+   "peak_working_set": 28737536,
+   "logical_cores": 4
+  },
+  "synthetic": {
+   "start": "2026-12-25T05:50:26.719084+08:00",
+   "status": "ok",
+   "seconds": 24.753596199909225,
+   "cpu": 24.359375,
+   "peak_working_set": 24104960,
+   "logical_cores": 4
+  },
+  "verify": {
+   "start": "2026-12-25T05:52:03.550211+08:00",
+   "status": "ok",
+   "seconds": 35.449523699935526,
+   "cpu": 34.921875,
+   "peak_working_set": 35016704,
+   "logical_cores": 4
+  }
+ },
+ "resources": {
+  "wall_seconds": 86.8070772998035,
+  "cpu_seconds": 74.5,
+  "peak_bytes": 47783936,
+  "cores": 4,
+  "upstream_bytes": 466088,
+  "raw_bytes": 460508,
+  "fee_CNY": 0,
+  "bytes_before_docs": 76388783
+ },
+ "measured_at": "2026-12-25T05:53:41.265851+08:00"
+}

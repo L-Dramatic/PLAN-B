@@ -1,0 +1,93 @@
+{
+ "round": "PLAN-B 011 v1.0",
+ "base": "546392cbd34263fcd97d27937dad9f35c6a56e8a",
+ "start": "2026-12-25T05:45:06+08:00",
+ "history": {
+  "anchors": {
+   "TASK.md": "d85e54cf1b5d4b9030cda9eb6beb211c593ad4ffd1e94148c01f172917c7e9b1",
+   "protocol.json": "3c7ba08b0ef0b8fb4b9d7bff8ceb7d7652d8eac8bedf45444c893a04e5cea6fa",
+   "inputs.json": "ece2f30b439eacf117290ac9f1012076cc344ee9365abbe76f185a19edfe01cc",
+   "checks.json": "a42eee55d943729f14510154c9a3870600bd05fbebbea064470e49fbad682e53"
+  },
+  "locks": {
+   "tests.lock.json": "a8397bb00fa0dc80fb662e9e88395e11a047ca41e90a7d89a6238d96185f4020",
+   "input.lock.json": "2f198ffc77a45b767988940bf4545ca4ec0529ad7fed6da5e1ee7eed78c24292",
+   "schedule.lock.json": "567907f2a19c243f63bafd03ef452d8c10af8411f27378116e4b6d3656691867",
+   "scored.lock.json": "fd98c415c7ef5f599cd0af1922fce76de51e0a74bab04c1d6fc66f072faa801c",
+   "verify.lock.json": "50df11d285c6e9effd68e06f1bf8a2c98e3ffd39e20fc2658b3c20b14b596b76",
+   "release.lock.json": "92120b5a8120a9aab9e6dd2c90b18d7f915bbb0ec43189284247015f1a71801e"
+  },
+  "manifest": 32,
+  "old_raw_required": "d5fe37295c0ea2eb24d61f3d159d3e78aa3a7779b802f8239bceb678ef173f38"
+ },
+ "authority": "TASK.md sections 1-7 verbatim, researcher explicitly authorized CPU only, no model calls or scoring",
+ "prior": "010 development 11.654174%, 131/200, minimum LOO 11.333403%; 009/008 stopped, 007 paused. No target row or diagnostic seen. No earlier target input path evidence in tracked project reports. Task declares no design exposure.",
+ "frozen": {
+  "reports/011/TASK.md": "39b8d3a49007da1ebef2ffb45d9cf68102552549d8cff12382a9bfc012bae919",
+  "src/011/aggregate.py": "48123e1bfee91e530d9119378bb8c1bc6afb1d02c0bc2faef39265e8b95fb826",
+  "src/011/curves.py": "de83c524a3fb28ecd371dea7df9dfdc5db9214f3c5938df1637aae69ef866153",
+  "src/011/download.py": "7b1aebbb7a72a5ca5e429ecf62d70987b8655b409c967510a5f2f6a2845d7bbe",
+  "src/011/heap_engine.py": "71c77af2081c1df1df098620e66b16f16f20cba9484dccb00daaa666e5bb44d8",
+  "src/011/pair.py": "0c01157e9809b184aa49aaff474b14941f38d6be02b569ec0cb1118eaef7d7ae",
+  "src/011/planes.py": "dc079aa21ab7ddee46adbde3470a7cb902c5cc6916c20228472cf4ecc491089d",
+  "src/011/rebuild.py": "d4a4457cbcfb738887ab76665d709ea17d97d90d6838ad6b96eed5a2848b4a11",
+  "src/011/release.py": "5d4f7d2565a3b2d9e6c72a9b8dc2ac86e27327a502a1726dcfa5640a21667324",
+  "src/011/scan_engine.py": "66ebbec9a9d1f7441ce535ac35874ba05f86746ca5dfb1a1a4326d545ce6266a",
+  "src/011/schedule.py": "533e7b1406c8e57411129911a51a50fabae4c316500f3491a7767f267dd1f32d",
+  "src/011/store.py": "3c7e68b1e9abe000e599fc38f54b43645bc9439af1f50ec94ec2825a23ff6a5a",
+  "src/011/synthetic.py": "d3905f36912391c0cb10d6ba50576bd48716b5ec7d5adfadb3af5f2ff032f0f6",
+  "src/011/verify.py": "04ccb06cef5ab5a5f9e90ac8789c654280c53dca459acf4535f8dfa20e69f420",
+  "tests/011/test011.py": "d09b8cb6b8e22824ed63d42950275d00a77de096ecced840b4a5bb1c661bc698"
+ },
+ "tests_lock": "70881f0eead3ae17d7a4644589c7e7167eb0df06b132e42b94f429f9393d7ba8",
+ "test_time": "2026-12-25T05:50:51.463733+08:00",
+ "reuse": "010 locked test010.py on adapted 011 engines. No legacy writer.",
+ "environment": {
+  "python": "3.14.0",
+  "numpy": "2.3.5",
+  "os": "Windows",
+  "threads": 1
+ },
+ "revision": "bec3c220b7cff337efa1bcba308318e74365eb7f",
+ "repo": "RunpengDai/RL-Guided-Adaptive-Sampling",
+ "allow": {
+  "H4": "raw_data/Qwen3-4B-Instruct-2507/hmmt_feb_2025/processed.json",
+  "A4": "raw_data/Qwen3-4B-Instruct-2507/APO_AIME24/processed.json",
+  "H1": "raw_data/Qwen3-1.7B/hmmt_feb_2025/processed.json",
+  "A1": "raw_data/Qwen3-1.7B/APO_AIME24/processed.json"
+ },
+ "roles": [
+  "H4 sole primary",
+  "A4 dataset",
+  "H1 configuration",
+  "A1 both"
+ ],
+ "projection": "30 unique whitespace joined prompts per eligible cell, 128 str replies and 128 nonnegative int lengths each. No labels. All replies and zeros kept. 009 digest + prompt overlap only. Secret keyed 16 hex qid per prompt, matching historical format.",
+ "rng": "RandomState(seed) fresh per cell and seed 0..99. permutation(128) once per original row, concatenate uint8. A[:32], B[32:64]. Never reuse tail.",
+ "clock": "S0 P G only. original order, first tie, n>=2 C>19/20 integer strict or cap 32. Four fixed slots, simultaneous returns, zero next microstep. P prefix, G all returned. TASK 4.1.",
+ "safety": "All eligible cells match serial winner, N, issued=finished=consumed=N, W, no cancellation. G starts no later, max duration <= G <= P <= W <= 4G. Event, visibility, distance and occupancy checks, exact reconstruction.",
+ "primary": "H4 equal questions 30x200, ratio of mean times R=1-G/P. Eligible, unseen for design, 009 exact intersection empty, safety, 20*(P-G)>=P, A and B positive, >=6 improved, each deletion 25*gain>=P. Zero denominator NA and fails.",
+ "system": "Separate. Primary and all four, A4/H1 >=5% each and H4 minimum r=5/2 >=5%. A1 cannot substitute.",
+ "diagnostics": "TASK 5-6. D and eight vertices per path/cell, f=(1,4/3,3/2,8/5), delta=P-G x30, family minimum x12, r=1,2,5/2,3,4 exact vertex clipping vs plane triples. First qid/seed/side and largest losses. Nearest ranks, all strata, top three by gain then qid, no32 and exact non-overlap sensitivity.",
+ "stop": "No H4 run on invalid H4. Mark invalid auxiliary missing. Conflicts, invalid hashes, leakage, counterexamples or budget stop affected stages. No extra experiments, holdouts, hardware tests or 012.",
+ "limits": {
+  "CNY": 0,
+  "logical": 4,
+  "GiB": 8,
+  "disk_GiB": 2,
+  "wall_seconds": 7200,
+  "upstream_bytes": 12582912
+ },
+ "commands": [
+  "python -B src/011/synthetic.py",
+  "python -B src/011/download.py",
+  "python -B src/011/pair.py",
+  "python -B src/011/schedule.py",
+  "python -B src/011/verify.py",
+  "python -B src/011/aggregate.py",
+  "python -B src/011/release.py",
+  "python -B src/011/rebuild.py"
+ ],
+ "wrapper": "Local runpy timer, freeze after synthetic before download. Sequential. Git sync only beyond whitelisted upstream.",
+ "frozen_at": "2026-12-25T05:51:14.478831+08:00"
+}
