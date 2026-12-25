@@ -1,0 +1,1488 @@
+{
+ "passed": true,
+ "scope": "implementation and independent numerical agreement, distinct from scientific gate",
+ "checks": [
+  {
+   "test": "original bytes SHA256",
+   "expected": "ab83eeccf5bf043f36f3f06b90d27fd382a0eaa6f377e5f08e2cb475207995bf",
+   "actual": "ab83eeccf5bf043f36f3f06b90d27fd382a0eaa6f377e5f08e2cb475207995bf",
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "011 012 frozen manifest shards locks and Git anchors",
+   "expected": [
+    [
+     15,
+     28,
+     16,
+     7
+    ],
+    [
+     16,
+     28,
+     16,
+     6
+    ],
+    5
+   ],
+   "actual": [
+    [
+     15,
+     28,
+     16,
+     7
+    ],
+    [
+     16,
+     28,
+     16,
+     6
+    ],
+    5
+   ],
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "8-slot binary paths three clocks",
+   "expected": 65536,
+   "actual": 65536,
+   "passed": true,
+   "evidence": "tests/013/ticks.py"
+  },
+  {
+   "test": "synthetic mixtures, library, bucket patterns, clocks, event audits",
+   "expected": [
+    5126,
+    64,
+    5,
+    8,
+    32
+   ],
+   "actual": [
+    5126,
+    64,
+    5,
+    8,
+    32
+   ],
+   "passed": true,
+   "evidence": "tests/013/preflight.py"
+  },
+  {
+   "test": "tested bytes",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "stage order",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "successful final timer stages",
+   "expected": 8,
+   "actual": 8,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "permutation byte matches",
+   "expected": 12000,
+   "actual": 12000,
+   "passed": true,
+   "evidence": "paired.lock.json"
+  },
+  {
+   "test": "H4 exact restoration before schedule",
+   "expected": "745346333278502/44348798703428767",
+   "actual": "745346333278502/44348798703428767",
+   "passed": true,
+   "evidence": "restore.lock.json"
+  },
+  {
+   "test": "paths, new methods, original methods incl serial",
+   "expected": [
+    24000,
+    192000,
+    120000
+   ],
+   "actual": [
+    24000,
+    192000,
+    120000
+   ],
+   "passed": true,
+   "evidence": "verify.lock.json"
+  },
+  {
+   "test": "published rows",
+   "expected": 24000,
+   "actual": 24000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "all private and public tables exact",
+   "expected": 27,
+   "actual": 27,
+   "passed": true,
+   "evidence": "release.lock.json"
+  },
+  {
+   "test": "read-only rebuild exact tables",
+   "expected": 11,
+   "actual": 11,
+   "passed": true,
+   "evidence": "src/013/rebuild.py"
+  },
+  {
+   "test": "H4 prior keys and amounts",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 distinct keys",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 necessary completions",
+   "expected": 815912,
+   "actual": 815912,
+   "passed": true,
+   "evidence": "verify.lock.json"
+  },
+  {
+   "test": "H4 Q1 stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 Q1 settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 D_F stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 D_F settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 D_F credit and loss bound",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 D_F four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 D_Q1 stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 D_Q1 settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 D_Q1 four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 D_Q stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 D_Q settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 D_Q four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 D_R stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 D_R settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 D_R credit and loss bound",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 D_R four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 P4_F stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 P4_F settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 P4_F credit and loss bound",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 P4_F four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 P4_Q1 stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 P4_Q1 settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 P4_Q1 four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 P4_Q stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 P4_Q settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 P4_Q four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 policies",
+   "expected": 71,
+   "actual": 71,
+   "passed": true,
+   "evidence": "policies.csv"
+  },
+  {
+   "test": "H4 mixtures",
+   "expected": 133,
+   "actual": 133,
+   "passed": true,
+   "evidence": "mixtures.csv"
+  },
+  {
+   "test": "H4 envelope",
+   "expected": 8,
+   "actual": 8,
+   "passed": true,
+   "evidence": "envelope.csv"
+  },
+  {
+   "test": "H4 exact J levels",
+   "expected": [
+    "745346333278502/44348798703428767",
+    "79153744773844/10530230854000595",
+    "-1888031981680/1399740205328501",
+    "-3166759989640/1442233319143763"
+   ],
+   "actual": [
+    "745346333278502/44348798703428767",
+    "79153744773844/10530230854000595",
+    "-1888031981680/1399740205328501",
+    "-3166759989640/1442233319143763"
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "H4 agreement on each test",
+   "expected": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "actual": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "H4 minimum curve",
+   "expected": "-395844998705/100448349454809",
+   "actual": "-395844998705/100448349454809",
+   "passed": true,
+   "evidence": "envelope.csv"
+  },
+  {
+   "test": "H4 deletion J",
+   "expected": 30,
+   "actual": 30,
+   "passed": true,
+   "evidence": "leave_one_out.csv"
+  },
+  {
+   "test": "A4 prior keys and amounts",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 distinct keys",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 necessary completions",
+   "expected": 662056,
+   "actual": 662056,
+   "passed": true,
+   "evidence": "verify.lock.json"
+  },
+  {
+   "test": "A4 Q1 stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 Q1 settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 D_F stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 D_F settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 D_F credit and loss bound",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 D_F four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 D_Q1 stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 D_Q1 settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 D_Q1 four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 D_Q stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 D_Q settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 D_Q four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 D_R stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 D_R settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 D_R credit and loss bound",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 D_R four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 P4_F stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 P4_F settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 P4_F credit and loss bound",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 P4_F four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 P4_Q1 stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 P4_Q1 settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 P4_Q1 four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 P4_Q stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 P4_Q settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 P4_Q four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 policies",
+   "expected": 71,
+   "actual": 71,
+   "passed": true,
+   "evidence": "policies.csv"
+  },
+  {
+   "test": "A4 mixtures",
+   "expected": 133,
+   "actual": 133,
+   "passed": true,
+   "evidence": "mixtures.csv"
+  },
+  {
+   "test": "A4 envelope",
+   "expected": 8,
+   "actual": 8,
+   "passed": true,
+   "evidence": "envelope.csv"
+  },
+  {
+   "test": "A4 exact J levels",
+   "expected": [
+    "650410538710064/32273019403354575",
+    "28651645192564/3016749557151699",
+    "-9334165068218/1684247046258957",
+    "-8072918894032/1403961144593893"
+   ],
+   "actual": [
+    "650410538710064/32273019403354575",
+    "28651645192564/3016749557151699",
+    "-9334165068218/1684247046258957",
+    "-8072918894032/1403961144593893"
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "A4 agreement on each test",
+   "expected": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "actual": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "A4 minimum curve",
+   "expected": "-2018229723508/196864320197135",
+   "actual": "-2018229723508/196864320197135",
+   "passed": true,
+   "evidence": "envelope.csv"
+  },
+  {
+   "test": "A4 deletion J",
+   "expected": 30,
+   "actual": 30,
+   "passed": true,
+   "evidence": "leave_one_out.csv"
+  },
+  {
+   "test": "H1 prior keys and amounts",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 distinct keys",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 necessary completions",
+   "expected": 966656,
+   "actual": 966656,
+   "passed": true,
+   "evidence": "verify.lock.json"
+  },
+  {
+   "test": "H1 Q1 stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 Q1 settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 D_F stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 D_F settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 D_F credit and loss bound",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 D_F four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 D_Q1 stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 D_Q1 settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 D_Q1 four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 D_Q stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 D_Q settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 D_Q four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 D_R stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 D_R settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 D_R credit and loss bound",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 D_R four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 P4_F stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 P4_F settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 P4_F credit and loss bound",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 P4_F four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 P4_Q1 stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 P4_Q1 settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 P4_Q1 four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 P4_Q stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 P4_Q settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 P4_Q four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 policies",
+   "expected": 71,
+   "actual": 71,
+   "passed": true,
+   "evidence": "policies.csv"
+  },
+  {
+   "test": "H1 mixtures",
+   "expected": 133,
+   "actual": 133,
+   "passed": true,
+   "evidence": "mixtures.csv"
+  },
+  {
+   "test": "H1 envelope",
+   "expected": 8,
+   "actual": 8,
+   "passed": true,
+   "evidence": "envelope.csv"
+  },
+  {
+   "test": "H1 exact J levels",
+   "expected": [
+    "607083427813412/37804347075471629",
+    "504195324775036/104823510608358379",
+    "-67049265323800/78412803034423433",
+    "-21201051241272/16999817815267655"
+   ],
+   "actual": [
+    "607083427813412/37804347075471629",
+    "504195324775036/104823510608358379",
+    "-67049265323800/78412803034423433",
+    "-21201051241272/16999817815267655"
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "H1 agreement on each test",
+   "expected": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "actual": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "H1 minimum curve",
+   "expected": "-60505917272125/24670516987334506",
+   "actual": "-60505917272125/24670516987334506",
+   "passed": true,
+   "evidence": "envelope.csv"
+  },
+  {
+   "test": "H1 deletion J",
+   "expected": 30,
+   "actual": 30,
+   "passed": true,
+   "evidence": "leave_one_out.csv"
+  },
+  {
+   "test": "A1 prior keys and amounts",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 distinct keys",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 necessary completions",
+   "expected": 852392,
+   "actual": 852392,
+   "passed": true,
+   "evidence": "verify.lock.json"
+  },
+  {
+   "test": "A1 Q1 stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 Q1 settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 D_F stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 D_F settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 D_F credit and loss bound",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 D_F four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 D_Q1 stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 D_Q1 settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 D_Q1 four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 D_Q stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 D_Q settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 D_Q four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 D_R stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 D_R settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 D_R credit and loss bound",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 D_R four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 P4_F stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 P4_F settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 P4_F credit and loss bound",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 P4_F four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 P4_Q1 stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 P4_Q1 settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 P4_Q1 four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 P4_Q stop winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 P4_Q settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 P4_Q four protected",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 policies",
+   "expected": 71,
+   "actual": 71,
+   "passed": true,
+   "evidence": "policies.csv"
+  },
+  {
+   "test": "A1 mixtures",
+   "expected": 133,
+   "actual": 133,
+   "passed": true,
+   "evidence": "mixtures.csv"
+  },
+  {
+   "test": "A1 envelope",
+   "expected": 8,
+   "actual": 8,
+   "passed": true,
+   "evidence": "envelope.csv"
+  },
+  {
+   "test": "A1 exact J levels",
+   "expected": [
+    "1077091922130750/42220086863203463",
+    "637797097373932/78270933531042181",
+    "-55262874325342/13445108426641165",
+    "-174952543662412/37941780189069445"
+   ],
+   "actual": [
+    "1077091922130750/42220086863203463",
+    "637797097373932/78270933531042181",
+    "-55262874325342/13445108426641165",
+    "-174952543662412/37941780189069445"
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "A1 agreement on each test",
+   "expected": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "actual": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "A1 minimum curve",
+   "expected": "-43738135915603/5356500340235525",
+   "actual": "-43738135915603/5356500340235525",
+   "passed": true,
+   "evidence": "envelope.csv"
+  },
+  {
+   "test": "A1 deletion J",
+   "expected": 30,
+   "actual": 30,
+   "passed": true,
+   "evidence": "leave_one_out.csv"
+  },
+  {
+   "test": "H4 primary, direction agreement",
+   "expected": [
+    false,
+    false
+   ],
+   "actual": [
+    false,
+    false
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "resource limits",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  }
+ ],
+ "counts": {
+  "intervals": 12065102,
+  "events": 3634937,
+  "slots": 3413485,
+  "methods": 192000,
+  "triggered": 116830,
+  "necessary": 3297016,
+  "paths": 24000
+ },
+ "by_cell": {
+  "H4": {
+   "intervals": 2992631,
+   "events": 899896,
+   "slots": 847160,
+   "methods": 48000,
+   "triggered": 29358,
+   "necessary": 815912,
+   "paths": 6000
+  },
+  "A4": {
+   "intervals": 2356923,
+   "events": 736916,
+   "slots": 688800,
+   "methods": 48000,
+   "triggered": 23156,
+   "necessary": 662056,
+   "paths": 6000
+  },
+  "H1": {
+   "intervals": 3587238,
+   "events": 1051019,
+   "slots": 992706,
+   "methods": 48000,
+   "triggered": 32690,
+   "necessary": 966656,
+   "paths": 6000
+  },
+  "A1": {
+   "intervals": 3128310,
+   "events": 947106,
+   "slots": 884819,
+   "methods": 48000,
+   "triggered": 31626,
+   "necessary": 852392,
+   "paths": 6000
+  }
+ },
+ "restored": {
+  "H4": {
+   "counts": {
+    "permits_checked": 579376,
+    "methods": 30000,
+    "microsteps": 572853,
+    "intervals": 1649787,
+    "slots": 532726,
+    "necessary_pairs": 203978
+   },
+   "keys": 6000,
+   "J0": "745346333278502/44348798703428767",
+   "mixture": {
+    "i": "F",
+    "j": "Q",
+    "p": "39356288/44566807",
+    "q": "5210519/44566807",
+    "cost": 10018942,
+    "slack": 0,
+    "Z": "87041277997539404/44566807",
+    "vertices": 4
+   }
+  },
+  "A4": {
+   "counts": {
+    "permits_checked": 472429,
+    "methods": 30000,
+    "microsteps": 475388,
+    "intervals": 1329030,
+    "slots": 439053,
+    "necessary_pairs": 165514
+   },
+   "keys": 6000,
+   "J0": "650410538710064/32273019403354575",
+   "mixture": {
+    "i": "F",
+    "j": "Q",
+    "p": "32960747/37147350",
+    "q": "4186603/37147350",
+    "cost": 8061072,
+    "slack": 0,
+    "Z": "31600366818812939/18573675",
+    "vertices": 4
+   }
+  },
+  "H1": {
+   "counts": {
+    "permits_checked": 682981,
+    "methods": 30000,
+    "microsteps": 666229,
+    "intervals": 1957098,
+    "slots": 622008,
+    "necessary_pairs": 241664
+   },
+   "keys": 6000,
+   "J0": "607083427813412/37804347075471629",
+   "mixture": {
+    "i": "F",
+    "j": "Q",
+    "p": "5577595/6784363",
+    "q": "1206768/6784363",
+    "cost": 20121737,
+    "slack": 0,
+    "Z": "36955921576109716/6784363",
+    "vertices": 4
+   }
+  },
+  "A1": {
+   "counts": {
+    "permits_checked": 608604,
+    "methods": 30000,
+    "microsteps": 604059,
+    "intervals": 1722795,
+    "slots": 554481,
+    "necessary_pairs": 213098
+   },
+   "keys": 6000,
+   "J0": "1077091922130750/42220086863203463",
+   "mixture": {
+    "i": "F",
+    "j": "Q",
+    "p": "33199119/38499196",
+    "q": "5300077/38499196",
+    "cost": 17531438,
+    "slack": 0,
+    "Z": "41081963979640007/9624799",
+    "vertices": 4
+   }
+  }
+ },
+ "synthetic": {
+  "binary": 65536,
+  "methods": [
+   "Q1",
+   "D_F",
+   "D_Q1",
+   "D_Q",
+   "D_R",
+   "P4_F",
+   "P4_Q1",
+   "P4_Q"
+  ],
+  "prior_examples": {
+   "G": [
+    350,
+    650,
+    10
+   ],
+   "F": [
+    339,
+    669,
+    10
+   ],
+   "R": [
+    335,
+    680,
+    10
+   ]
+  },
+  "simultaneous_crossing": 6,
+  "preflight": {
+   "mixture_cases": 5126,
+   "mappings": 64,
+   "bucket_patterns": 5,
+   "vertices": 8,
+   "audit": {
+    "events": 340,
+    "slots": 675,
+    "methods": 32,
+    "triggered": 21,
+    "necessary": 624
+   }
+  }
+ },
+ "evidence": "Independent traces and service intervals bound by private locks. Release compares all 532 canonical mixtures, 32 vertex solves, 73 point vectors per cell, gates and risks.",
+ "first_real_conflict": null,
+ "repairs": [
+  "First synthetic invariance fixture changed slot 6 also arriving at t=12. Preserve through 6, vary hidden 1 and 7+. Original failure retained locally. Engines unchanged."
+ ],
+ "failures": [
+  {
+   "stage": "synthetic",
+   "old_fixture": "ae7a5bb40c5c09aee1a2c53a9a5b3ba848f4ed40cf7619b85dc2b7f899d73ea0",
+   "error": "expected same history but masks 62 vs 30",
+   "before_private_decoding": true
+  }
+ ],
+ "counterexamples": "examples.csv and all repeat/ rows, including slower outcomes",
+ "unverified": [
+  "hardware and switching implementation",
+  "accuracy or gold semantics",
+  "independent data",
+  "external scientific review"
+ ],
+ "sha256": {
+  "decision.csv": "99f3536134e4b7cb514d89ef320f59fb79aa84b5d7761c045e6933c17509e291",
+  "envelope.csv": "e7d229b7ffa1b6feafc9182a87bced898fe5409196e914d535f4d467d81a2047",
+  "examples.csv": "9ccefa5fba05080233f525f499b9633b17a80ccfe7796f01c36618959ccb1b98",
+  "FIELDS.md": "d9664d96dc17a8fb951d078987bf8ad5580b3d679cf997fedace656ff564581a",
+  "inputs.json": "9caf5ea63cf45e0066b831c284f519729ae0aab9fb3024298185d3a7c9fa52ae",
+  "leave_one_out.csv": "608a1a32f392b9047c186a56fd11ef60c118acc8f00d5ec30d11ddfdce4515df",
+  "mechanism.csv": "ed3fc76813422139b79daef8bb99654fafa6a4d872e01a66dc8e88e35db33f5a",
+  "mixtures.csv": "4e996382ca237462a7f1f0616510f3b5ccb39757d457ec91b3b59612efb45fcf",
+  "policies.csv": "edc68de14cc0d5816739a2fc4f76d084161c7328a02f48e1ac848191c1226c67",
+  "protocol.json": "92d71c3d0601d6661847a84bfa4449cd8055dad0a1efc58b013bc6bca4118f1c",
+  "question_pairs.csv": "52f14e95399a658edeea8ea0ff5e40d77dcc6d196c79e442e60eadf8b3f1b756",
+  "repeat/A1-b0.csv": "00279d0c7456340ee1c1650c9fafc32842bb575c270ee7fbdff039d14132e9e3",
+  "repeat/A1-b1.csv": "8dffaa74c2a6ff7c01163b6616dc28ae3ba65844b121ed08e4cf903afb558984",
+  "repeat/A1-b2.csv": "f1c00a95972248e32f6377be6e8d19f0c26783457580028a1a40bd0f6ff4b33a",
+  "repeat/A1-b3.csv": "732da25cc9f0a226f5c2078339ed111f2d012ac82e53602a48362e46b935afc3",
+  "repeat/A4-b0.csv": "b1093ac62904e14b2fb6cfa2f272c200fedde45b829152f0587c3ecd3eec17fa",
+  "repeat/A4-b1.csv": "7a7e7a5ceb4bb28a407b67a6adbe6057565c192f8929249bc6c54c36e98fab10",
+  "repeat/A4-b2.csv": "1cd2e57220c296e1d617a298aec2cd8852d6b06c508aa5e890bd2614de4250cd",
+  "repeat/A4-b3.csv": "a4642aeb96f646863d21549a8e5584cea5586c81e6cf4dfaca502bffc5a49617",
+  "repeat/H1-b0.csv": "6f469f08f4d278cd3852479fb66450463abf0bbdcbcc19c572a3cf1637962e3a",
+  "repeat/H1-b1.csv": "5f011a15e62373065273b608ff06034c0c5156aea290436e54596387eaa6e5d6",
+  "repeat/H1-b2.csv": "d776c199d3b33684aa50356ee47d4b5edbefb932fdf6c9f24f4a59baa4b36022",
+  "repeat/H1-b3.csv": "6ca20ae47dee9f22bbd0dad51078718ec45f1c0e33b156b95cb70d93e147449e",
+  "repeat/H4-b0.csv": "2012c024acd5fcf200ce52d9e4edf2c0289964c7d4a56a164509c3be05a76991",
+  "repeat/H4-b1.csv": "75d11b3f8b186adff8cb289c9fcfa5735c88f5a33742c072817cce291ee9ebb3",
+  "repeat/H4-b2.csv": "45cd498a36893e118d6504ef967df238847a0bc75be503b9ed96de21948c2c69",
+  "repeat/H4-b3.csv": "9e4d8b7156dbf892ee6837b219b0367d8196a91bf33ebc9a1e6b2ec83df769cd",
+  "risk.csv": "26c15fceaca87743e8ac0944ffe36da1b7b8813c08cc0babc7ea2e37ec39636f",
+  "strata.csv": "0f2785304f90e5d98e76d3b2b555de557dde724e3613005a739316c5f90f6c05",
+  "TASK.md": "ab83eeccf5bf043f36f3f06b90d27fd382a0eaa6f377e5f08e2cb475207995bf",
+  "transition.csv": "b611705d4367754f8eaaa360248a6e8f45c6250cc3c3f14f9c66bb74ae200826",
+  "REPORT.md": "b00e5df8598c1e41cf2a276d6b5fc0db423af0ee7b6b9a784640c97715b25cff"
+ }
+}

@@ -1,0 +1,308 @@
+{
+ "base": "c39f39effb8b3eb73a302291ba6de9079dca60e3",
+ "protocol": "92d71c3d0601d6661847a84bfa4449cd8055dad0a1efc58b013bc6bca4118f1c",
+ "prior": {
+  "anchors": {
+   "TASK.md": "17b0b73dc36c0be6df6c818c48b211f48aafc2333deebb329ae22a9f3ef27cd0",
+   "protocol.json": "9bffa2b8857a4736d23934eeafa75c0b32c50bd119529d27db7877e13eaf0361",
+   "inputs.json": "cd865a9df0ef5b118f27519d8297b5d566508c5bc0a04238da055ff49f4e9033",
+   "checks.json": "e91daf696a095f907775c45fb702210aaff677e065be5e6ce5c714ae1473f792",
+   "decision.csv": "b374670657d6fc7df4a387c0a82abce322b40a72b5e1b80aac501f1bfa4c2e51"
+  },
+  "history": {
+   "011": {
+    "counts": [
+     15,
+     28,
+     16,
+     7
+    ],
+    "locks": {
+     "aggregate.lock.json": "b5b5055f36ff711237e89215451036aa9cd882da8c740dca79dfb9a670855b2c",
+     "download.lock.json": "e2c1dd7fd7962f59b299223a170a7b858362ab97c43f89daf553be53b6f4ee61",
+     "paired.lock.json": "ab4bf162b4031a9f09eb612c9dccaf00f5e2d915c638dce60b3a3398b4885826",
+     "release.lock.json": "f3cbd0203cce9ab816883e55bb9bbfcb47cd32b5d21ecadcd39d201be98ee21c",
+     "schedule.lock.json": "f3dee8817f939a92f05fd2ac11b6d895ec7a22ee513958b2942122d9b31d66c3",
+     "tests.lock.json": "70881f0eead3ae17d7a4644589c7e7167eb0df06b132e42b94f429f9393d7ba8",
+     "verify.lock.json": "6c39a463a65e8712a309507d827a13050f2d71802e3decaba6a42fc1e907678f"
+    },
+    "receipt": "af0eb34f303ac3142a22dc14febb0cc10cbdd18f"
+   },
+   "012": {
+    "counts": [
+     16,
+     28,
+     16,
+     6
+    ],
+    "locks": {
+     "aggregate.lock.json": "5d8d6c4f65a067469e585788a5deb64437c75050f3577ebaab6f935dcb76dda8",
+     "paired.lock.json": "d98940ef6eae184ef28d26383b16990b44d6469091676023efe23ab1d9f16d3f",
+     "release.lock.json": "f657b17ef3214c030c1eca4d5bcdbf01ec3787cf4bbbef95f9a0a5ca69faa8ed",
+     "schedule.lock.json": "01a9883f1211fab31da9647a0a1f1dd7aea0052754f2d53b1e042f493f238827",
+     "tests.lock.json": "e77d11c55879a08d7d45ca1bce80893537c68dd62c0149e855177343848e9ba7",
+     "verify.lock.json": "c9b2c756a1dfda22a1c66df8c520f0d6b5a7748ead498ecb8dd734bd001d5bed"
+    },
+    "receipt": "2e24109932a118aedd81566244faacc6e345c1f0"
+   }
+  },
+  "permutation": "4604a169b10ae433c6d64f7d5e81c262265e3deaa0e50493fa93e1d697cb4d3d"
+ },
+ "source": "Dai et al. bec3c220b7cff337efa1bcba308318e74365eb7f via PLAN-B 011 and 012",
+ "reused": {
+  "H4": {
+   "questions": 30,
+   "keys": 6000,
+   "permutation": "4604a169b10ae433c6d64f7d5e81c262265e3deaa0e50493fa93e1d697cb4d3d",
+   "pool": "56626bfd3a31197644a81a99a73f48e3e83bceecf90e22747a70fbed3dc62bd3",
+   "permutations_matched": 3000
+  },
+  "A4": {
+   "questions": 30,
+   "keys": 6000,
+   "permutation": "4604a169b10ae433c6d64f7d5e81c262265e3deaa0e50493fa93e1d697cb4d3d",
+   "pool": "5c4d3c33ab2571d8f81cf774e43ab264a1554a4878e153447c4bea23192f6cb8",
+   "permutations_matched": 3000
+  },
+  "H1": {
+   "questions": 30,
+   "keys": 6000,
+   "permutation": "4604a169b10ae433c6d64f7d5e81c262265e3deaa0e50493fa93e1d697cb4d3d",
+   "pool": "2cf948ac2d7d8888487782859440c66d3ccaf1c5783e03b62fd5b12280ab0779",
+   "permutations_matched": 3000
+  },
+  "A1": {
+   "questions": 30,
+   "keys": 6000,
+   "permutation": "4604a169b10ae433c6d64f7d5e81c262265e3deaa0e50493fa93e1d697cb4d3d",
+   "pool": "e62b80103d1fafc4add07d57600009cdde3971d81ab469edd86630d4946ae919",
+   "permutations_matched": 3000
+  }
+ },
+ "locks": {
+  "aggregate.lock.json": {
+   "sha256": "39dd798192b68157c5f328f8293fb87db77e77b809b9708941163298d5591aff",
+   "time": "2026-12-26T01:29:09.418373+08:00"
+  },
+  "paired.lock.json": {
+   "sha256": "d1594d10f9fa4bc6cf695131a25fc811e21b830e082b4a7e3ad3e2ce2f6553f4",
+   "time": "2026-12-26T01:26:45.009151+08:00"
+  },
+  "release.lock.json": {
+   "sha256": "b42f132d8daf9e1047ac90157e55cdfe469ddab01651a4fdb48d0c79b9a2e510",
+   "time": "2026-12-26T01:29:18.620176+08:00"
+  },
+  "restore.lock.json": {
+   "sha256": "39c1ba23c8fd50786eb8b695678685d22e9f1d476b3338cff8ace611ce9877ad",
+   "time": "2026-12-26T01:27:06.071615+08:00"
+  },
+  "schedule.lock.json": {
+   "sha256": "5cbecf712b542c407733ae240b8079f844f29266468c9cd054901e0e6d2cc194",
+   "time": "2026-12-26T01:27:41.074484+08:00"
+  },
+  "tests.lock.json": {
+   "sha256": "7caf2222ee6a1ab44d572912aa24e2acfe3d22ab3512cee06da65e52ad754a5c",
+   "time": "2026-12-26T01:21:06.367451+08:00"
+  },
+  "verify.lock.json": {
+   "sha256": "ad6fc3c63b9ae9266dfee723b49a467a26f6ead201b8512380b6aa804b2cba65",
+   "time": "2026-12-26T01:29:04.696994+08:00"
+  }
+ },
+ "shards": [
+  {
+   "file": "repeat/A1-b0.csv",
+   "rows": 1500,
+   "sha256": "00279d0c7456340ee1c1650c9fafc32842bb575c270ee7fbdff039d14132e9e3",
+   "bytes": 1100884
+  },
+  {
+   "file": "repeat/A1-b1.csv",
+   "rows": 1500,
+   "sha256": "8dffaa74c2a6ff7c01163b6616dc28ae3ba65844b121ed08e4cf903afb558984",
+   "bytes": 1101337
+  },
+  {
+   "file": "repeat/A1-b2.csv",
+   "rows": 1500,
+   "sha256": "f1c00a95972248e32f6377be6e8d19f0c26783457580028a1a40bd0f6ff4b33a",
+   "bytes": 1103766
+  },
+  {
+   "file": "repeat/A1-b3.csv",
+   "rows": 1500,
+   "sha256": "732da25cc9f0a226f5c2078339ed111f2d012ac82e53602a48362e46b935afc3",
+   "bytes": 1101473
+  },
+  {
+   "file": "repeat/A4-b0.csv",
+   "rows": 1500,
+   "sha256": "b1093ac62904e14b2fb6cfa2f272c200fedde45b829152f0587c3ecd3eec17fa",
+   "bytes": 1023930
+  },
+  {
+   "file": "repeat/A4-b1.csv",
+   "rows": 1500,
+   "sha256": "7a7e7a5ceb4bb28a407b67a6adbe6057565c192f8929249bc6c54c36e98fab10",
+   "bytes": 1027090
+  },
+  {
+   "file": "repeat/A4-b2.csv",
+   "rows": 1500,
+   "sha256": "1cd2e57220c296e1d617a298aec2cd8852d6b06c508aa5e890bd2614de4250cd",
+   "bytes": 1026003
+  },
+  {
+   "file": "repeat/A4-b3.csv",
+   "rows": 1500,
+   "sha256": "a4642aeb96f646863d21549a8e5584cea5586c81e6cf4dfaca502bffc5a49617",
+   "bytes": 1026472
+  },
+  {
+   "file": "repeat/H1-b0.csv",
+   "rows": 1500,
+   "sha256": "6f469f08f4d278cd3852479fb66450463abf0bbdcbcc19c572a3cf1637962e3a",
+   "bytes": 1104821
+  },
+  {
+   "file": "repeat/H1-b1.csv",
+   "rows": 1500,
+   "sha256": "5f011a15e62373065273b608ff06034c0c5156aea290436e54596387eaa6e5d6",
+   "bytes": 1105024
+  },
+  {
+   "file": "repeat/H1-b2.csv",
+   "rows": 1500,
+   "sha256": "d776c199d3b33684aa50356ee47d4b5edbefb932fdf6c9f24f4a59baa4b36022",
+   "bytes": 1107284
+  },
+  {
+   "file": "repeat/H1-b3.csv",
+   "rows": 1500,
+   "sha256": "6ca20ae47dee9f22bbd0dad51078718ec45f1c0e33b156b95cb70d93e147449e",
+   "bytes": 1108848
+  },
+  {
+   "file": "repeat/H4-b0.csv",
+   "rows": 1500,
+   "sha256": "2012c024acd5fcf200ce52d9e4edf2c0289964c7d4a56a164509c3be05a76991",
+   "bytes": 1052029
+  },
+  {
+   "file": "repeat/H4-b1.csv",
+   "rows": 1500,
+   "sha256": "75d11b3f8b186adff8cb289c9fcfa5735c88f5a33742c072817cce291ee9ebb3",
+   "bytes": 1054361
+  },
+  {
+   "file": "repeat/H4-b2.csv",
+   "rows": 1500,
+   "sha256": "45cd498a36893e118d6504ef967df238847a0bc75be503b9ed96de21948c2c69",
+   "bytes": 1057546
+  },
+  {
+   "file": "repeat/H4-b3.csv",
+   "rows": 1500,
+   "sha256": "9e4d8b7156dbf892ee6837b219b0367d8196a91bf33ebc9a1e6b2ec83df769cd",
+   "bytes": 1056134
+  }
+ ],
+ "commands": [
+  "python -B src/013/synthetic.py",
+  "python -B tests/013/preflight.py",
+  "python -B src/013/pair.py",
+  "python -B src/013/restore.py",
+  "python -B src/013/schedule.py",
+  "python -B src/013/verify.py",
+  "python -B src/013/aggregate.py",
+  "python -B src/013/release.py",
+  "python -B src/013/rebuild.py"
+ ],
+ "timing": {
+  "aggregate": {
+   "start": "2026-12-26T01:29:05.013064+08:00",
+   "status": "ok",
+   "seconds": 4.414038900053129,
+   "cpu": 4.28125,
+   "peak_working_set": 53403648,
+   "logical_cores": 4
+  },
+  "pair": {
+   "start": "2026-12-26T01:26:44.211119+08:00",
+   "status": "ok",
+   "seconds": 0.8029062999412417,
+   "cpu": 0.578125,
+   "peak_working_set": 46702592,
+   "logical_cores": 4
+  },
+  "rebuild": {
+   "start": "2026-12-26T01:29:18.897465+08:00",
+   "status": "ok",
+   "seconds": 8.887742100050673,
+   "cpu": 8.828125,
+   "peak_working_set": 88862720,
+   "logical_cores": 4
+  },
+  "release": {
+   "start": "2026-12-26T01:29:09.518448+08:00",
+   "status": "ok",
+   "seconds": 9.283684600144625,
+   "cpu": 8.921875,
+   "peak_working_set": 92471296,
+   "logical_cores": 4
+  },
+  "restore": {
+   "start": "2026-12-26T01:26:45.106849+08:00",
+   "status": "ok",
+   "seconds": 20.97263880004175,
+   "cpu": 17.640625,
+   "peak_working_set": 55128064,
+   "logical_cores": 4
+  },
+  "schedule": {
+   "start": "2026-12-26T01:27:06.177597+08:00",
+   "status": "ok",
+   "seconds": 35.05498300003819,
+   "cpu": 34.546875,
+   "peak_working_set": 29040640,
+   "logical_cores": 4
+  },
+  "synthetic": {
+   "start": "2026-12-26T01:19:48.220548+08:00",
+   "status": "ok",
+   "seconds": 78.1574488999322,
+   "cpu": 77.03125,
+   "peak_working_set": 24428544,
+   "logical_cores": 4
+  },
+  "verify": {
+   "start": "2026-12-26T01:27:41.326267+08:00",
+   "status": "ok",
+   "seconds": 83.5642979000695,
+   "cpu": 81.984375,
+   "peak_working_set": 83193856,
+   "logical_cores": 4
+  },
+  "first_fixture": {
+   "start": "2026-12-26T01:19:28.891298+08:00",
+   "status": "error",
+   "seconds": 0.4319831000175327,
+   "cpu": 0.296875,
+   "peak_working_set": 23785472,
+   "logical_cores": 4
+  }
+ },
+ "resources": {
+  "wall": 241.56972360028885,
+  "cpu": 234.109375,
+  "peak_bytes": 92471296,
+  "cores": 4,
+  "disk_at_audit": 194485046,
+  "CNY": 0,
+  "download_bytes_excluding_project_git": 0,
+  "measured": "2026-12-26T01:29:49.125109+08:00",
+  "preflight_seconds": 0.10446460009552538,
+  "note": "Measured runpy stages including initial fixture attempt. Peak is maximum per measured parent process. Restore wall includes 012 read-only subprocess, CPU excludes it. Separate preflight. Excludes editing, Git and documentation."
+ },
+ "scope": "Only locked 011 four pools and permutations and corresponding 011/012 evidence. No gold, network data or inference."
+}
