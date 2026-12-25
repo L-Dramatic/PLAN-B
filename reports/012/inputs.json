@@ -1,0 +1,297 @@
+{
+ "base": "094a87d735a4912fc5e947c87b0685bf1807e408",
+ "protocol": "9bffa2b8857a4736d23934eeafa75c0b32c50bd119529d27db7877e13eaf0361",
+ "prior": {
+  "anchors": {
+   "TASK.md": "39b8d3a49007da1ebef2ffb45d9cf68102552549d8cff12382a9bfc012bae919",
+   "protocol.json": "e56a43fe40dfe7b2609ef704fcda224678e18028e92d14d7d8ebf532e1d373c9",
+   "inputs.json": "4cdac61e1e2cdc28e3f816c314523522d31297f1df8e12fcab6e213368d1bcc0",
+   "checks.json": "23ae650e7b6bb7b28659025a2cc9aa392cd4a87bca1a5634170e49374e482508"
+  },
+  "locks": {
+   "aggregate.lock.json": "b5b5055f36ff711237e89215451036aa9cd882da8c740dca79dfb9a670855b2c",
+   "download.lock.json": "e2c1dd7fd7962f59b299223a170a7b858362ab97c43f89daf553be53b6f4ee61",
+   "paired.lock.json": "ab4bf162b4031a9f09eb612c9dccaf00f5e2d915c638dce60b3a3398b4885826",
+   "release.lock.json": "f3cbd0203cce9ab816883e55bb9bbfcb47cd32b5d21ecadcd39d201be98ee21c",
+   "schedule.lock.json": "f3dee8817f939a92f05fd2ac11b6d895ec7a22ee513958b2942122d9b31d66c3",
+   "tests.lock.json": "70881f0eead3ae17d7a4644589c7e7167eb0df06b132e42b94f429f9393d7ba8",
+   "verify.lock.json": "6c39a463a65e8712a309507d827a13050f2d71802e3decaba6a42fc1e907678f"
+  },
+  "manifest": 28,
+  "permutation": "4604a169b10ae433c6d64f7d5e81c262265e3deaa0e50493fa93e1d697cb4d3d",
+  "frozen": 15,
+  "shards": 16,
+  "prior": "af0eb34f303ac3142a22dc14febb0cc10cbdd18f"
+ },
+ "source": {
+  "H4": {
+   "url": "https://raw.githubusercontent.com/RunpengDai/RL-Guided-Adaptive-Sampling/bec3c220b7cff337efa1bcba308318e74365eb7f/raw_data/Qwen3-4B-Instruct-2507/hmmt_feb_2025/processed.json",
+   "contents": "https://api.github.com/repos/RunpengDai/RL-Guided-Adaptive-Sampling/contents/raw_data/Qwen3-4B-Instruct-2507/hmmt_feb_2025?ref=bec3c220b7cff337efa1bcba308318e74365eb7f",
+   "verified": "2026-12-25T05:51:43.193021+08:00",
+   "size": 118690,
+   "git_blob": "7ef59bc8f59bbdf7fcd29881f3fe9b173eec6d8e",
+   "contents_blob": "7ef59bc8f59bbdf7fcd29881f3fe9b173eec6d8e",
+   "sha256": "6c5a901f16cb01e788861a3eb301a0f5b7914c72b0f3863f9e49cadeb9736b68"
+  },
+  "A4": {
+   "url": "https://raw.githubusercontent.com/RunpengDai/RL-Guided-Adaptive-Sampling/bec3c220b7cff337efa1bcba308318e74365eb7f/raw_data/Qwen3-4B-Instruct-2507/APO_AIME24/processed.json",
+   "contents": "https://api.github.com/repos/RunpengDai/RL-Guided-Adaptive-Sampling/contents/raw_data/Qwen3-4B-Instruct-2507/APO_AIME24?ref=bec3c220b7cff337efa1bcba308318e74365eb7f",
+   "verified": "2026-12-25T05:51:45.555755+08:00",
+   "size": 108770,
+   "git_blob": "3b3dd6058caeaa64051b2079444effc452245fa8",
+   "contents_blob": "3b3dd6058caeaa64051b2079444effc452245fa8",
+   "sha256": "6dc9ac41b13d39491f7340f76c4b0e5769bb60b04506205205df0b4fc44fa3dc"
+  },
+  "H1": {
+   "url": "https://raw.githubusercontent.com/RunpengDai/RL-Guided-Adaptive-Sampling/bec3c220b7cff337efa1bcba308318e74365eb7f/raw_data/Qwen3-1.7B/hmmt_feb_2025/processed.json",
+   "contents": "https://api.github.com/repos/RunpengDai/RL-Guided-Adaptive-Sampling/contents/raw_data/Qwen3-1.7B/hmmt_feb_2025?ref=bec3c220b7cff337efa1bcba308318e74365eb7f",
+   "verified": "2026-12-25T05:51:47.809077+08:00",
+   "size": 121254,
+   "git_blob": "38170fd8ad11f0aacef00b7ae0e6b8d000006b2d",
+   "contents_blob": "38170fd8ad11f0aacef00b7ae0e6b8d000006b2d",
+   "sha256": "f86ec3852e6b6ef93d79c2d0a7ce3a9afc91579438fb86ec31745e09965221d8"
+  },
+  "A1": {
+   "url": "https://raw.githubusercontent.com/RunpengDai/RL-Guided-Adaptive-Sampling/bec3c220b7cff337efa1bcba308318e74365eb7f/raw_data/Qwen3-1.7B/APO_AIME24/processed.json",
+   "contents": "https://api.github.com/repos/RunpengDai/RL-Guided-Adaptive-Sampling/contents/raw_data/Qwen3-1.7B/APO_AIME24?ref=bec3c220b7cff337efa1bcba308318e74365eb7f",
+   "verified": "2026-12-25T05:51:50.070225+08:00",
+   "size": 111794,
+   "git_blob": "4f76d5232a2c945dc605fa3d79bb29ddc6ac3635",
+   "contents_blob": "4f76d5232a2c945dc605fa3d79bb29ddc6ac3635",
+   "sha256": "7c64099d5f1501d98c78b3ee080b7068106ed5b14c9e66c5d0acb1276933ee37"
+  }
+ },
+ "reused": {
+  "H4": {
+   "questions": 30,
+   "keys": 6000,
+   "permutation": "4604a169b10ae433c6d64f7d5e81c262265e3deaa0e50493fa93e1d697cb4d3d",
+   "pool": "56626bfd3a31197644a81a99a73f48e3e83bceecf90e22747a70fbed3dc62bd3",
+   "permutations_matched": 3000
+  },
+  "A4": {
+   "questions": 30,
+   "keys": 6000,
+   "permutation": "4604a169b10ae433c6d64f7d5e81c262265e3deaa0e50493fa93e1d697cb4d3d",
+   "pool": "5c4d3c33ab2571d8f81cf774e43ab264a1554a4878e153447c4bea23192f6cb8",
+   "permutations_matched": 3000
+  },
+  "H1": {
+   "questions": 30,
+   "keys": 6000,
+   "permutation": "4604a169b10ae433c6d64f7d5e81c262265e3deaa0e50493fa93e1d697cb4d3d",
+   "pool": "2cf948ac2d7d8888487782859440c66d3ccaf1c5783e03b62fd5b12280ab0779",
+   "permutations_matched": 3000
+  },
+  "A1": {
+   "questions": 30,
+   "keys": 6000,
+   "permutation": "4604a169b10ae433c6d64f7d5e81c262265e3deaa0e50493fa93e1d697cb4d3d",
+   "pool": "e62b80103d1fafc4add07d57600009cdde3971d81ab469edd86630d4946ae919",
+   "permutations_matched": 3000
+  }
+ },
+ "locks": {
+  "aggregate.lock.json": {
+   "sha256": "5d8d6c4f65a067469e585788a5deb64437c75050f3577ebaab6f935dcb76dda8",
+   "time": "2026-12-25T18:03:08.631917+08:00"
+  },
+  "paired.lock.json": {
+   "sha256": "d98940ef6eae184ef28d26383b16990b44d6469091676023efe23ab1d9f16d3f",
+   "time": "2026-12-25T18:01:40.216033+08:00"
+  },
+  "release.lock.json": {
+   "sha256": "f657b17ef3214c030c1eca4d5bcdbf01ec3787cf4bbbef95f9a0a5ca69faa8ed",
+   "time": "2026-12-25T18:03:12.833313+08:00"
+  },
+  "schedule.lock.json": {
+   "sha256": "01a9883f1211fab31da9647a0a1f1dd7aea0052754f2d53b1e042f493f238827",
+   "time": "2026-12-25T18:02:06.417421+08:00"
+  },
+  "tests.lock.json": {
+   "sha256": "e77d11c55879a08d7d45ca1bce80893537c68dd62c0149e855177343848e9ba7",
+   "time": "2026-12-25T17:57:39.985979+08:00"
+  },
+  "verify.lock.json": {
+   "sha256": "c9b2c756a1dfda22a1c66df8c520f0d6b5a7748ead498ecb8dd734bd001d5bed",
+   "time": "2026-12-25T18:03:05.795458+08:00"
+  }
+ },
+ "shards": [
+  {
+   "file": "repeat/A1-b0.csv",
+   "rows": 1500,
+   "sha256": "1c0f8c885c898702f26cee2947503b84a7fbc1179b0165cb133544fd5a26f76d",
+   "bytes": 745846
+  },
+  {
+   "file": "repeat/A1-b1.csv",
+   "rows": 1500,
+   "sha256": "e5c516dd8c345873a51fd39a134203fba82120ec3a3fbe58eec322d17b1a5266",
+   "bytes": 746332
+  },
+  {
+   "file": "repeat/A1-b2.csv",
+   "rows": 1500,
+   "sha256": "c5c078fe16a90da5460c066cc2f2c1575b72124cdde53da361ada273ebd2adc1",
+   "bytes": 747588
+  },
+  {
+   "file": "repeat/A1-b3.csv",
+   "rows": 1500,
+   "sha256": "aa8d882192d6a281b76c191037f138bf059f5baaa19a048528ba3809f515cb7e",
+   "bytes": 746921
+  },
+  {
+   "file": "repeat/A4-b0.csv",
+   "rows": 1500,
+   "sha256": "3d5153a529195e0595b3f71186d7fb79e4a70652b03ef9c87a34c6270d929f63",
+   "bytes": 699651
+  },
+  {
+   "file": "repeat/A4-b1.csv",
+   "rows": 1500,
+   "sha256": "cab30137238e581c59b52623587bf27076df85d9f23625a4b05f1d27eaa78d43",
+   "bytes": 701618
+  },
+  {
+   "file": "repeat/A4-b2.csv",
+   "rows": 1500,
+   "sha256": "d991d974758101273cc5ac6b6f24031c412093b5033ff1e6f04ac8352c6b288b",
+   "bytes": 700887
+  },
+  {
+   "file": "repeat/A4-b3.csv",
+   "rows": 1500,
+   "sha256": "549486161149412372e50e26bc0f00162f98984b017c7b910dc96df987410247",
+   "bytes": 701030
+  },
+  {
+   "file": "repeat/H1-b0.csv",
+   "rows": 1500,
+   "sha256": "9b14f40c4ff4fc313526232e3f9b3fc254e84d1b2700e50f8946c6e76f2e8dc5",
+   "bytes": 748964
+  },
+  {
+   "file": "repeat/H1-b1.csv",
+   "rows": 1500,
+   "sha256": "783ed4a04f6814f1567661dfb1b75c521dd59fb22ec6c479c3c711564fb1cc40",
+   "bytes": 749727
+  },
+  {
+   "file": "repeat/H1-b2.csv",
+   "rows": 1500,
+   "sha256": "36e2a4e1484be3c0df2880d30526a1aa10f5e9d46abbee24294bd8e07b71b212",
+   "bytes": 751621
+  },
+  {
+   "file": "repeat/H1-b3.csv",
+   "rows": 1500,
+   "sha256": "03389e24e67c1854d84886763a7e31aa9cb98eaaaed47ff90a498843dd8b940d",
+   "bytes": 751625
+  },
+  {
+   "file": "repeat/H4-b0.csv",
+   "rows": 1500,
+   "sha256": "b0f40c19af1ad713533b7e9d98a7dbac244961a6bdba15c5a9ebeee7de347ba5",
+   "bytes": 715648
+  },
+  {
+   "file": "repeat/H4-b1.csv",
+   "rows": 1500,
+   "sha256": "6e09b63f75ae8ee8e4663d300d665428e8254d97e100ae7a4795177bba1c8ee7",
+   "bytes": 717326
+  },
+  {
+   "file": "repeat/H4-b2.csv",
+   "rows": 1500,
+   "sha256": "3e8163aa7f85bbc157c38b4fe485a7af30acef0164aea462d71e720218f17842",
+   "bytes": 718448
+  },
+  {
+   "file": "repeat/H4-b3.csv",
+   "rows": 1500,
+   "sha256": "de37e56d6e7035eeb2fd9dcc7cecdf4219523187de245b53131af0826b179397",
+   "bytes": 718043
+  }
+ ],
+ "commands": [
+  "python -B src/012/synthetic.py",
+  "python -B tests/012/preflight.py",
+  "python -B src/012/pair.py",
+  "python -B src/012/schedule.py",
+  "python -B src/012/verify.py",
+  "python -B src/012/aggregate.py",
+  "python -B src/012/release.py",
+  "python -B src/012/rebuild.py"
+ ],
+ "timing": {
+  "aggregate": {
+   "start": "2026-12-25T18:03:06.114892+08:00",
+   "status": "ok",
+   "seconds": 2.526433299994096,
+   "cpu": 2.453125,
+   "peak_working_set": 39849984,
+   "logical_cores": 4
+  },
+  "pair": {
+   "start": "2026-12-25T18:01:39.474476+08:00",
+   "status": "ok",
+   "seconds": 0.7491782999131829,
+   "cpu": 0.5625,
+   "peak_working_set": 46268416,
+   "logical_cores": 4
+  },
+  "rebuild": {
+   "start": "2026-12-25T18:03:13.088066+08:00",
+   "status": "ok",
+   "seconds": 3.8667381000705063,
+   "cpu": 3.890625,
+   "peak_working_set": 68583424,
+   "logical_cores": 4
+  },
+  "release": {
+   "start": "2026-12-25T18:03:08.742222+08:00",
+   "status": "ok",
+   "seconds": 4.246942400000989,
+   "cpu": 4.0,
+   "peak_working_set": 71811072,
+   "logical_cores": 4
+  },
+  "schedule": {
+   "start": "2026-12-25T18:01:40.324974+08:00",
+   "status": "ok",
+   "seconds": 26.247640599962324,
+   "cpu": 25.65625,
+   "peak_working_set": 29102080,
+   "logical_cores": 4
+  },
+  "synthetic": {
+   "start": "2026-12-25T17:56:44.270235+08:00",
+   "status": "ok",
+   "seconds": 55.7233779001981,
+   "cpu": 54.421875,
+   "peak_working_set": 23629824,
+   "logical_cores": 4
+  },
+  "verify": {
+   "start": "2026-12-25T18:02:06.663543+08:00",
+   "status": "ok",
+   "seconds": 59.33575559989549,
+   "cpu": 58.359375,
+   "peak_working_set": 57303040,
+   "logical_cores": 4
+  }
+ },
+ "resources": {
+  "wall": 152.6960662000347,
+  "cpu": 149.34375,
+  "peak_bytes": 71811072,
+  "cores": 4,
+  "disk_at_audit": 174228533,
+  "CNY": 0,
+  "download_bytes_excluding_project_git": 0,
+  "measured": "2026-12-25T18:04:24.026356+08:00"
+ },
+ "scope": "Only locked 011 pools and permutations decoded. Raw files hashed only. P descriptive only. No gold, network data or inference."
+}

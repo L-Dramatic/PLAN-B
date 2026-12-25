@@ -1,0 +1,87 @@
+{
+ "round": "PLAN-B 012 v1.0",
+ "base": "094a87d735a4912fc5e947c87b0685bf1807e408",
+ "start": "2026-12-25T17:53:53+08:00",
+ "authority": "Researcher authorized TASK.md sections 1-7. Frozen verbatim. No changes to historical judgments.",
+ "prior": "011 reused development cells. H4 7.451811%, H1 3.506929%, H4 floor 3.441388%, primary passed. Hardware paused. No 012 real effects seen.",
+ "history": {
+  "anchors": {
+   "TASK.md": "39b8d3a49007da1ebef2ffb45d9cf68102552549d8cff12382a9bfc012bae919",
+   "protocol.json": "e56a43fe40dfe7b2609ef704fcda224678e18028e92d14d7d8ebf532e1d373c9",
+   "inputs.json": "4cdac61e1e2cdc28e3f816c314523522d31297f1df8e12fcab6e213368d1bcc0",
+   "checks.json": "23ae650e7b6bb7b28659025a2cc9aa392cd4a87bca1a5634170e49374e482508"
+  },
+  "locks": {
+   "aggregate.lock.json": "b5b5055f36ff711237e89215451036aa9cd882da8c740dca79dfb9a670855b2c",
+   "download.lock.json": "e2c1dd7fd7962f59b299223a170a7b858362ab97c43f89daf553be53b6f4ee61",
+   "paired.lock.json": "ab4bf162b4031a9f09eb612c9dccaf00f5e2d915c638dce60b3a3398b4885826",
+   "release.lock.json": "f3cbd0203cce9ab816883e55bb9bbfcb47cd32b5d21ecadcd39d201be98ee21c",
+   "schedule.lock.json": "f3dee8817f939a92f05fd2ac11b6d895ec7a22ee513958b2942122d9b31d66c3",
+   "tests.lock.json": "70881f0eead3ae17d7a4644589c7e7167eb0df06b132e42b94f429f9393d7ba8",
+   "verify.lock.json": "6c39a463a65e8712a309507d827a13050f2d71802e3decaba6a42fc1e907678f"
+  },
+  "manifest": 28,
+  "permutation": "4604a169b10ae433c6d64f7d5e81c262265e3deaa0e50493fa93e1d697cb4d3d",
+  "frozen": 15,
+  "shards": 16,
+  "prior": "af0eb34f303ac3142a22dc14febb0cc10cbdd18f"
+ },
+ "frozen": {
+  "src/012/aggregate.py": "09a14a11ff1459ef986b3729e980f96fdc8a7e1916d786b315f4008e7cc7f982",
+  "src/012/alternate.py": "25fe306bf89faa95b27e90fdaeb477236d148a1c489e125a72879ad546322a99",
+  "src/012/curves.py": "760fe41af7ca943a0577c6a1556686931a0b85c81ae23201625b845052ad3356",
+  "src/012/pair.py": "7062fc9a4955e50829d34908173dfeac96d8c6bd2160677b2a197fe13bd07c45",
+  "src/012/planes.py": "4fc56facbbbfd26cbb0307d4c71d442a58437fb38287b5ce875e88b11c6554b3",
+  "src/012/primary.py": "706954b4ba1e38671873e9c27d3b5fa4cb920b7970be7c1024f7c4895ef1f9a6",
+  "src/012/rebuild.py": "85962b7f6746ebc00e2f007b8a1fbc4fc7498efd5d796b0dac92f236c704758c",
+  "src/012/release.py": "bde1df565eb6318ac96a68920d4c6ea1fb7c3f4393ad332205ef78f38b585de0",
+  "src/012/schedule.py": "3bc8da116eba7f3d7483f0e06060a97b55b5cfa1b67f86c1813a5aa439e30b22",
+  "src/012/simplex.py": "e4cfd7cb279859b26a52a6ebac2dfe7e1491493b8aad39c355a5f48200f95ca2",
+  "src/012/store.py": "2a15f432d3e861ff9c00c51485b8a5660e5617a6f69ae15ba94241c883ca0b69",
+  "src/012/synthetic.py": "c76b429ffec215fd9ef48a1252fdfb36a10fb69960d3b34b3086f7e85abe3e60",
+  "src/012/verify.py": "14f499d408a713163a56b10f86222eb52b2e4da4f51dd19cd408bbbfdf27b8ee",
+  "tests/012/preflight.py": "13a1343ebc425efcd57ce3418c9efa4bc109f64007f83165baa15a69b69fa4ce",
+  "tests/012/ticks.py": "843702b261b1e65edfad6b7b8a44991a773d2957d23f03aa5b4d01c93e4cc318",
+  "reports/012/TASK.md": "17b0b73dc36c0be6df6c818c48b211f48aafc2333deebb329ae22a9f3ef27cd0"
+ },
+ "tests_lock": "e77d11c55879a08d7d45ca1bce80893537c68dd62c0149e855177343848e9ba7",
+ "test_time": "2026-12-25T17:57:39.985317+08:00",
+ "preflight": "b3d5a7f358a87ad46537a9b0da6c5ebbd04d153f1bb91a8c0b2e5159fac68e08",
+ "preflight_time": "2026-12-25T18:01:10.507722+08:00",
+ "environment": {
+  "python": "3.14.0",
+  "numpy": "2.3.5",
+  "os": "Windows",
+  "threads": 1
+ },
+ "input": "Only 011 locked pool and bin in H4,A4,H1,A1. Recreate RandomState(seed 0..99) once per cell seed, permutation(128) once per row in original order. Compare uint8 bytes. Use locked A[:32] B[32:64]. No gold or other pool, exact str including failures. All 30x200 rows per cell.",
+ "methods": "S0 private, original first threshold strictly >19/20 at n>=2 or cap32, first tie. G replicate, P descriptive 011 only. Q eager full cost through cancellation. F/R at most one tentative h+1 in idle capacity, quarantined until confirmed. Four active. Zero next microstep.",
+ "credit": "TASK 4.2-4.3 integer closure. Mandatory priority. B=floor(E/20) at natural nonterminal completion after promotions only. F debit S, R debit U. Pure exhaustion pauses without refresh. Same timestamp completes first. Preserve work, count all cancellations and paused service. Count every transition from paused to running including promotion.",
+ "safety": "All methods match serial first stop, winner, necessary slots. F/R launches <=n+1, 20X<=W and necessary completions no later than G. No future information. Full trace, service and second engine agreement.",
+ "clocks": "Z=4V+actual=5T. Auxiliary V, example T30, r=5/2 whole cell vertices only, no equal-work D test.",
+ "analysis": "Equal-question means within balanced cell. G,F,Q feasible singletons then GF,GQ,FQ strict cost crossings. Min Z with expected X<=X_R. Same weights within whole subset. Solve independently per cell, side, 30 omissions. Compare exact simplex vertices. No random draw. J=(Z_B-Z_R)/Z_G, A=(Z_G-Z_R)/Z_G, NA fails.",
+ "primary": "H4 alone, hard checks, J>=1/100, A>=1/50, both side J>0 and all 30 omissions J>0. Failure stops R.",
+ "direction": "Primary plus H1 and A4 J>0, H4 worst relative to G at r=5/2 positive. A1 directional only. No hardware.",
+ "diagnostics": "TASK 6.2 and 7. qid,side,n bands,ERR,nearest ranks 50/95/99, examples first qid seed side and maximum signed main-clock loss. Offset per resumption when A>0.",
+ "limits": {
+  "CNY": 0,
+  "logical": 4,
+  "GiB": 8,
+  "disk_GiB": 2,
+  "wall_seconds": 7200,
+  "offline_except_project_git": true
+ },
+ "stop": "Halt affected steps on leakage, conflict, missing or mismatched input, resource or fidelity failure. Preserve evidence. No retuning, additional method, inference, hardware or 013.",
+ "commands": [
+  "python -B src/012/synthetic.py",
+  "python -B tests/012/preflight.py",
+  "python -B src/012/pair.py",
+  "python -B src/012/schedule.py",
+  "python -B src/012/verify.py",
+  "python -B src/012/aggregate.py",
+  "python -B src/012/release.py",
+  "python -B src/012/rebuild.py"
+ ],
+ "wrapper": "Sequential runpy timer except preflight. Local snapshot after tests, before pairing.",
+ "frozen_at": "2026-12-25T18:01:39.368330+08:00"
+}

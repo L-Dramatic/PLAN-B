@@ -1,0 +1,832 @@
+{
+ "passed": true,
+ "scope": "implementation and independent numerical audit",
+ "checks": [
+  {
+   "test": "original bytes SHA256",
+   "expected": "17b0b73dc36c0be6df6c818c48b211f48aafc2333deebb329ae22a9f3ef27cd0",
+   "actual": "17b0b73dc36c0be6df6c818c48b211f48aafc2333deebb329ae22a9f3ef27cd0",
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "011 anchors frozen manifest shards locks",
+   "expected": [
+    4,
+    15,
+    28,
+    16,
+    7
+   ],
+   "actual": [
+    4,
+    15,
+    28,
+    16,
+    7
+   ],
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "8-slot binary paths three clocks",
+   "expected": 65536,
+   "actual": 65536,
+   "passed": true,
+   "evidence": "tests/012/ticks.py"
+  },
+  {
+   "test": "synthetic simplex, traces, envelope",
+   "expected": {
+    "mixture_cases": 512,
+    "event_cases": 20,
+    "vertices": 8
+   },
+   "actual": {
+    "mixture_cases": 512,
+    "event_cases": 20,
+    "vertices": 8
+   },
+   "passed": true,
+   "evidence": "tests/012/preflight.py"
+  },
+  {
+   "test": "tested bytes",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "stage order",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "all timer stages",
+   "expected": 7,
+   "actual": 7,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "permutation byte matches",
+   "expected": 12000,
+   "actual": 12000,
+   "passed": true,
+   "evidence": "paired.lock.json"
+  },
+  {
+   "test": "paths, methods",
+   "expected": [
+    24000,
+    120000
+   ],
+   "actual": [
+    24000,
+    120000
+   ],
+   "passed": true,
+   "evidence": "verify.lock.json"
+  },
+  {
+   "test": "published rows",
+   "expected": 24000,
+   "actual": 24000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "all private and public tables exact",
+   "expected": 24,
+   "actual": 24,
+   "passed": true,
+   "evidence": "release.lock.json"
+  },
+  {
+   "test": "read-only rebuild exact tables",
+   "expected": 8,
+   "actual": 8,
+   "passed": true,
+   "evidence": "src/012/rebuild.py"
+  },
+  {
+   "test": "H4 ordered prior keys and serial amounts plus G occupancy",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 distinct keys",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 independently compared necessary completions",
+   "expected": 203978,
+   "actual": 203978,
+   "passed": true,
+   "evidence": "verify.lock.json"
+  },
+  {
+   "test": "H4 G stop, winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 G settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 F stop, winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 F settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 F credit, single slot, completion dominance",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 R stop, winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 R settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 R credit, single slot, completion dominance",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 Q stop, winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 Q settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 simplex vertices",
+   "expected": 132,
+   "actual": 132,
+   "passed": true,
+   "evidence": "mixtures.csv"
+  },
+  {
+   "test": "H4 exact J and A",
+   "expected": [
+    "745346333278502/44348798703428767",
+    "35306681/995108281"
+   ],
+   "actual": [
+    "745346333278502/44348798703428767",
+    "35306681/995108281"
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "H4 agreement on each test",
+   "expected": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "actual": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "H4 minimum curve",
+   "expected": "47849807/1915799622",
+   "actual": "47849807/1915799622",
+   "passed": true,
+   "evidence": "envelope.csv"
+  },
+  {
+   "test": "H4 deletion J",
+   "expected": 30,
+   "actual": 30,
+   "passed": true,
+   "evidence": "leave_one_out.csv"
+  },
+  {
+   "test": "A4 ordered prior keys and serial amounts plus G occupancy",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 distinct keys",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 independently compared necessary completions",
+   "expected": 165514,
+   "actual": 165514,
+   "passed": true,
+   "evidence": "verify.lock.json"
+  },
+  {
+   "test": "A4 G stop, winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 G settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 F stop, winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 F settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 F credit, single slot, completion dominance",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 R stop, winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 R settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 R credit, single slot, completion dominance",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 Q stop, winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 Q settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 simplex vertices",
+   "expected": 132,
+   "actual": 132,
+   "passed": true,
+   "evidence": "mixtures.csv"
+  },
+  {
+   "test": "A4 exact J and A",
+   "expected": [
+    "650410538710064/32273019403354575",
+    "71233244/1737567789"
+   ],
+   "actual": [
+    "650410538710064/32273019403354575",
+    "71233244/1737567789"
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "A4 agreement on each test",
+   "expected": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "actual": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "A4 minimum curve",
+   "expected": "16930221/556485275",
+   "actual": "16930221/556485275",
+   "passed": true,
+   "evidence": "envelope.csv"
+  },
+  {
+   "test": "A4 deletion J",
+   "expected": 30,
+   "actual": 30,
+   "passed": true,
+   "evidence": "leave_one_out.csv"
+  },
+  {
+   "test": "H1 ordered prior keys and serial amounts plus G occupancy",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 distinct keys",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 independently compared necessary completions",
+   "expected": 241664,
+   "actual": 241664,
+   "passed": true,
+   "evidence": "verify.lock.json"
+  },
+  {
+   "test": "H1 G stop, winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 G settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 F stop, winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 F settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 F credit, single slot, completion dominance",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 R stop, winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 R settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 R credit, single slot, completion dominance",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 Q stop, winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 Q settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 simplex vertices",
+   "expected": 132,
+   "actual": 132,
+   "passed": true,
+   "evidence": "mixtures.csv"
+  },
+  {
+   "test": "H1 exact J and A",
+   "expected": [
+    "607083427813412/37804347075471629",
+    "214538775/5572276583"
+   ],
+   "actual": [
+    "607083427813412/37804347075471629",
+    "214538775/5572276583"
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "H1 agreement on each test",
+   "expected": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "actual": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "H1 minimum curve",
+   "expected": "73854977/2690712322",
+   "actual": "73854977/2690712322",
+   "passed": true,
+   "evidence": "envelope.csv"
+  },
+  {
+   "test": "H1 deletion J",
+   "expected": 30,
+   "actual": 30,
+   "passed": true,
+   "evidence": "leave_one_out.csv"
+  },
+  {
+   "test": "A1 ordered prior keys and serial amounts plus G occupancy",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 distinct keys",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 independently compared necessary completions",
+   "expected": 213098,
+   "actual": 213098,
+   "passed": true,
+   "evidence": "verify.lock.json"
+  },
+  {
+   "test": "A1 G stop, winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 G settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 F stop, winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 F settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 F credit, single slot, completion dominance",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 R stop, winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 R settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 R credit, single slot, completion dominance",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 Q stop, winner and necessary slots",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 Q settlement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 simplex vertices",
+   "expected": 132,
+   "actual": 132,
+   "passed": true,
+   "evidence": "mixtures.csv"
+  },
+  {
+   "test": "A1 exact J and A",
+   "expected": [
+    "1077091922130750/42220086863203463",
+    "230156994/4386594137"
+   ],
+   "actual": [
+    "1077091922130750/42220086863203463",
+    "230156994/4386594137"
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "A1 agreement on each test",
+   "expected": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "actual": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "A1 minimum curve",
+   "expected": "35425411/841289686",
+   "actual": "35425411/841289686",
+   "passed": true,
+   "evidence": "envelope.csv"
+  },
+  {
+   "test": "A1 deletion J",
+   "expected": 30,
+   "actual": 30,
+   "passed": true,
+   "evidence": "leave_one_out.csv"
+  },
+  {
+   "test": "H4 primary, direction agreement",
+   "expected": [
+    true,
+    true
+   ],
+   "actual": [
+    true,
+    true
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "resource limits",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  }
+ ],
+ "counts": {
+  "permits_checked": 2343390,
+  "methods": 120000,
+  "microsteps": 2318529,
+  "intervals": 6658710,
+  "slots": 2148268,
+  "necessary_pairs": 824254,
+  "paired": 24000
+ },
+ "by_cell": {
+  "H4": {
+   "permits_checked": 579376,
+   "methods": 30000,
+   "microsteps": 572853,
+   "intervals": 1649787,
+   "slots": 532726,
+   "necessary_pairs": 203978,
+   "paired": 6000
+  },
+  "A4": {
+   "permits_checked": 472429,
+   "methods": 30000,
+   "microsteps": 475388,
+   "intervals": 1329030,
+   "slots": 439053,
+   "necessary_pairs": 165514,
+   "paired": 6000
+  },
+  "H1": {
+   "permits_checked": 682981,
+   "methods": 30000,
+   "microsteps": 666229,
+   "intervals": 1957098,
+   "slots": 622008,
+   "necessary_pairs": 241664,
+   "paired": 6000
+  },
+  "A1": {
+   "permits_checked": 608604,
+   "methods": 30000,
+   "microsteps": 604059,
+   "intervals": 1722795,
+   "slots": 554481,
+   "necessary_pairs": 213098,
+   "paired": 6000
+  }
+ },
+ "synthetic": {
+  "binary": 65536,
+  "methods": [
+   "S0",
+   "G",
+   "F",
+   "R",
+   "Q"
+  ],
+  "promotion_example_V_work_n": {
+   "G": [
+    350,
+    650,
+    10
+   ],
+   "F": [
+    339,
+    669,
+    10
+   ],
+   "R": [
+    335,
+    680,
+    10
+   ]
+  },
+  "preflight": {
+   "mixture_cases": 512,
+   "event_cases": 20,
+   "vertices": 8
+  }
+ },
+ "evidence": "Exact event logs and per-slot executed intervals bound by schedule and verify locks. Release checks all feasible points, quantiles, occupied times, strata and deletion gates.",
+ "first_conflict": null,
+ "repairs": [],
+ "failures": [],
+ "counterexamples": "examples.csv and all repeat/ rows, including slower outcomes",
+ "unverified": [
+  "hardware, prefill, KV, cancellation and switching implementation",
+  "accuracy or gold semantics",
+  "independent data",
+  "external scientific review"
+ ],
+ "sha256": {
+  "decision.csv": "b374670657d6fc7df4a387c0a82abce322b40a72b5e1b80aac501f1bfa4c2e51",
+  "envelope.csv": "d52029929bf451d1a2dd32cfa5afdb5a82b3f058639c1a41c20058e16878e3f5",
+  "examples.csv": "eed131d6a50f9f5b3054ee525f6021c4d0ff260e90ec91b3f56fa4b6d6e28d4b",
+  "FIELDS.md": "071367299bbe232154e7f262a945cd63ea2fe605b5644e0140820d3265f12e81",
+  "inputs.json": "cd865a9df0ef5b118f27519d8297b5d566508c5bc0a04238da055ff49f4e9033",
+  "leave_one_out.csv": "998cc55f6ec439680a2ab362d79fcff3d340a517c3bb7212f9efc5a3bbc028a5",
+  "mixtures.csv": "ee72ce21d5eace27e41d5b599dd847d2768d92fea7479c46122203670033f9af",
+  "protocol.json": "9bffa2b8857a4736d23934eeafa75c0b32c50bd119529d27db7877e13eaf0361",
+  "question_pairs.csv": "5af2ba1758a03c0331bad7fbbd90b5c18924e113c4183f259bb1bc0158fe702c",
+  "repeat/A1-b0.csv": "1c0f8c885c898702f26cee2947503b84a7fbc1179b0165cb133544fd5a26f76d",
+  "repeat/A1-b1.csv": "e5c516dd8c345873a51fd39a134203fba82120ec3a3fbe58eec322d17b1a5266",
+  "repeat/A1-b2.csv": "c5c078fe16a90da5460c066cc2f2c1575b72124cdde53da361ada273ebd2adc1",
+  "repeat/A1-b3.csv": "aa8d882192d6a281b76c191037f138bf059f5baaa19a048528ba3809f515cb7e",
+  "repeat/A4-b0.csv": "3d5153a529195e0595b3f71186d7fb79e4a70652b03ef9c87a34c6270d929f63",
+  "repeat/A4-b1.csv": "cab30137238e581c59b52623587bf27076df85d9f23625a4b05f1d27eaa78d43",
+  "repeat/A4-b2.csv": "d991d974758101273cc5ac6b6f24031c412093b5033ff1e6f04ac8352c6b288b",
+  "repeat/A4-b3.csv": "549486161149412372e50e26bc0f00162f98984b017c7b910dc96df987410247",
+  "repeat/H1-b0.csv": "9b14f40c4ff4fc313526232e3f9b3fc254e84d1b2700e50f8946c6e76f2e8dc5",
+  "repeat/H1-b1.csv": "783ed4a04f6814f1567661dfb1b75c521dd59fb22ec6c479c3c711564fb1cc40",
+  "repeat/H1-b2.csv": "36e2a4e1484be3c0df2880d30526a1aa10f5e9d46abbee24294bd8e07b71b212",
+  "repeat/H1-b3.csv": "03389e24e67c1854d84886763a7e31aa9cb98eaaaed47ff90a498843dd8b940d",
+  "repeat/H4-b0.csv": "b0f40c19af1ad713533b7e9d98a7dbac244961a6bdba15c5a9ebeee7de347ba5",
+  "repeat/H4-b1.csv": "6e09b63f75ae8ee8e4663d300d665428e8254d97e100ae7a4795177bba1c8ee7",
+  "repeat/H4-b2.csv": "3e8163aa7f85bbc157c38b4fe485a7af30acef0164aea462d71e720218f17842",
+  "repeat/H4-b3.csv": "de37e56d6e7035eeb2fd9dcc7cecdf4219523187de245b53131af0826b179397",
+  "strata.csv": "840827146d4b7564d37d385d3477ec594c8ff4ad55413ffc2a3d899bc8340886",
+  "summary.csv": "578f0c3ff2ca973f3ca62b5f1f44528a046aa546505353a6be02960566633d22",
+  "TASK.md": "17b0b73dc36c0be6df6c818c48b211f48aafc2333deebb329ae22a9f3ef27cd0"
+ }
+}
