@@ -1,0 +1,426 @@
+{
+ "passed": true,
+ "scope": "execution and exact consistency only",
+ "scientific": {
+  "scope": "all",
+  "U_pp": "782218869377493134381562462091853/2095754917205240581519143129600000",
+  "J17_pp": "15800117062118367919/142352633694163200000",
+  "J1_pp": "13436645434845427577464187982940903/51859549949399327986256400825600000",
+  "clean17": "26286993077390311/132052535894400000",
+  "low17": "305201300585/11809343908824",
+  "space": "0",
+  "price": "0",
+  "safe": "1",
+  "robust": "1",
+  "verdict": "stop"
+ },
+ "checks": [
+  {
+   "test": "task bytes",
+   "expected": "ab6b7528aca95b1cd3b6a7f84b0c531c517d332ed3b89e17453b51c7532c17eb",
+   "actual": "ab6b7528aca95b1cd3b6a7f84b0c531c517d332ed3b89e17453b51c7532c17eb",
+   "passed": true,
+   "evidence": "TASK.md"
+  },
+  {
+   "test": "anchors and locks",
+   "expected": {
+    "locks17": {
+     "freeze": "3ed482619f563213030204aea0784233d76a2296ac55a1cdf4eb11b090fdc683",
+     "binding": "ae4339eae2740a88186a6752a652668b0341767d6d5c815c08c198aaddc70ec0",
+     "blind": "0e6ff0a667871f0dbf0b36cd6017a4d56bf70f45c2015afef862578afaae6948",
+     "isolate": "b52638a7ad2ffb6c6a3d18a4d874c26fd847d621fbe5f21aacf6fd3edf152116",
+     "scores": "03cdebf44b34150b711049e6945086c983f8f6bae0ac932ee9eb3dfdc4752210",
+     "verified": "5bbb33126d680053298501c5f8bebb46ab2da0774448edf28a2bd0e3f11cba09",
+     "both_sources": "43817bbd343c286f89b29d39800524730e6fdcbbbb303d4e8808da495d6427e6",
+     "transfer": "9a575605512cae0c4ab410efb00c86dbb416b3bf88ae2e53f71f359f4c9460a6",
+     "rebuild": "e81dfa750df6988d66e8cf0f46a50730951ace4121f101003ba9b2696a3f00a6",
+     "release": "8e492f48924bd858d35027c8ec97452ee14c045eb9e486e3be98e3594ba010ea"
+    },
+    "public": {
+     "reports/017/TASK.md": "aac129c7894beb18670e620a034514216c073ba7b5720137a22d00a563fa412e",
+     "reports/017/protocol.json": "49967ec551aa4fb038affa9b3550d745d057fe4e9a9035ce522910af67b40882",
+     "reports/017/inputs.json": "c4a88c8926a545180cd2691bcc29124711bb15bcc442403cbbf010601e975635",
+     "reports/017/checks.json": "84c486e84c2b826831bc0c12c806b851b6a5a97a0fb3f43996a83bdd24180098",
+     "reports/017/decision.csv": "4b3c46bf174f21192c8cfb6cd8e2f7e52fe62b6b3dc97d48d4ea65c35da04a0c",
+     "reports/017/marked.csv": "d47e4debce539eedc35c87dd219db6a472b30420090a473b62811f79404bbb92",
+     "reports/011/protocol.json": "e56a43fe40dfe7b2609ef704fcda224678e18028e92d14d7d8ebf532e1d373c9",
+     "reports/011/inputs.json": "4cdac61e1e2cdc28e3f816c314523522d31297f1df8e12fcab6e213368d1bcc0",
+     "reports/011/checks.json": "23ae650e7b6bb7b28659025a2cc9aa392cd4a87bca1a5634170e49374e482508"
+    },
+    "raw": {
+     "H4": "6c5a901f16cb01e788861a3eb301a0f5b7914c72b0f3863f9e49cadeb9736b68",
+     "H1": "f86ec3852e6b6ef93d79c2d0a7ce3a9afc91579438fb86ec31745e09965221d8",
+     "A4": "6dc9ac41b13d39491f7340f76c4b0e5769bb60b04506205205df0b4fc44fa3dc",
+     "A1": "7c64099d5f1501d98c78b3ee080b7068106ed5b14c9e66c5d0acb1276933ee37"
+    },
+    "verified_locks": 7,
+    "features": 4,
+    "mapping": 1
+   },
+   "actual": {
+    "locks17": {
+     "freeze": "3ed482619f563213030204aea0784233d76a2296ac55a1cdf4eb11b090fdc683",
+     "binding": "ae4339eae2740a88186a6752a652668b0341767d6d5c815c08c198aaddc70ec0",
+     "blind": "0e6ff0a667871f0dbf0b36cd6017a4d56bf70f45c2015afef862578afaae6948",
+     "isolate": "b52638a7ad2ffb6c6a3d18a4d874c26fd847d621fbe5f21aacf6fd3edf152116",
+     "scores": "03cdebf44b34150b711049e6945086c983f8f6bae0ac932ee9eb3dfdc4752210",
+     "verified": "5bbb33126d680053298501c5f8bebb46ab2da0774448edf28a2bd0e3f11cba09",
+     "both_sources": "43817bbd343c286f89b29d39800524730e6fdcbbbb303d4e8808da495d6427e6",
+     "transfer": "9a575605512cae0c4ab410efb00c86dbb416b3bf88ae2e53f71f359f4c9460a6",
+     "rebuild": "e81dfa750df6988d66e8cf0f46a50730951ace4121f101003ba9b2696a3f00a6",
+     "release": "8e492f48924bd858d35027c8ec97452ee14c045eb9e486e3be98e3594ba010ea"
+    },
+    "public": {
+     "reports/017/TASK.md": "aac129c7894beb18670e620a034514216c073ba7b5720137a22d00a563fa412e",
+     "reports/017/protocol.json": "49967ec551aa4fb038affa9b3550d745d057fe4e9a9035ce522910af67b40882",
+     "reports/017/inputs.json": "c4a88c8926a545180cd2691bcc29124711bb15bcc442403cbbf010601e975635",
+     "reports/017/checks.json": "84c486e84c2b826831bc0c12c806b851b6a5a97a0fb3f43996a83bdd24180098",
+     "reports/017/decision.csv": "4b3c46bf174f21192c8cfb6cd8e2f7e52fe62b6b3dc97d48d4ea65c35da04a0c",
+     "reports/017/marked.csv": "d47e4debce539eedc35c87dd219db6a472b30420090a473b62811f79404bbb92",
+     "reports/011/protocol.json": "e56a43fe40dfe7b2609ef704fcda224678e18028e92d14d7d8ebf532e1d373c9",
+     "reports/011/inputs.json": "4cdac61e1e2cdc28e3f816c314523522d31297f1df8e12fcab6e213368d1bcc0",
+     "reports/011/checks.json": "23ae650e7b6bb7b28659025a2cc9aa392cd4a87bca1a5634170e49374e482508"
+    },
+    "raw": {
+     "H4": "6c5a901f16cb01e788861a3eb301a0f5b7914c72b0f3863f9e49cadeb9736b68",
+     "H1": "f86ec3852e6b6ef93d79c2d0a7ce3a9afc91579438fb86ec31745e09965221d8",
+     "A4": "6dc9ac41b13d39491f7340f76c4b0e5769bb60b04506205205df0b4fc44fa3dc",
+     "A1": "7c64099d5f1501d98c78b3ee080b7068106ed5b14c9e66c5d0acb1276933ee37"
+    },
+    "verified_locks": 7,
+    "features": 4,
+    "mapping": 1
+   },
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "frozen bytes",
+   "expected": {
+    "reports/018/TASK.md": "ab6b7528aca95b1cd3b6a7f84b0c531c517d332ed3b89e17453b51c7532c17eb",
+    "src/018/alternate.py": "9b39e7c44f2e9b96f088c09f55c68186962677d58ef438a9fef2f372fd1970e9",
+    "src/018/bind.py": "13a698dad90726f5c85a0d5c1760e0446f99618b3066e0626cc25747b2a4aa73",
+    "src/018/blind.py": "86472027669a90e0ab7bbd72d84aba881beb0003f502dc78dbd4953377e2e023",
+    "src/018/count.py": "5c4d7234936c4ca5c786f74f07ca7d36dc98160ce897679f86d4287c7ad8441c",
+    "src/018/domain.py": "5dd50dc10c7c337f2966fb8ebc1d59f9e47913996139c2d298a093390bfa93f1",
+    "src/018/freeze.py": "f5b2b4065a0577b64f83c7068276dab679b5eb4b74da664955639b28ce05d582",
+    "src/018/isolate.py": "f4ea773f4baff43326cf1bcecaee881a6b6a7b75ed031a414fb7424dc34484f1",
+    "src/018/ledger.py": "9c77db24a7f24b11cdce521c57394f2e36e0b157d92fa7afd778cb0ad178865d",
+    "src/018/optimize.py": "e171d8a0d004a8c787a1b141c1d1e46bd69b2f6830eb5af65617cee3a38386a0",
+    "src/018/prices.py": "edcddcded528c26acc673b47d20516c1d99efcb79d34505119b2454010fb8f5f",
+    "src/018/primal.py": "bb25d758d8fa5daf6f7eadb799c58e10355f0f0b03a0d28632e1147f710b5ee9",
+    "src/018/rebuild.py": "4226c3157b9bb741cb39f18774d758cd020cebf02989c442c57708332c2f26c7",
+    "src/018/release.py": "9f57b28c597138263059d82778418cd4c99c9a6c158d7214cbc7c605d71b7298",
+    "src/018/score.py": "b29135a78be53926e50f88b7a5b1f1a1bf1a8084e6e27f20ded9beea702aa941",
+    "src/018/tables.py": "dfcbce17bcc098341af825e900b35627a65f6d4ae7f9c129800619fa90ae41ef",
+    "src/018/verify.py": "fbbc4b20fa328f11766aa1a77f483da7a97766721f38a153c16f8fa8d3aa0f0a",
+    "tests/018/oracles.py": "415c2ee5993999323b6de1829d9a9e8a540852c856f4d077c31d4118a32af9d1"
+   },
+   "actual": {
+    "reports/018/TASK.md": "ab6b7528aca95b1cd3b6a7f84b0c531c517d332ed3b89e17453b51c7532c17eb",
+    "src/018/alternate.py": "9b39e7c44f2e9b96f088c09f55c68186962677d58ef438a9fef2f372fd1970e9",
+    "src/018/bind.py": "13a698dad90726f5c85a0d5c1760e0446f99618b3066e0626cc25747b2a4aa73",
+    "src/018/blind.py": "86472027669a90e0ab7bbd72d84aba881beb0003f502dc78dbd4953377e2e023",
+    "src/018/count.py": "5c4d7234936c4ca5c786f74f07ca7d36dc98160ce897679f86d4287c7ad8441c",
+    "src/018/domain.py": "5dd50dc10c7c337f2966fb8ebc1d59f9e47913996139c2d298a093390bfa93f1",
+    "src/018/freeze.py": "f5b2b4065a0577b64f83c7068276dab679b5eb4b74da664955639b28ce05d582",
+    "src/018/isolate.py": "f4ea773f4baff43326cf1bcecaee881a6b6a7b75ed031a414fb7424dc34484f1",
+    "src/018/ledger.py": "9c77db24a7f24b11cdce521c57394f2e36e0b157d92fa7afd778cb0ad178865d",
+    "src/018/optimize.py": "e171d8a0d004a8c787a1b141c1d1e46bd69b2f6830eb5af65617cee3a38386a0",
+    "src/018/prices.py": "edcddcded528c26acc673b47d20516c1d99efcb79d34505119b2454010fb8f5f",
+    "src/018/primal.py": "bb25d758d8fa5daf6f7eadb799c58e10355f0f0b03a0d28632e1147f710b5ee9",
+    "src/018/rebuild.py": "4226c3157b9bb741cb39f18774d758cd020cebf02989c442c57708332c2f26c7",
+    "src/018/release.py": "9f57b28c597138263059d82778418cd4c99c9a6c158d7214cbc7c605d71b7298",
+    "src/018/score.py": "b29135a78be53926e50f88b7a5b1f1a1bf1a8084e6e27f20ded9beea702aa941",
+    "src/018/tables.py": "dfcbce17bcc098341af825e900b35627a65f6d4ae7f9c129800619fa90ae41ef",
+    "src/018/verify.py": "fbbc4b20fa328f11766aa1a77f483da7a97766721f38a153c16f8fa8d3aa0f0a",
+    "tests/018/oracles.py": "415c2ee5993999323b6de1829d9a9e8a540852c856f4d077c31d4118a32af9d1"
+   },
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "chain length",
+   "expected": 10,
+   "actual": 10,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "synthetic positions and geometry",
+   "expected": [
+    6,
+    47180,
+    7,
+    13
+   ],
+   "actual": [
+    6,
+    47180,
+    7,
+    13
+   ],
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "paired, overlap, mismatches",
+   "expected": [
+    60,
+    0,
+    0
+   ],
+   "actual": [
+    60,
+    0,
+    0
+   ],
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "special positions",
+   "expected": {
+    "H4": {
+     "No": 1,
+     "ERR": 1,
+     "empty": 0,
+     "zero": 0
+    },
+    "H1": {
+     "No": 0,
+     "ERR": 114,
+     "empty": 0,
+     "zero": 0
+    },
+    "A4": {
+     "No": 0,
+     "ERR": 3,
+     "empty": 0,
+     "zero": 0
+    },
+    "A1": {
+     "No": 0,
+     "ERR": 108,
+     "empty": 0,
+     "zero": 0
+    }
+   },
+   "actual": {
+    "H4": {
+     "No": 1,
+     "ERR": 1,
+     "empty": 0,
+     "zero": 0
+    },
+    "H1": {
+     "No": 0,
+     "ERR": 114,
+     "empty": 0,
+     "zero": 0
+    },
+    "A4": {
+     "No": 0,
+     "ERR": 3,
+     "empty": 0,
+     "zero": 0
+    },
+    "A1": {
+     "No": 0,
+     "ERR": 108,
+     "empty": 0,
+     "zero": 0
+    }
+   },
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "weights / signatures",
+   "expected": [
+    25,
+    109
+   ],
+   "actual": [
+    25,
+    109
+   ],
+   "passed": true,
+   "evidence": "src/018/domain.py"
+  },
+  {
+   "test": "R and S denominators",
+   "expected": [
+    100079185668000,
+    113806224000000
+   ],
+   "actual": [
+    100079185668000,
+    113806224000000
+   ],
+   "passed": true,
+   "evidence": "src/018/count.py"
+  },
+  {
+   "test": "blind q branch safe tables",
+   "expected": 240,
+   "actual": 240,
+   "passed": true,
+   "evidence": "inputs.json blind"
+  },
+  {
+   "test": "cross-check marked scores full + safe",
+   "expected": 30000,
+   "actual": 30000,
+   "passed": true,
+   "evidence": "inputs.json verified"
+  },
+  {
+   "test": "key space, state marginals, coverage, harm and clean credits",
+   "expected": 15000,
+   "actual": 15000,
+   "passed": true,
+   "evidence": "ledger.csv"
+  },
+  {
+   "test": "S historical linear and safe pairs",
+   "expected": 1500,
+   "actual": 1500,
+   "passed": true,
+   "evidence": "src/018/verify.py and ledger.csv"
+  },
+  {
+   "test": "S marked rows complete and safe",
+   "expected": 848,
+   "actual": 848,
+   "passed": true,
+   "evidence": "src/018/verify.py assertion against 017/marked.csv before verified lock"
+  },
+  {
+   "test": "actual feature special, work and hit comparisons",
+   "expected": 60,
+   "actual": 60,
+   "passed": true,
+   "evidence": "inputs.json verified and src/018/verify.py"
+  },
+  {
+   "test": "scopes, picks, deletions",
+   "expected": [
+    64,
+    640,
+    60
+   ],
+   "actual": [
+    64,
+    640,
+    60
+   ],
+   "passed": true,
+   "evidence": "summary.csv states.csv leave_one_out.csv"
+  },
+  {
+   "test": "positive pooled costs",
+   "expected": 640,
+   "actual": 640,
+   "passed": true,
+   "evidence": "states.csv"
+  },
+  {
+   "test": "dual methods, witness and primal agree",
+   "expected": 64,
+   "actual": 64,
+   "passed": true,
+   "evidence": "witness.csv balance.csv geometry.csv mix.csv"
+  },
+  {
+   "test": "ray equals primal; 0 <= J <= U",
+   "expected": 128,
+   "actual": 128,
+   "passed": true,
+   "evidence": "single.csv ray.csv"
+  },
+  {
+   "test": "common budget convex combinations",
+   "expected": 5816,
+   "actual": 5816,
+   "passed": true,
+   "evidence": "curves.csv and src/018/rebuild.py"
+  },
+  {
+   "test": "public derived tables",
+   "expected": 13,
+   "actual": 13,
+   "passed": true,
+   "evidence": "src/018/rebuild.py"
+  },
+  {
+   "test": "release copies",
+   "expected": 14,
+   "actual": 14,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "stages successful",
+   "expected": 9,
+   "actual": 9,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "screen indicators from exact values",
+   "expected": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "actual": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "first gate",
+   "expected": "stop",
+   "actual": "stop",
+   "passed": true,
+   "evidence": "decision.csv"
+  }
+ ],
+ "failures": [],
+ "repairs": [],
+ "unresolved": [],
+ "unverified": [
+  "independent generalization",
+  "hardware timing or cost",
+  "label semantics and private identities from public tables",
+  "other models or rule classes"
+ ],
+ "sha256": {
+  "balance.csv": "b8a4f0c1f006919b9969135057bcfcd1b12cb20440d7dcd92eae47e5a2defb4d",
+  "curves.csv": "26212c54f55027612af8156de630111d85088f8131f8c91e687f8ecb53a0fb62",
+  "decision.csv": "4aa88e94c4d9e993eb03a098590e25ccef05b4e6bae8fba4da7d20b7c750c848",
+  "examples.csv": "1ee37aec3ee5b72d5e3c4b13959079ff01af6b589a2da869ce9f0b1985b6a1d0",
+  "FIELDS.md": "1e80b2e4b4ee8f0179b09146016b1401ddfbd6695161ab325ba88778491ff528",
+  "geometry.csv": "9a7d107ed174c416776afde111c553d8b12b80fa4bee486404b199ee52f5b010",
+  "inputs.json": "03150cf0a3bd72ca16541fae64f45ee374ecf164e3510775937bab5cf199298c",
+  "leave_one_out.csv": "ed020d1d9742352f68580c4ace9688a899edc823b73353cea17690aec731c811",
+  "ledger.csv": "d007a6f016c47ad60d8107dcd0449e9d405e63cd2ba4333855abfe9962472b12",
+  "mix.csv": "ab0b55d670f0fec9c7c3a33d900e463be833f99916eb1c680ab51239e7ac2a82",
+  "protocol.json": "e9deceb5e5de5e7e9b6cd5ccc58bde671a01912ecf9ff63d36a2fe23a52054da",
+  "range.csv": "ae4ebd254d5a7e2c532baeaa152dd3cc76d295a228d1877b0c62fb48d22b24c7",
+  "ray.csv": "1a35a1cc9dd5c5d7e68ac7b516ed72e404b6052e9391088eeda2f995202d2c0c",
+  "REPORT.md": "8fd5a076a94f971ada77dfe2f598921344f9833e266b04ee60f6e830d0859eba",
+  "single.csv": "df64fe23f4f7236ff3b5830a17a5cc8e22d012d5ac3a4a90786a30f924030eea",
+  "states.csv": "e483d86a5b19eef08e6300032a61025541770cef741557350110d527ac30870b",
+  "summary.csv": "ec2c0fa5b17713cefec6e2541640c48a5f388a1dd43a01b4b044ea4e738ff8a5",
+  "TASK.md": "ab6b7528aca95b1cd3b6a7f84b0c531c517d332ed3b89e17453b51c7532c17eb",
+  "witness.csv": "6461c3ecf78d3cb23d7eb4a26c210b8a77f1fc456d4048582fc1ace9035ea184"
+ }
+}

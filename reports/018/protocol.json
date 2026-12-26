@@ -1,0 +1,105 @@
+{
+ "round": "PLAN-B 018 v1.0",
+ "base": "ebd1a0eaac49f15f2935a5b2d3582deadadac11e",
+ "start": "2026-12-27T02:14:05+08:00",
+ "history": {
+  "locks17": {
+   "freeze": "3ed482619f563213030204aea0784233d76a2296ac55a1cdf4eb11b090fdc683",
+   "binding": "ae4339eae2740a88186a6752a652668b0341767d6d5c815c08c198aaddc70ec0",
+   "blind": "0e6ff0a667871f0dbf0b36cd6017a4d56bf70f45c2015afef862578afaae6948",
+   "isolate": "b52638a7ad2ffb6c6a3d18a4d874c26fd847d621fbe5f21aacf6fd3edf152116",
+   "scores": "03cdebf44b34150b711049e6945086c983f8f6bae0ac932ee9eb3dfdc4752210",
+   "verified": "5bbb33126d680053298501c5f8bebb46ab2da0774448edf28a2bd0e3f11cba09",
+   "both_sources": "43817bbd343c286f89b29d39800524730e6fdcbbbb303d4e8808da495d6427e6",
+   "transfer": "9a575605512cae0c4ab410efb00c86dbb416b3bf88ae2e53f71f359f4c9460a6",
+   "rebuild": "e81dfa750df6988d66e8cf0f46a50730951ace4121f101003ba9b2696a3f00a6",
+   "release": "8e492f48924bd858d35027c8ec97452ee14c045eb9e486e3be98e3594ba010ea"
+  },
+  "public": {
+   "reports/017/TASK.md": "aac129c7894beb18670e620a034514216c073ba7b5720137a22d00a563fa412e",
+   "reports/017/protocol.json": "49967ec551aa4fb038affa9b3550d745d057fe4e9a9035ce522910af67b40882",
+   "reports/017/inputs.json": "c4a88c8926a545180cd2691bcc29124711bb15bcc442403cbbf010601e975635",
+   "reports/017/checks.json": "84c486e84c2b826831bc0c12c806b851b6a5a97a0fb3f43996a83bdd24180098",
+   "reports/017/decision.csv": "4b3c46bf174f21192c8cfb6cd8e2f7e52fe62b6b3dc97d48d4ea65c35da04a0c",
+   "reports/017/marked.csv": "d47e4debce539eedc35c87dd219db6a472b30420090a473b62811f79404bbb92",
+   "reports/011/protocol.json": "e56a43fe40dfe7b2609ef704fcda224678e18028e92d14d7d8ebf532e1d373c9",
+   "reports/011/inputs.json": "4cdac61e1e2cdc28e3f816c314523522d31297f1df8e12fcab6e213368d1bcc0",
+   "reports/011/checks.json": "23ae650e7b6bb7b28659025a2cc9aa392cd4a87bca1a5634170e49374e482508"
+  },
+  "raw": {
+   "H4": "6c5a901f16cb01e788861a3eb301a0f5b7914c72b0f3863f9e49cadeb9736b68",
+   "H1": "f86ec3852e6b6ef93d79c2d0a7ce3a9afc91579438fb86ec31745e09965221d8",
+   "A4": "6dc9ac41b13d39491f7340f76c4b0e5769bb60b04506205205df0b4fc44fa3dc",
+   "A1": "7c64099d5f1501d98c78b3ee080b7068106ed5b14c9e66c5d0acb1276933ee37"
+  },
+  "verified_locks": 7,
+  "features": 4,
+  "mapping": 1
+ },
+ "frozen": {
+  "reports/018/TASK.md": "ab6b7528aca95b1cd3b6a7f84b0c531c517d332ed3b89e17453b51c7532c17eb",
+  "src/018/alternate.py": "9b39e7c44f2e9b96f088c09f55c68186962677d58ef438a9fef2f372fd1970e9",
+  "src/018/bind.py": "13a698dad90726f5c85a0d5c1760e0446f99618b3066e0626cc25747b2a4aa73",
+  "src/018/blind.py": "86472027669a90e0ab7bbd72d84aba881beb0003f502dc78dbd4953377e2e023",
+  "src/018/count.py": "5c4d7234936c4ca5c786f74f07ca7d36dc98160ce897679f86d4287c7ad8441c",
+  "src/018/domain.py": "5dd50dc10c7c337f2966fb8ebc1d59f9e47913996139c2d298a093390bfa93f1",
+  "src/018/freeze.py": "f5b2b4065a0577b64f83c7068276dab679b5eb4b74da664955639b28ce05d582",
+  "src/018/isolate.py": "f4ea773f4baff43326cf1bcecaee881a6b6a7b75ed031a414fb7424dc34484f1",
+  "src/018/ledger.py": "9c77db24a7f24b11cdce521c57394f2e36e0b157d92fa7afd778cb0ad178865d",
+  "src/018/optimize.py": "e171d8a0d004a8c787a1b141c1d1e46bd69b2f6830eb5af65617cee3a38386a0",
+  "src/018/prices.py": "edcddcded528c26acc673b47d20516c1d99efcb79d34505119b2454010fb8f5f",
+  "src/018/primal.py": "bb25d758d8fa5daf6f7eadb799c58e10355f0f0b03a0d28632e1147f710b5ee9",
+  "src/018/rebuild.py": "4226c3157b9bb741cb39f18774d758cd020cebf02989c442c57708332c2f26c7",
+  "src/018/release.py": "9f57b28c597138263059d82778418cd4c99c9a6c158d7214cbc7c605d71b7298",
+  "src/018/score.py": "b29135a78be53926e50f88b7a5b1f1a1bf1a8084e6e27f20ded9beea702aa941",
+  "src/018/tables.py": "dfcbce17bcc098341af825e900b35627a65f6d4ae7f9c129800619fa90ae41ef",
+  "src/018/verify.py": "fbbc4b20fa328f11766aa1a77f483da7a97766721f38a153c16f8fa8d3aa0f0a",
+  "tests/018/oracles.py": "415c2ee5993999323b6de1829d9a9e8a540852c856f4d077c31d4118a32af9d1"
+ },
+ "policy": "7b12b758f29145d6c604185aaa259439ebd7dcda02f0b3745498c3498602adc5",
+ "version": "bec3c220b7cff337efa1bcba308318e74365eb7f",
+ "authority": "018 only. TASK sections 1-9. Read-only 011 H4 H1 A4 A1 raw, pools, shared mapping and locks. 017 public anchors, domain and scores for verification, lock metadata. No other pool.",
+ "prior": "Both sets exposed. Prior 011-014 scheduling, 016 stopped, 017 independent review stopped. 017 U 0.183415752 pp, G +0.023094842. Exploratory values in TASK section 1 include labeled source contrasts and length ratios. No holdout.",
+ "input": "HMMT Feb 2025 and APO_AIME24. 30 distinct each, normalized prompt for private pairing. Strict str equality. 128 per model. First Qwen3-4B-Instruct-2507 four without replacement. O stop, R four of remaining 124, S independent four of 128 Qwen3-1.7B. No random draws, repeats or seed.",
+ "method": "States 4 31 22 211 1111 only. All 25 linear winner maps from 109 multisets, split ties over answers. Integer masses, 840 credit scale. Tuple convolution with length moments vs split-eight descending product and coefficient division. Validate first moments and 017 S full/safe and marked by set.",
+ "selection": "Per scope, mean joint gain before max over w per state and source. Tie closest to 1/2 then larger w. Full token costs always. M after h. Mix ex ante convex hull, state stopping and weights allowed on both sides. No answer or qid in policy.",
+ "primary": "60 equal questions. TASK 6-8. U pp via equal-net inverses vs rectangular price grid. Lowest t then O R S. Positive zero-cost fallback geometry plus primal at grid. Mix primal alpha. J at rho=17/40 and 1 via rays and projected upper hulls, smallest budget. Exact fractions.",
+ "gate": "Integrity first. U<1/2 pp stop. Else J17>=1/4 pp and strict positive clean and all 60 deletion J17 for discussion, otherwise pause. All cases stop at 018.",
+ "diagnostics": "H A separately, clean on all (zero difference for any No/ERR/empty/zero in either batch, original denominator and costs), 60 omissions. Full refits. Coverage, corrections, harm, equal weights, joint state costs. No R-S joint path.",
+ "output": "Anonymous sufficient statistics only. No pools, labels, per-slot lengths, raw identifiers, full histograms or private logs.",
+ "safety": "First unresolved error or limit stops as inconclusive. Preserve errors, versions, refreeze and rerun after implementation fixes only. No GPU, download, installation, payment, training, inference or tuning. Git sync only.",
+ "limits": {
+  "wall_seconds": 7200,
+  "logical_cores": 4,
+  "memory_GiB": 8,
+  "new_disk_GiB": 2,
+  "fee_CNY": 0
+ },
+ "wrapper": "Serial runpy timer, guards 6900 seconds, 6 GiB process, 1536 MiB round directories. No deductions.",
+ "environment": {
+  "python": "3.14.0",
+  "os": "Windows",
+  "numeric_threads": 1,
+  "dependencies": "standard library"
+ },
+ "commands": [
+  "python -B src/018/freeze.py",
+  "python -B src/018/bind.py",
+  "python -B src/018/blind.py",
+  "python -B src/018/isolate.py",
+  "python -B src/018/score.py",
+  "python -B src/018/verify.py",
+  "python -B src/018/optimize.py",
+  "python -B src/018/release.py",
+  "python -B src/018/rebuild.py"
+ ],
+ "preflight": "No known failures.",
+ "synthetic": {
+  "toys": 6,
+  "position_pairs": 47180,
+  "geometric_cases": 7,
+  "roundtrip": 13,
+  "guards": "overwrite and denominator rejected"
+ },
+ "frozen_at": "2026-12-27T02:19:53.996012+08:00"
+}
