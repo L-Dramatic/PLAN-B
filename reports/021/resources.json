@@ -1,0 +1,363 @@
+{
+ "as_of": "2026-12-27T06:27:40.908537+08:00",
+ "start": "2026-12-27T06:04:11+08:00",
+ "elapsed": 1409.908549,
+ "deductions": 0,
+ "stages": [
+  {
+   "at": "2026-12-27T06:11:47.599261+08:00",
+   "stage": "freeze",
+   "begin": "2026-12-27T06:11:43.628080+08:00",
+   "status": "ok",
+   "seconds": 3.9702667999081314,
+   "cpu": 2.671875,
+   "peak": 58564608,
+   "disk": 196957
+  },
+  {
+   "at": "2026-12-27T06:12:12.752087+08:00",
+   "stage": "select21",
+   "begin": "2026-12-27T06:11:47.707593+08:00",
+   "status": "ok",
+   "seconds": 25.04356289980933,
+   "cpu": 24.03125,
+   "peak": 282013696,
+   "disk": 2948875
+  },
+  {
+   "at": "2026-12-27T06:12:32.693902+08:00",
+   "stage": "teacher",
+   "begin": "2026-12-27T06:12:18.176978+08:00",
+   "status": "ok",
+   "seconds": 14.515843800036237,
+   "cpu": 13.53125,
+   "peak": 159444992,
+   "disk": 3046609
+  },
+  {
+   "at": "2026-12-27T06:19:13.210275+08:00",
+   "stage": "acquire",
+   "begin": "2026-12-27T06:12:32.917521+08:00",
+   "status": "ok",
+   "seconds": 400.2254092998337,
+   "cpu": 8.84375,
+   "peak": 66433024,
+   "disk": 1281570111
+  },
+  {
+   "at": "2026-12-27T06:19:26.209572+08:00",
+   "stage": "student",
+   "begin": "2026-12-27T06:19:18.829556+08:00",
+   "status": "OSError",
+   "seconds": 7.3067612000741065,
+   "cpu": 5.40625,
+   "peak": 555569152,
+   "disk": 1281570320
+  },
+  {
+   "at": "2026-12-27T06:21:53.416459+08:00",
+   "stage": "student_stream",
+   "begin": "2026-12-27T06:21:43.387403+08:00",
+   "status": "NameError",
+   "seconds": 9.936177800176665,
+   "cpu": 8.46875,
+   "peak": 608497664,
+   "disk": 1281583566
+  },
+  {
+   "at": "2026-12-27T06:26:52.836096+08:00",
+   "stage": "student_stream",
+   "begin": "2026-12-27T06:22:20.399013+08:00",
+   "status": "ok",
+   "seconds": 272.35695810010657,
+   "cpu": 156.046875,
+   "peak": 915324928,
+   "disk": 1287554643
+  },
+  {
+   "at": "2026-12-27T06:27:01.176761+08:00",
+   "stage": "join21",
+   "begin": "2026-12-27T06:26:59.452366+08:00",
+   "status": "ok",
+   "seconds": 1.6438631999772042,
+   "cpu": 1.625,
+   "peak": 68239360,
+   "disk": 1287839226
+  },
+  {
+   "at": "2026-12-27T06:27:01.607051+08:00",
+   "stage": "rebuild",
+   "begin": "2026-12-27T06:27:01.330072+08:00",
+   "status": "ok",
+   "seconds": 0.19212349993176758,
+   "cpu": 0.265625,
+   "peak": 67649536,
+   "disk": 1287839433
+  }
+ ],
+ "environment": {
+  "python": {
+   "os": "Windows",
+   "python": "3.14.0",
+   "numpy": "2.3.5",
+   "pyarrow": "22.0.0",
+   "inference": "separate CUDA-capable torch 2.7.0 Python 3.13.3, isolate missing wheels only after support"
+  },
+  "scorer": {
+   "platform": "Windows",
+   "python": "3.13.3",
+   "torch": "2.7.0+cu118",
+   "transformers": "4.57.3",
+   "safetensors": "0.7.0",
+   "device": "cuda:0",
+   "cuda": "11.8",
+   "threads": 1,
+   "interop": 1,
+   "seed": 21021,
+   "tf32": false,
+   "amp": false,
+   "deterministic": true,
+   "attention": "eager",
+   "weights": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+   },
+   "dtype": "float32",
+   "peak_ram": 609972224,
+   "allocated": 2384724480,
+   "reserved": 2386558976,
+   "cpu": 8.078125
+  }
+ },
+ "limits": {
+  "cores": 4,
+  "ram_GiB": 12,
+  "vram_GiB": 6,
+  "disk_GiB": 8,
+  "seconds": 14400,
+  "reserve": 1200,
+  "fee": 0,
+  "HF_MiB": 1536,
+  "wheels_MiB": 768,
+  "formal": 1179648,
+  "extra": 65536,
+  "max_answers": 576
+ },
+ "calls": {
+  "test": 2,
+  "labels": 2,
+  "warm": 1,
+  "speed": 3,
+  "formal": 576,
+  "audit": 8
+ },
+ "input_tokens": {
+  "test": 165,
+  "labels": 165,
+  "warm": 256,
+  "speed": 3584,
+  "formal": 714418,
+  "audit": 7873
+ },
+ "usage": {
+  "formal": 714418,
+  "extra": 12043
+ },
+ "timing": {
+  "tests": [
+   {
+    "max_abs": 1.9073486328125e-06,
+    "mean_abs": 3.667978134558325e-07,
+    "delta": 1,
+    "deltaN": 0
+   },
+   {
+    "max_abs": 7.62939453125e-06,
+    "mean_abs": 3.3171280477972687e-07,
+    "delta": 0,
+    "deltaN": 0
+   }
+  ],
+  "times": [
+   {
+    "n": 512,
+    "sec": 0.13585660001263022,
+    "peak_ram": 908754944,
+    "allocated": 2599247360,
+    "reserved": 2709520384,
+    "cpu": 8.828125
+   },
+   {
+    "n": 1024,
+    "sec": 0.3098049000836909,
+    "peak_ram": 908771328,
+    "allocated": 2603901440,
+    "reserved": 2709520384,
+    "cpu": 9.015625
+   },
+   {
+    "n": 2048,
+    "sec": 0.8770449999719858,
+    "peak_ram": 908791808,
+    "allocated": 3066348032,
+    "reserved": 3246391296,
+    "cpu": 9.34375
+   }
+  ],
+  "total": 714418,
+  "estimate": 469.4430469259232,
+  "remaining": 12099.415106,
+  "passed": true
+ },
+ "acquisition": {
+  "wheels": {
+   "transformers-4.57.3-py3-none-any.whl": {
+    "size": 11993463,
+    "sha256": "c77d353a4851b1880191603d36acb313411d3577f6e2897814f333841f7003f4"
+   },
+   "huggingface_hub-0.36.0-py3-none-any.whl": {
+    "size": 566094,
+    "sha256": "7bcc9ad17d5b3f07b57c78e79d527102d08313caa278a641993acddcb894548d"
+   },
+   "tokenizers-0.22.1-cp39-abi3-win_amd64.whl": {
+    "size": 2674684,
+    "sha256": "65fd6e3fb11ca1e78a6a93602490f134d1fdeb13bcef99389d5102ea318ed138"
+   },
+   "safetensors-0.7.0-cp38-abi3-win_amd64.whl": {
+    "size": 341380,
+    "sha256": "d1239932053f56f3456f32eb9625590cc7582e905021f94636202a864d470755"
+   },
+   "packaging-25.0-py3-none-any.whl": {
+    "size": 66469,
+    "sha256": "29572ef2b1f17581046b3a2227d5c611fb25ec70ca1ba8554b24b0e69331a484"
+   },
+   "pyyaml-6.0.3-cp313-cp313-win_amd64.whl": {
+    "size": 154090,
+    "sha256": "79005a0d97d5ddabfeeea4cf676af11e647e41d81c9a7722a193022accdb6b7c"
+   },
+   "regex-2025.11.3-cp313-cp313-win_amd64.whl": {
+    "size": 277054,
+    "sha256": "bac4200befe50c670c405dc33af26dad5a3b6b255dd6c000d92fe4629f9ed6a5"
+   },
+   "requests-2.32.5-py3-none-any.whl": {
+    "size": 64738,
+    "sha256": "2462f94637a34fd532264295e186976db0f5d453d1cdd31473c85a6a161affb6"
+   },
+   "tqdm-4.67.1-py3-none-any.whl": {
+    "size": 78540,
+    "sha256": "26445eca388f82e72884e0d580d5464cd801a3ea01e63e5601bdff9ba6a48de2"
+   },
+   "colorama-0.4.6-py2.py3-none-any.whl": {
+    "size": 25335,
+    "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6"
+   },
+   "certifi-2025.11.12-py3-none-any.whl": {
+    "size": 159438,
+    "sha256": "97de8790030bbd5c2d96b7ec782fc2f7820ef8dba6db909ccf95449f2d062d4b"
+   },
+   "charset_normalizer-3.4.4-cp313-cp313-win_amd64.whl": {
+    "size": 107092,
+    "sha256": "b435cba5f4f750aa6c0a0d92c541fb79f69a387c91e61f1795227e4ed9cece14"
+   },
+   "idna-3.11-py3-none-any.whl": {
+    "size": 71008,
+    "sha256": "771a87f49d9defaf64091e6e6fe9c18d4833f140bd19464795bc32d966ca37ea"
+   },
+   "urllib3-2.6.3-py3-none-any.whl": {
+    "size": 131584,
+    "sha256": "bf272323e553dfb2e87d9bfd225ca7b0f467b919d7bbd355436d3fd37cb0acd4"
+   },
+   "psutil-7.2.2-cp37-abi3-win_amd64.whl": {
+    "size": 137737,
+    "sha256": "eb7e81434c8d223ec4a219b5fc1c47d0417b12be7ea866e24fb5ad6e84b3d988"
+   }
+  },
+  "model": {
+   "config.json": {
+    "size": 727,
+    "sha256": "504a6b58c4271583724e66584b6b7698aea18450209df6b2f7582df0e89cee59",
+    "mode": "official"
+   },
+   "model.safetensors": {
+    "size": 1192135096,
+    "sha256": "cd2a512003e2f9f3cd3c32a9c3573f820bb28c940f73c57b1ddaa983d9223eba",
+    "mode": "official"
+   }
+  },
+  "model_bytes": 1192137143,
+  "dependency_bytes": 17504563
+ },
+ "fee_CNY": 0,
+ "disk": 1287845583,
+ "cpu_s": 220.890625,
+ "measured_s": 735.1909665998537,
+ "peak_working_set": 915324928,
+ "cuda_max_allocated": 3066348032,
+ "cuda_max_reserved": 3246391296,
+ "repairs": [
+  {
+   "at": "2026-12-27T06:21:42.613750+08:00",
+   "previous": "af23dadb3ca3a8c0ca5c05573711f4c9e952391ec1d2b35a9fcb616c573a73ef",
+   "error": "OSError 1455 at safe_open, no model forward, about 2 GiB system commit headroom",
+   "fix": "Stream same authenticated safetensors, FP32 exact per-block copy check, strict state keys and tied weights. Original student.run unchanged. No formal or extra tokens consumed before recovery.",
+   "regression": {
+    "toy": [
+     100,
+     50,
+     50
+    ],
+    "counterexample": 5,
+    "rejections": [
+     "offset",
+     "prompt",
+     "EOS mask"
+    ],
+    "preflight": "selection, alternate, boundaries, hash, replacement, swap, drop, interval and exact gates passed"
+   },
+   "files": {
+    "src/021/resume.py": "da33234c3aaeb4a7aad578a29c7200cdec9eccef35bcce0650d9307b2e8a4896",
+    "src/021/stream_weights.py": "da6eab93318a10678d77823f81b236838fe5ed35ea615e253bdb8835a132cc4f"
+   }
+  },
+  {
+   "at": "2026-12-27T06:22:19.596799+08:00",
+   "previous": "da33234c3aaeb4a7aad578a29c7200cdec9eccef35bcce0650d9307b2e8a4896",
+   "error": "NameError at environment recording before any forward",
+   "fix": "Bind observation via student after assigning module globals",
+   "regression": {
+    "toy": [
+     100,
+     50,
+     50
+    ],
+    "counterexample": 5,
+    "rejections": [
+     "offset",
+     "prompt",
+     "EOS mask"
+    ],
+    "preflight": "selection, alternate, boundaries, hash, replacement, swap, drop, interval and exact gates passed"
+   },
+   "files": {
+    "src/021/resume.py": "1ef2d78ebfb3578950993f78580f1ec447fbfe7bb369f8655318d2195756f63c",
+    "src/021/stream_weights.py": "da6eab93318a10678d77823f81b236838fe5ed35ea615e253bdb8835a132cc4f"
+   }
+  }
+ ],
+ "commands": [
+  "python -B src/021/meter.py freeze",
+  "python -B src/021/meter.py select21",
+  "python -B src/021/meter.py teacher",
+  "python -B src/021/meter.py acquire",
+  "python -B src/021/meter.py student",
+  "python -B src/021/resume.py repair",
+  "python -B src/021/resume.py student",
+  "python -B src/021/resume.py revision",
+  "python -B src/021/resume.py student",
+  "python -B src/021/meter.py join21",
+  "python -B src/021/meter.py rebuild"
+ ],
+ "notes": "Preflight history.py before freeze. Python 3.14 data and reconstruction, Python 3.13 CUDA torch base for acquire, isolated venv for student. 4 logical processor affinity, OMP/MKL/OPENBLAS 1. No global modifications. Timer CPU and peak working set cover metered Python stages only, excluding child imports/install, shell and Git. Disk for round directories excludes Git objects. Windows managed pagefile (not project artifact) observed at 19961 MiB before recovery and 23057 MiB during scoring. No pagefile setting changes. Elapsed includes preparation, transfers and waits. Final receipt reports closure."
+}

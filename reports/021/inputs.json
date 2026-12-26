@@ -1,0 +1,228 @@
+{
+ "base": "083ba26baf20a0a8cd752f8e6b642d435654b831",
+ "task": "63805516b516964e595dac457826a942b9c0f663a963def05177d69a88b7127f",
+ "protocol": "3036b59a030b28b9e972f17309e133494f25cd4e65f9e6f725d2d07d30ef9b42",
+ "old_pins": {
+  "019/inputs.json": "3615e3e5dff8d02078640e236e93237d0310a5ce3fe7e9ed68b43141584a665d",
+  "019/protocol.json": "174cba2096bbbfa506aa9d51cc950f10a6f00d0d8e534018124f04f18ce31f47",
+  "019/checks.json": "f1c0b329601b61cc7ed92bb9878f2b67441f44681e7d147b148dd687d5610a49",
+  "019/ledger.csv": "5decde01bddcb912dcb02a3f7497f727fd2efa0349e1ba01bf203dd9b0401375",
+  "019/materials.csv": "375262e7d6b5405311af1885b4abe3953c5f649f327236d132dd2165fc091d0d",
+  "020/inputs.json": "f6b2882e995a11abb50c99e7e53d146d613b7d0180b4b8ed0999d7099c17aa40",
+  "020/checks.json": "ac97910bf8cf7caf98b6e7cece58a92a2d7f8ce88df2965fc5d27bfe508b82f6",
+  "020/manifest.json": "937c78a689f2d3d45ff7dc411c340dc0048e257a13d50f602f15d4b58ad49bed"
+ },
+ "source": {
+  "repo": "ftajwar/maxrl_qwen3_4B_base_polaris_rollouts",
+  "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+  "windows": "1-64 and 937-1000 only, split after 32 and 968",
+  "columns": "TASK 3 and 4. No text or gts, binding opcode key projection only."
+ },
+ "binding": "84f2e63d9b13bc08a22ff2cfaecb199afe125e984475eee44eabd92e287a9607",
+ "material": {
+  "anchors": {
+   "E1L1": [
+    188,
+    191964,
+    193921,
+    228274
+   ],
+   "E1L2": [
+    180,
+    200661,
+    203048,
+    234626
+   ],
+   "E2L1": [
+    222,
+    229373,
+    229678,
+    281562
+   ],
+   "E2L2": [
+    204,
+    221145,
+    223305,
+    263559
+   ]
+  },
+  "flow": [
+   {
+    "cell": "E1L1",
+    "parent": 188,
+    "lost": 72,
+    "eligible": 116,
+    "selected": 48,
+    "held": 68
+   },
+   {
+    "cell": "E1L2",
+    "parent": 180,
+    "lost": 49,
+    "eligible": 131,
+    "selected": 48,
+    "held": 83
+   },
+   {
+    "cell": "E2L1",
+    "parent": 222,
+    "lost": 65,
+    "eligible": 157,
+    "selected": 48,
+    "held": 109
+   },
+   {
+    "cell": "E2L2",
+    "parent": 204,
+    "lost": 71,
+    "eligible": 133,
+    "selected": 48,
+    "held": 85
+   }
+  ],
+  "K": 48,
+  "answers": 576,
+  "tokens": 714418
+ },
+ "locks": {
+  "freeze": {
+   "at": "2026-12-27T06:11:47.576148+08:00",
+   "sha256": "e792f421b03d8c6c1fb48f77e25ca9f51de40739baa8ff5bd1d4f6841dc801a2"
+  },
+  "sample": {
+   "at": "2026-12-27T06:12:12.671382+08:00",
+   "sha256": "b88bb55018f696dae639e06eced5c3808169c72c9e9b5791a191f8b21722b331"
+  },
+  "teacher": {
+   "at": "2026-12-27T06:12:32.665591+08:00",
+   "sha256": "afa70bd7e1b7bb7c99fc64bae1d303d3dfb0b1b76729332c241714b1ce5c8aab"
+  },
+  "acquire": {
+   "at": "2026-12-27T06:19:12.467550+08:00",
+   "sha256": "e3bb5c5f5ead4e964cbb2ef409b7c473f7f53763e4cb3d911ffe4080c7f72fcd"
+  },
+  "repair": {
+   "at": "2026-12-27T06:21:42.719480+08:00",
+   "sha256": "0c0b55071a2760167a13c973feb41d06918e46faf86bc19e354c4b2a3579e59c"
+  },
+  "revision": {
+   "at": "2026-12-27T06:22:19.708765+08:00",
+   "sha256": "5075b2fd8a22b378da64d7f334b6b8c53ad02147848c158318a88a65d9515fcf"
+  },
+  "environment": {
+   "at": "2026-12-27T06:22:29.333915+08:00",
+   "sha256": "f3d15f104da95f26d80e6064a3eeaa1a7e5d46a36c334c2a96ae849f0321b174"
+  },
+  "speed": {
+   "at": "2026-12-27T06:22:31.664060+08:00",
+   "sha256": "4f499e93607038140a8d946ebbf8389fa1ef450aa5b9d0a2de34810d23713c49"
+  },
+  "student": {
+   "at": "2026-12-27T06:26:43.238738+08:00",
+   "sha256": "e8c741c22bc1a5d60dea0f1ec57aac3740802592c5b2a29611fb479782be69e4"
+  },
+  "audit": {
+   "at": "2026-12-27T06:26:52.638921+08:00",
+   "sha256": "25f6dd208d78ba0eefa1a07e57daea58837a8e1aa0af1d827a368bef266a8c59"
+  },
+  "result": {
+   "at": "2026-12-27T06:27:01.091960+08:00",
+   "sha256": "fb21e8437e10c83147fb2398b1fe228eb0754156a7ab5e42253df560025c9611"
+  }
+ },
+ "access": {
+  "select21": {
+   "first": "2026-12-27T06:11:48.406912+08:00",
+   "last": "2026-12-27T06:12:11.083844+08:00",
+   "shards": 128,
+   "columns": [
+    "step",
+    "uid",
+    "prompt_token_ids",
+    "response_token_ids",
+    "score",
+    "acc"
+   ],
+   "sha256": "29ac5c7366cf7a0b494cfb82de4638252eff949bcb8767a455a7001eceac1459"
+  },
+  "teacher": {
+   "first": "2026-12-27T06:12:18.404424+08:00",
+   "last": "2026-12-27T06:12:32.548469+08:00",
+   "shards": 122,
+   "columns": [
+    "rollout_log_probs"
+   ],
+   "sha256": "c3a5310b8fef28f6ffaf1a0c016b66508545ba48036a4a78901b96158ea52fde"
+  }
+ },
+ "model": {
+  "config.json": {
+   "size": 727,
+   "sha256": "504a6b58c4271583724e66584b6b7698aea18450209df6b2f7582df0e89cee59",
+   "mode": "official"
+  },
+  "model.safetensors": {
+   "size": 1192135096,
+   "sha256": "cd2a512003e2f9f3cd3c32a9c3573f820bb28c940f73c57b1ddaa983d9223eba",
+   "mode": "official"
+  }
+ },
+ "revision": "da05741fc6420bf928f7e1eaacd5210b8a4c1b64",
+ "manifest": "4f5def0831d003d8cbb8f4fa265fc3dc7caef7c8117b3ce03ea2b3b953425603",
+ "audit": {
+  "errors_reverse_order": [
+   {
+    "max_abs": 4.291534423828125e-05,
+    "mean_abs": 7.986146402516603e-08,
+    "delta": 0,
+    "deltaN": 0
+   },
+   {
+    "max_abs": 3.528594970703125e-05,
+    "mean_abs": 5.3320880794016645e-08,
+    "delta": 0,
+    "deltaN": 0
+   },
+   {
+    "max_abs": 2.5033950805664062e-05,
+    "mean_abs": 2.58614568426907e-07,
+    "delta": 0,
+    "deltaN": 0
+   },
+   {
+    "max_abs": 1.6927719116210938e-05,
+    "mean_abs": 2.5712716678061298e-08,
+    "delta": 0,
+    "deltaN": 0
+   },
+   {
+    "max_abs": 2.574920654296875e-05,
+    "mean_abs": 1.440999148893951e-07,
+    "delta": 0,
+    "deltaN": 0
+   },
+   {
+    "max_abs": 4.2438507080078125e-05,
+    "mean_abs": 1.1252535259131946e-07,
+    "delta": 0,
+    "deltaN": 0
+   },
+   {
+    "max_abs": 2.765655517578125e-05,
+    "mean_abs": 5.687170623325244e-08,
+    "delta": 0,
+    "deltaN": 0
+   },
+   {
+    "max_abs": 2.2649765014648438e-05,
+    "mean_abs": 1.633357016861403e-07,
+    "delta": 0,
+    "deltaN": -1
+   }
+  ],
+  "max_abs": 4.291534423828125e-05,
+  "mean_abs": 2.58614568426907e-07,
+  "changed": 0,
+  "comparisons": 48
+ }
+}
