@@ -1,0 +1,378 @@
+{
+ "passed": true,
+ "scope": "Execution integrity, not scientific signal. Pre-publication checks only.",
+ "checks": [
+  {
+   "test": "task byte match",
+   "expected": "45f10a7d9117f70968f9c9054407efc638d58a05ffeec35b7dea2b01a59dff91",
+   "actual": "45f10a7d9117f70968f9c9054407efc638d58a05ffeec35b7dea2b01a59dff91",
+   "passed": true,
+   "evidence": "TASK.md"
+  },
+  {
+   "test": "protocol unchanged",
+   "expected": "cb4ab1caa3dc898e39dc5aa4a93c807d5cbc4484263bbaf18e4b9d85f8a2ca06",
+   "actual": "cb4ab1caa3dc898e39dc5aa4a93c807d5cbc4484263bbaf18e4b9d85f8a2ca06",
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "prior Git byte pins",
+   "expected": 5,
+   "actual": 5,
+   "passed": true,
+   "evidence": "history.py / inputs.json"
+  },
+  {
+   "test": "old shard digests",
+   "expected": 128,
+   "actual": 128,
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "isolated synthetic",
+   "expected": [
+    "identical",
+    "75",
+    "62.5"
+   ],
+   "actual": [
+    "identical",
+    "75",
+    "62.5"
+   ],
+   "passed": true,
+   "evidence": "tests/020/synthetic.py"
+  },
+  {
+   "test": "all lock digests",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "strict stage order",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "fields before reward",
+   "expected": [
+    [
+     "step",
+     "uid",
+     "prompt_token_ids"
+    ],
+    [
+     "response_token_ids"
+    ],
+    [
+     "rollout_log_probs"
+    ]
+   ],
+   "actual": [
+    [
+     "step",
+     "uid",
+     "prompt_token_ids"
+    ],
+    [
+     "response_token_ids"
+    ],
+    [
+     "rollout_log_probs"
+    ]
+   ],
+   "passed": true,
+   "evidence": "source.py / inputs.json"
+  },
+  {
+   "test": "action bytes",
+   "expected": "b1ea6615e62b1579ff6fe715976d9ef550476cf3c01ef43e01f4b27bc10f83e0",
+   "actual": "b1ea6615e62b1579ff6fe715976d9ef550476cf3c01ef43e01f4b27bc10f83e0",
+   "passed": true,
+   "evidence": "actions.lock.json"
+  },
+  {
+   "test": "reveal",
+   "expected": [
+    "score",
+    "acc"
+   ],
+   "actual": [
+    "score",
+    "acc"
+   ],
+   "passed": true,
+   "evidence": "reward.py / inputs.json"
+  },
+  {
+   "test": "raw counts",
+   "expected": [
+    524288,
+    32768,
+    895846046,
+    38622,
+    38655,
+    38622
+   ],
+   "actual": [
+    524288,
+    32768,
+    895846046,
+    38622,
+    38655,
+    38622
+   ],
+   "passed": true,
+   "evidence": "quality.csv"
+  },
+  {
+   "test": "single-window counts",
+   "expected": [
+    11406,
+    11406
+   ],
+   "actual": [
+    11406,
+    11406
+   ],
+   "passed": true,
+   "evidence": "quality.csv"
+  },
+  {
+   "test": "019 anchors",
+   "expected": [
+    4978,
+    1052,
+    7732,
+    7554,
+    0,
+    178,
+    2363
+   ],
+   "actual": [
+    4978,
+    1052,
+    7732,
+    7554,
+    0,
+    178,
+    2363
+   ],
+   "passed": true,
+   "evidence": "reward.py / inputs.json"
+  },
+  {
+   "test": "019 J exact",
+   "expected": "20974286325617954861/445660361696371536",
+   "actual": "20974286325617954861/445660361696371536",
+   "passed": true,
+   "evidence": "019 inputs.json"
+  },
+  {
+   "test": "raw independent",
+   "expected": {
+    "all_groups": 32768,
+    "all_kept": 485633,
+    "reference": 337941,
+    "intersection": 4978,
+    "cross": 35411,
+    "within": 220404,
+    "exact": true
+   },
+   "actual": {
+    "all_groups": 32768,
+    "all_kept": 485633,
+    "reference": 337941,
+    "intersection": 4978,
+    "cross": 35411,
+    "within": 220404,
+    "exact": true
+   },
+   "passed": true,
+   "evidence": "verify.py / inputs.json"
+  },
+  {
+   "test": "R/C window ties",
+   "expected": [
+    0,
+    8,
+    0,
+    28
+   ],
+   "actual": [
+    0,
+    8,
+    0,
+    28
+   ],
+   "passed": true,
+   "evidence": "ties.csv"
+  },
+  {
+   "test": "constant B=50",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "balance.csv"
+  },
+  {
+   "test": "change identity",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "natural.csv"
+  },
+  {
+   "test": "quota",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "natural.csv"
+  },
+  {
+   "test": "paired C-R",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "changes.csv"
+  },
+  {
+   "test": "public byte rebuild",
+   "expected": 11,
+   "actual": 11,
+   "passed": true,
+   "evidence": "rebuild.py / roundtrip.lock.json"
+  },
+  {
+   "test": "published CSV identical to locked copies",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "manifest.json"
+  },
+  {
+   "test": "primary support",
+   "expected": [
+    3736,
+    352,
+    81
+   ],
+   "actual": [
+    3736,
+    352,
+    81
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "gate recheck",
+   "expected": [
+    true,
+    false,
+    false,
+    false,
+    "M",
+    "stop"
+   ],
+   "actual": [
+    true,
+    false,
+    false,
+    false,
+    "M",
+    "stop"
+   ],
+   "passed": true,
+   "evidence": "decision.csv / summary.csv"
+  },
+  {
+   "test": "timed stages below limits",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "resources.json"
+  }
+ ],
+ "scientific": {
+  "Qstar": "3736",
+  "Qpm": "352",
+  "smallest": "81",
+  "B_C": "260368275264513109/4522532949462528",
+  "G": "18824093412562379/49747862444087808",
+  "control": "M",
+  "min_drop": "-5933559706747/29883589143408",
+  "C_L": "-276507228283719764438421109247/24418191616182215339542262208",
+  "C_R": "-524187909256643841953420512445/48836383232364430679084524416",
+  "beat_both": "0",
+  "verdict": "stop"
+ },
+ "exact_tolerance": 0,
+ "display_tolerance_pp": 1e-08,
+ "failures": [
+  {
+   "stage": "freeze-1 synthetic",
+   "exception": "AssertionError in metrics.py for constant baseline B",
+   "before_real_rows": true,
+   "old_sha256": "d47414c637738a3a514bc7d220573410cecf4b0b6ca44fcf7e90db460fa215eb",
+   "fix": "Correct synthetic generator only. Constant E and U use first and half. All synthetic tests passed before freeze.",
+   "new_sha256": "34cf6aa9433354707cd96bf191c2244d75f3807c561262a23826c69346cefbd5"
+  }
+ ],
+ "unresolved": [],
+ "unverified": [
+  "semantic near duplicates",
+  "external generalization",
+  "fixed-policy entropy, causal quality, actual teacher-top1 errors and student outcomes",
+  "private raw evidence not independently recoverable from public aggregates"
+ ],
+ "sha256": {
+  "balance.csv": "e35ed43b0b7603fb56fd9e7e90c4cb1ba7fc6f1ece6fe1cba3a1e187ff43cda4",
+  "changes.csv": "59e6de42100c2b821aa4dbaa97eb112b33689518795e1b4c1ac31c0d6a0b20c4",
+  "classes.csv": "244e66a7db041514b7c7c2fcf6e98036a02b1f7559720bd6cef4473901c77e4c",
+  "cross_00.csv": "ed1e74f20aacea583352463ced095ffdb30b1e8aaeea0453c9a8237c6d4801aa",
+  "cross_01.csv": "9ad8dea71b4a031102198157561005b6696547f9dd8db2b68f08878d2cec2aaf",
+  "cross_02.csv": "6247e34a5e3c544f7dec3e81f611eaef12d13e48fd9ad8a7534a38788d873a20",
+  "cross_03.csv": "e7fe4e074af18ad0bfba6314f4d70d39dccdf7f1c70911e8aed39dd95c97cb36",
+  "cross_04.csv": "fee711bf6095f40eacccb973102330faed646f8e9fd83d03f5bbe10fa15e6d6c",
+  "cross_05.csv": "3e71b0438497e5edbad210bb3c9edca7437b6ccfcb67c8513a3c289007f5137a",
+  "cross_06.csv": "5eef6e9451709a587119c652198a4d706d7cf5e371fe903628bee7f3d0b5c8df",
+  "cross_07.csv": "1c9c11d9a7f30173928d3feb23c654dd2699188a2ce6da9b7fc0468a91497e34",
+  "cross_08.csv": "e1eaf7da8798c71a956089601c18e416cfee36670d24e28204a8c2b7b5df20e0",
+  "cross_09.csv": "3646a1a9cb37938c225e3244cb75cbb058fc5e2fa1b596b6a53446adacb7f897",
+  "decision.csv": "66daa875a24ea9934462ab76738bc10ec433acf47b32e6e39b7fb2906f5da9b1",
+  "examples.csv": "a18afd393ae184aebde68bf1dd1b20166225e77db747bb47e2961eb3c68cc16f",
+  "FIELDS.md": "378c78815a414f4b09cdc5f221746f6ea44f4aabf5304fc0a0700cb03df0fde7",
+  "flow.csv": "f1f71f7126f789e710d726fc9488d96daa406afbcadb5a441f83d5210e8f35d6",
+  "inputs.json": "f6b2882e995a11abb50c99e7e53d146d613b7d0180b4b8ed0999d7099c17aa40",
+  "losses.csv": "8b4f809baad0d81be2b9e33eb22553dd0831792c4d1e7fe03348fca51fd9c396",
+  "manifest.json": "937c78a689f2d3d45ff7dc411c340dc0048e257a13d50f602f15d4b58ad49bed",
+  "natural.csv": "2cc7134af6eabc3f37541aebf0299f0073375eda577a652aa23b677274ddfabe",
+  "protocol.json": "cb4ab1caa3dc898e39dc5aa4a93c807d5cbc4484263bbaf18e4b9d85f8a2ca06",
+  "quality.csv": "35553d130e94a73d55b8fd866e960cd1bd634842be5b1d5f664029bb208ae656",
+  "questions.csv": "643f1d72daf173e2cef6466a0ad321ffa57832e0fdba5819779165b0d2caee90",
+  "reference.csv": "c09ff177c1203b4c18a37d0961332402835d25d0f183c0e154f4a64435a43622",
+  "REPORT.md": "209ad0c59e77d564c1940baed998e928a7e5876113d4ddd5fc96aec5490716b8",
+  "resources.json": "7fb74d0c86c1ef2e27832893f75099d22fc38ae9c291cbcb9c4d8fc868033f7f",
+  "summary.csv": "be7dbc227b0519dafce7fc322f75a6b8da2dbf152759f97e8948088043555c32",
+  "TASK.md": "45f10a7d9117f70968f9c9054407efc638d58a05ffeec35b7dea2b01a59dff91",
+  "ties.csv": "5ac09719426e99fa984c1cb3aaa4b3238a172559a7f2817eb9c38f84a64975db",
+  "within.csv": "d51779e9023ef4b31b772375514b4adc3c57fb27f5148417e7fb68c9243095ff",
+  "within_00.csv": "4ff665bd072d4f6967aca97f45e2c00de7bca8409c2b91baf5409edf5f2356b0",
+  "within_01.csv": "074f4c1f47cf1e87448f0e01861e70de20bc2a6b9b20994e0d07b821a905d9f6",
+  "within_02.csv": "35c4e1b829058fdd414636d676a9722db1950ffc8e5690bd2bde6f02fb11f1e5",
+  "within_03.csv": "83706f8c0263bbcaf424c14bed55e85046cb74daf6b46a58f16434866e2a95b2",
+  "within_04.csv": "34344cb825a7734fdb95c34a6d5f30b767a89e3fba0d9f6905f539b34cff4dc6",
+  "within_05.csv": "c37daf161906ebae7f71db83f905bce73e35f8b1371536f122d11f81488757ab",
+  "within_06.csv": "916bb4db941781f2bd30b4d23620466012126648942c1bd0b56fdd2fa977e215",
+  "within_07.csv": "849f0ccfa81381d76eece09e7aa39118b78767b8b1427c04c9cbb0e505d69b84",
+  "within_08.csv": "a7e7f96b1ddfb2d6137854b89c945193511f49cf9adad9c178500b145663580f",
+  "within_09.csv": "eb64610d10a15889fa1c2351b873f744d45ac27fcebc08332a3dea346feb332c"
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "base": "cc96e7b594422a9b7b9f6c622e6a286b848de38b",
+ "source": "ftajwar/maxrl_qwen3_4B_base_polaris_rollouts",
+ "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+ "task": "45f10a7d9117f70968f9c9054407efc638d58a05ffeec35b7dea2b01a59dff91",
+ "protocol": "cb4ab1caa3dc898e39dc5aa4a93c807d5cbc4484263bbaf18e4b9d85f8a2ca06",
+ "prior": {
+  "TASK.md": "10dca10e7a70fe33f5d95098e5a077f6470d81493ee0fef65dd73ef8bd08e82d",
+  "protocol.json": "174cba2096bbbfa506aa9d51cc950f10a6f00d0d8e534018124f04f18ce31f47",
+  "inputs.json": "3615e3e5dff8d02078640e236e93237d0310a5ce3fe7e9ed68b43141584a665d",
+  "checks.json": "f1c0b329601b61cc7ed92bb9878f2b67441f44681e7d147b148dd687d5610a49",
+  "ledger.csv": "5decde01bddcb912dcb02a3f7497f727fd2efa0349e1ba01bf203dd9b0401375"
+ },
+ "old_binding": "84f2e63d9b13bc08a22ff2cfaecb199afe125e984475eee44eabd92e287a9607",
+ "shards": 128,
+ "locks": {
+  "freeze": {
+   "at": "2026-12-27T05:24:05.202324+08:00",
+   "sha256": "bd74c576b68198cbca61e07c5fd3a851ae89c864c022c7c25178d425fcbf061a"
+  },
+  "binding": {
+   "at": "2026-12-27T05:24:20.225567+08:00",
+   "sha256": "0945be8be3546daf3963f6d4dd8e2ab76210ed4dfadee6dbc61fd2eeff50b68a"
+  },
+  "pairs": {
+   "at": "2026-12-27T05:24:44.061248+08:00",
+   "sha256": "0a5bafa193f7e1d209d8a78fa5556e6d98b8ced0429238018d82c31a57103795"
+  },
+  "actions": {
+   "at": "2026-12-27T05:25:30.277251+08:00",
+   "sha256": "2190de96d1ed405c3ce0c29e8238f99bcbf5b839c70ce43cc8f44afc4a77416a"
+  },
+  "bridge": {
+   "at": "2026-12-27T05:25:41.270246+08:00",
+   "sha256": "b5b341129a928379b4a9b6b83676a24c89b1a7327abb98342d3c93b3442a494b"
+  },
+  "reward": {
+   "at": "2026-12-27T05:25:46.937259+08:00",
+   "sha256": "f4738479da337070244c7f2a7a8a90b59ba22a9d5b3f0eb156b82cb7f72780b5"
+  },
+  "verified": {
+   "at": "2026-12-27T05:33:37.468861+08:00",
+   "sha256": "2423cf6098d33d09afad3a503f41a8973133a8fc3156caac830a787bf64effcd"
+  },
+  "public": {
+   "at": "2026-12-27T05:33:45.605944+08:00",
+   "sha256": "ff67c7bdcbede3c9e4568f3b19e5f1007adfac2ffd69f3d4e5b6dd870e640a6e"
+  },
+  "roundtrip": {
+   "at": "2026-12-27T05:35:29.691674+08:00",
+   "sha256": "d1e47d283a58db89e1f484b5c062b2d32d588a55c0efa38afcd5deba0ad6c272"
+  }
+ },
+ "access": {
+  "bind": {
+   "first": "2026-12-27T05:24:10.404509+08:00",
+   "last": "2026-12-27T05:24:20.151754+08:00",
+   "columns": [
+    "step",
+    "uid",
+    "prompt_token_ids"
+   ],
+   "shards": 128,
+   "sha256": "620467577a91fc6dc152adf50a0cce6f9ef7791a1c65121aacf37afdd1d5b070"
+  },
+  "pairs": {
+   "first": "2026-12-27T05:24:20.659285+08:00",
+   "last": "2026-12-27T05:24:43.713747+08:00",
+   "columns": [
+    "response_token_ids"
+   ],
+   "shards": 128,
+   "sha256": "9ba278f4091d9f05d88410321aba52a4b012ece0444fff4da813a682d5e25a5a"
+  },
+  "actions": {
+   "first": "2026-12-27T05:24:44.645901+08:00",
+   "last": "2026-12-27T05:25:14.422189+08:00",
+   "columns": [
+    "rollout_log_probs"
+   ],
+   "shards": 128,
+   "sha256": "d500a3a1da25a1baf171e35457887111571cb753183afa08ca8ddfaea40de002"
+  },
+  "reward": {
+   "first": "2026-12-27T05:25:41.722855+08:00",
+   "last": "2026-12-27T05:25:45.813846+08:00",
+   "columns": [
+    "score",
+    "acc"
+   ],
+   "shards": 128,
+   "sha256": "1772c93e02ac1e0b3c2f080b4cfec43f3c8d34cae73d34c5373fea47e50c1266"
+  },
+  "verify": {
+   "first": "2026-12-27T05:26:00.194885+08:00",
+   "last": "2026-12-27T05:33:17.920589+08:00",
+   "columns": [
+    "step",
+    "uid",
+    "prompt_token_ids",
+    "response_token_ids",
+    "rollout_log_probs",
+    "score",
+    "acc"
+   ],
+   "shards": 128,
+   "sha256": "22e104472d33e84c1af7d04ba884a0d464fe2286dc25b30439894fa386770035"
+  }
+ },
+ "action_digest": "b1ea6615e62b1579ff6fe715976d9ef550476cf3c01ef43e01f4b27bc10f83e0",
+ "mapping_method": "Opcode scan of verified first dictionary after action lock. No other dictionaries projected.",
+ "anchors": {
+  "shared": 4978,
+  "dual": 1052,
+  "pairs": 7732,
+  "W": 7554,
+  "T": 0,
+  "L": 178,
+  "upper": 2363,
+  "J": "20974286325617954861/445660361696371536"
+ },
+ "scores": {
+  "tokens": 895846046,
+  "minimum": -18.669922,
+  "maximum": -0.0,
+  "positive": 0
+ },
+ "independent": {
+  "all_groups": 32768,
+  "all_kept": 485633,
+  "reference": 337941,
+  "intersection": 4978,
+  "cross": 35411,
+  "within": 220404,
+  "exact": true
+ },
+ "manifest": "937c78a689f2d3d45ff7dc411c340dc0048e257a13d50f602f15d4b58ad49bed"
+}

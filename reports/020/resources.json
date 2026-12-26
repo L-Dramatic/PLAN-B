@@ -1,0 +1,126 @@
+{
+ "limits": {
+  "wall_seconds": 7200,
+  "early_guard": 6250,
+  "reserve": 900,
+  "cores": 4,
+  "memory_GiB": 8,
+  "disk_GiB": 3,
+  "fee_CNY": 0
+ },
+ "environment": {
+  "python": "3.14.0",
+  "os": "Windows",
+  "pyarrow": "22.0.0",
+  "numpy": "2.3.5",
+  "thread": 1
+ },
+ "stages": {
+  "freeze-1": {
+   "begin": "2026-12-27T05:23:54.191054+08:00",
+   "status": "AssertionError",
+   "seconds": 1.1740345999132842,
+   "cpu": 0.15625,
+   "peak_bytes": 47890432,
+   "disk": 69399
+  },
+  "freeze-2": {
+   "begin": "2026-12-27T05:24:01.712476+08:00",
+   "status": "ok",
+   "seconds": 3.50990130007267,
+   "cpu": 2.25,
+   "peak_bytes": 52609024,
+   "disk": 181308
+  },
+  "bind-1": {
+   "begin": "2026-12-27T05:24:10.211216+08:00",
+   "status": "ok",
+   "seconds": 10.072415699949488,
+   "cpu": 7.984375,
+   "peak_bytes": 129921024,
+   "disk": 18507234
+  },
+  "pairs-1": {
+   "begin": "2026-12-27T05:24:20.454827+08:00",
+   "status": "ok",
+   "seconds": 23.670482400106266,
+   "cpu": 22.515625,
+   "peak_bytes": 518721536,
+   "disk": 26377837
+  },
+  "actions-1": {
+   "begin": "2026-12-27T05:24:44.310197+08:00",
+   "status": "ok",
+   "seconds": 46.17853410006501,
+   "cpu": 44.625,
+   "peak_bytes": 805478400,
+   "disk": 60398574
+  },
+  "bridge-1": {
+   "begin": "2026-12-27T05:25:40.664975+08:00",
+   "status": "ok",
+   "seconds": 0.6173783000558615,
+   "cpu": 0.671875,
+   "peak_bytes": 57810944,
+   "disk": 60548353
+  },
+  "reward-1": {
+   "begin": "2026-12-27T05:25:41.374057+08:00",
+   "status": "ok",
+   "seconds": 5.694096599938348,
+   "cpu": 4.734375,
+   "peak_bytes": 396779520,
+   "disk": 72577615
+  },
+  "verify-1": {
+   "begin": "2026-12-27T05:25:51.693085+08:00",
+   "status": "ok",
+   "seconds": 466.4811694000382,
+   "cpu": 457.453125,
+   "peak_bytes": 1652801536,
+   "disk": 72599244
+  },
+  "publish-1": {
+   "begin": "2026-12-27T05:33:42.695945+08:00",
+   "status": "ok",
+   "seconds": 2.9497173000127077,
+   "cpu": 2.796875,
+   "peak_bytes": 153251840,
+   "disk": 83471914
+  },
+  "rebuild-1": {
+   "begin": "2026-12-27T05:33:45.734255+08:00",
+   "status": "ok",
+   "seconds": 5.610085499938577,
+   "cpu": 5.515625,
+   "peak_bytes": 123019264,
+   "disk": 83472075
+  }
+ },
+ "stats": {
+  "at": "2026-12-27T05:35:29.707048+08:00",
+  "start": "2026-12-27T05:18:23+08:00",
+  "wall_s": 1026.707055,
+  "deductions_s": 0,
+  "measured_s": 565.9578152000904,
+  "cpu_s": 548.703125,
+  "peak_working_set": 1652801536,
+  "disk": 83477052,
+  "HF": 0,
+  "dependencies": 0,
+  "fee_CNY": 0
+ },
+ "commands": [
+  "python -B src/020/meter.py freeze",
+  "python -B src/020/meter.py bind",
+  "python -B src/020/meter.py pairs",
+  "python -B src/020/meter.py actions",
+  "python -B src/020/meter.py bridge",
+  "python -B src/020/meter.py reward",
+  "python -B src/020/meter.py verify",
+  "python -B src/020/meter.py publish",
+  "python -B src/020/meter.py rebuild"
+ ],
+ "commands_note": "python -B src/020/history.py for byte preflight, meter entries in order, first failed synthetic then full regression. Serial, CPU mask 15. No dependency or archive transfers. Wall includes preparation and waits as of stats.at. Final close reported separately.",
+ "accounting": "CPU and peak working set for timed Python stages including failed test, excluding surrounding shell, preflight, Git and remote review. Disk is new round directories excluding Git objects."
+}
