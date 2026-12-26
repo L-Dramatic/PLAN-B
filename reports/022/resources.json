@@ -1,0 +1,170 @@
+{
+ "start": "2026-12-27T07:02:51+08:00",
+ "as_of": "2026-12-27T07:18:28.620374+08:00",
+ "wall_s": 937.620378,
+ "deductions_s": 0,
+ "limits": {
+  "seconds": 10800,
+  "reserve": 1200,
+  "cores": 4,
+  "threads": 1,
+  "concurrent": 3,
+  "memory_GiB": 8,
+  "disk_GiB": 4,
+  "external": 1610612736,
+  "fee_CNY": 0
+ },
+ "environment": {
+  "python": "3.14.0",
+  "os": "Windows",
+  "numpy": "2.3.5"
+ },
+ "commands": [
+  "python -B src/022/meter.py metadata",
+  "python -B src/022/meter.py freeze",
+  "python -B src/022/meter.py fetchA",
+  "python -B src/022/meter.py stageA",
+  "python -B src/022/meter.py fetchB",
+  "python -B src/022/meter.py stageB",
+  "python -B src/022/meter.py results",
+  "python -B src/022/meter.py rebuild"
+ ],
+ "stages": [
+  {
+   "at": "2026-12-27T07:04:11.645502+08:00",
+   "stage": "metadata",
+   "begin": "2026-12-27T07:03:58.999374+08:00",
+   "status": "ok",
+   "seconds": 12.644918699981645,
+   "cpu": 0.328125,
+   "peak": 35618816,
+   "disk": 171430
+  },
+  {
+   "at": "2026-12-27T07:09:46.466587+08:00",
+   "stage": "freeze",
+   "begin": "2026-12-27T07:09:45.395939+08:00",
+   "status": "ok",
+   "seconds": 1.0687841000035405,
+   "cpu": 0.53125,
+   "peak": 51167232,
+   "disk": 400231
+  },
+  {
+   "at": "2026-12-27T07:13:57.861928+08:00",
+   "stage": "fetchA",
+   "begin": "2026-12-27T07:09:46.560733+08:00",
+   "status": "ok",
+   "seconds": 251.29656899999827,
+   "cpu": 14.5625,
+   "peak": 125444096,
+   "disk": 723638731
+  },
+  {
+   "at": "2026-12-27T07:14:22.864233+08:00",
+   "stage": "stageA",
+   "begin": "2026-12-27T07:14:08.698110+08:00",
+   "status": "ok",
+   "seconds": 14.16161089995876,
+   "cpu": 13.890625,
+   "peak": 574193664,
+   "disk": 966161579
+  },
+  {
+   "at": "2026-12-27T07:15:30.786116+08:00",
+   "stage": "fetchB",
+   "begin": "2026-12-27T07:14:29.870932+08:00",
+   "status": "ok",
+   "seconds": 60.910224499879405,
+   "cpu": 2.421875,
+   "peak": 113885184,
+   "disk": 1169296537
+  },
+  {
+   "at": "2026-12-27T07:15:40.094663+08:00",
+   "stage": "stageB",
+   "begin": "2026-12-27T07:15:30.871252+08:00",
+   "status": "ok",
+   "seconds": 9.219052500091493,
+   "cpu": 9.171875,
+   "peak": 580874240,
+   "disk": 1188755915
+  },
+  {
+   "at": "2026-12-27T07:15:54.454295+08:00",
+   "stage": "results",
+   "begin": "2026-12-27T07:15:45.826128+08:00",
+   "status": "ok",
+   "seconds": 8.623701100004837,
+   "cpu": 8.515625,
+   "peak": 553312256,
+   "disk": 1195845112
+  },
+  {
+   "at": "2026-12-27T07:15:57.893302+08:00",
+   "stage": "rebuild",
+   "begin": "2026-12-27T07:15:54.582025+08:00",
+   "status": "ok",
+   "seconds": 3.304489600006491,
+   "cpu": 3.328125,
+   "peak": 84897792,
+   "disk": 1195845323
+  }
+ ],
+ "measured_s": 361.22935039992444,
+ "cpu_s": 52.75,
+ "peak": 580874240,
+ "disk": 1195923172,
+ "external": 926358975,
+ "transfer": {
+  "metadata": 136924,
+  "A": {
+   "first": "2026-12-27T07:09:46.819084+08:00",
+   "end": "2026-12-27T07:13:57.144458+08:00",
+   "responses": 472,
+   "bytes": 723087645
+  },
+  "B": {
+   "first": "2026-12-27T07:14:30.712065+08:00",
+   "end": "2026-12-27T07:15:30.447348+08:00",
+   "responses": 16,
+   "bytes": 203134406
+  },
+  "failed": [
+   {
+    "at": "2026-12-27T07:04:02.000009+08:00",
+    "hop": 0,
+    "received": 469,
+    "status": 503,
+    "begin": "2026-12-27T07:04:01.429079+08:00",
+    "error": "ConnectionError"
+   },
+   {
+    "at": "2026-12-27T07:04:05.783975+08:00",
+    "hop": 0,
+    "received": 470,
+    "status": 503,
+    "begin": "2026-12-27T07:04:05.122651+08:00",
+    "error": "ConnectionError"
+   },
+   {
+    "at": "2026-12-27T07:04:08.240367+08:00",
+    "hop": 0,
+    "received": 470,
+    "status": 503,
+    "begin": "2026-12-27T07:04:07.654086+08:00",
+    "error": "ConnectionError"
+   },
+   {
+    "at": "2026-12-27T07:12:16.337949+08:00",
+    "hop": 1,
+    "received": 0,
+    "status": 0,
+    "begin": "2026-12-27T07:12:11.313417+08:00",
+    "error": "URLError"
+   }
+  ]
+ },
+ "fee_CNY": 0,
+ "notes": "Wall includes development, waiting and transfers at as_of. CPU and peak working set of serial metered processes excluding shell, Git and preflight. New round directory bytes excluding Git objects. Single threaded numeric libraries, affinity 4, at most 3 simultaneous fetches, response bodies include redirects/retries. Final closure separately reported."
+}

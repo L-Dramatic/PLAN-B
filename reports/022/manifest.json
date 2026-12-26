@@ -1,0 +1,67 @@
+{
+ "anchors.csv": {
+  "rows": 3,
+  "bytes": 292,
+  "sha256": "328c07b1c54f12b47d60e47a5bb677c4e3a4fd117c71e831540521ca38fa9736"
+ },
+ "bootstrap.csv": {
+  "rows": 10000,
+  "bytes": 178820,
+  "sha256": "4342db20d54fc07458203daa783a505e53e36b8ab219c321dcc70617cc0b0276"
+ },
+ "bounds.csv": {
+  "rows": 2,
+  "bytes": 215,
+  "sha256": "dd8bf64e80bea38333b51ac7c097704526f1a5750085356ea39b56f4d043ef8b"
+ },
+ "changes.csv": {
+  "rows": 40,
+  "bytes": 2225,
+  "sha256": "5587142f1d818be21e8c64f36c4fe240bd51895da5e5d4ebbf1c08ee6fb1bb23"
+ },
+ "decision.csv": {
+  "rows": 1,
+  "bytes": 219,
+  "sha256": "4e9f0e6bb93d989d4914d34c704953abb444037bc730477b573594544e107cfd"
+ },
+ "diagnostics.csv": {
+  "rows": 80,
+  "bytes": 6351,
+  "sha256": "21aaea13806ec58cc16d0538f449330233620a52a4bda0518bc9b99381905415"
+ },
+ "distribution.csv": {
+  "rows": 112,
+  "bytes": 2196,
+  "sha256": "224f2b36b26b0db12dc40fd7b0a54e8c9d8baf10ba7dab3f54a88e452ad1e769"
+ },
+ "examples.csv": {
+  "rows": 10,
+  "bytes": 379,
+  "sha256": "dcd019b339b8d44f30bf060ebe508eaf46da877f328fee80be0d1006def07fad"
+ },
+ "flow.csv": {
+  "rows": 9,
+  "bytes": 705,
+  "sha256": "01f7e779ae58551d4a618a85745497502aca8511a9afe83e9ea827fd918de428"
+ },
+ "repeat.csv": {
+  "rows": 28908,
+  "bytes": 3334960,
+  "sha256": "53bed54fb21721f521481700d4ca58a2083ecf6f17ce5b90ff89de98cb6b4f20"
+ },
+ "sensitivity.csv": {
+  "rows": 11,
+  "bytes": 2310,
+  "sha256": "74568c3cfbfb1dcc41eae614e3a26a50405a18ab54078db2b3788b136411c85f"
+ },
+ "students.csv": {
+  "rows": 80,
+  "bytes": 15398,
+  "sha256": "a59f6ff41b901135e6d167a11424040061bc42d7080c0eb109846742f7c2c347"
+ },
+ "summary.csv": {
+  "rows": 2,
+  "bytes": 477,
+  "sha256": "65dc1c7d43ab1b52b5552e7ee7facaa743aa7d4da76e01ecff98112b6496d6e9"
+ }
+}

@@ -1,0 +1,465 @@
+{
+ "passed": true,
+ "scope": "Execution checks only. Scientific outcome in decision.csv.",
+ "checks": [
+  {
+   "test": "task byte match",
+   "expected": "ae9f7744cebadfb27030a638e6f7930f77a8a4d9fbf607ef4e236d1c3c0fd322",
+   "actual": "ae9f7744cebadfb27030a638e6f7930f77a8a4d9fbf607ef4e236d1c3c0fd322",
+   "passed": true,
+   "evidence": "TASK.md"
+  },
+  {
+   "test": "prior pins",
+   "expected": 4,
+   "actual": 4,
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "pinned upstream texts",
+   "expected": 6,
+   "actual": 6,
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "frozen snapshot",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "allowlist",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "external byte count under cap",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "resources.json"
+  },
+  {
+   "test": "two sealed phases",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "actual sizes and digests",
+   "expected": 243,
+   "actual": 243,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "T1 file sizes",
+   "expected": 926132660,
+   "actual": 926132660,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "raw A",
+   "expected": 239592,
+   "actual": 239592,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "teacher",
+   "expected": 10897,
+   "actual": 10897,
+   "passed": true,
+   "evidence": "choice.py"
+  },
+  {
+   "test": "synthetic",
+   "expected": [
+    25,
+    50,
+    12.5
+   ],
+   "actual": [
+    25,
+    50,
+    12.5
+   ],
+   "passed": true,
+   "evidence": "tests/022/synthetic.py"
+  },
+  {
+   "test": "key split coverage",
+   "expected": 11916,
+   "actual": 11916,
+   "passed": true,
+   "evidence": "flow.csv"
+  },
+  {
+   "test": "two-sided support",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "flow.csv"
+  },
+  {
+   "test": "fixed Q cells",
+   "expected": 12,
+   "actual": 12,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "Q scope",
+   "expected": 1137,
+   "actual": 1137,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "Q mass",
+   "expected": 569,
+   "actual": 569,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "all rows assigned",
+   "expected": [
+    139923,
+    139923,
+    139923,
+    139923
+   ],
+   "actual": [
+    139923,
+    139923,
+    139923,
+    139923
+   ],
+   "passed": true,
+   "evidence": "stageB.py"
+  },
+  {
+   "test": "occurrence matching",
+   "expected": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "actual": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "passed": true,
+   "evidence": "alternate.py"
+  },
+  {
+   "test": "GRAPE official",
+   "expected": [
+    10897,
+    10897,
+    10897,
+    10897
+   ],
+   "actual": [
+    10897,
+    10897,
+    10897,
+    10897
+   ],
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "student rows",
+   "expected": 28908,
+   "actual": 28908,
+   "passed": true,
+   "evidence": "repeat.csv"
+  },
+  {
+   "test": "same four students",
+   "expected": 7227,
+   "actual": 7227,
+   "passed": true,
+   "evidence": "repeat.csv"
+  },
+  {
+   "test": "dual rows",
+   "expected": 4548,
+   "actual": 4548,
+   "passed": true,
+   "evidence": "repeat.csv"
+  },
+  {
+   "test": "positive multiplicity",
+   "expected": 239592,
+   "actual": 239592,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "exact dilution",
+   "expected": "-5100",
+   "actual": "-5100",
+   "passed": true,
+   "evidence": "summary.csv"
+  },
+  {
+   "test": "draws",
+   "expected": 10000,
+   "actual": 10000,
+   "passed": true,
+   "evidence": "bootstrap.csv"
+  },
+  {
+   "test": "student loss summaries",
+   "expected": 80,
+   "actual": 80,
+   "passed": true,
+   "evidence": "students.csv"
+  },
+  {
+   "test": "student bins",
+   "expected": 80,
+   "actual": 80,
+   "passed": true,
+   "evidence": "diagnostics.csv"
+  },
+  {
+   "test": "omitted cells",
+   "expected": 4,
+   "actual": 4,
+   "passed": true,
+   "evidence": "sensitivity.csv"
+  },
+  {
+   "test": "published CSV vs locked",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "manifest.json"
+  },
+  {
+   "test": "rebuild",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "rebuild.py"
+  },
+  {
+   "test": "time, RAM, disk at check",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "resources.json"
+  },
+  {
+   "test": "dual gemma-2-2b loss deltas",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "students.csv"
+  },
+  {
+   "test": "dual lfm2.5-1.2b loss deltas",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "students.csv"
+  },
+  {
+   "test": "dual qwen2.5-1.5b loss deltas",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "students.csv"
+  },
+  {
+   "test": "dual smollm3-3b loss deltas",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "students.csv"
+  },
+  {
+   "test": "plus gemma-2-2b loss deltas",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "students.csv"
+  },
+  {
+   "test": "plus lfm2.5-1.2b loss deltas",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "students.csv"
+  },
+  {
+   "test": "plus qwen2.5-1.5b loss deltas",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "students.csv"
+  },
+  {
+   "test": "plus smollm3-3b loss deltas",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "students.csv"
+  },
+  {
+   "test": "unique anonymous ids",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "repeat.csv"
+  },
+  {
+   "test": "example fix",
+   "expected": [
+    "004c21b3f140f54cd65d8ed9",
+    "0ce3e106632309fabfbfe877",
+    "23d7c97f6e30e0a8bbfd1b06",
+    "4a9f6a01315651d2f835bde6",
+    "4ebe327f52d0bf9fbd928a81"
+   ],
+   "actual": [
+    "004c21b3f140f54cd65d8ed9",
+    "0ce3e106632309fabfbfe877",
+    "23d7c97f6e30e0a8bbfd1b06",
+    "4a9f6a01315651d2f835bde6",
+    "4ebe327f52d0bf9fbd928a81"
+   ],
+   "passed": true,
+   "evidence": "examples.csv"
+  },
+  {
+   "test": "example harm",
+   "expected": [
+    "0f67b20e57b2183003145f25",
+    "119217220c63eea87a3193d4",
+    "196037c241ff9f82798ada19",
+    "289ec786841590a35e383109",
+    "3e58cf19e78d26feab1eb949"
+   ],
+   "actual": [
+    "0f67b20e57b2183003145f25",
+    "119217220c63eea87a3193d4",
+    "196037c241ff9f82798ada19",
+    "289ec786841590a35e383109",
+    "3e58cf19e78d26feab1eb949"
+   ],
+   "passed": true,
+   "evidence": "examples.csv"
+  },
+  {
+   "test": "decision flags vs independent comparisons",
+   "expected": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "actual": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "pre-registered stop vs public reconstruction",
+   "expected": 4,
+   "actual": 4,
+   "passed": true,
+   "evidence": "rebuild.py"
+  }
+ ],
+ "scientific": {
+  "stage": "4",
+  "positive": "0",
+  "nonworse": "0",
+  "room": "1",
+  "gain": "0",
+  "lower": "0",
+  "overall": "0",
+  "breadth": "0",
+  "loss": "0",
+  "protect": "0",
+  "stable": "0",
+  "baseline": "0",
+  "quota": "1",
+  "PRlow": "-7075/1137",
+  "PRhigh": "-3125/1137",
+  "PFlow": "-7075/1137",
+  "PFhigh": "-3125/1137",
+  "PMlow": "575/1137",
+  "PMhigh": "1750/1137"
+ },
+ "exact_tolerance": 0,
+ "loss_tolerance": 1e-10,
+ "failures": [
+  "3 HTTP 503 responses and one connection failure, recovered on pinned sources. See resources.json."
+ ],
+ "unresolved": [
+  "Historical random reference differs from the specified all-positive calculation. No selection mismatches."
+ ],
+ "limitations": [
+  "Time cells 11 and 21 have no observations",
+  "No explicit truncation flag",
+  "Private matching cannot be verified from anonymous table alone"
+ ],
+ "unverified": [
+  "Training effects, accuracy, transfer and overlap with 021",
+  "T2 and retained questions not accessed"
+ ],
+ "sha256": {
+  "anchors.csv": "328c07b1c54f12b47d60e47a5bb677c4e3a4fd117c71e831540521ca38fa9736",
+  "bootstrap.csv": "4342db20d54fc07458203daa783a505e53e36b8ab219c321dcc70617cc0b0276",
+  "bounds.csv": "dd8bf64e80bea38333b51ac7c097704526f1a5750085356ea39b56f4d043ef8b",
+  "changes.csv": "5587142f1d818be21e8c64f36c4fe240bd51895da5e5d4ebbf1c08ee6fb1bb23",
+  "decision.csv": "4e9f0e6bb93d989d4914d34c704953abb444037bc730477b573594544e107cfd",
+  "diagnostics.csv": "21aaea13806ec58cc16d0538f449330233620a52a4bda0518bc9b99381905415",
+  "distribution.csv": "224f2b36b26b0db12dc40fd7b0a54e8c9d8baf10ba7dab3f54a88e452ad1e769",
+  "examples.csv": "dcd019b339b8d44f30bf060ebe508eaf46da877f328fee80be0d1006def07fad",
+  "FIELDS.md": "92fb432439d90eb36e535a9be675980a2470238670360d7b856003f062fbcd78",
+  "flow.csv": "01f7e779ae58551d4a618a85745497502aca8511a9afe83e9ea827fd918de428",
+  "inputs.json": "a44b527f735e6fa6b513bef8a7ad084aab2e30b7cf6a02d8231fb48127061e6d",
+  "manifest.json": "0a10ee40d10d4a165c55dc7a4c4ca125f085c20e0b9d5692096aee612c5d6d2e",
+  "protocol.json": "c4378676a0e4802de4cac97e51059a5d2a23566939ed64b0b6378373abb52dc9",
+  "repeat.csv": "53bed54fb21721f521481700d4ca58a2083ecf6f17ce5b90ff89de98cb6b4f20",
+  "REPORT.md": "4356f5bfc33e9e2a6a00b1feaae96e999bcbc8ccf896b308fb682eb1367124f2",
+  "resources.json": "b5e48d80496c3bf67ee843ea695edff8ed7cfd1d3d34e7522a778d8586d1f0d2",
+  "sensitivity.csv": "74568c3cfbfb1dcc41eae614e3a26a50405a18ab54078db2b3788b136411c85f",
+  "students.csv": "a59f6ff41b901135e6d167a11424040061bc42d7080c0eb109846742f7c2c347",
+  "summary.csv": "65dc1c7d43ab1b52b5552e7ee7facaa743aa7d4da76e01ecff98112b6496d6e9",
+  "TASK.md": "ae9f7744cebadfb27030a638e6f7930f77a8a4d9fbf607ef4e236d1c3c0fd322"
+ }
+}
