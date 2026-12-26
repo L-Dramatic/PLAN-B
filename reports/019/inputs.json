@@ -1,0 +1,1382 @@
+{
+ "status": "complete",
+ "reason": null,
+ "base": "e16cf9efd8e0b82be173acd373f4e73d05c0eb68",
+ "repo": "ftajwar/maxrl_qwen3_4B_base_polaris_rollouts",
+ "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+ "license_metadata": "apache-2.0",
+ "task": "10dca10e7a70fe33f5d95098e5a077f6470d81493ee0fef65dd73ef8bd08e82d",
+ "protocol": "174cba2096bbbfa506aa9d51cc950f10a6f00d0d8e534018124f04f18ce31f47",
+ "manifest": "901b836f089d6eb56d6ba4daaf028e4d36f66472733f0752e28c7de1f75547da",
+ "API_sha256": "79e0ef11dc2e9019a8ad858b431606a760640a8ca0b0faab5a479e29997e159d",
+ "card": {
+  "sha256": "8d88a30a63468e30f6cea59ff142a74397edaa39ff2a66ad07ccb79d2ccf6603",
+  "bytes": 4397
+ },
+ "expected_total": 3856460562,
+ "received": 3856825051,
+ "metadata_card": 231293,
+ "exceptions": [],
+ "files": [
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0001.parquet",
+   "size": 35973352,
+   "expected": "11102e7f5ac1b03e2c77839aca8fd7e1aab78db554e5f4ecfae017228338a999",
+   "actual": "11102e7f5ac1b03e2c77839aca8fd7e1aab78db554e5f4ecfae017228338a999",
+   "status": "verified",
+   "attempts": 1,
+   "received": 35974390
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0002.parquet",
+   "size": 34656134,
+   "expected": "d6099698d4711fd141a868d180298f4907eb2ef6ecefd169040cbb9b914e7644",
+   "actual": "d6099698d4711fd141a868d180298f4907eb2ef6ecefd169040cbb9b914e7644",
+   "status": "verified",
+   "attempts": 1,
+   "received": 34657176
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0003.parquet",
+   "size": 35626464,
+   "expected": "9063632b02b57b4b52247df2e7fd18fc836cf0ba85d84cb3c4e0bf3b09c6062e",
+   "actual": "9063632b02b57b4b52247df2e7fd18fc836cf0ba85d84cb3c4e0bf3b09c6062e",
+   "status": "verified",
+   "attempts": 1,
+   "received": 35627502
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0004.parquet",
+   "size": 35114727,
+   "expected": "b245bed731f9298705e5bc165f1af0418f93b72032b9cce124e3cbc30dedb805",
+   "actual": "b245bed731f9298705e5bc165f1af0418f93b72032b9cce124e3cbc30dedb805",
+   "status": "verified",
+   "attempts": 1,
+   "received": 35115767
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0005.parquet",
+   "size": 34289092,
+   "expected": "84d72a3969d09fea5519790afb726ab7a66b6c2979472fb9c151b7a0fa5dd9f9",
+   "actual": "84d72a3969d09fea5519790afb726ab7a66b6c2979472fb9c151b7a0fa5dd9f9",
+   "status": "verified",
+   "attempts": 1,
+   "received": 34290134
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0006.parquet",
+   "size": 35142105,
+   "expected": "6409e25982903390b7bed0d06d178166a7047c99a3b7e665cca34e8ec533692d",
+   "actual": "6409e25982903390b7bed0d06d178166a7047c99a3b7e665cca34e8ec533692d",
+   "status": "verified",
+   "attempts": 1,
+   "received": 35143147
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0007.parquet",
+   "size": 33387409,
+   "expected": "4eca3d96415f58c8ea6ccc694454f628e82328e7f51caa867ae4055f804b0b4d",
+   "actual": "4eca3d96415f58c8ea6ccc694454f628e82328e7f51caa867ae4055f804b0b4d",
+   "status": "verified",
+   "attempts": 1,
+   "received": 33388451
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0008.parquet",
+   "size": 33580525,
+   "expected": "f52a2d9226ec0b3074ed0f7916d767fe2b8e0fbccabe4a420c75bd2f39b99895",
+   "actual": "f52a2d9226ec0b3074ed0f7916d767fe2b8e0fbccabe4a420c75bd2f39b99895",
+   "status": "verified",
+   "attempts": 1,
+   "received": 33581563
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0009.parquet",
+   "size": 31611117,
+   "expected": "4c144cc09eb2a8418fb456b60052df490f4007e6a504ac1a5732596cd7deed19",
+   "actual": "4c144cc09eb2a8418fb456b60052df490f4007e6a504ac1a5732596cd7deed19",
+   "status": "verified",
+   "attempts": 1,
+   "received": 31612155
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0010.parquet",
+   "size": 33607610,
+   "expected": "c8655d6b50cbefc735d4c8a6315fd243c1165b9c6b6b1bca785aee9e79303bf0",
+   "actual": "c8655d6b50cbefc735d4c8a6315fd243c1165b9c6b6b1bca785aee9e79303bf0",
+   "status": "verified",
+   "attempts": 1,
+   "received": 33608650
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0011.parquet",
+   "size": 30906116,
+   "expected": "000c293f11e51b1a00ace59dcf9cda7939f07c6141d0f8c921c8bcf9e4aeace6",
+   "actual": "000c293f11e51b1a00ace59dcf9cda7939f07c6141d0f8c921c8bcf9e4aeace6",
+   "status": "verified",
+   "attempts": 1,
+   "received": 30907160
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0012.parquet",
+   "size": 30173824,
+   "expected": "2b63fc69d367f7ac6fc74a6cd6f1147bdd5e6637af9957982fc22804e1279df4",
+   "actual": "2b63fc69d367f7ac6fc74a6cd6f1147bdd5e6637af9957982fc22804e1279df4",
+   "status": "verified",
+   "attempts": 1,
+   "received": 30174864
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0013.parquet",
+   "size": 31057659,
+   "expected": "7c5b726e2e3301f552da6aea0649beb1e8e4372223513de2915a71a5651785c2",
+   "actual": "7c5b726e2e3301f552da6aea0649beb1e8e4372223513de2915a71a5651785c2",
+   "status": "verified",
+   "attempts": 1,
+   "received": 31058699
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0014.parquet",
+   "size": 29916662,
+   "expected": "b37ba1d5b35bbeda859b1cda8b6f303ad46660f66390e09fe3c38f03b0a3e580",
+   "actual": "b37ba1d5b35bbeda859b1cda8b6f303ad46660f66390e09fe3c38f03b0a3e580",
+   "status": "verified",
+   "attempts": 1,
+   "received": 29917704
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0015.parquet",
+   "size": 30374077,
+   "expected": "08baca0c86723887dbd15a7a85272104855951f2e44d2f1fead0477bc9de4163",
+   "actual": "08baca0c86723887dbd15a7a85272104855951f2e44d2f1fead0477bc9de4163",
+   "status": "verified",
+   "attempts": 1,
+   "received": 30375115
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0016.parquet",
+   "size": 29219698,
+   "expected": "9a9b3800a62df88912fea9c08731fc451942d7722a6cd1b31f2e690ee35326b2",
+   "actual": "9a9b3800a62df88912fea9c08731fc451942d7722a6cd1b31f2e690ee35326b2",
+   "status": "verified",
+   "attempts": 1,
+   "received": 29220740
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0017.parquet",
+   "size": 29804447,
+   "expected": "c56ca110a5b9ed5b572fb7e8c0039b48690f512b6ae8c625d8fa6edc54ccf4bf",
+   "actual": "c56ca110a5b9ed5b572fb7e8c0039b48690f512b6ae8c625d8fa6edc54ccf4bf",
+   "status": "verified",
+   "attempts": 1,
+   "received": 29805489
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0018.parquet",
+   "size": 28757053,
+   "expected": "e91cacfbcbc36db4678f8ddf4f5f7ef379029e917152533b6abc06c59678e4a7",
+   "actual": "e91cacfbcbc36db4678f8ddf4f5f7ef379029e917152533b6abc06c59678e4a7",
+   "status": "verified",
+   "attempts": 1,
+   "received": 28758091
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0019.parquet",
+   "size": 27465569,
+   "expected": "640f06851b53e3081852d8ee24d07c83d642afe392e96686a6bcaa2946c2cce9",
+   "actual": "640f06851b53e3081852d8ee24d07c83d642afe392e96686a6bcaa2946c2cce9",
+   "status": "verified",
+   "attempts": 1,
+   "received": 27466607
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0020.parquet",
+   "size": 27825232,
+   "expected": "82f3616e9a71c7060d7a6bc9e212b004170d4784708b9b4fd7710653e92d9d00",
+   "actual": "82f3616e9a71c7060d7a6bc9e212b004170d4784708b9b4fd7710653e92d9d00",
+   "status": "verified",
+   "attempts": 1,
+   "received": 27826274
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0021.parquet",
+   "size": 27555096,
+   "expected": "bde4477ec627ea5d40f862b1a721ee70c3e01fd9e9542418ad1a84789ac1436a",
+   "actual": "bde4477ec627ea5d40f862b1a721ee70c3e01fd9e9542418ad1a84789ac1436a",
+   "status": "verified",
+   "attempts": 1,
+   "received": 27556136
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0022.parquet",
+   "size": 27687548,
+   "expected": "a3f2432d97524b313c9c30b687a7a05b4a2fabcb76888344c8069526932a4f59",
+   "actual": "a3f2432d97524b313c9c30b687a7a05b4a2fabcb76888344c8069526932a4f59",
+   "status": "verified",
+   "attempts": 1,
+   "received": 27688586
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0023.parquet",
+   "size": 27036850,
+   "expected": "ebc101361b5d879beacde210306b4642d8ced62d663dad1921d9016234e8c5aa",
+   "actual": "ebc101361b5d879beacde210306b4642d8ced62d663dad1921d9016234e8c5aa",
+   "status": "verified",
+   "attempts": 1,
+   "received": 27037894
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0024.parquet",
+   "size": 28602390,
+   "expected": "b37e416102ad47b9346714cae21a368dd403f410fd17828bd41aaca81484f758",
+   "actual": "b37e416102ad47b9346714cae21a368dd403f410fd17828bd41aaca81484f758",
+   "status": "verified",
+   "attempts": 1,
+   "received": 28603430
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0025.parquet",
+   "size": 28111356,
+   "expected": "1e6fe271b5402e546257864df2bc5eb8e93cb86eefe42a86f6a23fde10c658c1",
+   "actual": "1e6fe271b5402e546257864df2bc5eb8e93cb86eefe42a86f6a23fde10c658c1",
+   "status": "verified",
+   "attempts": 1,
+   "received": 28112396
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0026.parquet",
+   "size": 26669396,
+   "expected": "d89787188d613ab6b604210b67bd4905a9de39980b5c5c2a385bab585691cb0b",
+   "actual": "d89787188d613ab6b604210b67bd4905a9de39980b5c5c2a385bab585691cb0b",
+   "status": "verified",
+   "attempts": 1,
+   "received": 26670438
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0027.parquet",
+   "size": 25786133,
+   "expected": "3b756241c3e9845ccecd7727db813763252a327c93c20485ea5376f08ce4eb8c",
+   "actual": "3b756241c3e9845ccecd7727db813763252a327c93c20485ea5376f08ce4eb8c",
+   "status": "verified",
+   "attempts": 1,
+   "received": 25787173
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0028.parquet",
+   "size": 25582743,
+   "expected": "24560b35e5c065f0cd7969ac9e1b4b78488d320829e860c96bff0bc3a9868027",
+   "actual": "24560b35e5c065f0cd7969ac9e1b4b78488d320829e860c96bff0bc3a9868027",
+   "status": "verified",
+   "attempts": 1,
+   "received": 25583781
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0029.parquet",
+   "size": 26515267,
+   "expected": "2107a6fb5a9962332461e0a01a8a6656a0c95d5efff07444dc5905c9ad273e9b",
+   "actual": "2107a6fb5a9962332461e0a01a8a6656a0c95d5efff07444dc5905c9ad273e9b",
+   "status": "verified",
+   "attempts": 1,
+   "received": 26516307
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0030.parquet",
+   "size": 25051629,
+   "expected": "cb763f1e3c25ef9a7e3466cca368695f87b8181467ec371599256fea83899357",
+   "actual": "cb763f1e3c25ef9a7e3466cca368695f87b8181467ec371599256fea83899357",
+   "status": "verified",
+   "attempts": 1,
+   "received": 25052667
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0031.parquet",
+   "size": 24665029,
+   "expected": "848b65863b4a8f7b58e806f0aab6c39d6151443b71251d9df519422732d4fa59",
+   "actual": "848b65863b4a8f7b58e806f0aab6c39d6151443b71251d9df519422732d4fa59",
+   "status": "verified",
+   "attempts": 1,
+   "received": 24666071
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0032.parquet",
+   "size": 24378195,
+   "expected": "888db447557c5dfcd08570a4c6ee6abdfdf1ee2fc3e88b2c70cc0864649cfe0e",
+   "actual": "888db447557c5dfcd08570a4c6ee6abdfdf1ee2fc3e88b2c70cc0864649cfe0e",
+   "status": "verified",
+   "attempts": 1,
+   "received": 24379237
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0033.parquet",
+   "size": 23886057,
+   "expected": "875ef5f3ba24cb4170861c3242f2e938479877707abfe18bc8b4c797a1f362c3",
+   "actual": "875ef5f3ba24cb4170861c3242f2e938479877707abfe18bc8b4c797a1f362c3",
+   "status": "verified",
+   "attempts": 1,
+   "received": 23887105
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0034.parquet",
+   "size": 23644998,
+   "expected": "b95376b47859a777948f57627bb1a1c5b1f3f9ae368d2bd943e2188264f0d6ea",
+   "actual": "b95376b47859a777948f57627bb1a1c5b1f3f9ae368d2bd943e2188264f0d6ea",
+   "status": "verified",
+   "attempts": 1,
+   "received": 23646038
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0035.parquet",
+   "size": 23614918,
+   "expected": "378c8c8e1f343a84f835c428c5a7eaab6079d7970dc6cd8b82e0bef552fa76f1",
+   "actual": "378c8c8e1f343a84f835c428c5a7eaab6079d7970dc6cd8b82e0bef552fa76f1",
+   "status": "verified",
+   "attempts": 1,
+   "received": 23615958
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0036.parquet",
+   "size": 23350601,
+   "expected": "5a38c1b655ab85daa7928dfedb7adf21cc2892e651335ed8930838cb8b8685bc",
+   "actual": "5a38c1b655ab85daa7928dfedb7adf21cc2892e651335ed8930838cb8b8685bc",
+   "status": "verified",
+   "attempts": 1,
+   "received": 23351641
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0037.parquet",
+   "size": 23140514,
+   "expected": "b8a1550b2bd3089593b4932279cd9320d5c9d4cb0a566c201d5bae592ac0f97d",
+   "actual": "b8a1550b2bd3089593b4932279cd9320d5c9d4cb0a566c201d5bae592ac0f97d",
+   "status": "verified",
+   "attempts": 1,
+   "received": 23141552
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0038.parquet",
+   "size": 23207085,
+   "expected": "d88a8d1087fe3af2919b4ada956aed69ce54af004dc22ac5998ab250412862ca",
+   "actual": "d88a8d1087fe3af2919b4ada956aed69ce54af004dc22ac5998ab250412862ca",
+   "status": "verified",
+   "attempts": 1,
+   "received": 23208129
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0039.parquet",
+   "size": 23126209,
+   "expected": "3baeacbb54d4947e03273fd40392dca513a3729a1abee27fbe9cbc24fd8dd70e",
+   "actual": "3baeacbb54d4947e03273fd40392dca513a3729a1abee27fbe9cbc24fd8dd70e",
+   "status": "verified",
+   "attempts": 1,
+   "received": 23127249
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0040.parquet",
+   "size": 23978211,
+   "expected": "7ac90f202529dc52218616fc41530ff04d561653118a897a53c10de3ef0fdba1",
+   "actual": "7ac90f202529dc52218616fc41530ff04d561653118a897a53c10de3ef0fdba1",
+   "status": "verified",
+   "attempts": 1,
+   "received": 23979245
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0041.parquet",
+   "size": 22628210,
+   "expected": "e03c82aa3a3bcf88af110b6f83f46d0810775adde716cf35c989a0a688a1c9ab",
+   "actual": "e03c82aa3a3bcf88af110b6f83f46d0810775adde716cf35c989a0a688a1c9ab",
+   "status": "verified",
+   "attempts": 1,
+   "received": 22629254
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0042.parquet",
+   "size": 23624540,
+   "expected": "bab8c65194e1094b651e57c1046b3678cf639480ce251a9aca15c7665f4527dd",
+   "actual": "bab8c65194e1094b651e57c1046b3678cf639480ce251a9aca15c7665f4527dd",
+   "status": "verified",
+   "attempts": 1,
+   "received": 23625580
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0043.parquet",
+   "size": 23941093,
+   "expected": "036cef5f6a585e54a311cd0ebeb5407dbe0d36d70dcf0fa5424f8cd811c66b84",
+   "actual": "036cef5f6a585e54a311cd0ebeb5407dbe0d36d70dcf0fa5424f8cd811c66b84",
+   "status": "verified",
+   "attempts": 1,
+   "received": 23942135
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0044.parquet",
+   "size": 22743598,
+   "expected": "b9dcf58e87a921b18f17ca317f15de1c9765b1e359385391493117ec82316feb",
+   "actual": "b9dcf58e87a921b18f17ca317f15de1c9765b1e359385391493117ec82316feb",
+   "status": "verified",
+   "attempts": 1,
+   "received": 22744638
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0045.parquet",
+   "size": 24115933,
+   "expected": "83598931962fc76e1d045ad9b133a0d13fa8d9f3852041084cdd54d1db3e40c1",
+   "actual": "83598931962fc76e1d045ad9b133a0d13fa8d9f3852041084cdd54d1db3e40c1",
+   "status": "verified",
+   "attempts": 1,
+   "received": 24116977
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0046.parquet",
+   "size": 23221361,
+   "expected": "1b485cef7553195686c83e755e5565eaa1f8d335f4b302b17878c0708b117cc0",
+   "actual": "1b485cef7553195686c83e755e5565eaa1f8d335f4b302b17878c0708b117cc0",
+   "status": "verified",
+   "attempts": 1,
+   "received": 23222401
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0047.parquet",
+   "size": 22892434,
+   "expected": "cb58bedda1da4d0b777909acf9f2039f42baab00b8f72a69df48283f38e96937",
+   "actual": "cb58bedda1da4d0b777909acf9f2039f42baab00b8f72a69df48283f38e96937",
+   "status": "verified",
+   "attempts": 1,
+   "received": 22893474
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0048.parquet",
+   "size": 23415730,
+   "expected": "13352d4ecb21877cbf769ef118f94d8193f7654991cb54da6c77bdd846d89120",
+   "actual": "13352d4ecb21877cbf769ef118f94d8193f7654991cb54da6c77bdd846d89120",
+   "status": "verified",
+   "attempts": 1,
+   "received": 23416770
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0049.parquet",
+   "size": 23278002,
+   "expected": "d804a2d7040ed1e25835560fe6eb704bd3db3a1a03b813bad487c92e89be4592",
+   "actual": "d804a2d7040ed1e25835560fe6eb704bd3db3a1a03b813bad487c92e89be4592",
+   "status": "verified",
+   "attempts": 1,
+   "received": 23279040
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0050.parquet",
+   "size": 22302980,
+   "expected": "5f3f6ab5d2a7e3c32a2f0d9efb532e05509b201619163be834b49020420eb045",
+   "actual": "5f3f6ab5d2a7e3c32a2f0d9efb532e05509b201619163be834b49020420eb045",
+   "status": "verified",
+   "attempts": 1,
+   "received": 22304018
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0051.parquet",
+   "size": 23115481,
+   "expected": "6970b2bb09074625f9db8e42fd7b65b11a44e3d1ae9c48cf8d390de815d59bdc",
+   "actual": "6970b2bb09074625f9db8e42fd7b65b11a44e3d1ae9c48cf8d390de815d59bdc",
+   "status": "verified",
+   "attempts": 1,
+   "received": 23116521
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0052.parquet",
+   "size": 22156811,
+   "expected": "c29c74072ea4ecebcb3a284f0eb5cf8f1d35277ff2ccce8e2439a2e5577014f8",
+   "actual": "c29c74072ea4ecebcb3a284f0eb5cf8f1d35277ff2ccce8e2439a2e5577014f8",
+   "status": "verified",
+   "attempts": 1,
+   "received": 22157851
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0053.parquet",
+   "size": 22440962,
+   "expected": "0106033acad2ae79787528f28b5cea125dba898619a9df4241492dd3e8f29c7d",
+   "actual": "0106033acad2ae79787528f28b5cea125dba898619a9df4241492dd3e8f29c7d",
+   "status": "verified",
+   "attempts": 1,
+   "received": 22442004
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0054.parquet",
+   "size": 23064397,
+   "expected": "2fbea0bf8e656a1ad8152d0582c9f79a5c130f1f04ab93d6e65cf82f052c8aba",
+   "actual": "2fbea0bf8e656a1ad8152d0582c9f79a5c130f1f04ab93d6e65cf82f052c8aba",
+   "status": "verified",
+   "attempts": 1,
+   "received": 23065437
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0055.parquet",
+   "size": 22936979,
+   "expected": "c9d7e2c947452ac24d72f97f3875b4aa94eb03a66863f6bcd504d0e66c6bfca3",
+   "actual": "c9d7e2c947452ac24d72f97f3875b4aa94eb03a66863f6bcd504d0e66c6bfca3",
+   "status": "verified",
+   "attempts": 1,
+   "received": 22938019
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0056.parquet",
+   "size": 23190936,
+   "expected": "916bc6e8fba9cac12feb6f797138c85a558da5b4898f1c43564fe41dce002eb1",
+   "actual": "916bc6e8fba9cac12feb6f797138c85a558da5b4898f1c43564fe41dce002eb1",
+   "status": "verified",
+   "attempts": 1,
+   "received": 23191982
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0057.parquet",
+   "size": 22546470,
+   "expected": "f421760b4370b7345b3e3718a2bd12d439f518217b8b1170ca7194993e271f5e",
+   "actual": "f421760b4370b7345b3e3718a2bd12d439f518217b8b1170ca7194993e271f5e",
+   "status": "verified",
+   "attempts": 1,
+   "received": 22547508
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0058.parquet",
+   "size": 23106225,
+   "expected": "a7a9015d18e23336794bc641714d49b4ac27f6873543b57b9e7afc6053175011",
+   "actual": "a7a9015d18e23336794bc641714d49b4ac27f6873543b57b9e7afc6053175011",
+   "status": "verified",
+   "attempts": 1,
+   "received": 23107267
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0059.parquet",
+   "size": 22963257,
+   "expected": "932ac28e2e0c848ad69b5855c98ea02142966cfc02d9504f636ca6a81f4c92ba",
+   "actual": "932ac28e2e0c848ad69b5855c98ea02142966cfc02d9504f636ca6a81f4c92ba",
+   "status": "verified",
+   "attempts": 1,
+   "received": 22964299
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0060.parquet",
+   "size": 22487872,
+   "expected": "3dd9227fd2943d7bc8e87e0f4f0857d5ccdbac13118a74dbabc8320eabc9fde6",
+   "actual": "3dd9227fd2943d7bc8e87e0f4f0857d5ccdbac13118a74dbabc8320eabc9fde6",
+   "status": "verified",
+   "attempts": 1,
+   "received": 22488914
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0061.parquet",
+   "size": 22148053,
+   "expected": "1be3ad2afdd5f7cd2ed7b4b2e3a1631242cbc8e33b5224dfbfbc5e411125e2bd",
+   "actual": "1be3ad2afdd5f7cd2ed7b4b2e3a1631242cbc8e33b5224dfbfbc5e411125e2bd",
+   "status": "verified",
+   "attempts": 1,
+   "received": 22149099
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0062.parquet",
+   "size": 23115241,
+   "expected": "5146e391a8209b5d01996c1f51fd3182c62906e6d3e26b5e1485f3f482817a24",
+   "actual": "5146e391a8209b5d01996c1f51fd3182c62906e6d3e26b5e1485f3f482817a24",
+   "status": "verified",
+   "attempts": 1,
+   "received": 23116285
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0063.parquet",
+   "size": 22483717,
+   "expected": "0d778dc4c5490886b929e3d9c9060a8b3b44fdfb42d36c5e10117b9380415321",
+   "actual": "0d778dc4c5490886b929e3d9c9060a8b3b44fdfb42d36c5e10117b9380415321",
+   "status": "verified",
+   "attempts": 1,
+   "received": 22484757
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0064.parquet",
+   "size": 22909266,
+   "expected": "fa36178e026f33d4d0e87b67373bcef404171dcdcd3f28b092c4d4c834e9780d",
+   "actual": "fa36178e026f33d4d0e87b67373bcef404171dcdcd3f28b092c4d4c834e9780d",
+   "status": "verified",
+   "attempts": 1,
+   "received": 22910308
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0937.parquet",
+   "size": 33122144,
+   "expected": "a084d1e53f6bedd59fbba5260b34b2195ca6f649db3567bb9ddb6bc5976a73f1",
+   "actual": "a084d1e53f6bedd59fbba5260b34b2195ca6f649db3567bb9ddb6bc5976a73f1",
+   "status": "verified",
+   "attempts": 1,
+   "received": 33123184
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0938.parquet",
+   "size": 34268464,
+   "expected": "4b34bc32aa240ad7dbf837380371c73e5d8d8f6380c4aa3bab92b0529985b883",
+   "actual": "4b34bc32aa240ad7dbf837380371c73e5d8d8f6380c4aa3bab92b0529985b883",
+   "status": "verified",
+   "attempts": 1,
+   "received": 34269504
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0939.parquet",
+   "size": 32648630,
+   "expected": "1aed4deaae7c8171bac8eb19daed36361e312884b214277f7fcfa62654126e4c",
+   "actual": "1aed4deaae7c8171bac8eb19daed36361e312884b214277f7fcfa62654126e4c",
+   "status": "verified",
+   "attempts": 1,
+   "received": 32649672
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0940.parquet",
+   "size": 31580886,
+   "expected": "5a09cb5dc4a1d245fbad043c124ab7ff6e4492745cea6c38a0876c69cb75876b",
+   "actual": "5a09cb5dc4a1d245fbad043c124ab7ff6e4492745cea6c38a0876c69cb75876b",
+   "status": "verified",
+   "attempts": 1,
+   "received": 31581924
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0941.parquet",
+   "size": 32776414,
+   "expected": "41ded2d58cd677776b5cfd2012291cba382a141cafd2094ecedf07f77e3e51c6",
+   "actual": "41ded2d58cd677776b5cfd2012291cba382a141cafd2094ecedf07f77e3e51c6",
+   "status": "verified",
+   "attempts": 1,
+   "received": 32777456
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0942.parquet",
+   "size": 31785425,
+   "expected": "3d97bf1b1cc705b4fde468c2ebb7568a109a0ca80c44291ff531194f7c0f6f04",
+   "actual": "3d97bf1b1cc705b4fde468c2ebb7568a109a0ca80c44291ff531194f7c0f6f04",
+   "status": "verified",
+   "attempts": 1,
+   "received": 31786465
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0943.parquet",
+   "size": 31030650,
+   "expected": "452ded59977ba9299d689cdc6dbb04414589324fd7f50b25a8a0b4e06ec07dbc",
+   "actual": "452ded59977ba9299d689cdc6dbb04414589324fd7f50b25a8a0b4e06ec07dbc",
+   "status": "verified",
+   "attempts": 1,
+   "received": 31031690
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0944.parquet",
+   "size": 34066883,
+   "expected": "68c3765ed1e936fdf56f3c7ecf0f97bca06a74a09e0918fae800feda32e755c3",
+   "actual": "68c3765ed1e936fdf56f3c7ecf0f97bca06a74a09e0918fae800feda32e755c3",
+   "status": "verified",
+   "attempts": 1,
+   "received": 34067927
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0945.parquet",
+   "size": 32371457,
+   "expected": "db67717a485e0c65d58c298db8219440518ca787b539d099c3ae429c42fae043",
+   "actual": "db67717a485e0c65d58c298db8219440518ca787b539d099c3ae429c42fae043",
+   "status": "verified",
+   "attempts": 1,
+   "received": 32372497
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0946.parquet",
+   "size": 33591901,
+   "expected": "f75d910430866ff713338814dcda26cc6a1eab245864713f0dcca9a6b2317050",
+   "actual": "f75d910430866ff713338814dcda26cc6a1eab245864713f0dcca9a6b2317050",
+   "status": "verified",
+   "attempts": 1,
+   "received": 33592945
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0947.parquet",
+   "size": 34148761,
+   "expected": "bd3db17b71e2030a68ed483cf4c65445698fe2031992a7ff47fc21002c1adf89",
+   "actual": "bd3db17b71e2030a68ed483cf4c65445698fe2031992a7ff47fc21002c1adf89",
+   "status": "verified",
+   "attempts": 1,
+   "received": 34149805
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0948.parquet",
+   "size": 33761353,
+   "expected": "765d91f1c9b01a098a69b191ab1df9d0664be3e47121c8cc36a657201e554ee5",
+   "actual": "765d91f1c9b01a098a69b191ab1df9d0664be3e47121c8cc36a657201e554ee5",
+   "status": "verified",
+   "attempts": 1,
+   "received": 33762395
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0949.parquet",
+   "size": 33426682,
+   "expected": "90dd38e3e08d0c9686b6b9b82880a1358ef10f77b4bcc5a139fdc04cb350f287",
+   "actual": "90dd38e3e08d0c9686b6b9b82880a1358ef10f77b4bcc5a139fdc04cb350f287",
+   "status": "verified",
+   "attempts": 1,
+   "received": 33427726
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0950.parquet",
+   "size": 32960999,
+   "expected": "ac6a6615a983d9861b326bb68b85590cdbe0d04a233bbc196a54dcb544957c00",
+   "actual": "ac6a6615a983d9861b326bb68b85590cdbe0d04a233bbc196a54dcb544957c00",
+   "status": "verified",
+   "attempts": 1,
+   "received": 32962037
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0951.parquet",
+   "size": 34669376,
+   "expected": "dbd3f523ec9d1d619dbfa29045467435ab434d8aace15ea7bf0a7120fbd3fe03",
+   "actual": "dbd3f523ec9d1d619dbfa29045467435ab434d8aace15ea7bf0a7120fbd3fe03",
+   "status": "verified",
+   "attempts": 1,
+   "received": 34670420
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0952.parquet",
+   "size": 34219884,
+   "expected": "85ef6730e0e28006880a941ece174bf9f693254fb97bd1ff1e7882a184c06d13",
+   "actual": "85ef6730e0e28006880a941ece174bf9f693254fb97bd1ff1e7882a184c06d13",
+   "status": "verified",
+   "attempts": 1,
+   "received": 34220924
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0953.parquet",
+   "size": 35975358,
+   "expected": "7aa94ce91c1f715d7b71d5514c03dd58e5feab6cca1be3182510a3f36f971f95",
+   "actual": "7aa94ce91c1f715d7b71d5514c03dd58e5feab6cca1be3182510a3f36f971f95",
+   "status": "verified",
+   "attempts": 1,
+   "received": 35976398
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0954.parquet",
+   "size": 34359843,
+   "expected": "303cdf955814e540e464667ee3739e10af854b72e4b50cdb01566dbce557b6c1",
+   "actual": "303cdf955814e540e464667ee3739e10af854b72e4b50cdb01566dbce557b6c1",
+   "status": "verified",
+   "attempts": 1,
+   "received": 34360885
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0955.parquet",
+   "size": 34690538,
+   "expected": "68ec92930b384b722aa6ee28d662fc680a677dbeaabefa041699f260efdcc134",
+   "actual": "68ec92930b384b722aa6ee28d662fc680a677dbeaabefa041699f260efdcc134",
+   "status": "verified",
+   "attempts": 1,
+   "received": 34691576
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0956.parquet",
+   "size": 33587914,
+   "expected": "1ffd211d2858f421d9e0cf9fccb1560aec6945e1546f0c405246e5982a7322cc",
+   "actual": "1ffd211d2858f421d9e0cf9fccb1560aec6945e1546f0c405246e5982a7322cc",
+   "status": "verified",
+   "attempts": 1,
+   "received": 33588952
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0957.parquet",
+   "size": 36344021,
+   "expected": "6b72c966ee2c5c94a9b3212f0338d51b4406e042172c00be1acc0e8d1690e02a",
+   "actual": "6b72c966ee2c5c94a9b3212f0338d51b4406e042172c00be1acc0e8d1690e02a",
+   "status": "verified",
+   "attempts": 1,
+   "received": 36345063
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0958.parquet",
+   "size": 35747070,
+   "expected": "586ee6f6e57cbd90798a49351a5847bca7c78e542fed13a8c2c4c588745ee8cf",
+   "actual": "586ee6f6e57cbd90798a49351a5847bca7c78e542fed13a8c2c4c588745ee8cf",
+   "status": "verified",
+   "attempts": 1,
+   "received": 35748108
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0959.parquet",
+   "size": 33813717,
+   "expected": "acc48700c3c8047eefc958cfbf4a6428c760cc6cddf664fde564a4f833162d50",
+   "actual": "acc48700c3c8047eefc958cfbf4a6428c760cc6cddf664fde564a4f833162d50",
+   "status": "verified",
+   "attempts": 1,
+   "received": 33814755
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0960.parquet",
+   "size": 36074897,
+   "expected": "bf6f0d9273cb19e9e334b97ff45e554f761e1f39fd25aa32f10f65f7294dd1a6",
+   "actual": "bf6f0d9273cb19e9e334b97ff45e554f761e1f39fd25aa32f10f65f7294dd1a6",
+   "status": "verified",
+   "attempts": 1,
+   "received": 36075935
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0961.parquet",
+   "size": 35833269,
+   "expected": "a56a497088aea80666ac6b5c5ed9a4d00118d44caeae609ebc234ccc1ac68793",
+   "actual": "a56a497088aea80666ac6b5c5ed9a4d00118d44caeae609ebc234ccc1ac68793",
+   "status": "verified",
+   "attempts": 1,
+   "received": 35834309
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0962.parquet",
+   "size": 36592067,
+   "expected": "53dc222a627237d242739440f25e480a0bb8da12a919762424721c834a3fdf57",
+   "actual": "53dc222a627237d242739440f25e480a0bb8da12a919762424721c834a3fdf57",
+   "status": "verified",
+   "attempts": 1,
+   "received": 36593107
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0963.parquet",
+   "size": 36101125,
+   "expected": "7d64bf7878282a3e9bc91fd93963faa740a5b38155f5c88c31b529f3d0c87115",
+   "actual": "7d64bf7878282a3e9bc91fd93963faa740a5b38155f5c88c31b529f3d0c87115",
+   "status": "verified",
+   "attempts": 1,
+   "received": 36102169
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0964.parquet",
+   "size": 34420293,
+   "expected": "67ccb77e4e93c140f9080846fb620bc48d4001b36106ca1cd8e8b410e5d59ad2",
+   "actual": "67ccb77e4e93c140f9080846fb620bc48d4001b36106ca1cd8e8b410e5d59ad2",
+   "status": "verified",
+   "attempts": 1,
+   "received": 34421333
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0965.parquet",
+   "size": 36047613,
+   "expected": "997bc7ff6da2e616b4cd73fa59744f5e1340505cbb636631f91f55377b03f800",
+   "actual": "997bc7ff6da2e616b4cd73fa59744f5e1340505cbb636631f91f55377b03f800",
+   "status": "verified",
+   "attempts": 1,
+   "received": 36048653
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0966.parquet",
+   "size": 34829908,
+   "expected": "f6cb298b3d0725317d8f86fa365c04824930954e28fe216c327c9c54d49b5f2f",
+   "actual": "f6cb298b3d0725317d8f86fa365c04824930954e28fe216c327c9c54d49b5f2f",
+   "status": "verified",
+   "attempts": 1,
+   "received": 34830948
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0967.parquet",
+   "size": 34832519,
+   "expected": "2702bddd0774b5335f61a96b5b0b5de5ea55770ba40359a2ac4a8391cac107c4",
+   "actual": "2702bddd0774b5335f61a96b5b0b5de5ea55770ba40359a2ac4a8391cac107c4",
+   "status": "verified",
+   "attempts": 1,
+   "received": 34833559
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0968.parquet",
+   "size": 34442233,
+   "expected": "ce8329de0bb0f3f44d1de95054e2461a6324a93c2185ce5468b697a2c7f271d8",
+   "actual": "ce8329de0bb0f3f44d1de95054e2461a6324a93c2185ce5468b697a2c7f271d8",
+   "status": "verified",
+   "attempts": 1,
+   "received": 34443273
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0969.parquet",
+   "size": 35488937,
+   "expected": "d1a64a1d3e4944eb791d6e47c57a5f1c2d98fce3d71971083aad15bf25871fd2",
+   "actual": "d1a64a1d3e4944eb791d6e47c57a5f1c2d98fce3d71971083aad15bf25871fd2",
+   "status": "verified",
+   "attempts": 1,
+   "received": 35489979
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0970.parquet",
+   "size": 35039761,
+   "expected": "28d4dbe616bc8e8c40edf8f13771618ddcd4776b421951d31f2aa6371a43e63c",
+   "actual": "28d4dbe616bc8e8c40edf8f13771618ddcd4776b421951d31f2aa6371a43e63c",
+   "status": "verified",
+   "attempts": 1,
+   "received": 35040803
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0971.parquet",
+   "size": 34725352,
+   "expected": "4be6dbf00143a25e432ba5c54ee1c6ebbc2a951c2fa08fbcf7b147265fd5215a",
+   "actual": "4be6dbf00143a25e432ba5c54ee1c6ebbc2a951c2fa08fbcf7b147265fd5215a",
+   "status": "verified",
+   "attempts": 1,
+   "received": 34726392
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0972.parquet",
+   "size": 35525062,
+   "expected": "5c64202e43f9da4dc110578dfd79439bec6ff105048b709f74626a40509fa332",
+   "actual": "5c64202e43f9da4dc110578dfd79439bec6ff105048b709f74626a40509fa332",
+   "status": "verified",
+   "attempts": 1,
+   "received": 35526100
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0973.parquet",
+   "size": 34693599,
+   "expected": "8028ad15bcbe17e65e40de3be7563ff49df1374d6abbe4280d2be4163487870e",
+   "actual": "8028ad15bcbe17e65e40de3be7563ff49df1374d6abbe4280d2be4163487870e",
+   "status": "verified",
+   "attempts": 1,
+   "received": 34694641
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0974.parquet",
+   "size": 35357140,
+   "expected": "b72f3a0de3ea24e9c0b119cc2fefc3497435721b2fcf8332ff9413506726d117",
+   "actual": "b72f3a0de3ea24e9c0b119cc2fefc3497435721b2fcf8332ff9413506726d117",
+   "status": "verified",
+   "attempts": 1,
+   "received": 35358182
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0975.parquet",
+   "size": 33194263,
+   "expected": "c819dcbc07da93b1f25d8b878ca0218e5e78062da684f09feeb8af2dd2188ac8",
+   "actual": "c819dcbc07da93b1f25d8b878ca0218e5e78062da684f09feeb8af2dd2188ac8",
+   "status": "verified",
+   "attempts": 1,
+   "received": 33195303
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0976.parquet",
+   "size": 35268455,
+   "expected": "00b2e7e61459f2a1ed4110d53bc3166ed3103fd5556cea1f6ce2e158bdf56b8b",
+   "actual": "00b2e7e61459f2a1ed4110d53bc3166ed3103fd5556cea1f6ce2e158bdf56b8b",
+   "status": "verified",
+   "attempts": 1,
+   "received": 35269495
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0977.parquet",
+   "size": 34484254,
+   "expected": "b73d2a7a2a1cdd7c1bf71e84d94dd63378b0b93929d066ec8f8a1adfbe786f92",
+   "actual": "b73d2a7a2a1cdd7c1bf71e84d94dd63378b0b93929d066ec8f8a1adfbe786f92",
+   "status": "verified",
+   "attempts": 1,
+   "received": 34485292
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0978.parquet",
+   "size": 33622625,
+   "expected": "7261607570b37abd057711cb44a23160f3b887fc58b73bf76a0f1fb2cb2e45e6",
+   "actual": "7261607570b37abd057711cb44a23160f3b887fc58b73bf76a0f1fb2cb2e45e6",
+   "status": "verified",
+   "attempts": 1,
+   "received": 33623665
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0979.parquet",
+   "size": 33478516,
+   "expected": "072d2ea577b24c19a464ad9828b0bd2b0231344c44b904f96508094a3af0b73a",
+   "actual": "072d2ea577b24c19a464ad9828b0bd2b0231344c44b904f96508094a3af0b73a",
+   "status": "verified",
+   "attempts": 1,
+   "received": 33479560
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0980.parquet",
+   "size": 32836070,
+   "expected": "3cfe4735d85613e200e8b7f8e1227f0d68c99e40d71569eac774c85f25df3437",
+   "actual": "3cfe4735d85613e200e8b7f8e1227f0d68c99e40d71569eac774c85f25df3437",
+   "status": "verified",
+   "attempts": 1,
+   "received": 32837110
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0981.parquet",
+   "size": 33453972,
+   "expected": "cd0e9ade7ec734d4cdf0a859981b34c9f6b184bd19f326fee4e17100e002d5bb",
+   "actual": "cd0e9ade7ec734d4cdf0a859981b34c9f6b184bd19f326fee4e17100e002d5bb",
+   "status": "verified",
+   "attempts": 1,
+   "received": 33455012
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0982.parquet",
+   "size": 33094187,
+   "expected": "5b4ce058e09f9f9d10f1f4bd8f3a30037b40e1bbf9f523c8f2f294ecade1983a",
+   "actual": "5b4ce058e09f9f9d10f1f4bd8f3a30037b40e1bbf9f523c8f2f294ecade1983a",
+   "status": "verified",
+   "attempts": 1,
+   "received": 33095231
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0983.parquet",
+   "size": 32143080,
+   "expected": "d7490988f2dbc02cf07fe32e8c5c5e2bcd583d3ca13a3d0b2357d6b2c439f301",
+   "actual": "d7490988f2dbc02cf07fe32e8c5c5e2bcd583d3ca13a3d0b2357d6b2c439f301",
+   "status": "verified",
+   "attempts": 1,
+   "received": 32144118
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0984.parquet",
+   "size": 32291535,
+   "expected": "769574c586467967b012f585dd4260526d7c686c15cda182cef77adb88687b25",
+   "actual": "769574c586467967b012f585dd4260526d7c686c15cda182cef77adb88687b25",
+   "status": "verified",
+   "attempts": 1,
+   "received": 32292575
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0985.parquet",
+   "size": 33357472,
+   "expected": "4ab2510037e39468746553f7f8b8e85061d50f69d612dcc5d0171ed66d24d9ed",
+   "actual": "4ab2510037e39468746553f7f8b8e85061d50f69d612dcc5d0171ed66d24d9ed",
+   "status": "verified",
+   "attempts": 1,
+   "received": 33358514
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0986.parquet",
+   "size": 31278349,
+   "expected": "ed8f5c5f4a87a71aa1d5561f4d47dedc10952f862d759ea7330b715ec03df59d",
+   "actual": "ed8f5c5f4a87a71aa1d5561f4d47dedc10952f862d759ea7330b715ec03df59d",
+   "status": "verified",
+   "attempts": 1,
+   "received": 31279393
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0987.parquet",
+   "size": 31785906,
+   "expected": "8687033a4b670f5d0b87477745ec708f4e634d90ede54d9bde8a3e1ef19e78ca",
+   "actual": "8687033a4b670f5d0b87477745ec708f4e634d90ede54d9bde8a3e1ef19e78ca",
+   "status": "verified",
+   "attempts": 1,
+   "received": 31786946
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0988.parquet",
+   "size": 32857926,
+   "expected": "892e1138dc5823d444747ac224038339feea54584324b1e489dc71e6e4e8ca75",
+   "actual": "892e1138dc5823d444747ac224038339feea54584324b1e489dc71e6e4e8ca75",
+   "status": "verified",
+   "attempts": 1,
+   "received": 32858964
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0989.parquet",
+   "size": 32222087,
+   "expected": "f32775917df1049712e66ca722e2e89abaa129b43b0a287bae05750427067f4e",
+   "actual": "f32775917df1049712e66ca722e2e89abaa129b43b0a287bae05750427067f4e",
+   "status": "verified",
+   "attempts": 1,
+   "received": 32223125
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0990.parquet",
+   "size": 33654637,
+   "expected": "64a57a01c61f11e0093600b7148f4391e8334146661831ab4d93201f6a6d2f22",
+   "actual": "64a57a01c61f11e0093600b7148f4391e8334146661831ab4d93201f6a6d2f22",
+   "status": "verified",
+   "attempts": 1,
+   "received": 33655675
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0991.parquet",
+   "size": 32138785,
+   "expected": "e413c84b1ba628c519bdb181d975e7a6854571cced8e6d2f1d09e9e038b5b89d",
+   "actual": "e413c84b1ba628c519bdb181d975e7a6854571cced8e6d2f1d09e9e038b5b89d",
+   "status": "verified",
+   "attempts": 1,
+   "received": 32139825
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0992.parquet",
+   "size": 32408725,
+   "expected": "c177c1cac4c5abd488b1fb3e23b4cc2eeac2b8f97b669c157ca4606ac7d2fd71",
+   "actual": "c177c1cac4c5abd488b1fb3e23b4cc2eeac2b8f97b669c157ca4606ac7d2fd71",
+   "status": "verified",
+   "attempts": 1,
+   "received": 32409763
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0993.parquet",
+   "size": 32616488,
+   "expected": "2280b9a96e7224f754b03cae86e6850d2f7c834262a1e40d0997715662fe5cdf",
+   "actual": "2280b9a96e7224f754b03cae86e6850d2f7c834262a1e40d0997715662fe5cdf",
+   "status": "verified",
+   "attempts": 1,
+   "received": 32617534
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0994.parquet",
+   "size": 31918964,
+   "expected": "f549fed56d8a2e03d7c6fe83e57bd6e7d4f468d24eb721169c4941ed10d3ca58",
+   "actual": "f549fed56d8a2e03d7c6fe83e57bd6e7d4f468d24eb721169c4941ed10d3ca58",
+   "status": "verified",
+   "attempts": 1,
+   "received": 31920002
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0995.parquet",
+   "size": 33239018,
+   "expected": "ea2e111a41acedb7e7fca308294db25f5c69e2e9a03ee010068815ea214032e5",
+   "actual": "ea2e111a41acedb7e7fca308294db25f5c69e2e9a03ee010068815ea214032e5",
+   "status": "verified",
+   "attempts": 1,
+   "received": 33240056
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0996.parquet",
+   "size": 32648294,
+   "expected": "ed5270f900567a39e25b03ecdf80785f3312ab10295b06eb4205536fc96801a8",
+   "actual": "ed5270f900567a39e25b03ecdf80785f3312ab10295b06eb4205536fc96801a8",
+   "status": "verified",
+   "attempts": 1,
+   "received": 32649336
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0997.parquet",
+   "size": 32453053,
+   "expected": "4a8f3081f28a99fabf8c843d19ace21e12a7939c41c43b40a581ac069a028234",
+   "actual": "4a8f3081f28a99fabf8c843d19ace21e12a7939c41c43b40a581ac069a028234",
+   "status": "verified",
+   "attempts": 1,
+   "received": 32454091
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0998.parquet",
+   "size": 33691271,
+   "expected": "4150914d725a4e12b9448da452aff1616a1c3a51af6f26ef005fcfc29e5f35bf",
+   "actual": "4150914d725a4e12b9448da452aff1616a1c3a51af6f26ef005fcfc29e5f35bf",
+   "status": "verified",
+   "attempts": 1,
+   "received": 33692315
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-0999.parquet",
+   "size": 34427110,
+   "expected": "f9995ac6360d20ac459205dc18f32ae0168b2d6136fa2bdfafe40c6f66d0a7c7",
+   "actual": "f9995ac6360d20ac459205dc18f32ae0168b2d6136fa2bdfafe40c6f66d0a7c7",
+   "status": "verified",
+   "attempts": 1,
+   "received": 34428148
+  },
+  {
+   "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+   "path": "data/step-1000.parquet",
+   "size": 32034730,
+   "expected": "a8cfa5a7eca30ee1f673cba1b5c322c89e26a872f51116fcf870e8f4bd1210ab",
+   "actual": "a8cfa5a7eca30ee1f673cba1b5c322c89e26a872f51116fcf870e8f4bd1210ab",
+   "status": "verified",
+   "attempts": 1,
+   "received": 32035770
+  }
+ ],
+ "locks": {
+  "freeze": {
+   "at": "2026-12-27T03:22:36.643866+08:00",
+   "sha256": "d79bc7e92a548efdcd474f218ef72ee7e1ff7d7a062592173ccda583eb0a4698"
+  },
+  "inputs": {
+   "at": "2026-12-27T03:42:44.844168+08:00",
+   "sha256": "75a379e88dfe82e9d65fddbbb46e7ebe898d29d0cccf78bb1b99ded21a9005ce"
+  },
+  "binding": {
+   "at": "2026-12-27T03:43:02.173340+08:00",
+   "sha256": "7f1d640266dc4ddab6f4d2433df2c318723c0f6b67615b4dd3e7149075a5083a"
+  },
+  "pairs": {
+   "at": "2026-12-27T03:43:29.112056+08:00",
+   "sha256": "5b3f6c22dfca502b6567c5536cc5c40a0eb5feeed18057ad1708f1d9e99b4a1b"
+  },
+  "scores": {
+   "at": "2026-12-27T03:44:24.545215+08:00",
+   "sha256": "e650a9df0a1cab31e218fdef0a0c770056deb234c21a6a7695f4b7941647c297"
+  },
+  "verified": {
+   "at": "2026-12-27T03:47:10.263269+08:00",
+   "sha256": "23e843ff1c475aa4b896de5c9e8de2d9abd8d4788f2d5309060c5cfefbe2bbad"
+  },
+  "public": {
+   "at": "2026-12-27T03:47:17.642737+08:00",
+   "sha256": "330481c872cf83e06c9fe410c8143ab2ac68665aef747570fb84b8e59ff74ce2"
+  }
+ },
+ "audit": {
+  "schema": {
+   "step": "int64",
+   "uid": "string",
+   "prompt_token_ids": "list<element: int32>",
+   "gts": "string",
+   "response_token_ids": "list<element: int32>",
+   "score": "double",
+   "acc": "double",
+   "rollout_log_probs": "list<element: double>"
+  },
+  "quality": {
+   "non_eos": 38622,
+   "limit": 38655,
+   "internal": 0,
+   "only_eos": 3,
+   "loop": 533,
+   "rows": 524288,
+   "tokens": 895846046
+  },
+  "logp": {
+   "minimum": -18.669922,
+   "maximum": -0.0,
+   "positive": 0,
+   "tokens": 895846046
+  },
+  "verified": {
+   "counts": {
+    "rows": 162160,
+    "end_groups": 256,
+    "balanced": 2824
+   },
+   "questions": 4978,
+   "J": "20974286325617954861/445660361696371536",
+   "drops": {
+    "E1L1": "112357579921911402227/2413852415347837464",
+    "E1L2": "262074904189805561/5611381478692704",
+    "E2L1": "9830995808263947985/204614025379607844",
+    "E2L2": "16210506956/344776575"
+   },
+   "verdict": "late",
+   "material": {
+    "N3": 794,
+    "SE": 843143,
+    "SL": 849952,
+    "SA": 1008021
+   },
+   "ready": 0
+  }
+ }
+}

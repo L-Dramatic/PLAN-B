@@ -1,0 +1,82 @@
+{
+ "round": "PLAN-B 019 v1.0",
+ "base": "e16cf9efd8e0b82be173acd373f4e73d05c0eb68",
+ "start": "2026-12-27T03:16:15+08:00",
+ "frozen": {
+  "reports/019/TASK.md": "10dca10e7a70fe33f5d95098e5a077f6470d81493ee0fef65dd73ef8bd08e82d",
+  "src/019/bind.py": "8339065e84f59e35fb713c3bf21fea34724bdfa675c15bb512520d038c783d0f",
+  "src/019/common.py": "a1661e6bf1e4dad86a0c874a4943da6ba5c904df0d0095d4e1b24374e137c131",
+  "src/019/fetch.py": "877ea743692038c976a2319f4de881c74414427905e23b57772d00d4322f203d",
+  "src/019/freeze.py": "479e2c24aaf0ea5954632ed85dcb79020bed5d874e6ae47efdf8d96043a8df49",
+  "src/019/independent.py": "37b84d34050bcdc53dc9a0b358c836b30cc81212be00f4c28f8fe826f4e61a06",
+  "src/019/metadata.py": "67b9f48efe439be9fc981ce179799c3a98a0254259414af326adcf9e49f908a4",
+  "src/019/meter.py": "9b906ecba2030f671db311966efd7123756b2275a9b21042012f5dbbba7f22e1",
+  "src/019/pairs.py": "8d7414394b78dbbf1a3b47e0e1c5749b65e6693cfd41e387fd4aab33ab8819d4",
+  "src/019/publish.py": "901b717a23aeda1ac1cf3a5b128845ebbe5144a092f56f0b2bc9ad693a91b134",
+  "src/019/rebuild.py": "670aa00d53ad49e1ba5a8808646d4c36b1e5153097759d68d886616f7551de01",
+  "src/019/score.py": "265874b0670aeafdc1eaf62044a265bd1f2632affc9cdcce7536db8c98bc6bd7",
+  "src/019/selection.py": "c5d985ec13ee155910af6b4c7787191a6e0b2978c07304b70c69f8fafcbb1277",
+  "src/019/transport.py": "b5d2e8d0f569a9458021fa93053366e221f02448475a40b3dc0276e3d0d859b7",
+  "src/019/verify.py": "59b425298151e9b91878e23dec5567043d5e33a072cdc9ecd5e816e9528ba6cf",
+  "tests/019/synthetic.py": "376735d3ce6a6b202c18ec15d9fc26d456ac6a7236f87b37720dd55ca8361048"
+ },
+ "prior": "018 reviewed stop U=0.373239668 pp. TASK section 1: published 72 vs 57 percent on Math12K T1, 2859 questions. Different archive, no numerical reproduction target. Only public metadata and card before freeze.",
+ "authority": "019 only. Pinned MaxRL Polaris public shards. No previous private pools, training, inference, GPU, model or extra experiment.",
+ "repo": "ftajwar/maxrl_qwen3_4B_base_polaris_rollouts",
+ "revision": "61b6b417d65fc3a853548fa2caf17a4a8566a2ad",
+ "manifest": "901b836f089d6eb56d6ba4daaf028e4d36f66472733f0752e28c7de1f75547da",
+ "card": {
+  "sha256": "8d88a30a63468e30f6cea59ff142a74397edaa39ff2a66ad07ccb79d2ccf6603",
+  "bytes": 4397
+ },
+ "anchors": [
+  "11102e7f5ac1b03e2c77839aca8fd7e1aab78db554e5f4ecfae017228338a999",
+  "d6099698d4711fd141a868d180298f4907eb2ef6ecefd169040cbb9b914e7644"
+ ],
+ "data": "E 1..64, L 937..1000 inclusive, halves at 32 and 968. 4096 rows per shard, contiguous groups of 16. Prompt token equality, earliest group per window. Isolate any gts conflict. No data from 65..936.",
+ "stages": "TASK 3-5. Metadata then freeze. Verify 1 and 1000 first. All 128 SHA and schema, bind, then rewards/pair and triples before logp. Integer quantization ties to even at 1e-6 incl EOS, Fraction comparisons, fsum sensitivity.",
+ "raw": "All unconflicted gts intersections. 00 excluded from Q+. Keep all accepted rows, ties by row. D=100 mean(T-R), D11 also, B by hypergeometric and exact enumeration on every 11.",
+ "primary": "Equal questions with clean support. Exclude conflicting rewards. Pass, last EOS 151643 only, at least one other token, first same-side occurrence, distinct cross-side, 10 max <= 11 min. All pairs, half ties. J=100(mean A-1/2). NA if empty.",
+ "diagnostics": "TASK 4.4 all. Same, unmatched, matched, half cells and drops, sign strata, leave one out, once each, loop-free, unquantized separately. Flags non-EOS/full/last 32 x 4.",
+ "materials": "Blind E b a distinct, each prompt+response<=2048. Lex first by E-b length difference then slots. Uncapped feasibility. N3>=1024 and min(SE,SL)>=512000. No export.",
+ "gate": "Unresolved issue blocked, no partial claims. Then <1024 matched or any cell <128 support. J>=5 and all drops>0 late; J<=-5 and all drops<0 early; otherwise pause. No changes or 020.",
+ "limits": {
+  "wall_seconds": 10800,
+  "early_guard": 9780,
+  "reserve": 900,
+  "cores": 4,
+  "memory_GiB": 8,
+  "disk_GiB": 10,
+  "HF_bytes": 6442450944,
+  "dependency_MiB": 256,
+  "fee_CNY": 0
+ },
+ "environment": {
+  "python": "3.14.0",
+  "os": "Windows",
+  "pyarrow": "22.0.0",
+  "numpy": "2.3.5",
+  "thread": 1
+ },
+ "commands": [
+  "python -B src/019/meter.py metadata",
+  "python -B src/019/meter.py freeze",
+  "python -B src/019/meter.py fetch",
+  "python -B src/019/meter.py bind",
+  "python -B src/019/meter.py pairs",
+  "python -B src/019/meter.py score",
+  "python -B src/019/meter.py verify",
+  "python -B src/019/meter.py publish",
+  "python -B src/019/meter.py rebuild"
+ ],
+ "release": "Anonymous question counts, coarse cells, no text, row identifiers, individual lengths or scores. Unresolved input publishes only status and existing evidence.",
+ "synthetic": {
+  "sequences": 55,
+  "two_sides": 3025,
+  "subset_pairs": 14563,
+  "examples": 3,
+  "coverage_classes": 4,
+  "guards": "group, gts, EOS, loop, duplicate, conflict, 10 percent, 2048, tie, sign, gate, missing"
+ },
+ "at": "2026-12-27T03:22:36.629024+08:00"
+}
