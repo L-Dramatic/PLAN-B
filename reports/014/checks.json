@@ -1,0 +1,99 @@
+{
+  "round": "PLAN-B 014 v1.0",
+  "status": "STOPPED_BEFORE_FREEZE",
+  "passed": false,
+  "scientific_result": null,
+  "gate": "TASK section 2.3 and 2.5, continuous elapsed wall time",
+  "parent": "1d2878b74c86043e8f20c3eebfa2fd39330647b1",
+  "original_sha256": "8035eb32e6d0b5b056385175fe81db7d4fcf5dc339b174c051ea863516b4d0a9",
+  "elapsed_at_check_seconds": 35704.541812,
+  "limit_seconds": 7200,
+  "standby_seconds": 35601.347539,
+  "standby_deducted": false,
+  "inputs_decoded": 0,
+  "replays": 0,
+  "fee_CNY": 0,
+  "download_bytes_except_project_git": 0,
+  "checks": [
+    {
+      "test": "task bytes",
+      "expected": "8035eb32e6d0b5b056385175fe81db7d4fcf5dc339b174c051ea863516b4d0a9",
+      "actual": "8035eb32e6d0b5b056385175fe81db7d4fcf5dc339b174c051ea863516b4d0a9",
+      "passed": true,
+      "evidence": "TASK.md"
+    },
+    {
+      "test": "013 Git anchors",
+      "expected": 6,
+      "actual": 6,
+      "passed": true,
+      "evidence": "TASK.md section 2"
+    },
+    {
+      "test": "011 frozen, output, shards, locks",
+      "expected": [
+        15,
+        28,
+        16,
+        7
+      ],
+      "actual": [
+        15,
+        28,
+        16,
+        7
+      ],
+      "passed": true,
+      "evidence": "011 protocol, checks, inputs and local receipts"
+    },
+    {
+      "test": "012 frozen, output, shards, locks",
+      "expected": [
+        16,
+        28,
+        16,
+        6
+      ],
+      "actual": [
+        16,
+        28,
+        16,
+        6
+      ],
+      "passed": true,
+      "evidence": "012 protocol, checks, inputs and local receipts"
+    },
+    {
+      "test": "013 frozen, output, shards, locks",
+      "expected": [
+        19,
+        32,
+        16,
+        7
+      ],
+      "actual": [
+        19,
+        32,
+        16,
+        7
+      ],
+      "passed": true,
+      "evidence": "013 protocol, checks, inputs and local receipts"
+    },
+    {
+      "test": "within continuous wall budget",
+      "expected": true,
+      "actual": false,
+      "passed": false,
+      "evidence": "local start and first guard check"
+    }
+  ],
+  "unverified": [
+    "proof audit",
+    "synthetic tests",
+    "protocol freeze",
+    "same-key reconstruction and 013 B3 recovery",
+    "online and offline replay",
+    "D, U_K, J_K, Z_K, X_K, stability and feasibility"
+  ]
+}
