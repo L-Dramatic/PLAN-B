@@ -1,99 +1,718 @@
 {
-  "round": "PLAN-B 014 v1.0",
-  "status": "STOPPED_BEFORE_FREEZE",
-  "passed": false,
-  "scientific_result": null,
-  "gate": "TASK section 2.3 and 2.5, continuous elapsed wall time",
-  "parent": "1d2878b74c86043e8f20c3eebfa2fd39330647b1",
-  "original_sha256": "8035eb32e6d0b5b056385175fe81db7d4fcf5dc339b174c051ea863516b4d0a9",
-  "elapsed_at_check_seconds": 35704.541812,
-  "limit_seconds": 7200,
-  "standby_seconds": 35601.347539,
-  "standby_deducted": false,
-  "inputs_decoded": 0,
-  "replays": 0,
-  "fee_CNY": 0,
-  "download_bytes_except_project_git": 0,
-  "checks": [
-    {
-      "test": "task bytes",
-      "expected": "8035eb32e6d0b5b056385175fe81db7d4fcf5dc339b174c051ea863516b4d0a9",
-      "actual": "8035eb32e6d0b5b056385175fe81db7d4fcf5dc339b174c051ea863516b4d0a9",
-      "passed": true,
-      "evidence": "TASK.md"
-    },
-    {
-      "test": "013 Git anchors",
-      "expected": 6,
-      "actual": 6,
-      "passed": true,
-      "evidence": "TASK.md section 2"
-    },
-    {
-      "test": "011 frozen, output, shards, locks",
-      "expected": [
-        15,
-        28,
-        16,
-        7
-      ],
-      "actual": [
-        15,
-        28,
-        16,
-        7
-      ],
-      "passed": true,
-      "evidence": "011 protocol, checks, inputs and local receipts"
-    },
-    {
-      "test": "012 frozen, output, shards, locks",
-      "expected": [
-        16,
-        28,
-        16,
-        6
-      ],
-      "actual": [
-        16,
-        28,
-        16,
-        6
-      ],
-      "passed": true,
-      "evidence": "012 protocol, checks, inputs and local receipts"
-    },
-    {
-      "test": "013 frozen, output, shards, locks",
-      "expected": [
-        19,
-        32,
-        16,
-        7
-      ],
-      "actual": [
-        19,
-        32,
-        16,
-        7
-      ],
-      "passed": true,
-      "evidence": "013 protocol, checks, inputs and local receipts"
-    },
-    {
-      "test": "within continuous wall budget",
-      "expected": true,
-      "actual": false,
-      "passed": false,
-      "evidence": "local start and first guard check"
-    }
-  ],
-  "unverified": [
-    "proof audit",
-    "synthetic tests",
-    "protocol freeze",
-    "same-key reconstruction and 013 B3 recovery",
-    "online and offline replay",
-    "D, U_K, J_K, Z_K, X_K, stability and feasibility"
-  ]
+ "passed": true,
+ "scope": "execution and numerical agreement. Exclusion and feasibility are separate.",
+ "checks": [
+  {
+   "test": "task bytes SHA256",
+   "expected": "8035eb32e6d0b5b056385175fe81db7d4fcf5dc339b174c051ea863516b4d0a9",
+   "actual": "8035eb32e6d0b5b056385175fe81db7d4fcf5dc339b174c051ea863516b4d0a9",
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "011 012 013 frozen manifest shards locks and Git anchors",
+   "expected": [
+    [
+     15,
+     28,
+     16,
+     7
+    ],
+    [
+     16,
+     28,
+     16,
+     6
+    ],
+    [
+     19,
+     32,
+     16,
+     7
+    ],
+    6
+   ],
+   "actual": [
+    [
+     15,
+     28,
+     16,
+     7
+    ],
+    [
+     16,
+     28,
+     16,
+     6
+    ],
+    [
+     19,
+     32,
+     16,
+     7
+    ],
+    6
+   ],
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "synthetic 6 8 random",
+   "expected": [
+    4096,
+    65536,
+    1000
+   ],
+   "actual": [
+    4096,
+    65536,
+    1000
+   ],
+   "passed": true,
+   "evidence": "src/014/synthetic.py"
+  },
+  {
+   "test": "recursive branches",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "tests/014/ticks.py"
+  },
+  {
+   "test": "gate and next tick checks",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "tests/014/preflight.py"
+  },
+  {
+   "test": "tested bytes",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "stage order",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "successful timer stages",
+   "expected": 7,
+   "actual": 7,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "permutation matches",
+   "expected": 12000,
+   "actual": 12000,
+   "passed": true,
+   "evidence": "paired.lock.json"
+  },
+  {
+   "test": "paths and published rows",
+   "expected": [
+    24000,
+    24000
+   ],
+   "actual": [
+    24000,
+    24000
+   ],
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "all private and public tables exact",
+   "expected": 20,
+   "actual": 20,
+   "passed": true,
+   "evidence": "release.lock.json"
+  },
+  {
+   "test": "read-only rebuild exact tables",
+   "expected": 4,
+   "actual": 4,
+   "passed": true,
+   "evidence": "src/014/rebuild.py"
+  },
+  {
+   "test": "H4 aligned keys",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 distinct keys",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 necessary slots and old completion audits",
+   "expected": 101989,
+   "actual": 101989,
+   "passed": true,
+   "evidence": "verify.lock.json"
+  },
+  {
+   "test": "H4 serial, winner, independent agreement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 budget, loss, dominance",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 occupancy, cancellation, clock",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H4 paid work",
+   "expected": 10379600,
+   "actual": 10379600,
+   "passed": true,
+   "evidence": "verify.lock.json"
+  },
+  {
+   "test": "H4 original B3 all sides and omissions",
+   "expected": 33,
+   "actual": 33,
+   "passed": true,
+   "evidence": "subsets.csv"
+  },
+  {
+   "test": "H4 U_K, J_K, D exact independent sums",
+   "expected": 33,
+   "actual": 33,
+   "passed": true,
+   "evidence": "subsets.csv"
+  },
+  {
+   "test": "H4 additive identity",
+   "expected": 33,
+   "actual": 33,
+   "passed": true,
+   "evidence": "subsets.csv"
+  },
+  {
+   "test": "H4 classification agreement",
+   "expected": [
+    true,
+    true
+   ],
+   "actual": [
+    true,
+    true
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "H4 budget feasibility flag agreement",
+   "expected": false,
+   "actual": false,
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "H4 decomposition rows",
+   "expected": 35,
+   "actual": 35,
+   "passed": true,
+   "evidence": "strata.csv"
+  },
+  {
+   "test": "A4 aligned keys",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 distinct keys",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 necessary slots and old completion audits",
+   "expected": 82757,
+   "actual": 82757,
+   "passed": true,
+   "evidence": "verify.lock.json"
+  },
+  {
+   "test": "A4 serial, winner, independent agreement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 budget, loss, dominance",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 occupancy, cancellation, clock",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A4 paid work",
+   "expected": 8316760,
+   "actual": 8316760,
+   "passed": true,
+   "evidence": "verify.lock.json"
+  },
+  {
+   "test": "A4 original B3 all sides and omissions",
+   "expected": 33,
+   "actual": 33,
+   "passed": true,
+   "evidence": "subsets.csv"
+  },
+  {
+   "test": "A4 U_K, J_K, D exact independent sums",
+   "expected": 33,
+   "actual": 33,
+   "passed": true,
+   "evidence": "subsets.csv"
+  },
+  {
+   "test": "A4 additive identity",
+   "expected": 33,
+   "actual": 33,
+   "passed": true,
+   "evidence": "subsets.csv"
+  },
+  {
+   "test": "A4 classification agreement",
+   "expected": [
+    true,
+    true
+   ],
+   "actual": [
+    true,
+    true
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "A4 budget feasibility flag agreement",
+   "expected": false,
+   "actual": false,
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "A4 decomposition rows",
+   "expected": 35,
+   "actual": 35,
+   "passed": true,
+   "evidence": "strata.csv"
+  },
+  {
+   "test": "H1 aligned keys",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 distinct keys",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 necessary slots and old completion audits",
+   "expected": 120832,
+   "actual": 120832,
+   "passed": true,
+   "evidence": "verify.lock.json"
+  },
+  {
+   "test": "H1 serial, winner, independent agreement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 budget, loss, dominance",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 occupancy, cancellation, clock",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "H1 paid work",
+   "expected": 20529940,
+   "actual": 20529940,
+   "passed": true,
+   "evidence": "verify.lock.json"
+  },
+  {
+   "test": "H1 original B3 all sides and omissions",
+   "expected": 33,
+   "actual": 33,
+   "passed": true,
+   "evidence": "subsets.csv"
+  },
+  {
+   "test": "H1 U_K, J_K, D exact independent sums",
+   "expected": 33,
+   "actual": 33,
+   "passed": true,
+   "evidence": "subsets.csv"
+  },
+  {
+   "test": "H1 additive identity",
+   "expected": 33,
+   "actual": 33,
+   "passed": true,
+   "evidence": "subsets.csv"
+  },
+  {
+   "test": "H1 classification agreement",
+   "expected": [
+    true,
+    true
+   ],
+   "actual": [
+    true,
+    true
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "H1 budget feasibility flag agreement",
+   "expected": false,
+   "actual": false,
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "H1 decomposition rows",
+   "expected": 35,
+   "actual": 35,
+   "passed": true,
+   "evidence": "strata.csv"
+  },
+  {
+   "test": "A1 aligned keys",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 distinct keys",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 necessary slots and old completion audits",
+   "expected": 106549,
+   "actual": 106549,
+   "passed": true,
+   "evidence": "verify.lock.json"
+  },
+  {
+   "test": "A1 serial, winner, independent agreement",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 budget, loss, dominance",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 occupancy, cancellation, clock",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "A1 paid work",
+   "expected": 17924816,
+   "actual": 17924816,
+   "passed": true,
+   "evidence": "verify.lock.json"
+  },
+  {
+   "test": "A1 original B3 all sides and omissions",
+   "expected": 33,
+   "actual": 33,
+   "passed": true,
+   "evidence": "subsets.csv"
+  },
+  {
+   "test": "A1 U_K, J_K, D exact independent sums",
+   "expected": 33,
+   "actual": 33,
+   "passed": true,
+   "evidence": "subsets.csv"
+  },
+  {
+   "test": "A1 additive identity",
+   "expected": 33,
+   "actual": 33,
+   "passed": true,
+   "evidence": "subsets.csv"
+  },
+  {
+   "test": "A1 classification agreement",
+   "expected": [
+    true,
+    true
+   ],
+   "actual": [
+    true,
+    true
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "A1 budget feasibility flag agreement",
+   "expected": false,
+   "actual": false,
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "A1 decomposition rows",
+   "expected": 35,
+   "actual": 35,
+   "passed": true,
+   "evidence": "strata.csv"
+  },
+  {
+   "test": "H4 original G R X_R L_Q1",
+   "expected": [
+    1990216562,
+    1919603200,
+    10018942,
+    1892535418
+   ],
+   "actual": [
+    1990216562,
+    1919603200,
+    10018942,
+    1892535418
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "H4 weights",
+   "expected": [
+    "1172312/1449323",
+    "277011/1449323"
+   ],
+   "actual": [
+    "1172312/1449323",
+    "277011/1449323"
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "H4 J3",
+   "expected": "-3166759989640/1442233319143763",
+   "actual": "-3166759989640/1442233319143763",
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "H4 cutoff",
+   "expected": [
+    "202588632471537/289864600",
+    "698908"
+   ],
+   "actual": [
+    "202588632471537/289864600",
+    "698908"
+   ],
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "H4 decision agrees with D check",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "observed resource limits",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  }
+ ],
+ "counts": {
+  "rows": 24000,
+  "slots": 412127,
+  "intervals": 411201,
+  "issued": 427403,
+  "cancelled": 14645,
+  "unused": 631,
+  "paid": 51257669,
+  "waste": 5893447
+ },
+ "by_cell": {
+  "H4": {
+   "rows": 6000,
+   "slots": 101989,
+   "intervals": 101750,
+   "issued": 105886,
+   "cancelled": 3688,
+   "unused": 209,
+   "paid": 9108933,
+   "waste": 1270667
+  },
+  "A4": {
+   "rows": 6000,
+   "slots": 82757,
+   "intervals": 82222,
+   "issued": 87193,
+   "cancelled": 4295,
+   "unused": 141,
+   "paid": 7486709,
+   "waste": 830051
+  },
+  "H1": {
+   "rows": 6000,
+   "slots": 120832,
+   "intervals": 120781,
+   "issued": 124061,
+   "cancelled": 3101,
+   "unused": 128,
+   "paid": 18391917,
+   "waste": 2138023
+  },
+  "A1": {
+   "rows": 6000,
+   "slots": 106549,
+   "intervals": 106448,
+   "issued": 110263,
+   "cancelled": 3561,
+   "unused": 153,
+   "paid": 16270110,
+   "waste": 1654706
+  }
+ },
+ "synthetic": {
+  "cases": {
+   "6": 4096,
+   "8": 65536,
+   "random": 1000,
+   "simultaneous": 290,
+   "early_finish": 171,
+   "promote_then_speculate": 428,
+   "cap32": 1
+  },
+  "binary_tree": {
+   "states": 32896,
+   "denied": 8192
+  },
+  "directed_tree": {
+   "allowed": 1036,
+   "denied": 151,
+   "states": 1603
+  },
+  "witness_ticks": 170,
+  "gate_cases": 3
+ },
+ "failures": [
+  {
+   "checkpoint": "37047ee0f3b23a448797357d49e9cb4bb8714fba",
+   "status": "STOPPED_BEFORE_FREEZE",
+   "elapsed": 35704.541812,
+   "standby": 35601.347539,
+   "resolution": "Researcher resumed same round under proposed standby and waiting exclusion. Count 396 prior seconds including closeout. No new budget. All earlier judgments retained."
+  },
+  "Read-only metadata inspection used missing 011 key, re-read schema. Post-run display used qid instead of value in strata, corrected display only. No calculation or criterion changed."
+ ],
+ "first_real_conflict": null,
+ "example_evidence": "examples.csv and all repeat/ records",
+ "proof": "PROOF.md, conditional human-readable argument. No machine proof or external review.",
+ "unverified": [
+  "hardware and switching costs",
+  "accuracy or gold semantics",
+  "independent data or generalization",
+  "external review",
+  "whole-machine peak and child CPU"
+ ],
+ "sha256": {
+  "decision.csv": "1ebade7eed85fd849d52514340946bd42ebc0b36f4d8d908e49259958b9afcb7",
+  "examples.csv": "baac4cba1ab5cc6be226b552b689a4f14edbb2c6eac58a0a08bf4a39cea7d0d9",
+  "FIELDS.md": "925cfe998ead3fdef1297e1da013f7001fd44b43a3a364eeb988ff0512623369",
+  "inputs.json": "c27efe9221bc607aebaacde8f5c1bf25ac0a222d62c489f3a4153ed7e27d5b04",
+  "PROOF.md": "6e949d086309495547ae1a0f68dc6671b579796b2603d60f16b3235250083f94",
+  "protocol.json": "1a283125ecc7c4bcfb34d958d945fd524be0cbb11e07884829fb7b0faf4e0d46",
+  "repeat/A1-b0.csv": "f8d500c5f6ddeacec28502da0de7c0c3aa6f62a7d052d868e5eed355c4577d9b",
+  "repeat/A1-b1.csv": "c2fe99c708f8029303831b04355f8199d241cb3ae31436ba8dffd2aa90308c29",
+  "repeat/A1-b2.csv": "f358531c5325021991c4363353e5c32e52b231e3dbcf6f9052670d273e356758",
+  "repeat/A1-b3.csv": "11aa4f6051c678cd3d581c8c4cafa8e1289984e26de17d5e76c79a8fe539b0b0",
+  "repeat/A4-b0.csv": "b8da67298eec58d00c0d434576b7a695c94dd5ebd9c08b5916ab5629aa771c73",
+  "repeat/A4-b1.csv": "69208a85c2864f835d513041c312827fdb74234f93627cf6215949767a047e10",
+  "repeat/A4-b2.csv": "7b096cdef2d48e4ce27b088b209392b7f6100501b457c7d5948a9edbaeeaa23a",
+  "repeat/A4-b3.csv": "5514973f0d94e1225012f707e8d9d756312e3c000d4437e1cc66752bcb56b441",
+  "repeat/H1-b0.csv": "1aaf483be425bc6045840343a272bbea7a008b9249ef03986778663ab905272b",
+  "repeat/H1-b1.csv": "a3b89918735a92a88cd9aed2550696395f6e31fc2cbc1fef9aea163d851bd6bf",
+  "repeat/H1-b2.csv": "edb0f5fd1c5cef70d0f61e3c3dba01286446d8a68cc9e7269a31b6883921c980",
+  "repeat/H1-b3.csv": "f913f2b1350dc341cc230b821d9917d23dd92e9a90f8bd8bdb95653e1dbec819",
+  "repeat/H4-b0.csv": "0bddbd0d248f2e2c93ca8924f655f1927e6950f7ccb142a1c26826162010a288",
+  "repeat/H4-b1.csv": "8f75218c96acee0c4aa950db82db6cf2c0c9806795205fbe41a4f9f0df97514e",
+  "repeat/H4-b2.csv": "73f68ac38aea331e2b5cf3b55540ef5cea4c5f446431544c45d815cb66f618d3",
+  "repeat/H4-b3.csv": "c27a42aa2eafb5636a3f5bd57910388495d3bb7e0b8a095424b9af31ef04a1ce",
+  "REPORT.md": "11a19def8ca51a11740dd015cef29333c4dc43ffb8cf0544db5827b7ec3d9668",
+  "strata.csv": "0b0a0657b0e1e46968446f07c1c2e3a995d3a536161878d82040dde88e9f0fef",
+  "subsets.csv": "514face4de1826580d029be4c54c1efa445b20a3fcaf7ea1f01c14fc977af791",
+  "TASK.md": "8035eb32e6d0b5b056385175fe81db7d4fcf5dc339b174c051ea863516b4d0a9"
+ }
 }

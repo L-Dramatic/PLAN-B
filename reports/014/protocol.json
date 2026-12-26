@@ -1,0 +1,129 @@
+{
+ "round": "PLAN-B 014 v1.0",
+ "base": "04d3a29df8742566a8d5c9c6e6542c9ceedfb7d4",
+ "start": "2026-12-26T04:57:11+08:00",
+ "resume": "2026-12-26T16:59:39+08:00",
+ "carry_seconds": 396,
+ "authority": "Researcher resumed same round under proposed standby and waiting exclusion. Count 396 prior seconds including closeout. No new budget. All earlier judgments retained.",
+ "prior": "Task section 1 and old 013 results known. H4 R vs G 3.548024%, J0 +1.680646%, J3 -0.219573%, all sides/deletions negative. B3 expected over 14.615522%, hard gap 2.003855%, D_F spent about 38.10% of R. Researcher reported post-hoc 80/20, 11.811301% minimum overage and slower over-budget branch. No new K results or private decoding.",
+ "history": {
+  "anchors": {
+   "TASK.md": "ab83eeccf5bf043f36f3f06b90d27fd382a0eaa6f377e5f08e2cb475207995bf",
+   "protocol.json": "92d71c3d0601d6661847a84bfa4449cd8055dad0a1efc58b013bc6bca4118f1c",
+   "inputs.json": "9caf5ea63cf45e0066b831c284f519729ae0aab9fb3024298185d3a7c9fa52ae",
+   "checks.json": "b873363be5904ad45606d468ef0ba1d403e91a4403e1f0fd3b86db86e0f486aa",
+   "decision.csv": "99f3536134e4b7cb514d89ef320f59fb79aa84b5d7761c045e6933c17509e291",
+   "mixtures.csv": "4e996382ca237462a7f1f0616510f3b5ccb39757d457ec91b3b59612efb45fcf"
+  },
+  "history": {
+   "011": {
+    "counts": [
+     15,
+     28,
+     16,
+     7
+    ],
+    "locks": {
+     "aggregate.lock.json": "b5b5055f36ff711237e89215451036aa9cd882da8c740dca79dfb9a670855b2c",
+     "download.lock.json": "e2c1dd7fd7962f59b299223a170a7b858362ab97c43f89daf553be53b6f4ee61",
+     "paired.lock.json": "ab4bf162b4031a9f09eb612c9dccaf00f5e2d915c638dce60b3a3398b4885826",
+     "release.lock.json": "f3cbd0203cce9ab816883e55bb9bbfcb47cd32b5d21ecadcd39d201be98ee21c",
+     "schedule.lock.json": "f3dee8817f939a92f05fd2ac11b6d895ec7a22ee513958b2942122d9b31d66c3",
+     "tests.lock.json": "70881f0eead3ae17d7a4644589c7e7167eb0df06b132e42b94f429f9393d7ba8",
+     "verify.lock.json": "6c39a463a65e8712a309507d827a13050f2d71802e3decaba6a42fc1e907678f"
+    },
+    "receipt": "af0eb34f303ac3142a22dc14febb0cc10cbdd18f"
+   },
+   "012": {
+    "counts": [
+     16,
+     28,
+     16,
+     6
+    ],
+    "locks": {
+     "aggregate.lock.json": "5d8d6c4f65a067469e585788a5deb64437c75050f3577ebaab6f935dcb76dda8",
+     "paired.lock.json": "d98940ef6eae184ef28d26383b16990b44d6469091676023efe23ab1d9f16d3f",
+     "release.lock.json": "f657b17ef3214c030c1eca4d5bcdbf01ec3787cf4bbbef95f9a0a5ca69faa8ed",
+     "schedule.lock.json": "01a9883f1211fab31da9647a0a1f1dd7aea0052754f2d53b1e042f493f238827",
+     "tests.lock.json": "e77d11c55879a08d7d45ca1bce80893537c68dd62c0149e855177343848e9ba7",
+     "verify.lock.json": "c9b2c756a1dfda22a1c66df8c520f0d6b5a7748ead498ecb8dd734bd001d5bed"
+    },
+    "receipt": "2e24109932a118aedd81566244faacc6e345c1f0"
+   },
+   "013": {
+    "counts": [
+     19,
+     32,
+     16,
+     7
+    ],
+    "locks": {
+     "aggregate.lock.json": "39dd798192b68157c5f328f8293fb87db77e77b809b9708941163298d5591aff",
+     "paired.lock.json": "d1594d10f9fa4bc6cf695131a25fc811e21b830e082b4a7e3ad3e2ce2f6553f4",
+     "release.lock.json": "b42f132d8daf9e1047ac90157e55cdfe469ddab01651a4fdb48d0c79b9a2e510",
+     "restore.lock.json": "39c1ba23c8fd50786eb8b695678685d22e9f1d476b3338cff8ace611ce9877ad",
+     "schedule.lock.json": "5cbecf712b542c407733ae240b8079f844f29266468c9cd054901e0e6d2cc194",
+     "tests.lock.json": "7caf2222ee6a1ab44d572912aa24e2acfe3d22ab3512cee06da65e52ad754a5c",
+     "verify.lock.json": "ad6fc3c63b9ae9266dfee723b49a467a26f6ead201b8512380b6aa804b2cba65"
+    },
+    "receipt": "f3e37a03daf68e0918499f0830ad18cd093437ee"
+   }
+  },
+  "permutation": "4604a169b10ae433c6d64f7d5e81c262265e3deaa0e50493fa93e1d697cb4d3d"
+ },
+ "frozen": {
+  "reports/014/TASK.md": "8035eb32e6d0b5b056385175fe81db7d4fcf5dc339b174c051ea863516b4d0a9",
+  "reports/014/PROOF.md": "6e949d086309495547ae1a0f68dc6671b579796b2603d60f16b3235250083f94",
+  "src/014/aggregate.py": "789379f0c579b471e86aa1e299d0c330ba6ec5ca65f0ebcb88e2e187f1478851",
+  "src/014/audit.py": "8009e4555420983c300d3fe35047c1ebb406f3a63929cddbe5654ec7a6c1cdba",
+  "src/014/offline.py": "a88ac1e685815aa5e4beb3199f9c44f6578f381870249cf040f40aa6ab92a735",
+  "src/014/online.py": "d28bb6c410cc0fe20d7b1ef902f851488f2decbf3fe58a160d1bf4f82c6e68b7",
+  "src/014/pair.py": "ca8341a3b888857cd03fb0c1df0633d9cb1d599e5850da96b5843718ab2be812",
+  "src/014/rebuild.py": "6a3051eac2571e62d834ffc66ff9db8a2e8ca5d41b80def1a739caa5abbb8f93",
+  "src/014/release.py": "e83218e4882294caa23d72d03a67488255473f3cf16bd1ad5f239ea417e4dc72",
+  "src/014/schedule.py": "89a457434852311abdd4d9c1aa171e712779745ab6f03a79bb36b23b7123448c",
+  "src/014/store.py": "cb0d6c756596c2c5c83e6ed9979ce9fb289942a956483acddad936ab67060c25",
+  "src/014/synthetic.py": "474960c62ca4326371ee5839560e24fd03605b65881928010268f1dd89bca1e4",
+  "src/014/verify.py": "75ee1e9cb2bbad41c29049718a036dbcfb03ff63086675c74db5e47bd13e4aaa",
+  "tests/014/preflight.py": "56c96a8b9f1c9cd4533b232ef6fbbecdec0adc0a17c1c73d247ab73cf9c8563f",
+  "tests/014/ticks.py": "d5b21ab32ad05084779de6d7d19202634b20d548485c9a0fa42f3aebf05be31d"
+ },
+ "tests_lock": "b9c37f7e9b1147ee730e09320cd973f177be3f2fc1c94f2bf2b3a1aee3343951",
+ "test_time": "2026-12-26T17:02:01.453913+08:00",
+ "preflight": "2026-12-26T17:06:26.570866+08:00",
+ "environment": {
+  "python": "3.14.0",
+  "numpy": "2.3.5",
+  "os": "Windows",
+  "threads": 1
+ },
+ "input": "011 locked 4 pools and uint8 streams only. H4 A4 H1 A1. RandomState once per cell seed 0..99. Original order 30 permutations of 128 per seed. Use locked A[:32] and B[32:64]. Exact string incl ERR No empty. Only corresponding 012/013 tables, locks and original slot receipts. No gold or new data.",
+ "restore": "Public 013 rebuild and independent 71-point B3 re-solve by original R cap per all, side and 30 omissions for each cell. Require exact section 3 values including H4 L_Q1 1892535418 before replay.",
+ "methods": "K only. TASK sections 4-6. Positive integer, four active, serial ASC strict >19/20 n>=2 or 32 forced, first tie. Mandatory priority. At most h+1. Greedy 20(U+1)<=E+k. Natural simultaneous events before stop and refill. No future access by controller. All work billed including unused and cancelled.",
+ "proof": "PROOF.md audited pre-freeze. Online event intervals and independent offline per-index recurrence plus synthetic ticks and recursive search. Check all mandatory completions Q1<=K<=R<=G, stop winner costs, 20X<=W, 41 loss and compact integral.",
+ "analysis": "TASK 7. Equal questions each 200 paths. B3 frozen by original X_R per subset. Z=4V+W+X=5T. L_K=sum(4V_K+W). U_K=(B-L_K)/G. H4 only, exclude iff U_K<1/100 equivalent D>=698908, independently check critical 202588632471537/289864600. Exact fractions. Equality does not exclude. No certification if incomplete or conflicts.",
+ "diagnostics": "A/B and deletions re-solve at old cap. Any nonpositive U_K among them separately rules out simultaneous positivity. Other cells descriptive only. U_Q1, U_R, 4D/G, X_K/G, actual J_K, cap feasibility. No secondary mixing. qid and n=4,5-8,9-16,17-31,32 fixed denominator contributions. Offset includes ties with strict reversals separate. First and extreme signed cases sorted by qid seed side.",
+ "limits": {
+  "CNY": 0,
+  "logical": 4,
+  "GiB": 8,
+  "disk_GiB": 2,
+  "wall_seconds": 7200,
+  "offline_except_project_git": true
+ },
+ "guard": "Estimated below 1 GiB disk with 24000 compressed traces and receipts, below 1 GiB process memory and 30 min work. Serial. Check at stages and replay blocks. Guard before 6900s, 1536 MiB directory and 6 GiB process. No GPU, inference, training or installation.",
+ "stop": "Stop affected work on mismatch, budget, leakage or counterexample. No change to hypotheses, thresholds or strategy. No 015.",
+ "commands": [
+  "python -B src/014/synthetic.py",
+  "python -B tests/014/preflight.py",
+  "python -B src/014/pair.py",
+  "python -B src/014/schedule.py",
+  "python -B src/014/verify.py",
+  "python -B src/014/aggregate.py",
+  "python -B src/014/release.py",
+  "python -B src/014/rebuild.py"
+ ],
+ "wrapper": "Sequential runpy measurement except preflight. Private read-only snapshot after tests and before pairing.",
+ "frozen_at": "2026-12-26T17:06:56.895185+08:00"
+}
