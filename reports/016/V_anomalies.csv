@@ -1,0 +1,8 @@
+stage,flag,rows,ties,tokens,T_vs_E
+V,no,6,0,243564,0
+V,err,6,0,491520,0
+V,empty,0,0,0,0
+V,zero,0,0,0,0
+V,equal,284,14,21400696,0
+V,crossing,215,16,17493388,0
+V,flag,460,25,35451252,0

@@ -1,0 +1,2 @@
+stage,N,tokens,T,best,best_fixed,delta,J,J_display,sideA,sideB,clean,minimum,maximum,worst,positive,negative,zero,H4_vs_E,A4_vs_E,passed
+D,40000,1220875312,29886,HU,L,132,33/100,0.330000000,3/10,33/100,3/20,59/398,141/398,e208c7186c1c94e0,200,0,0,NA,NA,True

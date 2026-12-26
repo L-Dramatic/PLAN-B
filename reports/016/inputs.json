@@ -1,0 +1,470 @@
+{
+ "task": "8898c8bbc46becf36b4cd4691dfaacf49e82b4371d0410bd45281ed99108fb56",
+ "protocol": "13b7fad7b1e69c4f1b2519beedb61eea5e5d59ae7ad3602c0a58f9f475a4d029",
+ "version": "bec3c220b7cff337efa1bcba308318e74365eb7f",
+ "base": "8b9348a3d247756a794469cfd0d6530268b2c657",
+ "source": "protocol.json anchors, input and permissions in TASK.md",
+ "locks_BJ": {
+  "D_bind": "2026-12-27T01:13:36.382358+08:00",
+  "D_blind": "2026-12-27T01:13:37.662889+08:00",
+  "D_checked": "2026-12-27T01:13:39.387683+08:00",
+  "D_counts": "2026-12-27T01:13:43.779957+08:00",
+  "D_direct": "2026-12-27T01:13:43.357528+08:00",
+  "D_isolated": "2026-12-27T01:13:39.611834+08:00",
+  "D_pass": "2026-12-27T01:13:52.347035+08:00",
+  "D_rebuild": "2026-12-27T01:13:48.560812+08:00",
+  "D_score": "2026-12-27T01:13:41.338275+08:00",
+  "D_tables": "2026-12-27T01:13:44.591214+08:00",
+  "freeze": "2026-12-27T01:13:36.050858+08:00",
+  "V_bind": "2026-12-27T01:14:05.865402+08:00",
+  "V_blind": "2026-12-27T01:14:06.381099+08:00",
+  "V_checked": "2026-12-27T01:14:06.954434+08:00",
+  "V_counts": "2026-12-27T01:14:16.641368+08:00",
+  "V_direct": "2026-12-27T01:14:16.527373+08:00",
+  "V_isolated": "2026-12-27T01:14:15.529217+08:00",
+  "V_rebuild": "2026-12-27T01:14:17.676722+08:00",
+  "V_score": "2026-12-27T01:14:16.107442+08:00",
+  "V_stop": "2026-12-27T01:14:18.434784+08:00",
+  "V_tables": "2026-12-27T01:14:16.838135+08:00"
+ },
+ "first_attempt_BJ": {
+  "D_bind": "2026-12-27T01:12:58.534474+08:00",
+  "D_blind": "2026-12-27T01:12:59.789288+08:00",
+  "D_checked": "2026-12-27T01:13:01.497979+08:00",
+  "D_isolated": "2026-12-27T01:13:06.853907+08:00",
+  "D_score": "2026-12-27T01:13:08.591772+08:00",
+  "freeze": "2026-12-27T01:12:53.831646+08:00"
+ },
+ "metadata": {
+  "D": {
+   "binding": {
+    "history": {
+     "009": {
+      "locks": 8,
+      "shards": 20
+     },
+     "015": {
+      "locks": 8,
+      "shards": 20
+     }
+    },
+    "permutations": 20000
+   },
+   "blind": {
+    "rows": 40000,
+    "events": 159556,
+    "support": [
+     {
+      "band": "low",
+      "n": 765,
+      "questions": 59
+     },
+     {
+      "band": "high",
+      "n": 1105,
+      "questions": 90
+     }
+    ],
+    "eligible": true
+   },
+   "scoring": {
+    "opened": "2026-12-27T01:13:39.816989+08:00",
+    "scored": "2026-12-27T01:13:40.497298+08:00",
+    "legacy_end": "2026-12-27T01:13:41.335807+08:00"
+   },
+   "conditions": {
+    "main": true,
+    "clean": true,
+    "loo": true,
+    "sideA": true,
+    "sideB": true
+   }
+  },
+  "V": {
+   "binding": {
+    "history": {
+     "011": {
+      "locks": 7,
+      "shards": 8
+     }
+    },
+    "permutations": 6000
+   },
+   "blind": {
+    "rows": 12000,
+    "events": 47617,
+    "support": [
+     {
+      "band": "low",
+      "n": 246,
+      "questions": 23
+     },
+     {
+      "band": "high",
+      "n": 422,
+      "questions": 38
+     }
+    ],
+    "eligible": true
+   },
+   "scoring": {
+    "opened": "2026-12-27T01:14:15.780771+08:00",
+    "scored": "2026-12-27T01:14:16.011709+08:00",
+    "legacy_end": null
+   },
+   "conditions": {
+    "main": false,
+    "clean": true,
+    "loo": false,
+    "H4": false,
+    "A4": true
+   }
+  }
+ },
+ "manifest": [
+  {
+   "file": "repeat/f0-b0.csv",
+   "sha256": "d8008bd201d5c333809ad9a0ecca3b59cdd4cd0b4b56dac40ddc506cc7ad3ab8",
+   "rows": 2000,
+   "bytes": 228150
+  },
+  {
+   "file": "repeat/f0-b1.csv",
+   "sha256": "ca90126bc3923c8024937bc9a25b6a5c50afa3e062784f65426e2f915cdbd249",
+   "rows": 2000,
+   "bytes": 228912
+  },
+  {
+   "file": "repeat/f0-b2.csv",
+   "sha256": "dec203b896185a3dd7e7c9bde26731cd3cc05017d2bc66a5e9e625e468426cfa",
+   "rows": 2000,
+   "bytes": 228918
+  },
+  {
+   "file": "repeat/f0-b3.csv",
+   "sha256": "bfce94a673e9be09ba22b3841508cf59bcec52d675f97ed00c775c26535e50a5",
+   "rows": 2000,
+   "bytes": 228849
+  },
+  {
+   "file": "repeat/f1-b0.csv",
+   "sha256": "4c99ad4d47884af81e21aa2a3e7ecf3f2ece74cf78f54f049728e7351737c5e7",
+   "rows": 2000,
+   "bytes": 229800
+  },
+  {
+   "file": "repeat/f1-b1.csv",
+   "sha256": "a446132035849db8ab9c6ad68a263613be39d9410137345bce436f4829f582c6",
+   "rows": 2000,
+   "bytes": 230765
+  },
+  {
+   "file": "repeat/f1-b2.csv",
+   "sha256": "6ec593504de415120900abe29cf98821dffdaa75f20a102152b781dc0875f6d3",
+   "rows": 2000,
+   "bytes": 230837
+  },
+  {
+   "file": "repeat/f1-b3.csv",
+   "sha256": "d8dafd5b27164ecb3aeb312ab8ea74d91063ca6b43e4d4136c1265a251c5db81",
+   "rows": 2000,
+   "bytes": 230586
+  },
+  {
+   "file": "repeat/f2-b0.csv",
+   "sha256": "00bc59dbf56a763625204b87f21f65d68914c612e108762f79017111f2726b05",
+   "rows": 2000,
+   "bytes": 228851
+  },
+  {
+   "file": "repeat/f2-b1.csv",
+   "sha256": "b0b3d351f56d5a6d830aca4b6d544c55742268a10b9d5a69be67a54fbd5080d2",
+   "rows": 2000,
+   "bytes": 229527
+  },
+  {
+   "file": "repeat/f2-b2.csv",
+   "sha256": "6fa350cbb1071bd497a513b789529767f441d9c10fe3183e12c347cf6b0dfee1",
+   "rows": 2000,
+   "bytes": 229549
+  },
+  {
+   "file": "repeat/f2-b3.csv",
+   "sha256": "5339fb493dc5712a7b76c5b552259d14beea1d602fce33eb113a7df2d45ae768",
+   "rows": 2000,
+   "bytes": 229586
+  },
+  {
+   "file": "repeat/f3-b0.csv",
+   "sha256": "c676d2c64f1cb3124132cb4dddd6183c24986f94c3fb66261ae655f81079b822",
+   "rows": 2000,
+   "bytes": 228528
+  },
+  {
+   "file": "repeat/f3-b1.csv",
+   "sha256": "d889a8728f1198fa7841fc3bf4a7fca39b9f422afabd65f9f86d7d4d83a4d3f5",
+   "rows": 2000,
+   "bytes": 229310
+  },
+  {
+   "file": "repeat/f3-b2.csv",
+   "sha256": "d1748af0e38f0e7d948a3f84eba63af1bf12ec3c8bfb6e840a081c802a92ff62",
+   "rows": 2000,
+   "bytes": 229316
+  },
+  {
+   "file": "repeat/f3-b3.csv",
+   "sha256": "1fcef76f74ad27bff0bba5f859a62e18c0124b3e6aeb7aacf5cb6987ad423ab8",
+   "rows": 2000,
+   "bytes": 229323
+  },
+  {
+   "file": "repeat/f4-b0.csv",
+   "sha256": "6160dc0b91386c40f59bf41ab0c0caefe0b7b0108eee7a47526d5cb4bb9a490f",
+   "rows": 2000,
+   "bytes": 229236
+  },
+  {
+   "file": "repeat/f4-b1.csv",
+   "sha256": "59edc6347cffa0c6b93fb52d95f1a9b99fb65587d4ef4059fdfd66d2f5ee6761",
+   "rows": 2000,
+   "bytes": 229823
+  },
+  {
+   "file": "repeat/f4-b2.csv",
+   "sha256": "4533f19a39df1d13b2ac9a6bcbe1c8e722fa1429bed1588589db8fd785159616",
+   "rows": 2000,
+   "bytes": 229830
+  },
+  {
+   "file": "repeat/f4-b3.csv",
+   "sha256": "47d71da237b7acbe7c9927cf9e76263406a19e4950545e9f198a15716a8caff4",
+   "rows": 2000,
+   "bytes": 229955
+  },
+  {
+   "file": "D_decision.csv",
+   "sha256": "e8af714b909a9d9ec1ea68bdfd5aff74008fbd4d0ed3d35c5aa261704e82e816",
+   "rows": 1,
+   "bytes": 258
+  },
+  {
+   "file": "D_main.csv",
+   "sha256": "57d55b4d35c0e6c13330671142c0fe24de51cdef144e2581b3a97f8bedee6982",
+   "rows": 9,
+   "bytes": 990
+  },
+  {
+   "file": "D_baselines.csv",
+   "sha256": "53d88cd88064871519d8e77776ef61064c2157068fb9781b408ffab6f68248ed",
+   "rows": 2090,
+   "bytes": 154076
+  },
+  {
+   "file": "D_identity.csv",
+   "sha256": "66c1dd3e231c7e11f62839eb253aed5a98d4e5042987b79c14203cf3441cc57f",
+   "rows": 3135,
+   "bytes": 154653
+  },
+  {
+   "file": "D_leave_one_out.csv",
+   "sha256": "57b4dd7593261bf386fa0e188308d02411fbb9d5fc84192607de953552d69e58",
+   "rows": 200,
+   "bytes": 24998
+  },
+  {
+   "file": "D_anomalies.csv",
+   "sha256": "0ef6b0dfda2f9ccb003607bc35d55100fb2039fac07ae3ce62c9e2491274a50c",
+   "rows": 7,
+   "bytes": 185
+  },
+  {
+   "file": "D_groups.csv",
+   "sha256": "dc7d542b447a7c6db3c9477c049e1b702c1338f7204008b13aa5da51de9aa287",
+   "rows": 102,
+   "bytes": 5084
+  },
+  {
+   "file": "D_changes.csv",
+   "sha256": "b45fb40a8aac44217b6e3c13f20c60eedfa04883ce701f73a78e9e0dce30b1b8",
+   "rows": 9,
+   "bytes": 233
+  },
+  {
+   "file": "D_examples.csv",
+   "sha256": "a02916af1bbd93ce812a6c8c0503a11e880c0957f55ebd4f1a484086c36774aa",
+   "rows": 27,
+   "bytes": 1569
+  },
+  {
+   "file": "D_questions.csv",
+   "sha256": "c76734ea377e21f124798c831178d928a5eb39d148e99d92f4b1c707f7031d50",
+   "rows": 200,
+   "bytes": 12418
+  },
+  {
+   "file": "D_extremes.csv",
+   "sha256": "1644472b950f810b640aa044bba0198e45c2031e97f876f0982f253836c38ba3",
+   "rows": 18,
+   "bytes": 567
+  },
+  {
+   "file": "D_within.csv",
+   "sha256": "742dd4334d03c29f8f333d5b2979c539f9b568dbbd245f0dfc4250cf9a8bea04",
+   "rows": 2,
+   "bytes": 446
+  },
+  {
+   "file": "D_support.csv",
+   "sha256": "0277d6444595326bb7174409032cf2378f8cc704ea421fece7a77c9525f8d63a",
+   "rows": 2,
+   "bytes": 51
+  },
+  {
+   "file": "repeat/H4-b0.csv",
+   "sha256": "bab70e53c300598caf656db8c0712a1a8cba2885be913daa986d3178bd3bef85",
+   "rows": 1500,
+   "bytes": 143683
+  },
+  {
+   "file": "repeat/H4-b1.csv",
+   "sha256": "c30f7bf902b7d9aea18202a144aba374cd0d3caf99f705a8efaee6f818ba65eb",
+   "rows": 1500,
+   "bytes": 144293
+  },
+  {
+   "file": "repeat/H4-b2.csv",
+   "sha256": "cdca051f76b575586716a70c4387962542f9c3c99c417c413abd4c3e86e31109",
+   "rows": 1500,
+   "bytes": 144309
+  },
+  {
+   "file": "repeat/H4-b3.csv",
+   "sha256": "8313d5b1d9652e91d24ba59fd1ce36c9d26ac9411f4ff5eb852deb15dbb201db",
+   "rows": 1500,
+   "bytes": 144282
+  },
+  {
+   "file": "repeat/A4-b0.csv",
+   "sha256": "911f823efc0169bfdd457e112eb9571b3757a0028a782c0732c4fe99124379ce",
+   "rows": 1500,
+   "bytes": 143424
+  },
+  {
+   "file": "repeat/A4-b1.csv",
+   "sha256": "74efae30a45fb968ae02146f91e4c444215d9a0859ac9e451942aa60f6a1f73b",
+   "rows": 1500,
+   "bytes": 144038
+  },
+  {
+   "file": "repeat/A4-b2.csv",
+   "sha256": "18e07c2bc7f90e8d68e52a6ee631eadf44768472dcbfc501b62a5c96b0f9012f",
+   "rows": 1500,
+   "bytes": 144014
+  },
+  {
+   "file": "repeat/A4-b3.csv",
+   "sha256": "4fcbb4dce1a39177a0195e0e110d2abe9b097c202df18b261f241947ca8b8c11",
+   "rows": 1500,
+   "bytes": 144065
+  },
+  {
+   "file": "V_decision.csv",
+   "sha256": "21dd9e8cc2eee7606af713caf8f1568a9c3cc61c6b6e870da4e544d575d42f0a",
+   "rows": 1,
+   "bytes": 248
+  },
+  {
+   "file": "V_main.csv",
+   "sha256": "20f6fd88aafcd22f8acbb3adeb5786a625d2644f9f0068a683e4f97f36e071f9",
+   "rows": 6,
+   "bytes": 644
+  },
+  {
+   "file": "V_baselines.csv",
+   "sha256": "050f2535f5b5b1ab2cbbdf2e26d5bc368d6b79cd5b874fe2fd265c7843771cfc",
+   "rows": 660,
+   "bytes": 45231
+  },
+  {
+   "file": "V_identity.csv",
+   "sha256": "ff9f6d630a7a80a0f0d9077c38613665135f5c14aa14c1b7db1f6ad38e2c48a8",
+   "rows": 990,
+   "bytes": 45356
+  },
+  {
+   "file": "V_leave_one_out.csv",
+   "sha256": "28f0a0b49711ee7bb8a213be9f92f06f291aa7153cc6dfc94dc55d1c0353e690",
+   "rows": 60,
+   "bytes": 6829
+  },
+  {
+   "file": "V_anomalies.csv",
+   "sha256": "03ff5d802e51d179ffbc29c00fbca6d7eea2d695b7bba4f46286128a15df2bd4",
+   "rows": 7,
+   "bytes": 183
+  },
+  {
+   "file": "V_groups.csv",
+   "sha256": "68496a249e686592b4f97cec59aee8eda919d61e7b802cfbe8df02a33ec42c2e",
+   "rows": 93,
+   "bytes": 4212
+  },
+  {
+   "file": "V_changes.csv",
+   "sha256": "fae91a932b0eb7a7d53b624597324204487b4efd18d8db36a167d2fb941ccdec",
+   "rows": 9,
+   "bytes": 223
+  },
+  {
+   "file": "V_examples.csv",
+   "sha256": "bc3ab6e3d83898f57684ab6f923e66e95135b366919254739ad48918f0c925d9",
+   "rows": 27,
+   "bytes": 1545
+  },
+  {
+   "file": "V_questions.csv",
+   "sha256": "35c77c1767dc738399d9b49432d8374c4dbf8a802e4c00ef2d561023d4af685a",
+   "rows": 60,
+   "bytes": 3769
+  },
+  {
+   "file": "V_extremes.csv",
+   "sha256": "6cece0c46ac3eb86259252e9e138023c1841408d3e2a9ef36ca616e64c1ad3cf",
+   "rows": 18,
+   "bytes": 566
+  },
+  {
+   "file": "V_within.csv",
+   "sha256": "2204b39ebb3a511660a87673e0d296df59f58b726393836174fb683b137ecb76",
+   "rows": 2,
+   "bytes": 336
+  },
+  {
+   "file": "V_support.csv",
+   "sha256": "d860bb719fa14db00a9addd03746650510e5b093dc3c1b785152c77c013fe183",
+   "rows": 2,
+   "bytes": 50
+  }
+ ],
+ "commands": [
+  "python -B src/016/freeze.py",
+  "python -B src/016/bind.py D",
+  "python -B src/016/blind.py D",
+  "python -B src/016/isolate.py D",
+  "python -B src/016/score.py D",
+  "python -B src/016/result.py D",
+  "python -B src/016/bind.py V",
+  "python -B src/016/blind.py V",
+  "python -B src/016/isolate.py V",
+  "python -B src/016/score.py V",
+  "python -B src/016/result.py V",
+  "python -B src/016/rebuild.py"
+ ],
+ "environment": {
+  "python": "3.14.0",
+  "numpy": "2.3.5",
+  "os": "Windows",
+  "threads": 1
+ }
+}

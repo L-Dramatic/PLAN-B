@@ -1,0 +1,8 @@
+stage,flag,rows,ties,tokens,T_vs_E
+D,no,513,103,22306020,7
+D,err,0,0,0,0
+D,empty,0,0,0,0
+D,zero,0,0,0,0
+D,equal,335,18,38181700,1
+D,crossing,138,11,22108800,0
+D,flag,959,132,78172852,8

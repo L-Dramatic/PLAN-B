@@ -1,0 +1,812 @@
+{
+ "passed": true,
+ "checks": [
+  {
+   "test": "task byte identity and digest",
+   "expected": "8898c8bbc46becf36b4cd4691dfaacf49e82b4371d0410bd45281ed99108fb56",
+   "actual": "8898c8bbc46becf36b4cd4691dfaacf49e82b4371d0410bd45281ed99108fb56",
+   "passed": true,
+   "evidence": "TASK.md"
+  },
+  {
+   "test": "public anchors",
+   "expected": {
+    "public": {
+     "reports/015/TASK.md": "f4d3b289c621285de89ee0e2517a41f31b1fd45b3fc33547bc3529d6f7adc3c7",
+     "reports/015/protocol.json": "ba7b8ed9e86f2944a50bc962faf11d0fa2d368659c84c22f41ab068ae9b21c53",
+     "reports/015/checks.json": "3ac20e7a3022c5ab7ae5cbb1496b297b277e64b4381ff9aa45a9583f489e7748",
+     "reports/015/inputs.json": "1f8fbb9bff69d57f1f8a3abd0c0b4fd0e40996db05de286c90a80b80e97bcb3b",
+     "reports/009/inputs.json": "611c4074278259689113c8d75e9d4addb30f80e26781e68041dacee5378b4335",
+     "reports/011/protocol.json": "e56a43fe40dfe7b2609ef704fcda224678e18028e92d14d7d8ebf532e1d373c9",
+     "reports/011/inputs.json": "4cdac61e1e2cdc28e3f816c314523522d31297f1df8e12fcab6e213368d1bcc0",
+     "reports/011/checks.json": "23ae650e7b6bb7b28659025a2cc9aa392cd4a87bca1a5634170e49374e482508"
+    },
+    "D": "d5fe37295c0ea2eb24d61f3d159d3e78aa3a7779b802f8239bceb678ef173f38",
+    "permutation": "aa0677741f15af8b49ee9fded916c4c07b3946f67e0a4afe507187ce7f8d1223",
+    "H4": "6c5a901f16cb01e788861a3eb301a0f5b7914c72b0f3863f9e49cadeb9736b68",
+    "A4": "6dc9ac41b13d39491f7340f76c4b0e5769bb60b04506205205df0b4fc44fa3dc",
+    "Vstream": "4604a169b10ae433c6d64f7d5e81c262265e3deaa0e50493fa93e1d697cb4d3d"
+   },
+   "actual": {
+    "public": {
+     "reports/015/TASK.md": "f4d3b289c621285de89ee0e2517a41f31b1fd45b3fc33547bc3529d6f7adc3c7",
+     "reports/015/protocol.json": "ba7b8ed9e86f2944a50bc962faf11d0fa2d368659c84c22f41ab068ae9b21c53",
+     "reports/015/checks.json": "3ac20e7a3022c5ab7ae5cbb1496b297b277e64b4381ff9aa45a9583f489e7748",
+     "reports/015/inputs.json": "1f8fbb9bff69d57f1f8a3abd0c0b4fd0e40996db05de286c90a80b80e97bcb3b",
+     "reports/009/inputs.json": "611c4074278259689113c8d75e9d4addb30f80e26781e68041dacee5378b4335",
+     "reports/011/protocol.json": "e56a43fe40dfe7b2609ef704fcda224678e18028e92d14d7d8ebf532e1d373c9",
+     "reports/011/inputs.json": "4cdac61e1e2cdc28e3f816c314523522d31297f1df8e12fcab6e213368d1bcc0",
+     "reports/011/checks.json": "23ae650e7b6bb7b28659025a2cc9aa392cd4a87bca1a5634170e49374e482508"
+    },
+    "D": "d5fe37295c0ea2eb24d61f3d159d3e78aa3a7779b802f8239bceb678ef173f38",
+    "permutation": "aa0677741f15af8b49ee9fded916c4c07b3946f67e0a4afe507187ce7f8d1223",
+    "H4": "6c5a901f16cb01e788861a3eb301a0f5b7914c72b0f3863f9e49cadeb9736b68",
+    "A4": "6dc9ac41b13d39491f7340f76c4b0e5769bb60b04506205205df0b4fc44fa3dc",
+    "Vstream": "4604a169b10ae433c6d64f7d5e81c262265e3deaa0e50493fa93e1d697cb4d3d"
+   },
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "original snapshot",
+   "expected": "9a57290a0bd2666aa86443ae1100ef705b7e05946232bb1e4e7711a5e9dd4bc4",
+   "actual": "9a57290a0bd2666aa86443ae1100ef705b7e05946232bb1e4e7711a5e9dd4bc4",
+   "passed": true,
+   "evidence": "protocol.json, private original"
+  },
+  {
+   "test": "changed source files",
+   "expected": [
+    "src/016/freeze.py",
+    "src/016/result.py"
+   ],
+   "actual": [
+    "src/016/freeze.py",
+    "src/016/result.py"
+   ],
+   "passed": true,
+   "evidence": "original snapshot and correction note"
+  },
+  {
+   "test": "original failure preserved",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "local traceback, REPORT.md"
+  },
+  {
+   "test": "original vs regression D_rows.json",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "both private snapshots"
+  },
+  {
+   "test": "original vs regression D_scores.json",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "both private snapshots"
+  },
+  {
+   "test": "original vs regression D_blind.json",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "both private snapshots"
+  },
+  {
+   "test": "original vs regression D_bind.json",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "both private snapshots"
+  },
+  {
+   "test": "regression all event bytes",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "both private snapshots"
+  },
+  {
+   "test": "synthetic regression",
+   "expected": {
+    "patterns": 15,
+    "short_schedules": 729,
+    "enumerated_maps": 24
+   },
+   "actual": {
+    "patterns": 15,
+    "short_schedules": 729,
+    "enumerated_maps": 24
+   },
+   "passed": true,
+   "evidence": "tests/016/synthetic.py"
+  },
+  {
+   "test": "D precedes V, support before labels, stage order",
+   "expected": [
+    "freeze",
+    "D_bind",
+    "D_blind",
+    "D_checked",
+    "D_isolated",
+    "D_score",
+    "D_direct",
+    "D_counts",
+    "D_tables",
+    "D_rebuild",
+    "D_pass",
+    "V_bind",
+    "V_blind",
+    "V_checked",
+    "V_isolated",
+    "V_score",
+    "V_direct",
+    "V_counts",
+    "V_tables",
+    "V_rebuild",
+    "V_stop"
+   ],
+   "actual": [
+    "freeze",
+    "D_bind",
+    "D_blind",
+    "D_checked",
+    "D_isolated",
+    "D_score",
+    "D_direct",
+    "D_counts",
+    "D_tables",
+    "D_rebuild",
+    "D_pass",
+    "V_bind",
+    "V_blind",
+    "V_checked",
+    "V_isolated",
+    "V_score",
+    "V_direct",
+    "V_counts",
+    "V_tables",
+    "V_rebuild",
+    "V_stop"
+   ],
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "normalized question counts and exact overlap",
+   "expected": [
+    200,
+    260,
+    0
+   ],
+   "actual": [
+    200,
+    260,
+    0
+   ],
+   "passed": true,
+   "evidence": "isolate.py, local prompt sets. Third count is missing D prompts in D union V"
+  },
+  {
+   "test": "D manifest",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "D byte permutations",
+   "expected": 20000,
+   "actual": 20000,
+   "passed": true,
+   "evidence": "bind.py"
+  },
+  {
+   "test": "D score after joint blind",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "D row keys and both matches",
+   "expected": [
+    40000,
+    40000,
+    40000,
+    40000
+   ],
+   "actual": [
+    40000,
+    40000,
+    40000,
+    40000
+   ],
+   "passed": true,
+   "evidence": "repeat/, blind.py and score.py"
+  },
+  {
+   "test": "D complete balance",
+   "expected": [
+    200
+   ],
+   "actual": [
+    200
+   ],
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "D joint blind support",
+   "expected": [
+    {
+     "band": "low",
+     "n": 765,
+     "questions": 59
+    },
+    {
+     "band": "high",
+     "n": 1105,
+     "questions": 90
+    }
+   ],
+   "actual": [
+    {
+     "band": "low",
+     "n": 765,
+     "questions": 59
+    },
+    {
+     "band": "high",
+     "n": 1105,
+     "questions": 90
+    }
+   ],
+   "passed": true,
+   "evidence": "D_support.csv"
+  },
+  {
+   "test": "015 historical matches and cost",
+   "expected": [
+    40000,
+    29661,
+    1220875312,
+    1870
+   ],
+   "actual": [
+    40000,
+    29661,
+    1220875312,
+    1870
+   ],
+   "passed": true,
+   "evidence": "score.legacy, repeat/"
+  },
+  {
+   "test": "D aggregate public bounds",
+   "expected": [
+    [
+     765,
+     184,
+     320,
+     445
+    ],
+    [
+     1105,
+     473,
+     210,
+     440
+    ]
+   ],
+   "actual": [
+    [
+     765,
+     184,
+     320,
+     445
+    ],
+    [
+     1105,
+     473,
+     210,
+     440
+    ]
+   ],
+   "passed": true,
+   "evidence": "repeat/, rebuild.prior"
+  },
+  {
+   "test": "D lower / upper violations",
+   "expected": [
+    0,
+    0
+   ],
+   "actual": [
+    0,
+    0
+   ],
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "D independently aggregated scopes",
+   "expected": 209,
+   "actual": 209,
+   "passed": true,
+   "evidence": "D_main.csv and D_leave_one_out.csv"
+  },
+  {
+   "test": "D omission count",
+   "expected": 200,
+   "actual": 200,
+   "passed": true,
+   "evidence": "D_leave_one_out.csv"
+  },
+  {
+   "test": "D all J and ties",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "D_baselines.csv"
+  },
+  {
+   "test": "D min identities",
+   "expected": 418,
+   "actual": 418,
+   "passed": true,
+   "evidence": "D_identity.csv"
+  },
+  {
+   "test": "D shared support min 1",
+   "expected": [
+    "15072677929/367218011160",
+    "6202201248231/54484049160034"
+   ],
+   "actual": [
+    "15072677929/367218011160",
+    "6202201248231/54484049160034"
+   ],
+   "passed": true,
+   "evidence": "D_within.csv and D_questions.csv"
+  },
+  {
+   "test": "D shared support min 5",
+   "expected": [
+    "6295579/66846780",
+    "48348893844938/337648637083081"
+   ],
+   "actual": [
+    "6295579/66846780",
+    "48348893844938/337648637083081"
+   ],
+   "passed": true,
+   "evidence": "D_within.csv and D_questions.csv"
+  },
+  {
+   "test": "D gate reproduction",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "D_decision.csv"
+  },
+  {
+   "test": "V manifest",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "V byte permutations",
+   "expected": 6000,
+   "actual": 6000,
+   "passed": true,
+   "evidence": "bind.py"
+  },
+  {
+   "test": "V score after joint blind",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "V mandatory support",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "V_support.csv"
+  },
+  {
+   "test": "V row keys and both matches",
+   "expected": [
+    12000,
+    12000,
+    12000,
+    12000
+   ],
+   "actual": [
+    12000,
+    12000,
+    12000,
+    12000
+   ],
+   "passed": true,
+   "evidence": "repeat/, blind.py and score.py"
+  },
+  {
+   "test": "V complete balance",
+   "expected": [
+    200
+   ],
+   "actual": [
+    200
+   ],
+   "passed": true,
+   "evidence": "repeat/"
+  },
+  {
+   "test": "V joint blind support",
+   "expected": [
+    {
+     "band": "low",
+     "n": 246,
+     "questions": 23
+    },
+    {
+     "band": "high",
+     "n": 422,
+     "questions": 38
+    }
+   ],
+   "actual": [
+    {
+     "band": "low",
+     "n": 246,
+     "questions": 23
+    },
+    {
+     "band": "high",
+     "n": 422,
+     "questions": 38
+    }
+   ],
+   "passed": true,
+   "evidence": "V_support.csv"
+  },
+  {
+   "test": "V independently aggregated scopes",
+   "expected": 66,
+   "actual": 66,
+   "passed": true,
+   "evidence": "V_main.csv and V_leave_one_out.csv"
+  },
+  {
+   "test": "V omission count",
+   "expected": 60,
+   "actual": 60,
+   "passed": true,
+   "evidence": "V_leave_one_out.csv"
+  },
+  {
+   "test": "V all J and ties",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "V_baselines.csv"
+  },
+  {
+   "test": "V min identities",
+   "expected": 132,
+   "actual": 132,
+   "passed": true,
+   "evidence": "V_identity.csv"
+  },
+  {
+   "test": "V shared support min 1",
+   "expected": [
+    "-135/53669",
+    "359667666193/5881069455403"
+   ],
+   "actual": [
+    "-135/53669",
+    "359667666193/5881069455403"
+   ],
+   "passed": true,
+   "evidence": "V_within.csv and V_questions.csv"
+  },
+  {
+   "test": "V shared support min 5",
+   "expected": [
+    "17/252",
+    "7460651/95838276"
+   ],
+   "actual": [
+    "17/252",
+    "7460651/95838276"
+   ],
+   "passed": true,
+   "evidence": "V_within.csv and V_questions.csv"
+  },
+  {
+   "test": "V gate reproduction",
+   "expected": false,
+   "actual": false,
+   "passed": true,
+   "evidence": "V_decision.csv"
+  },
+  {
+   "test": "current stages ok",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "resources"
+  },
+  {
+   "test": "release bytes tables + shards",
+   "expected": 54,
+   "actual": 54,
+   "passed": true,
+   "evidence": "inputs.json"
+  }
+ ],
+ "scientific": {
+  "D": {
+   "main": true,
+   "clean": true,
+   "loo": true,
+   "sideA": true,
+   "sideB": true
+  },
+  "V": {
+   "main": false,
+   "clean": true,
+   "loo": false,
+   "H4": false,
+   "A4": true
+  }
+ },
+ "synthetic": {
+  "time": "2026-12-27T01:13:35.984598+08:00",
+  "tests": {
+   "patterns": 15,
+   "short_schedules": 729,
+   "enumerated_maps": 24
+  },
+  "passed": true
+ },
+ "failure": {
+  "initial_protocol": "9a57290a0bd2666aa86443ae1100ef705b7e05946232bb1e4e7711a5e9dd4bc4",
+  "first_failure": "D result entry import of unused validate from wrong module after score seal. No aggregate reached.",
+  "seen": "Blind totals 765/1105 ties on 59/90 questions and successful scoring checks. No new outcomes inspected. V unopened.",
+  "change": "Remove only unused import and smoke-test module imports. Preserve first run locally. Re-freeze and repeat full regression with same time origin and no scientific changes."
+ },
+ "resources": {
+  "initial": {
+   "D_bind": {
+    "start": "2026-12-27T01:12:58.246353+08:00",
+    "status": "ok",
+    "seconds": 0.34326689993031323,
+    "cpu": 0.3125,
+    "peak_working_set": 40927232,
+    "logical_cores": 4
+   },
+   "D_blind": {
+    "start": "2026-12-27T01:12:58.694005+08:00",
+    "status": "ok",
+    "seconds": 2.8481433000415564,
+    "cpu": 2.90625,
+    "peak_working_set": 112582656,
+    "logical_cores": 4
+   },
+   "D_isolate": {
+    "start": "2026-12-27T01:13:06.764755+08:00",
+    "status": "ok",
+    "seconds": 0.162078500026837,
+    "cpu": 0.140625,
+    "peak_working_set": 29032448,
+    "logical_cores": 4
+   },
+   "D_result": {
+    "start": "2026-12-27T01:13:08.735424+08:00",
+    "status": "error",
+    "seconds": 0.024135599844157696,
+    "cpu": 0.09375,
+    "peak_working_set": 24199168,
+    "logical_cores": 4
+   },
+   "D_score": {
+    "start": "2026-12-27T01:13:07.017930+08:00",
+    "status": "ok",
+    "seconds": 1.6194313000887632,
+    "cpu": 1.640625,
+    "peak_working_set": 119578624,
+    "logical_cores": 4
+   },
+   "freeze": {
+    "start": "2026-12-27T01:12:53.088451+08:00",
+    "status": "ok",
+    "seconds": 0.7664691000245512,
+    "cpu": 0.296875,
+    "peak_working_set": 39923712,
+    "logical_cores": 4
+   }
+  },
+  "final": {
+   "D_bind": {
+    "start": "2026-12-27T01:13:36.164692+08:00",
+    "status": "ok",
+    "seconds": 0.2609383000526577,
+    "cpu": 0.234375,
+    "peak_working_set": 40755200,
+    "logical_cores": 4
+   },
+   "D_blind": {
+    "start": "2026-12-27T01:13:36.525701+08:00",
+    "status": "ok",
+    "seconds": 2.9059496000409126,
+    "cpu": 2.890625,
+    "peak_working_set": 112476160,
+    "logical_cores": 4
+   },
+   "D_isolate": {
+    "start": "2026-12-27T01:13:39.531876+08:00",
+    "status": "ok",
+    "seconds": 0.14988330006599426,
+    "cpu": 0.140625,
+    "peak_working_set": 29134848,
+    "logical_cores": 4
+   },
+   "D_result": {
+    "start": "2026-12-27T01:13:41.563591+08:00",
+    "status": "ok",
+    "seconds": 10.817132600117475,
+    "cpu": 10.328125,
+    "peak_working_set": 207511552,
+    "logical_cores": 4
+   },
+   "D_score": {
+    "start": "2026-12-27T01:13:39.771074+08:00",
+    "status": "ok",
+    "seconds": 1.6118775999639183,
+    "cpu": 1.59375,
+    "peak_working_set": 119582720,
+    "logical_cores": 4
+   },
+   "freeze": {
+    "start": "2026-12-27T01:13:35.460338+08:00",
+    "status": "ok",
+    "seconds": 0.6065563999582082,
+    "cpu": 0.25,
+    "peak_working_set": 39362560,
+    "logical_cores": 4
+   },
+   "V_bind": {
+    "start": "2026-12-27T01:14:05.606066+08:00",
+    "status": "ok",
+    "seconds": 0.28793910006061196,
+    "cpu": 0.21875,
+    "peak_working_set": 36397056,
+    "logical_cores": 4
+   },
+   "V_blind": {
+    "start": "2026-12-27T01:14:05.991437+08:00",
+    "status": "ok",
+    "seconds": 0.983483400195837,
+    "cpu": 1.03125,
+    "peak_working_set": 52408320,
+    "logical_cores": 4
+   },
+   "V_isolate": {
+    "start": "2026-12-27T01:14:15.394070+08:00",
+    "status": "ok",
+    "seconds": 0.2183796998579055,
+    "cpu": 0.203125,
+    "peak_working_set": 25022464,
+    "logical_cores": 4
+   },
+   "V_result": {
+    "start": "2026-12-27T01:14:16.225345+08:00",
+    "status": "ok",
+    "seconds": 2.2258216000627726,
+    "cpu": 2.0625,
+    "peak_working_set": 59056128,
+    "logical_cores": 4
+   },
+   "V_score": {
+    "start": "2026-12-27T01:14:15.711700+08:00",
+    "status": "ok",
+    "seconds": 0.4134810999967158,
+    "cpu": 0.46875,
+    "peak_working_set": 48959488,
+    "logical_cores": 4
+   }
+  },
+  "start": "2026-12-27T01:06:51+08:00",
+  "review": "2026-12-27T01:15:56.488642+08:00",
+  "continuous": 545.488631,
+  "effective": 545.488631,
+  "excluded": 0,
+  "stage_wall": 26.244967400329188,
+  "stage_cpu": 24.8125,
+  "peak_bytes": 207511552,
+  "logical": 4,
+  "disk_bytes": 112310902,
+  "fee_CNY": 0,
+  "GPU_hours": 0,
+  "new_data_downloads": 0,
+  "model_calls": 0,
+  "scope": "Both attempts through review. Stage metrics exclude writing, separate audit and Git. Disk excludes Git objects."
+ },
+ "unverified": [
+  "upstream semantic correctness and redistribution license",
+  "private schedules from public rows",
+  "causality, hardware, other models or independent generalization",
+  "independent research review"
+ ],
+ "audit_correction": "Raw JSON integer vs fraction strings led to initial D comparison mismatch. Re-reading K with Fraction yielded exact equality across 275 scopes. No change to experimental code or outcomes.",
+ "sha256": {
+  "D_anomalies.csv": "0ef6b0dfda2f9ccb003607bc35d55100fb2039fac07ae3ce62c9e2491274a50c",
+  "D_baselines.csv": "53d88cd88064871519d8e77776ef61064c2157068fb9781b408ffab6f68248ed",
+  "D_changes.csv": "b45fb40a8aac44217b6e3c13f20c60eedfa04883ce701f73a78e9e0dce30b1b8",
+  "D_decision.csv": "e8af714b909a9d9ec1ea68bdfd5aff74008fbd4d0ed3d35c5aa261704e82e816",
+  "D_examples.csv": "a02916af1bbd93ce812a6c8c0503a11e880c0957f55ebd4f1a484086c36774aa",
+  "D_extremes.csv": "1644472b950f810b640aa044bba0198e45c2031e97f876f0982f253836c38ba3",
+  "D_groups.csv": "dc7d542b447a7c6db3c9477c049e1b702c1338f7204008b13aa5da51de9aa287",
+  "D_identity.csv": "66c1dd3e231c7e11f62839eb253aed5a98d4e5042987b79c14203cf3441cc57f",
+  "D_leave_one_out.csv": "57b4dd7593261bf386fa0e188308d02411fbb9d5fc84192607de953552d69e58",
+  "D_main.csv": "57d55b4d35c0e6c13330671142c0fe24de51cdef144e2581b3a97f8bedee6982",
+  "D_questions.csv": "c76734ea377e21f124798c831178d928a5eb39d148e99d92f4b1c707f7031d50",
+  "D_support.csv": "0277d6444595326bb7174409032cf2378f8cc704ea421fece7a77c9525f8d63a",
+  "D_within.csv": "742dd4334d03c29f8f333d5b2979c539f9b568dbbd245f0dfc4250cf9a8bea04",
+  "FIELDS.md": "1638d9466770b5b31c3eeeb0775493237efe20e53eadc4b0185287d035234f2d",
+  "inputs.json": "f535ecd2127711241a57fd42e5721b3e3483db66d68eb47bcd9a48628f0ce371",
+  "protocol.json": "13b7fad7b1e69c4f1b2519beedb61eea5e5d59ae7ad3602c0a58f9f475a4d029",
+  "repeat/A4-b0.csv": "911f823efc0169bfdd457e112eb9571b3757a0028a782c0732c4fe99124379ce",
+  "repeat/A4-b1.csv": "74efae30a45fb968ae02146f91e4c444215d9a0859ac9e451942aa60f6a1f73b",
+  "repeat/A4-b2.csv": "18e07c2bc7f90e8d68e52a6ee631eadf44768472dcbfc501b62a5c96b0f9012f",
+  "repeat/A4-b3.csv": "4fcbb4dce1a39177a0195e0e110d2abe9b097c202df18b261f241947ca8b8c11",
+  "repeat/f0-b0.csv": "d8008bd201d5c333809ad9a0ecca3b59cdd4cd0b4b56dac40ddc506cc7ad3ab8",
+  "repeat/f0-b1.csv": "ca90126bc3923c8024937bc9a25b6a5c50afa3e062784f65426e2f915cdbd249",
+  "repeat/f0-b2.csv": "dec203b896185a3dd7e7c9bde26731cd3cc05017d2bc66a5e9e625e468426cfa",
+  "repeat/f0-b3.csv": "bfce94a673e9be09ba22b3841508cf59bcec52d675f97ed00c775c26535e50a5",
+  "repeat/f1-b0.csv": "4c99ad4d47884af81e21aa2a3e7ecf3f2ece74cf78f54f049728e7351737c5e7",
+  "repeat/f1-b1.csv": "a446132035849db8ab9c6ad68a263613be39d9410137345bce436f4829f582c6",
+  "repeat/f1-b2.csv": "6ec593504de415120900abe29cf98821dffdaa75f20a102152b781dc0875f6d3",
+  "repeat/f1-b3.csv": "d8dafd5b27164ecb3aeb312ab8ea74d91063ca6b43e4d4136c1265a251c5db81",
+  "repeat/f2-b0.csv": "00bc59dbf56a763625204b87f21f65d68914c612e108762f79017111f2726b05",
+  "repeat/f2-b1.csv": "b0b3d351f56d5a6d830aca4b6d544c55742268a10b9d5a69be67a54fbd5080d2",
+  "repeat/f2-b2.csv": "6fa350cbb1071bd497a513b789529767f441d9c10fe3183e12c347cf6b0dfee1",
+  "repeat/f2-b3.csv": "5339fb493dc5712a7b76c5b552259d14beea1d602fce33eb113a7df2d45ae768",
+  "repeat/f3-b0.csv": "c676d2c64f1cb3124132cb4dddd6183c24986f94c3fb66261ae655f81079b822",
+  "repeat/f3-b1.csv": "d889a8728f1198fa7841fc3bf4a7fca39b9f422afabd65f9f86d7d4d83a4d3f5",
+  "repeat/f3-b2.csv": "d1748af0e38f0e7d948a3f84eba63af1bf12ec3c8bfb6e840a081c802a92ff62",
+  "repeat/f3-b3.csv": "1fcef76f74ad27bff0bba5f859a62e18c0124b3e6aeb7aacf5cb6987ad423ab8",
+  "repeat/f4-b0.csv": "6160dc0b91386c40f59bf41ab0c0caefe0b7b0108eee7a47526d5cb4bb9a490f",
+  "repeat/f4-b1.csv": "59edc6347cffa0c6b93fb52d95f1a9b99fb65587d4ef4059fdfd66d2f5ee6761",
+  "repeat/f4-b2.csv": "4533f19a39df1d13b2ac9a6bcbe1c8e722fa1429bed1588589db8fd785159616",
+  "repeat/f4-b3.csv": "47d71da237b7acbe7c9927cf9e76263406a19e4950545e9f198a15716a8caff4",
+  "repeat/H4-b0.csv": "bab70e53c300598caf656db8c0712a1a8cba2885be913daa986d3178bd3bef85",
+  "repeat/H4-b1.csv": "c30f7bf902b7d9aea18202a144aba374cd0d3caf99f705a8efaee6f818ba65eb",
+  "repeat/H4-b2.csv": "cdca051f76b575586716a70c4387962542f9c3c99c417c413abd4c3e86e31109",
+  "repeat/H4-b3.csv": "8313d5b1d9652e91d24ba59fd1ce36c9d26ac9411f4ff5eb852deb15dbb201db",
+  "REPORT.md": "9eb4a94e7a70d2dceb76eadc6f0794c5deafa9a27837e93ff4cc86e152694499",
+  "TASK.md": "8898c8bbc46becf36b4cd4691dfaacf49e82b4371d0410bd45281ed99108fb56",
+  "V_anomalies.csv": "03ff5d802e51d179ffbc29c00fbca6d7eea2d695b7bba4f46286128a15df2bd4",
+  "V_baselines.csv": "050f2535f5b5b1ab2cbbdf2e26d5bc368d6b79cd5b874fe2fd265c7843771cfc",
+  "V_changes.csv": "fae91a932b0eb7a7d53b624597324204487b4efd18d8db36a167d2fb941ccdec",
+  "V_decision.csv": "21dd9e8cc2eee7606af713caf8f1568a9c3cc61c6b6e870da4e544d575d42f0a",
+  "V_examples.csv": "bc3ab6e3d83898f57684ab6f923e66e95135b366919254739ad48918f0c925d9",
+  "V_extremes.csv": "6cece0c46ac3eb86259252e9e138023c1841408d3e2a9ef36ca616e64c1ad3cf",
+  "V_groups.csv": "68496a249e686592b4f97cec59aee8eda919d61e7b802cfbe8df02a33ec42c2e",
+  "V_identity.csv": "ff9f6d630a7a80a0f0d9077c38613665135f5c14aa14c1b7db1f6ad38e2c48a8",
+  "V_leave_one_out.csv": "28f0a0b49711ee7bb8a213be9f92f06f291aa7153cc6dfc94dc55d1c0353e690",
+  "V_main.csv": "20f6fd88aafcd22f8acbb3adeb5786a625d2644f9f0068a683e4f97f36e071f9",
+  "V_questions.csv": "35c77c1767dc738399d9b49432d8374c4dbf8a802e4c00ef2d561023d4af685a",
+  "V_support.csv": "d860bb719fa14db00a9addd03746650510e5b093dc3c1b785152c77c013fe183",
+  "V_within.csv": "2204b39ebb3a511660a87673e0d296df59f58b726393836174fb683b137ecb76"
+ }
+}

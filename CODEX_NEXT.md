@@ -1,5 +1,5 @@
 # PLAN-B 当前状态
 
-[015 原件](reports/015/TASK.md) · [协议](reports/015/protocol.json) · [报告](reports/015/REPORT.md) · [复算](reports/015/FIELDS.md)
+[016 任务原件](reports/016/TASK.md) · [冻结协议](reports/016/protocol.json) · [报告](reports/016/REPORT.md) · [复算](reports/016/FIELDS.md)
 
-015 已完成。开发池上的事后最大差为 0.263599 个百分点，低于 0.50。停止后补票数与指定两动作的组合，等待研究者与 ChatGPT 独立复核。014 维持原判，指定单槽目标结束。不继续 R/K，不启动 016。
+016 完成。D 开发筛查通过，V 跨题检查未通过，停止固定破平规则。保留 015 停止结论。等待研究者与 ChatGPT 独立复核，未启动 017。
