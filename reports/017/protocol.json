@@ -1,0 +1,103 @@
+{
+ "round": "PLAN-B 017 v1.0",
+ "base": "33016b7518a1afcf218b526fe23217b3f9a257c2",
+ "start": "2026-12-27T01:41:09+08:00",
+ "history": {
+  "public": {
+   "reports/016/TASK.md": "8898c8bbc46becf36b4cd4691dfaacf49e82b4371d0410bd45281ed99108fb56",
+   "reports/016/protocol.json": "13b7fad7b1e69c4f1b2519beedb61eea5e5d59ae7ad3602c0a58f9f475a4d029",
+   "reports/016/checks.json": "c25128c8fd8553f2e801d994b37b5913d64ce6e27783fcdb84656a2f26b0af30",
+   "reports/016/V_decision.csv": "21dd9e8cc2eee7606af713caf8f1568a9c3cc61c6b6e870da4e544d575d42f0a",
+   "reports/011/TASK.md": "39b8d3a49007da1ebef2ffb45d9cf68102552549d8cff12382a9bfc012bae919",
+   "reports/011/protocol.json": "e56a43fe40dfe7b2609ef704fcda224678e18028e92d14d7d8ebf532e1d373c9",
+   "reports/011/inputs.json": "4cdac61e1e2cdc28e3f816c314523522d31297f1df8e12fcab6e213368d1bcc0",
+   "reports/011/checks.json": "23ae650e7b6bb7b28659025a2cc9aa392cd4a87bca1a5634170e49374e482508"
+  },
+  "raw": {
+   "H4": "6c5a901f16cb01e788861a3eb301a0f5b7914c72b0f3863f9e49cadeb9736b68",
+   "A4": "6dc9ac41b13d39491f7340f76c4b0e5769bb60b04506205205df0b4fc44fa3dc",
+   "H1": "f86ec3852e6b6ef93d79c2d0a7ce3a9afc91579438fb86ec31745e09965221d8",
+   "A1": "7c64099d5f1501d98c78b3ee080b7068106ed5b14c9e66c5d0acb1276933ee37"
+  },
+  "verified_locks": 7,
+  "features": 4,
+  "mapping": 1
+ },
+ "frozen": {
+  "reports/017/TASK.md": "aac129c7894beb18670e620a034514216c073ba7b5720137a22d00a563fa412e",
+  "src/017/alternate.py": "fb4bfa8fb26e5286b699bfd6ddc078088717847a397b4bf21eee905e74fc82c4",
+  "src/017/bind.py": "7afb974a33c3ee055692d92a769a0e4736556138165df08f0c367f5ede13503e",
+  "src/017/blind.py": "113f9cee49f06de44289f4416e741df19c3c6d451b7f423e7642d6a18cc28ed3",
+  "src/017/choose.py": "e602aed310f422754d406f2b966eba40e8b2bfffc619092c2b5258f8014c5fd3",
+  "src/017/domain.py": "c022bb42015e7ed9e31f2eca6a3626502da9dc31d81c429c24fc6ab6fa8ca6aa",
+  "src/017/explain.py": "a5744affeef597926c2d0b8a3253368de98f2b54c308de9aa35ec3ded74ef768",
+  "src/017/export17.py": "0e554334426e6a18b26f517a9da1dbf8ec6c037b2ac6fe44f628958a1c3a4f4e",
+  "src/017/freeze.py": "73b686e80cac5a119899abbd4454543e74e1ebb7ac73991153f5cf690a4989ee",
+  "src/017/integral.py": "59d5a892b9eb1f254115d2f5370f29be0fafccbce98120f4f560a19af3ae9185",
+  "src/017/isolate.py": "f4ea773f4baff43326cf1bcecaee881a6b6a7b75ed031a414fb7424dc34484f1",
+  "src/017/ledger.py": "fa217263377620eaa31659a8fec5aa99540dd07b9147ce67126eafbb76ebb0ee",
+  "src/017/rebuild.py": "92c88bfe3233d5666c4961f2ca99636a2ff91dc08dab3e85544f07c44054eda4",
+  "src/017/release.py": "185b29ceb28ef67c9da2f7d67aeeef3395ee6660aee01b1e76df2602a9ba34d1",
+  "src/017/report.py": "0d45ac4b5c1d9c14f160210869b61956e18a29358173be962fb58693f5fe40c9",
+  "src/017/score.py": "620966818e64893812d8de875ab6e0b9f25f4d513adbaa496263b1b0285d94cd",
+  "src/017/transfer.py": "91a0d756ae32fcb77343155f3c4afb289fbc58e262c3ff7541a25613e3b4abf6",
+  "src/017/verify.py": "16a75312ecbd6e710d9ee5bc578268c38a05e69b6a0ff8404aa4c793d32a164e",
+  "tests/017/oracles.py": "b48ebfb3a6ca394c8db6eb22dfe20aa8576bef7003b967d8b7350d65c5aee731"
+ },
+ "domain": {
+  "parameters": "bd18e2e7a2a9f4c543aa5610f9242a06ec424709ba58e29045bc50670cf48fed",
+  "patterns": "3203c01f923638b5d4284edf88508b8548b6cc729a51c70000f7260ca93ed078",
+  "winners": "00c4cc7d1cac1eb55343bcfde7afa1584b446d5a8427ae23c7bded9144c12965"
+ },
+ "version": "bec3c220b7cff337efa1bcba308318e74365eb7f",
+ "authority": "User authorized 017 only. TASK sections 1 through 8. Local 011 H4 H1 A4 A1 raw, feature pools, shared mapping, required locks and isolated labels only.",
+ "prior": "011-014 scheduling exposure. 016 4B correctness seen. 016 V 7/12000 vs 30 threshold, 366/668 neither, post-hoc 27 ceiling from task. Old rule stopped. No new holdouts.",
+ "input": "HMMT Feb 2025 and APO_AIME24. 30 distinct questions each. Whitespace normalized prompts for pairing only. Strict str equality. Qwen3-4B-Instruct-2507 (4) and Qwen3-1.7B (1). 128 per source, independent uniform 4-subset product. No sequences or seeds. Pay 4 sum(length)/128 per model.",
+ "method": "All 109 unordered multisets. Exact rational arrangement, coexisting types, all boundaries including outer intersections. w in [0,1], b in [0,5]. k-way equal credit over answers. All positions including duplicates. 840 scaled integer credit. DP and independent coefficient division plus rank counts.",
+ "selection": "B b=0, P entire domain. Freeze each source alone for all fits and omissions before applying on targets. Highest total then ascending (b,abs(w-1/2),-w).",
+ "primary": "U mean of within-set P minus B optima (pp). G mean of both transfers (pp). Equal questions then equal directions. U<1/2 stop. Otherwise require G>=1/4, both directions positive, all 60 omissions positive, clean G positive. Stop in every case. No 018.",
+ "diagnostics": "TASK 7. Refit after one deletion. Non-renormalized no-special mass excludes No ERR empty and zero positions, original denominator, fixed full source fits. Separate weight, bonus, target linear reference. Credit by gold origin, unchanged sets vs unique swaps vs ties, patterns, single to shared loss, question concentration, examples.",
+ "output": "Anonymous per-question signature credits, expected work and coverage. Z and marked masses only aggregated by target. No raw histograms or mappings. Private evidence retained locally.",
+ "safety": "First conflict stop inconclusive. No tuning or extension. Preserve faults and old versions. No network except PLAN-B Git. No GPU, installation, training or inference.",
+ "limits": {
+  "wall_seconds": 7200,
+  "logical_cores": 4,
+  "memory_GiB": 8,
+  "new_disk_GiB": 2,
+  "fee_CNY": 0
+ },
+ "wrapper": "Serial runpy timer, early guards 6900 seconds, 6 GiB process, 1536 MiB round directories. No deductions.",
+ "environment": {
+  "python": "3.14.0",
+  "os": "Windows",
+  "numeric_threads": 1,
+  "dependencies": "standard library"
+ },
+ "commands": [
+  "python -B src/017/freeze.py",
+  "python -B src/017/bind.py",
+  "python -B src/017/blind.py",
+  "python -B src/017/isolate.py",
+  "python -B src/017/score.py",
+  "python -B src/017/verify.py",
+  "python -B src/017/choose.py",
+  "python -B src/017/report.py",
+  "python -B src/017/release.py",
+  "python -B src/017/rebuild.py"
+ ],
+ "preflight": "Before actual observations: direct example lookup at (1/2,1) replaced with signature check because this is not a raw grid point. Unanimous toy detected membership lookup at whole signature instead of selected Z. Fixed and reran full tests before freeze.",
+ "synthetic": {
+  "patterns": 109,
+  "positions": 315,
+  "w_count": 49,
+  "raw_points": 653,
+  "signatures": 274,
+  "linear": 25,
+  "examples": 9,
+  "original_subset_pairs": 1559,
+  "swap": true,
+  "rename": true,
+  "source_invariant": true
+ },
+ "frozen_at": "2026-12-27T01:47:41.045372+08:00"
+}

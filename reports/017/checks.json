@@ -1,0 +1,618 @@
+{
+ "passed": true,
+ "screening": "stop_space",
+ "checks": [
+  {
+   "test": "task matches original bytes",
+   "expected": "aac129c7894beb18670e620a034514216c073ba7b5720137a22d00a563fa412e",
+   "actual": "aac129c7894beb18670e620a034514216c073ba7b5720137a22d00a563fa412e",
+   "passed": true,
+   "evidence": "TASK.md"
+  },
+  {
+   "test": "Git anchors and 011 input provenance rechecked",
+   "expected": {
+    "public": {
+     "reports/016/TASK.md": "8898c8bbc46becf36b4cd4691dfaacf49e82b4371d0410bd45281ed99108fb56",
+     "reports/016/protocol.json": "13b7fad7b1e69c4f1b2519beedb61eea5e5d59ae7ad3602c0a58f9f475a4d029",
+     "reports/016/checks.json": "c25128c8fd8553f2e801d994b37b5913d64ce6e27783fcdb84656a2f26b0af30",
+     "reports/016/V_decision.csv": "21dd9e8cc2eee7606af713caf8f1568a9c3cc61c6b6e870da4e544d575d42f0a",
+     "reports/011/TASK.md": "39b8d3a49007da1ebef2ffb45d9cf68102552549d8cff12382a9bfc012bae919",
+     "reports/011/protocol.json": "e56a43fe40dfe7b2609ef704fcda224678e18028e92d14d7d8ebf532e1d373c9",
+     "reports/011/inputs.json": "4cdac61e1e2cdc28e3f816c314523522d31297f1df8e12fcab6e213368d1bcc0",
+     "reports/011/checks.json": "23ae650e7b6bb7b28659025a2cc9aa392cd4a87bca1a5634170e49374e482508"
+    },
+    "raw": {
+     "H4": "6c5a901f16cb01e788861a3eb301a0f5b7914c72b0f3863f9e49cadeb9736b68",
+     "A4": "6dc9ac41b13d39491f7340f76c4b0e5769bb60b04506205205df0b4fc44fa3dc",
+     "H1": "f86ec3852e6b6ef93d79c2d0a7ce3a9afc91579438fb86ec31745e09965221d8",
+     "A1": "7c64099d5f1501d98c78b3ee080b7068106ed5b14c9e66c5d0acb1276933ee37"
+    },
+    "verified_locks": 7,
+    "features": 4,
+    "mapping": 1
+   },
+   "actual": {
+    "public": {
+     "reports/016/TASK.md": "8898c8bbc46becf36b4cd4691dfaacf49e82b4371d0410bd45281ed99108fb56",
+     "reports/016/protocol.json": "13b7fad7b1e69c4f1b2519beedb61eea5e5d59ae7ad3602c0a58f9f475a4d029",
+     "reports/016/checks.json": "c25128c8fd8553f2e801d994b37b5913d64ce6e27783fcdb84656a2f26b0af30",
+     "reports/016/V_decision.csv": "21dd9e8cc2eee7606af713caf8f1568a9c3cc61c6b6e870da4e544d575d42f0a",
+     "reports/011/TASK.md": "39b8d3a49007da1ebef2ffb45d9cf68102552549d8cff12382a9bfc012bae919",
+     "reports/011/protocol.json": "e56a43fe40dfe7b2609ef704fcda224678e18028e92d14d7d8ebf532e1d373c9",
+     "reports/011/inputs.json": "4cdac61e1e2cdc28e3f816c314523522d31297f1df8e12fcab6e213368d1bcc0",
+     "reports/011/checks.json": "23ae650e7b6bb7b28659025a2cc9aa392cd4a87bca1a5634170e49374e482508"
+    },
+    "raw": {
+     "H4": "6c5a901f16cb01e788861a3eb301a0f5b7914c72b0f3863f9e49cadeb9736b68",
+     "A4": "6dc9ac41b13d39491f7340f76c4b0e5769bb60b04506205205df0b4fc44fa3dc",
+     "H1": "f86ec3852e6b6ef93d79c2d0a7ce3a9afc91579438fb86ec31745e09965221d8",
+     "A1": "7c64099d5f1501d98c78b3ee080b7068106ed5b14c9e66c5d0acb1276933ee37"
+    },
+    "verified_locks": 7,
+    "features": 4,
+    "mapping": 1
+   },
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "frozen parameter tables",
+   "expected": {
+    "parameters": "bd18e2e7a2a9f4c543aa5610f9242a06ec424709ba58e29045bc50670cf48fed",
+    "patterns": "3203c01f923638b5d4284edf88508b8548b6cc729a51c70000f7260ca93ed078",
+    "winners": "00c4cc7d1cac1eb55343bcfde7afa1584b446d5a8427ae23c7bded9144c12965"
+   },
+   "actual": {
+    "parameters": "bd18e2e7a2a9f4c543aa5610f9242a06ec424709ba58e29045bc50670cf48fed",
+    "patterns": "3203c01f923638b5d4284edf88508b8548b6cc729a51c70000f7260ca93ed078",
+    "winners": "00c4cc7d1cac1eb55343bcfde7afa1584b446d5a8427ae23c7bded9144c12965"
+   },
+   "passed": true,
+   "evidence": "protocol.json and domain.py"
+  },
+  {
+   "test": "chronological chain including pre-transfer selection",
+   "expected": [
+    "freeze",
+    "binding",
+    "blind",
+    "isolate",
+    "scores",
+    "verified",
+    "both_sources",
+    "transfer",
+    "rebuild",
+    "release"
+   ],
+   "actual": [
+    "freeze",
+    "binding",
+    "blind",
+    "isolate",
+    "scores",
+    "verified",
+    "both_sources",
+    "transfer",
+    "rebuild",
+    "release"
+   ],
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "joint source lock byte match",
+   "expected": "7ecdefecc42d03d4aac434731b75ad8efbb652211be721687c014665e356667b",
+   "actual": "7ecdefecc42d03d4aac434731b75ad8efbb652211be721687c014665e356667b",
+   "passed": true,
+   "evidence": "selection.csv"
+  },
+  {
+   "test": "pairing, overlap and labels",
+   "expected": [
+    60,
+    0,
+    0,
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "actual": [
+    60,
+    0,
+    0,
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "passed": true,
+   "evidence": "isolate.py"
+  },
+  {
+   "test": "all synthetic domain counts",
+   "expected": [
+    109,
+    315,
+    49,
+    653,
+    274,
+    25
+   ],
+   "actual": [
+    109,
+    315,
+    49,
+    653,
+    274,
+    25
+   ],
+   "passed": true,
+   "evidence": "domain.py and tests/017/oracles.py"
+  },
+  {
+   "test": "winner mapping completeness",
+   "expected": 29866,
+   "actual": 29866,
+   "passed": true,
+   "evidence": "winners.csv"
+  },
+  {
+   "test": "representative subset sizes",
+   "expected": [
+    274,
+    25
+   ],
+   "actual": [
+    274,
+    25
+   ],
+   "passed": true,
+   "evidence": "parameters.csv"
+  },
+  {
+   "test": "D, scaled denominator",
+   "expected": [
+    113806224000000,
+    95597228160000000
+   ],
+   "actual": [
+    113806224000000,
+    95597228160000000
+   ],
+   "passed": true,
+   "evidence": "integral.py"
+  },
+  {
+   "test": "questions per set",
+   "expected": [
+    30,
+    30
+   ],
+   "actual": [
+    30,
+    30
+   ],
+   "passed": true,
+   "evidence": "questions.csv"
+  },
+  {
+   "test": "all complete positions",
+   "expected": 15360,
+   "actual": 15360,
+   "passed": true,
+   "evidence": "bind.py"
+  },
+  {
+   "test": "all partial mass and hypergeometric assertions reached",
+   "expected": 120,
+   "actual": 120,
+   "passed": true,
+   "evidence": "integral.py and scores seal"
+  },
+  {
+   "test": "counter projections, division, coverage and every score exact",
+   "expected": [
+    120,
+    32880
+   ],
+   "actual": [
+    120,
+    32880
+   ],
+   "passed": true,
+   "evidence": "verify.py and alternate.py"
+  },
+  {
+   "test": "full blinded totals per question",
+   "expected": 60,
+   "actual": 60,
+   "passed": true,
+   "evidence": "score.py"
+  },
+  {
+   "test": "each full and clean score bounded",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "scores.csv"
+  },
+  {
+   "test": "unique score keys",
+   "expected": 16440,
+   "actual": 16440,
+   "passed": true,
+   "evidence": "scores.csv"
+  },
+  {
+   "test": "source and all omission selections",
+   "expected": 62,
+   "actual": 62,
+   "passed": true,
+   "evidence": "selection.csv"
+  },
+  {
+   "test": "all raw totals per set",
+   "expected": [
+    3414186720000000,
+    3414186720000000
+   ],
+   "actual": [
+    3414186720000000,
+    3414186720000000
+   ],
+   "passed": true,
+   "evidence": "marked.csv"
+  },
+  {
+   "test": "source scores from aggregate marked masses and exact directional fits",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "export17.verify and explain.by_pattern"
+  },
+  {
+   "test": "selection tie breaks and 61 independent bidirectional solutions",
+   "expected": 61,
+   "actual": 61,
+   "passed": true,
+   "evidence": "alternate.verify and transfer.decision_tables"
+  },
+  {
+   "test": "A change mass and credit identity",
+   "expected": [
+    3414186720000000,
+    "-16608078870587/102425601600000",
+    "-2118928988849/14632228800000"
+   ],
+   "actual": [
+    3414186720000000,
+    "-16608078870587/102425601600000",
+    "-2118928988849/14632228800000"
+   ],
+   "passed": true,
+   "evidence": "change.csv"
+  },
+  {
+   "test": "A pattern mass and credit identity",
+   "expected": [
+    3414186720000000,
+    "-16608078870587/102425601600000",
+    "-2118928988849/14632228800000"
+   ],
+   "actual": [
+    3414186720000000,
+    "-16608078870587/102425601600000",
+    "-2118928988849/14632228800000"
+   ],
+   "passed": true,
+   "evidence": "pattern.csv"
+  },
+  {
+   "test": "A gold mass and credit identity",
+   "expected": [
+    3414186720000000,
+    "-16608078870587/102425601600000",
+    "-2118928988849/14632228800000"
+   ],
+   "actual": [
+    3414186720000000,
+    "-16608078870587/102425601600000",
+    "-2118928988849/14632228800000"
+   ],
+   "passed": true,
+   "evidence": "gold.csv"
+  },
+  {
+   "test": "A weight plus bonus",
+   "expected": "-16608078870587/102425601600000",
+   "actual": "-16608078870587/102425601600000",
+   "passed": true,
+   "evidence": "transfer.csv"
+  },
+  {
+   "test": "A per-question expectation",
+   "expected": "-16608078870587/102425601600000",
+   "actual": "-16608078870587/102425601600000",
+   "passed": true,
+   "evidence": "by_question.csv"
+  },
+  {
+   "test": "A trigger keeps original denominator",
+   "expected": 3414186720000000,
+   "actual": 3414186720000000,
+   "passed": true,
+   "evidence": "budget.csv"
+  },
+  {
+   "test": "H change mass and credit identity",
+   "expected": [
+    3414186720000000,
+    "406458762961/1950963840000",
+    "7146281805487/34141867200000"
+   ],
+   "actual": [
+    3414186720000000,
+    "406458762961/1950963840000",
+    "7146281805487/34141867200000"
+   ],
+   "passed": true,
+   "evidence": "change.csv"
+  },
+  {
+   "test": "H pattern mass and credit identity",
+   "expected": [
+    3414186720000000,
+    "406458762961/1950963840000",
+    "7146281805487/34141867200000"
+   ],
+   "actual": [
+    3414186720000000,
+    "406458762961/1950963840000",
+    "7146281805487/34141867200000"
+   ],
+   "passed": true,
+   "evidence": "pattern.csv"
+  },
+  {
+   "test": "H gold mass and credit identity",
+   "expected": [
+    3414186720000000,
+    "406458762961/1950963840000",
+    "7146281805487/34141867200000"
+   ],
+   "actual": [
+    3414186720000000,
+    "406458762961/1950963840000",
+    "7146281805487/34141867200000"
+   ],
+   "passed": true,
+   "evidence": "gold.csv"
+  },
+  {
+   "test": "H weight plus bonus",
+   "expected": "406458762961/1950963840000",
+   "actual": "406458762961/1950963840000",
+   "passed": true,
+   "evidence": "transfer.csv"
+  },
+  {
+   "test": "H per-question expectation",
+   "expected": "406458762961/1950963840000",
+   "actual": "406458762961/1950963840000",
+   "passed": true,
+   "evidence": "by_question.csv"
+  },
+  {
+   "test": "H trigger keeps original denominator",
+   "expected": 3414186720000000,
+   "actual": 3414186720000000,
+   "passed": true,
+   "evidence": "budget.csv"
+  },
+  {
+   "test": "U equal directions",
+   "expected": "25048625031919/136567468800000",
+   "actual": "25048625031919/136567468800000",
+   "passed": true,
+   "evidence": "decision.csv and transfer.csv"
+  },
+  {
+   "test": "G equal directions",
+   "expected": "9462012369731/409702406400000",
+   "actual": "9462012369731/409702406400000",
+   "passed": true,
+   "evidence": "decision.csv and transfer.csv"
+  },
+  {
+   "test": "G_clean equal directions",
+   "expected": "3303171247259/102425601600000",
+   "actual": "3303171247259/102425601600000",
+   "passed": true,
+   "evidence": "decision.csv and transfer.csv"
+  },
+  {
+   "test": "LOO recombination",
+   "expected": 60,
+   "actual": 60,
+   "passed": true,
+   "evidence": "leave_one_out.csv"
+  },
+  {
+   "test": "top two plus other contributions",
+   "expected": "9462012369731/409702406400000",
+   "actual": "9462012369731/409702406400000",
+   "passed": true,
+   "evidence": "concentration.csv"
+  },
+  {
+   "test": "first applicable gate",
+   "expected": "stop_space",
+   "actual": "stop_space",
+   "passed": true,
+   "evidence": "decision.csv"
+  },
+  {
+   "test": "public release bytes",
+   "expected": 19,
+   "actual": 19,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "frozen stages successful",
+   "expected": 10,
+   "actual": 10,
+   "passed": true,
+   "evidence": "resources"
+  }
+ ],
+ "synthetic": {
+  "patterns": 109,
+  "positions": 315,
+  "w_count": 49,
+  "raw_points": 653,
+  "signatures": 274,
+  "linear": 25,
+  "examples": 9,
+  "original_subset_pairs": 1559,
+  "swap": true,
+  "rename": true,
+  "source_invariant": true
+ },
+ "preflight": "Before actual observations: direct example lookup at (1/2,1) replaced with signature check because this is not a raw grid point. Unanimous toy detected membership lookup at whole signature instead of selected Z. Fixed and reran full tests before freeze.",
+ "resources": {
+  "start": "2026-12-27T01:41:09+08:00",
+  "review": "2026-12-27T01:49:28.624874+08:00",
+  "continuous": 499.624007,
+  "effective": 499.624007,
+  "excluded": 0,
+  "stages": {
+   "bind": {
+    "start": "2026-12-27T01:47:45.145441+08:00",
+    "status": "ok",
+    "seconds": 0.33759390003979206,
+    "cpu": 0.171875,
+    "peak_working_set": 28643328,
+    "logical_cores": 4
+   },
+   "blind": {
+    "start": "2026-12-27T01:47:45.572259+08:00",
+    "status": "ok",
+    "seconds": 1.6634111001621932,
+    "cpu": 1.6875,
+    "peak_working_set": 42602496,
+    "logical_cores": 4
+   },
+   "choose": {
+    "start": "2026-12-27T01:47:55.904637+08:00",
+    "status": "ok",
+    "seconds": 0.67249759985134,
+    "cpu": 0.671875,
+    "peak_working_set": 34840576,
+    "logical_cores": 4
+   },
+   "freeze": {
+    "start": "2026-12-27T01:47:37.330246+08:00",
+    "status": "ok",
+    "seconds": 3.745088200084865,
+    "cpu": 3.34375,
+    "peak_working_set": 41271296,
+    "logical_cores": 4
+   },
+   "isolate": {
+    "start": "2026-12-27T01:47:47.326409+08:00",
+    "status": "ok",
+    "seconds": 0.3345977000426501,
+    "cpu": 0.0625,
+    "peak_working_set": 27893760,
+    "logical_cores": 4
+   },
+   "rebuild": {
+    "start": "2026-12-27T01:48:05.093079+08:00",
+    "status": "ok",
+    "seconds": 0.9451399999670684,
+    "cpu": 1.046875,
+    "peak_working_set": 43556864,
+    "logical_cores": 4
+   },
+   "release": {
+    "start": "2026-12-27T01:48:03.943644+08:00",
+    "status": "ok",
+    "seconds": 1.0623135999776423,
+    "cpu": 1.015625,
+    "peak_working_set": 45121536,
+    "logical_cores": 4
+   },
+   "report": {
+    "start": "2026-12-27T01:48:02.790158+08:00",
+    "status": "ok",
+    "seconds": 1.0644874998833984,
+    "cpu": 0.984375,
+    "peak_working_set": 53698560,
+    "logical_cores": 4
+   },
+   "score": {
+    "start": "2026-12-27T01:47:51.315688+08:00",
+    "status": "ok",
+    "seconds": 1.9806554999668151,
+    "cpu": 2.015625,
+    "peak_working_set": 43819008,
+    "logical_cores": 4
+   },
+   "verify": {
+    "start": "2026-12-27T01:47:53.390672+08:00",
+    "status": "ok",
+    "seconds": 2.424523900030181,
+    "cpu": 2.375,
+    "peak_working_set": 41312256,
+    "logical_cores": 4
+   }
+  },
+  "seconds": 14.230309000005946,
+  "cpu": 13.375,
+  "peak_working_set": 53698560,
+  "logical_cores": 4,
+  "disk_bytes_at_review": 5730136,
+  "fee_CNY": 0,
+  "model_calls": 0,
+  "GPU_hours": 0,
+  "download_bytes_excluding_git": 0,
+  "scope": "Frozen serial stages, excluding pre-freeze development, writing, audit and Git. Continuous clock includes all through review. Disk excludes Git objects."
+ },
+ "unverified": [
+  "semantic correctness and licensing of raw answers",
+  "external samples, inference and device cost",
+  "private histograms from public data",
+  "independent research review"
+ ],
+ "sha256": {
+  "budget.csv": "61f44a90d6b0c25e7d4c581511a34066ced5ffdc6d2825fa0c10e873d14ea7ac",
+  "by_question.csv": "fcd06ccce68c8f363ae007650d7e7ee2f57389abf8dac51a6e394c59e41ff7cd",
+  "change.csv": "d371183260f8de4bb3c32cd2c1127937f373bbd7482991471522eb3e4bf7129c",
+  "concentration.csv": "01821b8cf0a361a7e1d352deb58a53372dd1b6dbff6a49ed15affe00e9aeb0e6",
+  "decision.csv": "4b3c46bf174f21192c8cfb6cd8e2f7e52fe62b6b3dc97d48d4ea65c35da04a0c",
+  "examples.csv": "19f982184369de41e009b0d3fbffaf2aaa35615a4205dfd3f8adfd4e0f9db85f",
+  "FIELDS.md": "8613c2e7afd6060f8bee28b40df67eae5c8970fa06e8ab56152a002be9d78201",
+  "gold.csv": "9bb1d9d317b08d7ce1dc72d8bad870e280a4024312ac07ed390a3e72b117ba30",
+  "inputs.json": "c4a88c8926a545180cd2691bcc29124711bb15bcc442403cbbf010601e975635",
+  "leave_one_out.csv": "befda1547f4648e293b563337f83e72422e52dc7db813bfb79e90df91cc25bf3",
+  "loss.csv": "b34045afe4636b6ce2af5aaa2c3f1c9b3d0f5949020d4887511dc81456674bc4",
+  "marked.csv": "d47e4debce539eedc35c87dd219db6a472b30420090a473b62811f79404bbb92",
+  "parameters.csv": "bd18e2e7a2a9f4c543aa5610f9242a06ec424709ba58e29045bc50670cf48fed",
+  "pattern.csv": "9ad3c2f6bfd0d5ddf75b6aa9d50ce84a9f386e79aac7999176d3fff34ffdd64c",
+  "patterns.csv": "3203c01f923638b5d4284edf88508b8548b6cc729a51c70000f7260ca93ed078",
+  "protocol.json": "49967ec551aa4fb038affa9b3550d745d057fe4e9a9035ce522910af67b40882",
+  "questions.csv": "d4081ef4bea10446a2fb76a5327148f4f3396d23ddd6d65c2a0fbbf6bad09ce6",
+  "REPORT.md": "816543a7cbe397603ebaa3bf2b97a0466b37cc631972520ff4a3fc62ca2780dc",
+  "scores.csv": "9b3a6e05f8993e89b7affc1be4eafbc6c3c54e1cb834d50954de3d3c27f91bfc",
+  "selection.csv": "7ecdefecc42d03d4aac434731b75ad8efbb652211be721687c014665e356667b",
+  "source_scores.csv": "39bb927afc5bff6777994a9d6405c6bc739ca5da0d2c4b9a6260560f6475e7a9",
+  "TASK.md": "aac129c7894beb18670e620a034514216c073ba7b5720137a22d00a563fa412e",
+  "transfer.csv": "42e8ba0ac1539ae7889c59e9dbb3d9694d545268d7a0a6b1876012b22bf534cd",
+  "winners.csv": "00c4cc7d1cac1eb55343bcfde7afa1584b446d5a8427ae23c7bded9144c12965"
+ }
+}

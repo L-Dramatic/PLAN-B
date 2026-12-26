@@ -1,0 +1,189 @@
+{
+ "base": "33016b7518a1afcf218b526fe23217b3f9a257c2",
+ "upstream": "bec3c220b7cff337efa1bcba308318e74365eb7f",
+ "protocol": "49967ec551aa4fb038affa9b3550d745d057fe4e9a9035ce522910af67b40882",
+ "task": "aac129c7894beb18670e620a034514216c073ba7b5720137a22d00a563fa412e",
+ "identity": {
+  "question_pairs": 60,
+  "overlap": 0,
+  "gold_mismatches": 0,
+  "special_gold": {
+   "0": 0,
+   "1": 0,
+   "2": 0
+  }
+ },
+ "special": {
+  "H4": {
+   "No": 1,
+   "ERR": 1,
+   "empty": 0,
+   "zero": 0
+  },
+  "H1": {
+   "No": 0,
+   "ERR": 114,
+   "empty": 0,
+   "zero": 0
+  },
+  "A4": {
+   "No": 0,
+   "ERR": 3,
+   "empty": 0,
+   "zero": 0
+  },
+  "A1": {
+   "No": 0,
+   "ERR": 108,
+   "empty": 0,
+   "zero": 0
+  }
+ },
+ "source_selection_sha256": "7ecdefecc42d03d4aac434731b75ad8efbb652211be721687c014665e356667b",
+ "locks_BJ": {
+  "freeze": "2026-12-27T01:47:41.058322+08:00",
+  "binding": "2026-12-27T01:47:45.471811+08:00",
+  "blind": "2026-12-27T01:47:47.220418+08:00",
+  "isolate": "2026-12-27T01:47:47.641021+08:00",
+  "scores": "2026-12-27T01:47:53.278738+08:00",
+  "verified": "2026-12-27T01:47:55.800892+08:00",
+  "both_sources": "2026-12-27T01:47:56.558472+08:00",
+  "transfer": "2026-12-27T01:48:03.749767+08:00",
+  "rebuild": "2026-12-27T01:48:04.906074+08:00",
+  "release": "2026-12-27T01:48:04.994419+08:00"
+ },
+ "environment": {
+  "python": "3.14.0",
+  "os": "Windows",
+  "numeric_threads": 1,
+  "dependencies": "standard library"
+ },
+ "commands": [
+  "python -B src/017/freeze.py",
+  "python -B src/017/bind.py",
+  "python -B src/017/blind.py",
+  "python -B src/017/isolate.py",
+  "python -B src/017/score.py",
+  "python -B src/017/verify.py",
+  "python -B src/017/choose.py",
+  "python -B src/017/report.py",
+  "python -B src/017/release.py",
+  "python -B src/017/rebuild.py"
+ ],
+ "manifest": [
+  {
+   "file": "budget.csv",
+   "rows": 2,
+   "bytes": 445,
+   "sha256": "61f44a90d6b0c25e7d4c581511a34066ced5ffdc6d2825fa0c10e873d14ea7ac"
+  },
+  {
+   "file": "by_question.csv",
+   "rows": 60,
+   "bytes": 9543,
+   "sha256": "fcd06ccce68c8f363ae007650d7e7ee2f57389abf8dac51a6e394c59e41ff7cd"
+  },
+  {
+   "file": "change.csv",
+   "rows": 6,
+   "bytes": 750,
+   "sha256": "d371183260f8de4bb3c32cd2c1127937f373bbd7482991471522eb3e4bf7129c"
+  },
+  {
+   "file": "concentration.csv",
+   "rows": 3,
+   "bytes": 517,
+   "sha256": "01821b8cf0a361a7e1d352deb58a53372dd1b6dbff6a49ed15affe00e9aeb0e6"
+  },
+  {
+   "file": "decision.csv",
+   "rows": 1,
+   "bytes": 634,
+   "sha256": "4b3c46bf174f21192c8cfb6cd8e2f7e52fe62b6b3dc97d48d4ea65c35da04a0c"
+  },
+  {
+   "file": "examples.csv",
+   "rows": 436,
+   "bytes": 11895,
+   "sha256": "19f982184369de41e009b0d3fbffaf2aaa35615a4205dfd3f8adfd4e0f9db85f"
+  },
+  {
+   "file": "gold.csv",
+   "rows": 8,
+   "bytes": 975,
+   "sha256": "9bb1d9d317b08d7ce1dc72d8bad870e280a4024312ac07ed390a3e72b117ba30"
+  },
+  {
+   "file": "leave_one_out.csv",
+   "rows": 60,
+   "bytes": 21464,
+   "sha256": "befda1547f4648e293b563337f83e72422e52dc7db813bfb79e90df91cc25bf3"
+  },
+  {
+   "file": "loss.csv",
+   "rows": 2,
+   "bytes": 261,
+   "sha256": "b34045afe4636b6ce2af5aaa2c3f1c9b3d0f5949020d4887511dc81456674bc4"
+  },
+  {
+   "file": "marked.csv",
+   "rows": 848,
+   "bytes": 30831,
+   "sha256": "d47e4debce539eedc35c87dd219db6a472b30420090a473b62811f79404bbb92"
+  },
+  {
+   "file": "parameters.csv",
+   "rows": 653,
+   "bytes": 10028,
+   "sha256": "bd18e2e7a2a9f4c543aa5610f9242a06ec424709ba58e29045bc50670cf48fed"
+  },
+  {
+   "file": "pattern.csv",
+   "rows": 218,
+   "bytes": 20085,
+   "sha256": "9ad3c2f6bfd0d5ddf75b6aa9d50ce84a9f386e79aac7999176d3fff34ffdd64c"
+  },
+  {
+   "file": "patterns.csv",
+   "rows": 109,
+   "bytes": 2084,
+   "sha256": "3203c01f923638b5d4284edf88508b8548b6cc729a51c70000f7260ca93ed078"
+  },
+  {
+   "file": "questions.csv",
+   "rows": 60,
+   "bytes": 5799,
+   "sha256": "d4081ef4bea10446a2fb76a5327148f4f3396d23ddd6d65c2a0fbbf6bad09ce6"
+  },
+  {
+   "file": "scores.csv",
+   "rows": 16440,
+   "bytes": 1115875,
+   "sha256": "9b3a6e05f8993e89b7affc1be4eafbc6c3c54e1cb834d50954de3d3c27f91bfc"
+  },
+  {
+   "file": "selection.csv",
+   "rows": 62,
+   "bytes": 2511,
+   "sha256": "7ecdefecc42d03d4aac434731b75ad8efbb652211be721687c014665e356667b"
+  },
+  {
+   "file": "source_scores.csv",
+   "rows": 548,
+   "bytes": 46175,
+   "sha256": "39bb927afc5bff6777994a9d6405c6bc739ca5da0d2c4b9a6260560f6475e7a9"
+  },
+  {
+   "file": "transfer.csv",
+   "rows": 2,
+   "bytes": 855,
+   "sha256": "42e8ba0ac1539ae7889c59e9dbb3d9694d545268d7a0a6b1876012b22bf534cd"
+  },
+  {
+   "file": "winners.csv",
+   "rows": 29866,
+   "bytes": 370926,
+   "sha256": "00c4cc7d1cac1eb55343bcfde7afa1584b446d5a8427ae23c7bded9144c12965"
+  }
+ ]
+}
