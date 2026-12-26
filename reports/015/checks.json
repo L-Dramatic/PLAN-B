@@ -1,0 +1,505 @@
+{
+ "passed": true,
+ "screening": "stop",
+ "checks": [
+  {
+   "test": "original and archive SHA",
+   "expected": "f4d3b289c621285de89ee0e2517a41f31b1fd45b3fc33547bc3529d6f7adc3c7",
+   "actual": "f4d3b289c621285de89ee0e2517a41f31b1fd45b3fc33547bc3529d6f7adc3c7",
+   "passed": true,
+   "evidence": "TASK.md"
+  },
+  {
+   "test": "anchor / 009 lock / shard / snapshot counts",
+   "expected": [
+    7,
+    8,
+    40,
+    16
+   ],
+   "actual": [
+    7,
+    8,
+    40,
+    16
+   ],
+   "passed": true,
+   "evidence": "store.guard and protocol.json"
+  },
+  {
+   "test": "before freeze synthetic",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "synthetic.py and tests.lock.json"
+  },
+  {
+   "test": "tests < freeze < binding < blind < scoring entry < score < primal < dual < rebuild < release",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json and score.py"
+  },
+  {
+   "test": "permutation identity and folds",
+   "expected": [
+    20000,
+    "aa0677741f15af8b49ee9fded916c4c07b3946f67e0a4afe507187ce7f8d1223",
+    [
+     40,
+     40,
+     40,
+     40,
+     40
+    ]
+   ],
+   "actual": [
+    20000,
+    "aa0677741f15af8b49ee9fded916c4c07b3946f67e0a4afe507187ce7f8d1223",
+    [
+     40,
+     40,
+     40,
+     40,
+     40
+    ]
+   ],
+   "passed": true,
+   "evidence": "bind.py"
+  },
+  {
+   "test": "return, starts, paid, masks, both winners, tie, h and u exact per key",
+   "expected": [
+    40000,
+    40000
+   ],
+   "actual": [
+    40000,
+    40000
+   ],
+   "passed": true,
+   "evidence": "blind.py and private blind lock"
+  },
+  {
+   "test": "unique keys and question balance",
+   "expected": [
+    40000,
+    200,
+    [
+     200
+    ]
+   ],
+   "actual": [
+    40000,
+    200,
+    [
+     200
+    ]
+   ],
+   "passed": true,
+   "evidence": "repeat and rebuild.load"
+  },
+  {
+   "test": "009 key y32 t32 and original unanimity",
+   "expected": [
+    40000,
+    30815,
+    8689169360,
+    23143
+   ],
+   "actual": [
+    40000,
+    30815,
+    8689169360,
+    23143
+   ],
+   "passed": true,
+   "evidence": "score.py and repeat"
+  },
+  {
+   "test": "C4=4V4 and C32=C4+c, nonnegative and exact totals",
+   "expected": [
+    40000,
+    8689169360
+   ],
+   "actual": [
+    40000,
+    8689169360
+   ],
+   "passed": true,
+   "evidence": "events.py, heapcheck.py, blind.py and repeat"
+  },
+  {
+   "test": "ordered vs unordered reference equality and positive denominators",
+   "expected": [
+    80000,
+    80000
+   ],
+   "actual": [
+    80000,
+    80000
+   ],
+   "passed": true,
+   "evidence": "score.attach and repeat"
+  },
+  {
+   "test": "outcome partition and gain identity",
+   "expected": [
+    40000,
+    1154
+   ],
+   "actual": [
+    40000,
+    1154
+   ],
+   "passed": true,
+   "evidence": "mechanism.csv"
+  },
+  {
+   "test": "all subsets, exact knot equality and HU dominance",
+   "expected": [
+    210,
+    12688
+   ],
+   "actual": [
+    210,
+    12688
+   ],
+   "passed": true,
+   "evidence": "tables.py and private certificates"
+  },
+  {
+   "test": "smallest maximizing cap and end points",
+   "expected": [
+    0,
+    7468294048,
+    [
+     "797381758"
+    ]
+   ],
+   "actual": [
+    0,
+    7468294048,
+    [
+     "797381758"
+    ]
+   ],
+   "passed": true,
+   "evidence": "frontier.csv"
+  },
+  {
+   "test": "H correct state and fixed fold totals",
+   "expected": [
+    "18477816453757/612567069",
+    "18477816453757/612567069"
+   ],
+   "actual": [
+    "18477816453757/612567069",
+    "18477816453757/612567069"
+   ],
+   "passed": true,
+   "evidence": "states.csv and fold_fixed.csv"
+  },
+  {
+   "test": "H spent state and fixed fold totals",
+   "expected": [
+    "2018257070",
+    "2018257070"
+   ],
+   "actual": [
+    "2018257070",
+    "2018257070"
+   ],
+   "passed": true,
+   "evidence": "states.csv and fold_fixed.csv"
+  },
+  {
+   "test": "HU correct state and fixed fold totals",
+   "expected": [
+    "30270",
+    "30270"
+   ],
+   "actual": [
+    "30270",
+    "30270"
+   ],
+   "passed": true,
+   "evidence": "states.csv and fold_fixed.csv"
+  },
+  {
+   "test": "HU spent state and fixed fold totals",
+   "expected": [
+    "2018257070",
+    "2018257070"
+   ],
+   "actual": [
+    "2018257070",
+    "2018257070"
+   ],
+   "passed": true,
+   "evidence": "states.csv and fold_fixed.csv"
+  },
+  {
+   "test": "predeclared decision, not a test of positive findings",
+   "expected": [
+    "64588724873/245026827600",
+    "797381758",
+    "False",
+    "stop"
+   ],
+   "actual": [
+    "64588724873/245026827600",
+    "797381758",
+    "False",
+    "stop"
+   ],
+   "passed": true,
+   "evidence": "decision.csv, frontier.csv and subsets.csv"
+  },
+  {
+   "test": "public CSV byte match to sealed tables and partition",
+   "expected": [
+    27,
+    [
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000
+    ]
+   ],
+   "actual": [
+    27,
+    [
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000,
+     2000
+    ]
+   ],
+   "passed": true,
+   "evidence": "release.lock.json and rebuild.py"
+  },
+  {
+   "test": "no failure or timer exception records",
+   "expected": [],
+   "actual": [],
+   "passed": true,
+   "evidence": "local execution log"
+  },
+  {
+   "test": "measured stages ok",
+   "expected": 9,
+   "actual": 9,
+   "passed": true,
+   "evidence": "resources.stages"
+  }
+ ],
+ "synthetic": {
+  "schedules": 729,
+  "patterns": 15,
+  "probabilities": 69,
+  "vertex_budgets": 391,
+  "lp_cases": 27
+ },
+ "blind": {
+  "rows": 40000,
+  "events": 1278347,
+  "compared": 40000
+ },
+ "score": {
+  "opened": "2026-12-26T23:51:24.172019+08:00",
+  "counts": {
+   "rows": 40000,
+   "correct": 30815,
+   "tokens": 8689169360,
+   "unanimous": 23143,
+   "references": 80000,
+   "early": 29661,
+   "paid": 1220875312,
+   "increment": 7468294048
+  }
+ },
+ "comparison": {
+  "knots": 12688,
+  "subsets": 210,
+  "tables": {
+   "decision": 1,
+   "subsets": 210,
+   "frontier": 61,
+   "states": 75,
+   "fold_fixed": 5,
+   "mechanism": 23,
+   "examples": 6
+  }
+ },
+ "resources": {
+  "start": "2026-12-26T23:44:41+08:00",
+  "at": "2026-12-26T23:54:25.525570+08:00",
+  "continuous_seconds": 584.525555,
+  "effective_seconds": 584.525555,
+  "excluded_seconds": 0,
+  "limits": {
+   "CNY": 0,
+   "logical": 4,
+   "GiB": 8,
+   "disk_GiB": 2,
+   "wall_seconds": 7200,
+   "offline_except_project_git": true
+  },
+  "stages": {
+   "bind": {
+    "start": "2026-12-26T23:51:09.830624+08:00",
+    "status": "ok",
+    "seconds": 0.6182380998507142,
+    "cpu": 0.375,
+    "peak_working_set": 40431616,
+    "logical_cores": 4
+   },
+   "blind": {
+    "start": "2026-12-26T23:51:10.551693+08:00",
+    "status": "ok",
+    "seconds": 13.099892599973828,
+    "cpu": 12.390625,
+    "peak_working_set": 35233792,
+    "logical_cores": 4
+   },
+   "dual": {
+    "start": "2026-12-26T23:51:33.595515+08:00",
+    "status": "ok",
+    "seconds": 1.3772595000918955,
+    "cpu": 1.125,
+    "peak_working_set": 32546816,
+    "logical_cores": 4
+   },
+   "primal": {
+    "start": "2026-12-26T23:51:31.420868+08:00",
+    "status": "ok",
+    "seconds": 2.0198588999919593,
+    "cpu": 1.84375,
+    "peak_working_set": 78004224,
+    "logical_cores": 4
+   },
+   "rebuild": {
+    "start": "2026-12-26T23:51:39.725633+08:00",
+    "status": "ok",
+    "seconds": 3.320486499927938,
+    "cpu": 3.390625,
+    "peak_working_set": 88911872,
+    "logical_cores": 4
+   },
+   "release": {
+    "start": "2026-12-26T23:51:39.041018+08:00",
+    "status": "ok",
+    "seconds": 0.583725200034678,
+    "cpu": 0.265625,
+    "peak_working_set": 24010752,
+    "logical_cores": 4
+   },
+   "score": {
+    "start": "2026-12-26T23:51:23.754344+08:00",
+    "status": "ok",
+    "seconds": 7.544437800068408,
+    "cpu": 7.03125,
+    "peak_working_set": 55328768,
+    "logical_cores": 4
+   },
+   "synthetic": {
+    "start": "2026-12-26T23:50:30.529363+08:00",
+    "status": "ok",
+    "seconds": 0.95488699991256,
+    "cpu": 0.609375,
+    "peak_working_set": 25800704,
+    "logical_cores": 4
+   },
+   "tables": {
+    "start": "2026-12-26T23:51:35.070095+08:00",
+    "status": "ok",
+    "seconds": 3.8743201999459416,
+    "cpu": 3.65625,
+    "peak_working_set": 90742784,
+    "logical_cores": 4
+   }
+  },
+  "stage_seconds": 33.39310579979792,
+  "stage_cpu_seconds": 30.6875,
+  "peak_stage_working_set_bytes": 90742784,
+  "disk_bytes_at_review": 41739019,
+  "CNY": 0,
+  "new_data_bytes": 0,
+  "GPU_hours": 0,
+  "inference_calls": 0,
+  "scope": "At review before publication. Stage metrics exclude editing and Git. Disk covers round directories, excluding Git objects."
+ },
+ "unverified": [
+  "new questions and models",
+  "deployed policies and hardware latency",
+  "independent scientific review",
+  "private events and reference generation from public data alone"
+ ],
+ "sha256": {
+  "decision.csv": "737b78843a5b259a491754b003aad890178c488f6d65781190c87b48c5a1023c",
+  "examples.csv": "572391306cbdf134cd2337e8a6bf0f44ff869ba738bc31e72c33b5b8dc45529b",
+  "FIELDS.md": "3d481fbce47ad37a421f65b48d54d8d5c048474b286f164ea7c877c061db6b9a",
+  "fold_fixed.csv": "1d8be5f22116062e94f9995da4471dde63eec20f1c71b5a6f7fd90cc5cc027a1",
+  "frontier.csv": "0e108ba54b3493a23c28d9bef268937ede04e437933c05eda13ded0729c58693",
+  "inputs.json": "1f8fbb9bff69d57f1f8a3abd0c0b4fd0e40996db05de286c90a80b80e97bcb3b",
+  "mechanism.csv": "3e5eb60fec8436af3e767bc9000fcf7790233394ebc92e78556591bbf6c1ba3e",
+  "protocol.json": "ba7b8ed9e86f2944a50bc962faf11d0fa2d368659c84c22f41ab068ae9b21c53",
+  "repeat/f0-b0.csv": "982c8241be0253f060fcdca0c0bb13f5130d7683e160e225397eca4e85361d7e",
+  "repeat/f0-b1.csv": "b10e423313569420c22beb5079f9a0f53c7410d2f7b9d2034e93a7d71179e987",
+  "repeat/f0-b2.csv": "0177c855a987aefe47d2dc06eb8b879ef9b8e7f067da6c49eee936d03dae6cc7",
+  "repeat/f0-b3.csv": "ba15b51b8820eff181def41f876afa658135ec1a371d91b0d8cc8d5f961eccab",
+  "repeat/f1-b0.csv": "0c6da4a179778f67d2f3f8c2e5fb3b0366e464e64359121453b315fa3af9a9d1",
+  "repeat/f1-b1.csv": "8518eb834d94cc5c74dd11aa1fb7d2c0068d01b342b1880589fca002ae9e2ad7",
+  "repeat/f1-b2.csv": "402905fe335db1e4080723af9f05fdbede21b58f8962895184782e6ddb222c58",
+  "repeat/f1-b3.csv": "17e24ff5f3b6f5bcb4ad9c410059206adeb921c835a60d57bdfb61897cf7928b",
+  "repeat/f2-b0.csv": "8a519b674f9bb32fb956a62feb775a8b657b26cd2637cefdb6ae0c82e63b02e0",
+  "repeat/f2-b1.csv": "0509368a63ced14e129471e39c7509d6749991f8bc47e0b610abfde152282c1b",
+  "repeat/f2-b2.csv": "3c90e7cbec16b000c695c769a358a0209d5e25923d4c9d84abc893435de8e51e",
+  "repeat/f2-b3.csv": "da3c1ae200cd97880ee022154097ebe23a16625661e0c2918e94218bdbb0eb83",
+  "repeat/f3-b0.csv": "67ddf650610d8cb75895e2ee342f7904f960210ee1b6d91f570f7642b2bd1ab6",
+  "repeat/f3-b1.csv": "2e9dd5e753c5a7450cdf05a3ccf2fe71f564a4f0d69328fa59a01833542ac9e5",
+  "repeat/f3-b2.csv": "7dd6b27de7d5cffbd17d27b77102ebe33a14a151b464cd8d8245cdbde9cd0a62",
+  "repeat/f3-b3.csv": "466366564ba369fcc54b16662b4d63136983b97ad5e9194e0c72dca3aaf0d346",
+  "repeat/f4-b0.csv": "dfcea82d48731966dcdea8ca0fca2b6e05a655c8c56ce96bbd234d0d4482df64",
+  "repeat/f4-b1.csv": "0c528e083e220fcd8c88fdc24fca9f1d50c2c71c2b38a5195fba9afd6af07f6c",
+  "repeat/f4-b2.csv": "1c1e2dd5d5bd9506f9b2870f5bd89ee7c5505082c584e046cdf69a0c8435ab06",
+  "repeat/f4-b3.csv": "b7ef930e30eca14541f0fa65a0331d6b3d6c8e684c37014c5fef905ca133ad24",
+  "REPORT.md": "c76983ea9e90a8c27426e2a0d49a61c4b86732e677802b242693542bec514595",
+  "states.csv": "e52b5f20f19d94691d671c8a245f664802339626c895b0505529b4d8efdc2d24",
+  "subsets.csv": "745e9d4b56b5182ed0d58a4f3910b561fb297cd6ff20d4f2cd22ee0838b40811",
+  "TASK.md": "f4d3b289c621285de89ee0e2517a41f31b1fd45b3fc33547bc3529d6f7adc3c7"
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "task": "f4d3b289c621285de89ee0e2517a41f31b1fd45b3fc33547bc3529d6f7adc3c7",
+ "protocol": "ba7b8ed9e86f2944a50bc962faf11d0fa2d368659c84c22f41ab068ae9b21c53",
+ "base": "0c874847d1ad246f68de571489fb8623f2501ef3",
+ "source_commit": "bec3c220b7cff337efa1bcba308318e74365eb7f",
+ "data_sha256": "d5fe37295c0ea2eb24d61f3d159d3e78aa3a7779b802f8239bceb678ef173f38",
+ "selection": "Only locked 009 Qwen3-4B-Instruct-2507 DAPO 200 original rows, 128 slots, folds 0..4, old qid. Reset RandomState each seed 0..99, shuffle fresh arange per original row. Verify uint8 bytes. Use A[:32],B[32:64] of old stream. Remainder for integrity only. No exclusions. Exact str, absent gold distinct sentinel.",
+ "binding": {
+  "time": "2026-12-26T23:51:10.434992+08:00",
+  "permutations": 20000,
+  "folds": [
+   40,
+   40,
+   40,
+   40,
+   40
+  ],
+  "feature": "310f92576011c69847186d4aa1c68430d3aa65fdeaf3047ce02564fbfbbdb28c",
+  "mapping": "540b848dc3e6fbf0eeb1ac4accc096a148c4fd09069759bc85b6b490513dcf8b",
+  "stream": "aa0677741f15af8b49ee9fded916c4c07b3946f67e0a4afe507187ce7f8d1223"
+ },
+ "locks": {
+  "tests.lock.json": {
+   "sha256": "e80b32694b6701c4beffd3723895121b9c2b14cf04e3313ed0ad2070ae63e5e5",
+   "time": "2026-12-26T23:50:31.474723+08:00"
+  },
+  "input.lock.json": {
+   "sha256": "d30ad6a7bd9f8134062e59efd1c45bbd594024b5fd4f04630c3b90d2d77f5d05",
+   "time": "2026-12-26T23:51:10.439739+08:00"
+  },
+  "blind.lock.json": {
+   "sha256": "f5063774ffc9ec0c529a4a0cae81f71aeda5f4d572c699f42b29d2ae84eeb19d",
+   "time": "2026-12-26T23:51:23.529305+08:00"
+  },
+  "score.lock.json": {
+   "sha256": "31e2ed8b3d7cb4376d382eeacd322b12bb5145a18a1016f46b35c998a038d0be",
+   "time": "2026-12-26T23:51:31.089990+08:00"
+  },
+  "primal.lock.json": {
+   "sha256": "5cb990c1d16ea75059bb8e5b5c7b0e9c5fc7887e782f83998ffc49a08fa6de7a",
+   "time": "2026-12-26T23:51:33.432321+08:00"
+  },
+  "dual.lock.json": {
+   "sha256": "00c5e8bb19be66f1b62ecec539966cf1066e8fd434b2108555b7ca66b0a9a1dd",
+   "time": "2026-12-26T23:51:34.963978+08:00"
+  },
+  "rebuild.lock.json": {
+   "sha256": "ad7c35440933c678d2988580e134602255065749f1022931468f9d44b600c04b",
+   "time": "2026-12-26T23:51:38.930939+08:00"
+  },
+  "release.lock.json": {
+   "sha256": "e9ebaaa84f8b7d345f3c133804bcffbecb6ad7707b5c55cb9d80f3921edef5a6",
+   "time": "2026-12-26T23:51:39.466486+08:00"
+  }
+ },
+ "score_entry": "2026-12-26T23:51:24.172019+08:00",
+ "shards": [
+  {
+   "file": "repeat/f0-b0.csv",
+   "sha256": "982c8241be0253f060fcdca0c0bb13f5130d7683e160e225397eca4e85361d7e",
+   "bytes": 223522,
+   "rows": 2000
+  },
+  {
+   "file": "repeat/f0-b1.csv",
+   "sha256": "b10e423313569420c22beb5079f9a0f53c7410d2f7b9d2034e93a7d71179e987",
+   "bytes": 224368,
+   "rows": 2000
+  },
+  {
+   "file": "repeat/f0-b2.csv",
+   "sha256": "0177c855a987aefe47d2dc06eb8b879ef9b8e7f067da6c49eee936d03dae6cc7",
+   "bytes": 224459,
+   "rows": 2000
+  },
+  {
+   "file": "repeat/f0-b3.csv",
+   "sha256": "ba15b51b8820eff181def41f876afa658135ec1a371d91b0d8cc8d5f961eccab",
+   "bytes": 224164,
+   "rows": 2000
+  },
+  {
+   "file": "repeat/f1-b0.csv",
+   "sha256": "0c6da4a179778f67d2f3f8c2e5fb3b0366e464e64359121453b315fa3af9a9d1",
+   "bytes": 227008,
+   "rows": 2000
+  },
+  {
+   "file": "repeat/f1-b1.csv",
+   "sha256": "8518eb834d94cc5c74dd11aa1fb7d2c0068d01b342b1880589fca002ae9e2ad7",
+   "bytes": 227880,
+   "rows": 2000
+  },
+  {
+   "file": "repeat/f1-b2.csv",
+   "sha256": "402905fe335db1e4080723af9f05fdbede21b58f8962895184782e6ddb222c58",
+   "bytes": 228142,
+   "rows": 2000
+  },
+  {
+   "file": "repeat/f1-b3.csv",
+   "sha256": "17e24ff5f3b6f5bcb4ad9c410059206adeb921c835a60d57bdfb61897cf7928b",
+   "bytes": 227659,
+   "rows": 2000
+  },
+  {
+   "file": "repeat/f2-b0.csv",
+   "sha256": "8a519b674f9bb32fb956a62feb775a8b657b26cd2637cefdb6ae0c82e63b02e0",
+   "bytes": 224762,
+   "rows": 2000
+  },
+  {
+   "file": "repeat/f2-b1.csv",
+   "sha256": "0509368a63ced14e129471e39c7509d6749991f8bc47e0b610abfde152282c1b",
+   "bytes": 225417,
+   "rows": 2000
+  },
+  {
+   "file": "repeat/f2-b2.csv",
+   "sha256": "3c90e7cbec16b000c695c769a358a0209d5e25923d4c9d84abc893435de8e51e",
+   "bytes": 225415,
+   "rows": 2000
+  },
+  {
+   "file": "repeat/f2-b3.csv",
+   "sha256": "da3c1ae200cd97880ee022154097ebe23a16625661e0c2918e94218bdbb0eb83",
+   "bytes": 225562,
+   "rows": 2000
+  },
+  {
+   "file": "repeat/f3-b0.csv",
+   "sha256": "67ddf650610d8cb75895e2ee342f7904f960210ee1b6d91f570f7642b2bd1ab6",
+   "bytes": 224180,
+   "rows": 2000
+  },
+  {
+   "file": "repeat/f3-b1.csv",
+   "sha256": "2e9dd5e753c5a7450cdf05a3ccf2fe71f564a4f0d69328fa59a01833542ac9e5",
+   "bytes": 224855,
+   "rows": 2000
+  },
+  {
+   "file": "repeat/f3-b2.csv",
+   "sha256": "7dd6b27de7d5cffbd17d27b77102ebe33a14a151b464cd8d8245cdbde9cd0a62",
+   "bytes": 224942,
+   "rows": 2000
+  },
+  {
+   "file": "repeat/f3-b3.csv",
+   "sha256": "466366564ba369fcc54b16662b4d63136983b97ad5e9194e0c72dca3aaf0d346",
+   "bytes": 225007,
+   "rows": 2000
+  },
+  {
+   "file": "repeat/f4-b0.csv",
+   "sha256": "dfcea82d48731966dcdea8ca0fca2b6e05a655c8c56ce96bbd234d0d4482df64",
+   "bytes": 225830,
+   "rows": 2000
+  },
+  {
+   "file": "repeat/f4-b1.csv",
+   "sha256": "0c528e083e220fcd8c88fdc24fca9f1d50c2c71c2b38a5195fba9afd6af07f6c",
+   "bytes": 226214,
+   "rows": 2000
+  },
+  {
+   "file": "repeat/f4-b2.csv",
+   "sha256": "1c1e2dd5d5bd9506f9b2870f5bd89ee7c5505082c584e046cdf69a0c8435ab06",
+   "bytes": 226346,
+   "rows": 2000
+  },
+  {
+   "file": "repeat/f4-b3.csv",
+   "sha256": "b7ef930e30eca14541f0fa65a0331d6b3d6c8e684c37014c5fef905ca133ad24",
+   "bytes": 226466,
+   "rows": 2000
+  }
+ ],
+ "history": "protocol.json",
+ "environment": {
+  "python": "3.14.0",
+  "numpy": "2.3.5",
+  "os": "Windows",
+  "threads": 1
+ },
+ "commands": [
+  "python -B src/015/synthetic.py",
+  "python -B src/015/bind.py",
+  "python -B src/015/blind.py",
+  "python -B src/015/score.py",
+  "python -B src/015/primal.py",
+  "python -B src/015/dual.py",
+  "python -B src/015/tables.py",
+  "python -B src/015/release.py",
+  "python -B src/015/rebuild.py"
+ ]
+}
