@@ -1,0 +1,23 @@
+{
+  "files": {
+    "reports/026/checks.json": "e7a821d8847b1dd2d557857c35256a9a45eccc7d6cd22b2a757a8786d0cd3390",
+    "reports/026/decision.csv": "c5b06e24c4d401284e73937c947ea98049a7f54c15b9fbb4abec79fa2c2909bb",
+    "reports/026/diagnostics.csv": "fc4ce265af903412e766ca8887a0dd57cf323291c023498c188bba3ceff8180b",
+    "reports/026/FIELDS.md": "11a9be3b9ad1f292d4f80efe8acc182a8e5cc4dd361c0aeeed89e7f2195678fc",
+    "reports/026/inputs.json": "b7497ca6ff4741d7e41acd79365c64173883bab40f3422bd27ef7492773f5b3d",
+    "reports/026/protocol.json": "e5fafeb1abd1e1bcc5fe9dccc4ef4c57723fc5137dd0fd7b37bcb61b72651183",
+    "reports/026/REPORT.md": "a1538a4d85e2dc37d2a5ecbae1866cd936c28aa3015bb197f4ace1ad01be9bf6",
+    "reports/026/resources.json": "205c754ed51df814b9abba206f439eec62198f739d8dab50a6364e5c08ff327f",
+    "reports/026/summary.csv": "c712df832ac328790d6cf8d1d29d3baeed4a93a03a8ae0bc3eb9f82f4f9b8a9a",
+    "reports/026/TASK.md": "e56d000efaa18f46ecebf6f73a10c602f635e5a7c110102153a1feecbca35243",
+    "src/026/base.py": "d7a878d0210e0be189c80a404fabd0e832d6f2abe10ee4c1dfc234deb0e29cf9",
+    "src/026/independent.py": "be9a04577980afbcb913786bc08b3abed76850f7f60a7e217ccaf32a12065138",
+    "src/026/public.py": "2cfddad4628617d25afff87e0a971e52515e044dac660cbe6a8b552386c32297",
+    "src/026/release/verify.py": "15f0e7ee04d354ae26b498ca307bb8869735e69057cbb3001c9897f325447684",
+    "src/026/run.py": "46c4333a7d17cb3bdecc2e828355a34e4ea0f05a180d8226fe10c52c11b8decc",
+    "src/026/selection.py": "17b005aeee7be67e0000e6f74ba5cf94ad90b7714e21b54c89b22cc603a01b2e",
+    "src/026/stats.py": "991635bcb4febdbffa5c23ceeb44a6b85c22731a611314147f817a430ddd87e4",
+    "src/026/tokenizer_input.py": "027f540995224f7b5532df8d91c46101c3afdce4e5cacac1c2cfcd664f3c73a4",
+    "tests/026/synthetic.py": "7ee23b40749487c6e2aaccf56833f4c4b8076f07bb930a18d35c23b251a6f637"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "limits": {
+    "CNY": 0,
+    "CPU": 4,
+    "numeric_threads": 1,
+    "RAM_GiB": 8,
+    "disk_GiB": 2,
+    "http_bytes": 33554432,
+    "seconds": 10800,
+    "reserve": 900
+  },
+  "start": "2026-12-28T02:12:40.937880+08:00",
+  "first_input": "2026-12-28T02:19:27.862277+08:00",
+  "finished": "2026-12-28T02:20:59.583578+08:00",
+  "wall_through_computation_s": 498.64571319986135,
+  "formal_wall_s": 91.73658940009773,
+  "formal_cpu_s": 218.734375,
+  "formal_peak_working_bytes": 667815936,
+  "snapshot": "2026-12-28T02:22:48.122430+08:00",
+  "elapsed_snapshot_s": 607.1845656000078,
+  "directory_bytes_snapshot": 59155295,
+  "allocation": "Windows process affinity mask 85 (4 logical cores), Rayon tokenizer <=4, numerical libraries single-thread",
+  "Python": "3.14.0",
+  "numpy": "2.3.5",
+  "tokenizers": "0.22.1 installed",
+  "http_response_body_bytes": 7033139,
+  "attempts": 2,
+  "retries": 0,
+  "network_log": "inputs.json",
+  "fees_CNY": 0,
+  "notes": "Git sync separate. Working set for formal process only. Directory sum includes tokenizer, private tables and source but excludes Git and pre-existing read-only cache. No OS-wide packet or memory telemetry.",
+  "commands": [
+    "python -B src/026/tokenizer_input.py",
+    "python -B tests/026/synthetic.py",
+    "python -B tests/026/synthetic.py --local",
+    "python -B src/026/run.py freeze",
+    "python -B -u src/026/run.py execute",
+    "python -B src/026/public.py (NA incompatibility)",
+    "python -B src/026/release/verify.py"
+  ]
+}

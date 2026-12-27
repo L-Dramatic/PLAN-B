@@ -1,0 +1,230 @@
+{
+  "blocked": false,
+  "checks": [
+    {
+      "test": "HEAD",
+      "expected": "e19b2aa0857949006ea166c7b331084ba260b969",
+      "observed": "e19b2aa0857949006ea166c7b331084ba260b969",
+      "passed": true,
+      "evidence": "remote branch and latest receipt"
+    },
+    {
+      "test": "prior manifest",
+      "expected": "cfcfe22c4de0797504edfcf3f2d19c4985df26ec3c4e8b5430d16c6e67a5e256",
+      "observed": "cfcfe22c4de0797504edfcf3f2d19c4985df26ec3c4e8b5430d16c6e67a5e256",
+      "passed": true,
+      "evidence": "Git object and working bytes"
+    },
+    {
+      "test": "synthetic",
+      "expected": 28,
+      "observed": 28,
+      "passed": true,
+      "evidence": "including pinned tokenizer locally"
+    },
+    {
+      "test": "freeze before real",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "evidence": "private read ledger"
+    },
+    {
+      "test": "verified opens",
+      "expected": 702,
+      "observed": 702,
+      "passed": true,
+      "evidence": "scan, batch encode, independent stream x 234"
+    },
+    {
+      "test": "denominators",
+      "expected": [
+        239592,
+        14976,
+        11916,
+        10897,
+        139923,
+        99669,
+        10378
+      ],
+      "observed": [
+        239592,
+        14976,
+        11916,
+        10897,
+        139923,
+        99669,
+        10378
+      ],
+      "passed": true,
+      "evidence": "two parses"
+    },
+    {
+      "test": "author T",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "evidence": "physical row selection, JSON bytes and SHA-256"
+    },
+    {
+      "test": "author R42",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "evidence": "physical row selection, JSON bytes and SHA-256"
+    },
+    {
+      "test": "duplicate_pos",
+      "expected": 0,
+      "observed": 0,
+      "passed": true,
+      "evidence": "same question and label, output string"
+    },
+    {
+      "test": "duplicate_neg",
+      "expected": 0,
+      "observed": 0,
+      "passed": true,
+      "evidence": "same question and label, output string"
+    },
+    {
+      "test": "prompt lengths",
+      "expected": 10378,
+      "observed": 10378,
+      "passed": true,
+      "evidence": "batch versus single"
+    },
+    {
+      "test": "paired keys and chosen rows",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "evidence": "set and ordered equality for T and R42 on both sides of all mixed questions"
+    },
+    {
+      "test": "state slices",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "evidence": "explicit prefix, answer and EOS byte slices, both windows, keep_start"
+    },
+    {
+      "test": "grids and exact controls",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "evidence": "Cartesian counts equal, U/S/partial substitutions, repairs and start losses"
+    },
+    {
+      "test": "paired indices",
+      "expected": 10000,
+      "observed": 10000,
+      "passed": true,
+      "evidence": "per-draw little endian int64 SHA compared"
+    },
+    {
+      "test": "bootstrap tolerance",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "evidence": "max pp discrepancy"
+    },
+    {
+      "test": "stage",
+      "expected": 6,
+      "observed": 6,
+      "passed": true,
+      "evidence": "independent ordered checks with direct enumeration"
+    },
+    {
+      "test": "scientific lock unchanged",
+      "expected": {
+        "reports/026/TASK.md": "e56d000efaa18f46ecebf6f73a10c602f635e5a7c110102153a1feecbca35243",
+        "src/026/base.py": "d7a878d0210e0be189c80a404fabd0e832d6f2abe10ee4c1dfc234deb0e29cf9",
+        "src/026/independent.py": "be9a04577980afbcb913786bc08b3abed76850f7f60a7e217ccaf32a12065138",
+        "src/026/public.py": "2cfddad4628617d25afff87e0a971e52515e044dac660cbe6a8b552386c32297",
+        "src/026/run.py": "46c4333a7d17cb3bdecc2e828355a34e4ea0f05a180d8226fe10c52c11b8decc",
+        "src/026/selection.py": "17b005aeee7be67e0000e6f74ba5cf94ad90b7714e21b54c89b22cc603a01b2e",
+        "src/026/stats.py": "991635bcb4febdbffa5c23ceeb44a6b85c22731a611314147f817a430ddd87e4",
+        "src/026/tokenizer_input.py": "027f540995224f7b5532df8d91c46101c3afdce4e5cacac1c2cfcd664f3c73a4",
+        "tests/026/synthetic.py": "7ee23b40749487c6e2aaccf56833f4c4b8076f07bb930a18d35c23b251a6f637"
+      },
+      "observed": {
+        "reports/026/TASK.md": "e56d000efaa18f46ecebf6f73a10c602f635e5a7c110102153a1feecbca35243",
+        "src/026/base.py": "d7a878d0210e0be189c80a404fabd0e832d6f2abe10ee4c1dfc234deb0e29cf9",
+        "src/026/independent.py": "be9a04577980afbcb913786bc08b3abed76850f7f60a7e217ccaf32a12065138",
+        "src/026/public.py": "2cfddad4628617d25afff87e0a971e52515e044dac660cbe6a8b552386c32297",
+        "src/026/run.py": "46c4333a7d17cb3bdecc2e828355a34e4ea0f05a180d8226fe10c52c11b8decc",
+        "src/026/selection.py": "17b005aeee7be67e0000e6f74ba5cf94ad90b7714e21b54c89b22cc603a01b2e",
+        "src/026/stats.py": "991635bcb4febdbffa5c23ceeb44a6b85c22731a611314147f817a430ddd87e4",
+        "src/026/tokenizer_input.py": "027f540995224f7b5532df8d91c46101c3afdce4e5cacac1c2cfcd664f3c73a4",
+        "tests/026/synthetic.py": "7ee23b40749487c6e2aaccf56833f4c4b8076f07bb930a18d35c23b251a6f637"
+      },
+      "passed": true,
+      "evidence": "all original code and tests"
+    }
+  ],
+  "inputs": {
+    "rows": 239592,
+    "groups": 14976,
+    "questions": 11916,
+    "positive_questions": 10897,
+    "positive": 139923,
+    "negative": 99669,
+    "mixed": 10378,
+    "duplicate_pos": 0,
+    "duplicate_neg": 0
+  },
+  "author": {
+    "T": {
+      "rows": 10378,
+      "bytes": 85812154,
+      "sha256": "99c06475b301e4e97710009e37ddded7519b9cc596441ca9c62a35da6a9b2469",
+      "exact": true
+    },
+    "R42": {
+      "rows": 10378,
+      "bytes": 73546985,
+      "sha256": "44d5dbc1ab758f4af254b0d7840b5905164d0305322f2a8878d69d35720790fd",
+      "exact": true
+    }
+  },
+  "length_audit": {
+    "prompts": 10378,
+    "single_checked_questions": 502,
+    "single_checked_answers": 10291,
+    "boundary_answers": 57,
+    "all_candidates": 210906,
+    "duplicate_pos": 0,
+    "duplicate_neg": 0
+  },
+  "first_read": "2026-12-28T02:19:27.862277+08:00",
+  "finished": "2026-12-28T02:20:59.583578+08:00",
+  "independent": {
+    "point": 10.145785070717155,
+    "lower": 9.433611057437084,
+    "upper": 10.852562482375046,
+    "draw_error": 8.881784197001252e-15
+  },
+  "shared": [
+    "raw shard bytes and json parser",
+    "tokenizers 0.22.1 with same file, full batch lengths plus targeted independent singles",
+    "Python Random and NumPy PCG64 algorithms; different selection and aggregation implementations"
+  ],
+  "issues": [
+    {
+      "at": "2026-12-28T02:21:44+08:00",
+      "time_precision": "recorded at command completion to second",
+      "cause": "Frozen public checker converted suppressed 4096 direction cells to float. ValueError on NA.",
+      "preserved": "src/026/public.py and local traceback; analysis and decision unaffected",
+      "remedy": "Separate post-run release verifier checks total event and rate without requiring hidden directions. No change to frozen objects.",
+      "verifier_sha256": "15f0e7ee04d354ae26b498ca307bb8869735e69057cbb3001c9897f325447684",
+      "retest": "public synthetic checks and aggregate stage passed"
+    }
+  ],
+  "unverified": [
+    "historical runtime and actual training",
+    "generalization, semantics, gradients and performance",
+    "raw data reconstruction from public aggregates"
+  ]
+}
