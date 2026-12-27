@@ -1,0 +1,96 @@
+{
+  "execution_ok": true,
+  "protocol_sha": "ccdc06b51ca16411ade1a1bbf3ef3ea212f0c20301b0ee247c2e42c957e6edf3",
+  "times": {
+    "freeze": "2026-12-28T06:47:28.546732+08:00",
+    "first": "2026-12-28T06:47:32.671497+08:00",
+    "predictions": "2026-12-28T06:47:32.827828+08:00",
+    "open_edges": "2026-12-28T06:47:36.197551+08:00",
+    "anchor": "2026-12-28T06:47:36.365051+08:00"
+  },
+  "python": "3.14.0",
+  "old_git_entries": 20,
+  "old_frozen_entries": 12,
+  "locks_checked": true,
+  "old": {
+    "previous_first": 3,
+    "only_gain": 40,
+    "only_loss": 40,
+    "both": 68,
+    "neither": 12,
+    "both_up": 26,
+    "both_down": 29,
+    "both_flat": 13,
+    "exact_sums": true,
+    "nine_cells": true,
+    "length_restored": true
+  },
+  "blind_equality": true,
+  "groups": 160,
+  "positions": 1161,
+  "records": 4644,
+  "edges": 1777,
+  "rational_margins_and_credit_checks": 8885,
+  "flip_equivalence": 1777,
+  "arms": {
+    "A": {
+      "mean": "995461721/1773657600",
+      "ties": 0
+    },
+    "G": {
+      "mean": "17035560323/37246809600",
+      "ties": 0
+    },
+    "C": {
+      "mean": "53754139/91291200",
+      "ties": 0
+    },
+    "D": {
+      "mean": "22544824949/37246809600",
+      "ties": 0
+    },
+    "B": {
+      "mean": "3571836449/6207801600",
+      "ties": 0
+    }
+  },
+  "zero_denominator": 0,
+  "max_SE_bound_error_pp": 8.881784197001252e-16,
+  "verified": "Two implementations, same locked cache. No re-tokenization, model or external data.",
+  "CNY": 0,
+  "model_calls": 0,
+  "download_bytes": 0,
+  "GPU": 0,
+  "stages": [
+    {
+      "stage": "freeze",
+      "at": "2026-12-28T06:47:28.553155+08:00",
+      "elapsed_s": 294.88361290004104,
+      "CPU_s": 0.0625,
+      "cores": 4,
+      "peak_WS": 24338432,
+      "peak_commit": 15400960,
+      "bytes": 56370
+    },
+    {
+      "stage": "blind",
+      "at": "2026-12-28T06:47:32.864326+08:00",
+      "elapsed_s": 299.19471090007573,
+      "CPU_s": 0.203125,
+      "cores": 4,
+      "peak_WS": 33304576,
+      "peak_commit": 24309760,
+      "bytes": 1761908
+    },
+    {
+      "stage": "score",
+      "at": "2026-12-28T06:47:36.529395+08:00",
+      "elapsed_s": 302.85961879999377,
+      "CPU_s": 0.40625,
+      "cores": 4,
+      "peak_WS": 41299968,
+      "peak_commit": 32817152,
+      "bytes": 3587637
+    }
+  ]
+}
