@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-28T03:13:03.332214+08:00",
+  "base": "a7a34475f552afe6a868bc0f3b5b3f11e1a9b6d7",
+  "prior": "2910e1447d1184b177a50aedb858b3094cd1f882",
+  "task": "TASK.md v1.0 sections 1-8 binding",
+  "prior_manifest": "df8e5be71b32e13ba9071f590fca513ee18b3f13a41284e2aa339489365009e9",
+  "prior_inputs": "b7497ca6ff4741d7e41acd79365c64173883bab40f3422bd27ef7492773f5b3d",
+  "inputs": "211f674dff2e4ca33f7ee2771ac086c84d92d2a49c0bc692e8f992fbaf2ed200",
+  "frozen": {
+    "reports/027/TASK.md": "2a42de85964bc046b4802476306629d73fa2c1e101b88a0d06508a8c0a6fe44a",
+    "src/027/analyse.py": "0fb57b72e21ca11f0b4373a1fbafcb15b0e521fb31eec96c96c45c3579082bcf",
+    "src/027/base.py": "38d16bed1068fe4dcca18997e44bf3edbe24a7f84171e1584cc3fcaf73c5408e",
+    "src/027/independent.py": "2a716737f8fdd66d3936c90fece410204bdc71fb32269e041cfc0ff44fd3e218",
+    "src/027/markers.py": "aaff52b7ddef98269d0bbf89d87b7812d728d816a3ca45368a242015ac5426f0",
+    "src/027/public.py": "5e723cdbcd5d26fedd199cd782c5751e62b05b6d723ac2ee29bfb9da51cd2c0a",
+    "src/027/run.py": "5e2cdbe5bd313b1393c76d788f52c750664f504427aa018fdeae8f169c6375de",
+    "tests/027/synthetic.py": "f7037bbffb6ec791bbf8df46302ed888bd849de93f53c2c6b5d15b2bb7328b83"
+  },
+  "synthetic": "64 synthetic PASS",
+  "python": "3.14.0",
+  "numpy": "2.3.5",
+  "tokenizers": "0.22.1",
+  "hypothesis": "Does teacher ranking increase all-box removal in the clean negative pool?",
+  "seed": null,
+  "order": "numeric step then line from 1; question_key or input UTF-8 ascending. Physical rows. First non-null finite teacher mean descending then step,line ascending. Fixed top positive.",
+  "N": 10378,
+  "selection": "C excludes response_length == 3072 or standalone last 256 with <=124 distinct 8-grams. T_C vs exact U_C. Empty uses original first for both. Singletons kept.",
+  "markers": "TASK section 4. Conditional EOS. R = J[len(P):]. Main prefix 2048. V excludes prompt. Drop one trailing EOS per segment. Escaped balanced nonempty boxed. Last by position. parsed_answer trimmed string vs last raw trimmed interior only. No regrading.",
+  "metric": "Y=B*(1-Vb). d=teacher Y - pool fraction. delta=100 sum(d)/N. SE=100 sqrt((sum(d^2)-sum(d)^2/N)/(N*(N-1))). 1.96 sensitivity interval.",
+  "diagnostics": "Section 6 all. Negative prefix mismatch in C or fallback zeroes gap. 1024 excludes p>=1024. Boxed subpool of C, empty gives zero. Short means standalone <256. Switch diagnostics on changed questions only. Inverse empirical CDF p25/50/75/90.",
+  "stop": [
+    "execution or checks fail",
+    "upper <2 then delta <2 pp",
+    "lower or match or boxed <=0",
+    "100 J0/N <1",
+    "input signal only"
+  ],
+  "check": "full dual parsing and batch vs single, candidate weights and two-pass variance, 1e-8 pp. No threshold changes.",
+  "budget": {
+    "cpu": 4,
+    "threads": 1,
+    "memory_GiB": 8,
+    "new_GiB": 2,
+    "seconds": 10800,
+    "reserve": 900,
+    "expense": 0,
+    "network": "project Git only"
+  },
+  "release": "Original implementation and reviewed aggregates only. No held-out, model or student data."
+}

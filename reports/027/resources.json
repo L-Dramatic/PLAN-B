@@ -1,0 +1,19 @@
+{
+  "cpu": "local Windows affinity 85, 4 logical processors, 3 workers plus parent, numerical libraries single threaded",
+  "start_BJ": "2026-12-28T03:05:01.9905427+08:00",
+  "real_read": "2026-12-28T03:13:03.529248+08:00",
+  "replay_finished": "2026-12-28T03:20:37.429246+08:00",
+  "through_replay_s": 935.4387129999232,
+  "through_review_before_git_s": 1092.1640057000332,
+  "replay_cpu_seconds_sampled": 1297.328125,
+  "peak_working_sets_sum_bytes": 1726386176,
+  "round_directory_bytes_before_release": 221184483,
+  "expense_CNY": 0,
+  "external_data_bytes": 0,
+  "installations": 0,
+  "GPU": false,
+  "training": false,
+  "model_calls": 0,
+  "limits": "10800 s including 900 s reserve, 8 GiB RAM, 2 GiB new disk, zero external traffic except PLAN-B Git",
+  "limits_of_measurement": "Sum of sampled per-process working set peaks and process CPU times through replay. Files before publication, excludes temporary Git copies, repository metadata, system caches and unrelated processes. Git synchronization not metered."
+}
