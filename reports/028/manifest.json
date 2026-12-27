@@ -1,0 +1,21 @@
+{
+  "files": {
+    "reports/028/checks.json": "255c4876064c8df0f49a2610c7bb880b6287db562022435d54c2d2178d2bc7cb",
+    "reports/028/decision.csv": "a9e4778a7dceaa81929ec088b078e1cb1c87e8b7243bab7ab7d18775c045b028",
+    "reports/028/diagnostics.csv": "6e66b42fa927942d9479e8de226abc7b132da47b8d528ee9e40c6272974c566a",
+    "reports/028/FIELDS.md": "8939012ed66f374928724277d6a606cb453676a58517efbe44272dbb1f7e17cf",
+    "reports/028/inputs.json": "3725cb1f0eb9b311ec150280b3e8c54b6890f2df2283f7832044b7fc67a88bde",
+    "reports/028/protocol.json": "80d9edd65f394f40967d0b97e560bc70c97344d96c66526ed029c06e205d2184",
+    "reports/028/REPORT.md": "9aed70da2ef248b3f7d5425946264bae6d8af06963282257700cb8e95e83c742",
+    "reports/028/resources.json": "ffde71d55adc13204d3e258541791a367ef5b8d8b7f6400f41e5d5f5aabb962e",
+    "reports/028/summary.csv": "285ce04b634ff4b09873ddd92a09e607ee83b38559d9056a476f2271ecee3f1f",
+    "reports/028/TASK.md": "c9981cc6e99c7a07c13dbe26a26b9acefb12ceb418e61da489b5d14589a76df8",
+    "src/028/acquire.py": "d2898490c0e3cd8be56076ca4674db125c0df6ffefba7da847eb1e2cc4303125",
+    "src/028/align.py": "20847d7926ef3ae4dfc4fbeb58451e5a41dff22387705800946dfa229b604524",
+    "src/028/choose.py": "99090a7c19be9b75b58bcc9f99a8ff776cd024a53f8f7f342063cacaef54ae22",
+    "src/028/measure.py": "31eb3728362f9cbf70d024fd7a760c327da9c944c7a4b359f57ecda36f5a5e53",
+    "src/028/public.py": "f2455d472731bfadeb6de92a68f82445aa8faed83f751ffbec39fa21d73268de",
+    "src/028/run.py": "86f970d5f9a8a43a33011d758d9428c85bbc8e970abe4a461ec7911bca8a1f5c",
+    "tests/028/synthetic.py": "5288c3c872c2bf4eb0434b053c9996d8b9f9b02b780bbe708d67b8d945cc7e65"
+  }
+}

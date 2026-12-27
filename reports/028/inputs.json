@@ -1,0 +1,62 @@
+{
+  "prefix": "https://huggingface.co/datasets/allenai/reward-bench-2-results/resolve/",
+  "revision": "eb671551fe76ba6d1323fc169d4bb93b73688e65",
+  "files": {
+    "L": {
+      "path": "eval-set-scores/Skywork/Skywork-Reward-V2-Llama-3.1-8B.json",
+      "sha256": "c93e6d7d064c47d2236f474d2f7733dac2716485d64c19f193b2d2b0fdd5e14a",
+      "cache": false,
+      "attempts": [
+        {
+          "revision": "eb671551fe76ba6d1323fc169d4bb93b73688e65",
+          "http": [
+            302,
+            200
+          ],
+          "bytes": 16355068,
+          "actual": "c93e6d7d064c47d2236f474d2f7733dac2716485d64c19f193b2d2b0fdd5e14a"
+        }
+      ],
+      "verified": true,
+      "size": 16353802
+    },
+    "Q": {
+      "path": "eval-set-scores/Skywork/Skywork-Reward-V2-Qwen3-8B.json",
+      "sha256": "0f8921f28f04e4449ec85f1e528dd9b326b211f8a87e3894833d8ba24d6ec574",
+      "cache": false,
+      "attempts": [
+        {
+          "revision": "eb671551fe76ba6d1323fc169d4bb93b73688e65",
+          "http": [
+            302,
+            200
+          ],
+          "bytes": 15985201,
+          "actual": "0f8921f28f04e4449ec85f1e528dd9b326b211f8a87e3894833d8ba24d6ec574"
+        }
+      ],
+      "verified": true,
+      "size": 15983955
+    },
+    "W": {
+      "path": "eval-set-scores/Qwen/WorldPM-72B.json",
+      "sha256": "38e513df9eacd89074653cba25e792ab2dcd38dd5251ee2f0ce80873f2d3dd48",
+      "cache": false,
+      "attempts": [
+        {
+          "revision": "eb671551fe76ba6d1323fc169d4bb93b73688e65",
+          "http": [
+            302,
+            200
+          ],
+          "bytes": 16416204,
+          "actual": "38e513df9eacd89074653cba25e792ab2dcd38dd5251ee2f0ce80873f2d3dd48"
+        }
+      ],
+      "verified": true,
+      "size": 16415020
+    }
+  },
+  "body_bytes": 48756473,
+  "cap": 134217728
+}

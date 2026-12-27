@@ -1,0 +1,47 @@
+{
+  "at": "2026-12-28T04:12:57.383860+08:00",
+  "base": "baafae0bf2d3a056ff5952d9a739eb070a635150",
+  "synthetic": "54 synthetic PASS",
+  "previous_lock": "8397aac65c65e16493d539a016a444db306638cec9804f3e41c50d1788e8b700",
+  "compatibility": "Initial exact alignment failed before ensemble selection. Text-only diagnosis. Remove uniform empty reasoning wrapper in Q, terminal marker pair in W. Validate repeated export indices, use full partition, prompt and ordered reply content. No score-based matching.",
+  "python": "3.14.0",
+  "numpy": "2.3.5",
+  "frozen": {
+    "reports/028/TASK.md": "c9981cc6e99c7a07c13dbe26a26b9acefb12ceb418e61da489b5d14589a76df8",
+    "reports/028/inputs.json": "3725cb1f0eb9b311ec150280b3e8c54b6890f2df2283f7832044b7fc67a88bde",
+    "src/028/acquire.py": "d2898490c0e3cd8be56076ca4674db125c0df6ffefba7da847eb1e2cc4303125",
+    "src/028/align.py": "20847d7926ef3ae4dfc4fbeb58451e5a41dff22387705800946dfa229b604524",
+    "src/028/choose.py": "99090a7c19be9b75b58bcc9f99a8ff776cd024a53f8f7f342063cacaef54ae22",
+    "src/028/measure.py": "31eb3728362f9cbf70d024fd7a760c327da9c944c7a4b359f57ecda36f5a5e53",
+    "src/028/public.py": "f2455d472731bfadeb6de92a68f82445aa8faed83f751ffbec39fa21d73268de",
+    "src/028/run.py": "86f970d5f9a8a43a33011d758d9428c85bbc8e970abe4a461ec7911bca8a1f5c",
+    "tests/028/synthetic.py": "5288c3c872c2bf4eb0434b053c9996d8b9f9b02b780bbe708d67b8d945cc7e65"
+  },
+  "task": "TASK.md v1.0 sections 1-6 binding, all criteria fixed",
+  "question": "Does removing dominated answers from the normalization reference only improve mean target credit?",
+  "order": "Five partitions N=1763. Align exact role contents and ID per TASK. L order except Ties. Verify official 15 sums and per-row results before blind selection. No Ties labels or scores evaluated.",
+  "seed": 28028,
+  "shuffle": "one Python Random stream, new [0,1,2,3] per question. Same order across columns. Separate blind verification uses all rows in reversed order, no RNG. Both sets locked before scoring.",
+  "numeric": "Decimal 72 and 100 digits. Exact raw sums, dominance and credit. Max deficit <=1e-24 ties. Dominance by one rival, >= all and > some. Both choose only undominated items. Column-centered sample sd plus 0.0001 on A vs F. Borda midrank. Global unlabeled 7052 rows.",
+  "diagnostic": "Per question any changed winner set from omitting one dominated reference, max absolute target credit change, max symmetric difference. epsilon=0 and LQ only. No other variants.",
+  "metric": "F minus A, equal question. U=sum positive and H_minus=sum negative magnitudes, each times 100/N. SE=100/N sqrt(G/(G-1) sum (D_g-n_g mean)^2). Group by identical user prompts across partitions. CI +/-1.96 SE, include question-level paired alternative. Exact totals. Tolerance 1e-8 pp.",
+  "stop": [
+    "execution or invariant failure",
+    "U<1",
+    "delta<1 or low<=0",
+    "positive partitions<3 or no strict lead over all six",
+    "review only"
+  ],
+  "budget": {
+    "logical": 4,
+    "threads": 1,
+    "seconds": 10800,
+    "reserve": 900,
+    "ram_GiB": 8,
+    "disk_GiB": 2,
+    "external_MiB": 128,
+    "attempts_per_file": 2,
+    "cost": 0
+  },
+  "release": "Only original code, task, synthetic tests and non-reconstructive aggregates."
+}

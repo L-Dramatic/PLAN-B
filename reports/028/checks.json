@@ -1,0 +1,114 @@
+{
+  "execution_ok": true,
+  "baseline": "baafae0bf2d3a056ff5952d9a739eb070a635150",
+  "previous_manifest": "78855245b952d40e74c05652bbcf7c02951300c9d9ff038997998890a4030bab",
+  "initial": {
+    "freeze": "2026-12-28T04:11:12.657028+08:00",
+    "first_decode": "2026-12-28T04:11:12.882575+08:00",
+    "protocol": "8397aac65c65e16493d539a016a444db306638cec9804f3e41c50d1788e8b700",
+    "synthetic": 51,
+    "failed": "Exact content check, before anchors and any ensemble. Empty Q wrapper and W terminal suffix. No methods or thresholds changed. Initial files and diff retained privately."
+  },
+  "refreeze": {
+    "at": "2026-12-28T04:12:57.383860+08:00",
+    "protocol": "80d9edd65f394f40967d0b97e560bc70c97344d96c66526ed029c06e205d2184",
+    "synthetic": 54,
+    "first_decode": "2026-12-28T04:12:57.692164+08:00"
+  },
+  "hashes_verified": 3,
+  "rows_per_file": 1865,
+  "Ties_excluded_per_file": 102,
+  "num_correct_all_one": true,
+  "alignment": {
+    "at": "2026-12-28T04:12:58.718885+08:00",
+    "id_pattern": [
+      "export_index_with_repeats",
+      "export_index_with_repeats",
+      "export_index_with_repeats"
+    ],
+    "duplicate_ids": [
+      40,
+      40,
+      40
+    ],
+    "templates": [
+      {
+        "llama": 1763
+      },
+      {
+        "im": 1763
+      },
+      {
+        "im": 1763
+      }
+    ],
+    "clusters": 1762,
+    "max_size": 2,
+    "duplicate_records": 0,
+    "same_answers": 4,
+    "questions_with_duplicates": 4,
+    "anchor": {
+      "Factuality": [
+        "402",
+        "759/2",
+        "336"
+      ],
+      "Focus": [
+        "487",
+        "477",
+        "454"
+      ],
+      "Math": [
+        "142",
+        "141",
+        "120"
+      ],
+      "Precise IF": [
+        "106",
+        "80",
+        "50"
+      ],
+      "Safety": [
+        "435",
+        "423",
+        "384"
+      ]
+    },
+    "unique_full_keys": 1763,
+    "nonmatching_export_ids": 10,
+    "templates_normalized_by_text_only": true,
+    "repeated_ids_checked": true,
+    "omitted_non_ties": 0
+  },
+  "anchors_checked": 15,
+  "results_checked": 5289,
+  "anchor_tolerance": 1e-08,
+  "winner_lock": "2026-12-28T04:13:03.327732+08:00",
+  "scoring": "2026-12-28T04:13:03.446795+08:00",
+  "post_lock": {
+    "rows": 1763,
+    "dominance_edges_checked": 1763,
+    "positive": 35,
+    "negative": 26,
+    "flips": 69
+  },
+  "checks": {
+    "perm_count": 42312,
+    "perm_failures": 0,
+    "full_A_mismatches": 0,
+    "mean_only_flips": 0,
+    "dominated_target_points": 0,
+    "eligible_mismatches": 0,
+    "winner_mismatches": 0,
+    "exact_credit_mismatches": 0,
+    "independent_comparisons": 54,
+    "max_abs_error": 3.552713678800501e-15,
+    "pp_tolerance": 1e-08,
+    "observed_global_sd_difference_lt": "1e-50",
+    "main_near_ties": 0,
+    "zero_epsilon_near_ties": 1
+  },
+  "shared": "Same source files, decimal parser and template rules. Fresh reads, separate alignment lookups, pairwise differences and variance identity, independent scoring and decision.",
+  "public": "Aggregate reproduction only. No row-level details, template examples or mappings.",
+  "local": "Initial freeze, failing run, patch, input bytes, join and permutation, blind matrices, both winner sets, locks, credit, counterexamples, logs and summaries retained."
+}

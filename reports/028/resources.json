@@ -1,0 +1,30 @@
+{
+  "start_BJ": "2026-12-28T04:05:35.0811850+08:00",
+  "through_formal_checks_s": 450.1410232000053,
+  "measured_at_preparation_s": 517.8265619999729,
+  "replay_cpu_s": 7.6875,
+  "cpu": "Local Windows CPU affinity 85, one numerical thread",
+  "max_logical": 4,
+  "initial_process_peak_bytes": 127975424,
+  "formal_process_peak_bytes": 210853888,
+  "round_bytes_before_report": 100881862,
+  "response_body_bytes": 48756473,
+  "budget": {
+    "logical": 4,
+    "threads": 1,
+    "seconds": 10800,
+    "reserve": 900,
+    "ram_GiB": 8,
+    "disk_GiB": 2,
+    "external_MiB": 128,
+    "attempts_per_file": 2,
+    "cost": 0
+  },
+  "cost_CNY": 0,
+  "weights": 0,
+  "model_calls": 0,
+  "training": false,
+  "GPU": false,
+  "installed_packages": 0,
+  "measurement": "Wall from preflight. Working set peaks per replay process. Directory bytes exclude temporary Git verification copies, Git metadata and OS caches. Network total includes redirects and excludes repository Git."
+}

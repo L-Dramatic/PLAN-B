@@ -1,0 +1,7 @@
+subset,front2,target_dominated,winner_change,changed_flat,unique_swap,tie_involved,tie_only_nested,ties_A,near_A,ties_F,near_F,ties_zeroA,near_zeroA,ties_zeroF,near_zeroF,ties_LQA,near_LQA,ties_LQF,near_LQF,ties_global,near_global,zero_changed_A,zero_tie_status_A,zero_changed_F,zero_tie_status_F,zero_flips,LQ_flips,can_remove,any_flip,any_score_change,sum_max_abs_credit,max_abs_credit,max_changed_members,front1,front3,front4
+all,375,73,69,8,69,0,0,1,0,1,0,1,0,2,1,0,0,0,0,0,0,0,0,1,1,70,48,1733,50,42,42,1,2,1232,126,30
+Factuality,147,NA,27,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,280,38,10
+Focus,53,NA,4,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,433,9,0
+Math,59,NA,12,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,101,20,3
+Precise IF,60,NA,16,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,50,36,14
+Safety,56,NA,10,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,368,23,3
