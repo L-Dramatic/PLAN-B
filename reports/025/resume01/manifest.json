@@ -1,0 +1,22 @@
+{
+  "summary.csv": {
+    "sha256": "fe61cf4ed51bfc61e8daa25aa7c98cfe87a8603641bdf6b11671712a04d6a270",
+    "rows": 5,
+    "bytes": 2392
+  },
+  "intervals.csv": {
+    "sha256": "d6e089c910f4433595890d2eacba8481778620d6d7d5e2dfb2d67df12e482e1a",
+    "rows": 20,
+    "bytes": 1523
+  },
+  "decision.csv": {
+    "sha256": "73a45d3dcccdaf2eec6b832874d769b2791ba39939a456347384802803c5374b",
+    "rows": 1,
+    "bytes": 177
+  },
+  "diagnostics.csv": {
+    "sha256": "45f4c94427e9a18ff9fdc801f6d8eaf95fe972ca196ad70640fe1da3333969cf",
+    "rows": 35,
+    "bytes": 2264
+  }
+}

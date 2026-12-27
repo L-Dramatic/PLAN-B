@@ -1,0 +1,186 @@
+{
+  "checks": [
+    {
+      "test": "original delivery",
+      "expected": 16,
+      "observed": 16,
+      "pass_check": true,
+      "evidence": "Git blob and working copy"
+    },
+    {
+      "test": "original freeze",
+      "expected": 7,
+      "observed": 7,
+      "pass_check": true,
+      "evidence": "verify_stop"
+    },
+    {
+      "test": "old stage preserved",
+      "expected": 1,
+      "observed": 1,
+      "pass_check": true,
+      "evidence": "verify_stop"
+    },
+    {
+      "test": "synthetic tests",
+      "expected": 25,
+      "observed": 25,
+      "pass_check": true,
+      "evidence": "protocol.json"
+    },
+    {
+      "test": "before cache",
+      "expected": true,
+      "observed": true,
+      "pass_check": true,
+      "evidence": "inputs.json"
+    },
+    {
+      "test": "cache_verified",
+      "expected": 11,
+      "observed": 11,
+      "pass_check": true,
+      "evidence": "inputs.json"
+    },
+    {
+      "test": "import_verified",
+      "expected": 7,
+      "observed": 7,
+      "pass_check": true,
+      "evidence": "inputs.json"
+    },
+    {
+      "test": "network and child process events in real computation",
+      "expected": [],
+      "observed": [],
+      "pass_check": true,
+      "evidence": "Python audit hook only"
+    },
+    {
+      "test": "rows / students / groups / repeats",
+      "expected": 84416,
+      "observed": 84416,
+      "pass_check": true,
+      "evidence": "private columns"
+    },
+    {
+      "test": "unique task count",
+      "expected": 1319,
+      "observed": 1319,
+      "pass_check": true,
+      "evidence": "two ID alignment methods"
+    },
+    {
+      "test": "rows before multiplicity compression",
+      "expected": 1319,
+      "observed": 1319,
+      "pass_check": true,
+      "evidence": "private sufficient statistics"
+    },
+    {
+      "test": "independent resampled indices",
+      "expected": 10000,
+      "observed": 10000,
+      "pass_check": true,
+      "evidence": "exact comparison plus per-draw digest"
+    },
+    {
+      "test": "interior roots",
+      "expected": {
+        "0": 40000
+      },
+      "observed": {
+        "0": 40000
+      },
+      "pass_check": true,
+      "evidence": "all refits"
+    },
+    {
+      "test": "author_error",
+      "expected": "<= 1e-10",
+      "observed": 1.1102230246251565e-16,
+      "pass_check": true,
+      "evidence": "raw and independent verifier"
+    },
+    {
+      "test": "max_balance_main",
+      "expected": "<= 1e-10",
+      "observed": 2.758134046316689e-15,
+      "pass_check": true,
+      "evidence": "raw and independent verifier"
+    },
+    {
+      "test": "max_balance_error",
+      "expected": "<= 1e-10",
+      "observed": 1.9996471835795997e-14,
+      "pass_check": true,
+      "evidence": "raw and independent verifier"
+    },
+    {
+      "test": "max_draw_difference",
+      "expected": "<= 1e-08",
+      "observed": 4.587441537751147e-13,
+      "pass_check": true,
+      "evidence": "raw and independent verifier"
+    },
+    {
+      "test": "correct",
+      "expected": [
+        139,
+        433,
+        329,
+        -9
+      ],
+      "observed": [
+        139,
+        433,
+        329,
+        -9
+      ],
+      "pass_check": true,
+      "evidence": "summary.csv"
+    },
+    {
+      "test": "covered",
+      "expected": [
+        10,
+        24,
+        2,
+        -4
+      ],
+      "observed": [
+        10,
+        24,
+        2,
+        -4
+      ],
+      "pass_check": true,
+      "evidence": "summary.csv"
+    },
+    {
+      "test": "private separate clean copy",
+      "expected": true,
+      "observed": true,
+      "pass_check": true,
+      "evidence": "offline original stop + private full reconstruction"
+    },
+    {
+      "test": "stage agreement",
+      "expected": 3,
+      "observed": 3,
+      "pass_check": true,
+      "evidence": "independent root, endpoints and order statistics"
+    }
+  ],
+  "release": "Restricted to aggregates by researcher. Public checks cannot refit.",
+  "full_reconstruction": "private only",
+  "limitations": [
+    "No external training logs, no training reruns, no causal interpretation",
+    "No machine-wide IO or packet tracing"
+  ],
+  "exceptions": [
+    "Package initially absent then provided. No experimental access until after lock.",
+    "Preflight regex matched size cells. Limited to dotted filenames before comparison. No old digest mismatch.",
+    "Original HTTP 503 and 403 stop preserved. No resume input or numerical conflicts."
+  ]
+}

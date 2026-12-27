@@ -1,0 +1,50 @@
+{
+  "start": "2026-12-28T00:15:55+08:00",
+  "clock": "monotonic, conservative anchor from first status second against monotonic observation 19 s later; no deductions",
+  "previous_seconds": 400.162853,
+  "between_attempts_s": 2384.837147,
+  "previous_http_bytes": 619503,
+  "new_http_requests_in_reader": 0,
+  "scope": "Reader is local only. Python socket and child process audit in compute and rebuild. Project Git separate. No system-wide metering.",
+  "package_bytes": 36667,
+  "member_bytes": 35469,
+  "cache_unique_bytes": 618755,
+  "elapsed_to_snapshot_s": 555.8100509999786,
+  "total_to_snapshot_s": 955.9729039999786,
+  "snapshot": "2026-12-28T00:25:10.807139+08:00",
+  "fee_CNY": 0,
+  "limits": "4 logical CPUs (affinity mask 85), single thread OPENBLAS, OMP, MKL. 8 GiB RAM, 1 GiB round disk, 10399 s resume.",
+  "platform": "Windows, Python 3.14.0, NumPy 2.3.5",
+  "round_directory_bytes": 6937391,
+  "timing_limits": "Peak per process, no combined OS peak or developer CPU total. Disk snapshot of four 025 directories excluding Git and external attachment.",
+  "stages": [
+    {
+      "name": "test",
+      "seconds": 9.835126100108027,
+      "peak_working_bytes": 386072576,
+      "cpu_s": 9.890625,
+      "at": "2026-12-28T00:22:38.118976+08:00"
+    },
+    {
+      "name": "real",
+      "seconds": 8.54000849998556,
+      "peak_working_bytes": 379699200,
+      "cpu_s": 8.5625,
+      "at": "2026-12-28T00:23:03.603122+08:00"
+    },
+    {
+      "name": "private",
+      "seconds": 1.210048400098458,
+      "peak_working_bytes": 97124352,
+      "cpu_s": 1.40625,
+      "at": "2026-12-28T00:23:11.554109+08:00"
+    },
+    {
+      "name": "clean_private",
+      "seconds": 1.235462399898097,
+      "peak_working_bytes": 96940032,
+      "cpu_s": 1.359375,
+      "at": "2026-12-28T00:23:59.470626+08:00"
+    }
+  ]
+}

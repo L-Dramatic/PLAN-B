@@ -1,0 +1,174 @@
+{
+  "freeze": "69e3260da2fa19299e34e8b35afeb7ff4a099172f9765943cc6a4e602a5d4426",
+  "revision": "2bd66456403a55e5d8b2ea4e18717fd064142aaa",
+  "source": "11 previous verified files and 7 separately supplied originals",
+  "import_method": "in-memory only, exact names, stored, CRC, size and SHA verified",
+  "events": [
+    {
+      "action": "cache_verified",
+      "file": "docs/RESULTS.md",
+      "time": "2026-12-28T00:22:55.071626+08:00",
+      "seconds": 420.0747744999826,
+      "size": 3347,
+      "sha256": "f54edfecbb66e92664d34a5c618f911ec59e1ba337d3492caeb582a35996b826",
+      "blob": "bb51917b45ac419a914629ca83b9e7c5ed47514e"
+    },
+    {
+      "action": "cache_verified",
+      "file": "evidence/registry.json",
+      "time": "2026-12-28T00:22:55.075052+08:00",
+      "seconds": 420.0780752999708,
+      "size": 603652,
+      "sha256": "d432862a8c7d73ab66da6ee7bbcda2eba550b03161dfc40f8da2fd2bd50e52fa",
+      "blob": "c95ad6bfe6acdf5220f26e0fea276b7b34527ddf"
+    },
+    {
+      "action": "cache_verified",
+      "file": "configs/math/t1/gemma-2-2b/sft_random.yaml",
+      "time": "2026-12-28T00:22:55.076788+08:00",
+      "seconds": 420.0797969000414,
+      "size": 817,
+      "sha256": "47e852be9401e5d1694785f78b878301be9d1979088fb8d5be8af0cbeecf1353",
+      "blob": "6cbc062e26d8a49a8511c8ac85167058aa10acdd"
+    },
+    {
+      "action": "cache_verified",
+      "file": "configs/math/t1/gemma-2-2b/sft_top1_shuffled.yaml",
+      "time": "2026-12-28T00:22:55.078114+08:00",
+      "seconds": 420.0811299001798,
+      "size": 772,
+      "sha256": "8c9a0c17fd2a45d19a470db93542367c0eff102fd720b1836200c7f780cfb05a",
+      "blob": "c71e562f5b4b9cbf39e8d1871a49c3df10365cdc"
+    },
+    {
+      "action": "cache_verified",
+      "file": "configs/math/t1/lfm2.5-1.2b/sft_random.yaml",
+      "time": "2026-12-28T00:22:55.079368+08:00",
+      "seconds": 420.08238430018537,
+      "size": 827,
+      "sha256": "e23ed1634187e41fdd598f7139e355df576106aa067f0dff399ecf5269930cff",
+      "blob": "fbeb164be8bb4b5f3dbeec131c3a4c0b6f60d4d6"
+    },
+    {
+      "action": "cache_verified",
+      "file": "configs/math/t1/lfm2.5-1.2b/sft_top1_shuffled.yaml",
+      "time": "2026-12-28T00:22:55.080677+08:00",
+      "seconds": 420.083684500074,
+      "size": 784,
+      "sha256": "eb8d1072fd719e2057b96ed930b11a344ec99a6c9550bea65d737230b5e9793c",
+      "blob": "5657418a6d64ca97fd2d94237e44ee3bd44b63dd"
+    },
+    {
+      "action": "cache_verified",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_random.yaml",
+      "time": "2026-12-28T00:22:55.082020+08:00",
+      "seconds": 420.08512760000303,
+      "size": 816,
+      "sha256": "247aa770a308c05156410d337cf1be5dce4df8bbb3690ea7dbd9fea80a00012b",
+      "blob": "09b03a8ab3923856a73e70c5efd197b9f24bf20c"
+    },
+    {
+      "action": "cache_verified",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_top1_shuffled.yaml",
+      "time": "2026-12-28T00:22:55.083804+08:00",
+      "seconds": 420.0868102000095,
+      "size": 773,
+      "sha256": "cb6a8e0a2392e9c17fa1c5660dceda521e54a82f8725e93eacca02641c0d6684",
+      "blob": "ca97f15907ab351f3a5f92f5e41df9aca0fff365"
+    },
+    {
+      "action": "cache_verified",
+      "file": "configs/math/t1/smollm3-3b/sft_random.yaml",
+      "time": "2026-12-28T00:22:55.085140+08:00",
+      "seconds": 420.0881760001648,
+      "size": 835,
+      "sha256": "1f121991f4197b2973b52d052ab03edd26f64ad7691c27dde086a1e6949faf84",
+      "blob": "266c9becc6a227fb641f8f6a68082270cec084b5"
+    },
+    {
+      "action": "cache_verified",
+      "file": "configs/math/t1/smollm3-3b/sft_top1_shuffled.yaml",
+      "time": "2026-12-28T00:22:55.086528+08:00",
+      "seconds": 420.0896354999859,
+      "size": 791,
+      "sha256": "e142d5b7d94c77b4e47fc875c5e3b2cbdb972eceb1a24c3166c81fb7e58e000b",
+      "blob": "0954d5969ec52cbb56688a970f1e27e0b44caf68"
+    },
+    {
+      "action": "cache_verified",
+      "file": "evidence/matrices/3bc778dd43500a816f05.json.gz",
+      "time": "2026-12-28T00:22:55.092971+08:00",
+      "seconds": 420.0959938999731,
+      "size": 5341,
+      "sha256": "577b71019c9f8f9fcfad737c89ecfc3662fe1f18c82d1d33e8c195bb41e9a84a",
+      "blob": "c306ea15a9661db39e30a6d1cf83a35de5149ba0"
+    },
+    {
+      "action": "import_verified",
+      "file": "evidence/matrices/b85bfdf279b6c8bfcd45.json.gz",
+      "time": "2026-12-28T00:22:55.095636+08:00",
+      "seconds": 420.0986469001509,
+      "size": 5316,
+      "sha256": "10f8e06fd0aceafbb563753b0860c4f28a3e68a8720e69ebe3ee82d926bccf72",
+      "blob": "814fade2e46ac1bb03bf4eb7d26a75c56d3ad873"
+    },
+    {
+      "action": "import_verified",
+      "file": "evidence/matrices/d395be9adf550a254407.json.gz",
+      "time": "2026-12-28T00:22:55.096819+08:00",
+      "seconds": 420.0998464000877,
+      "size": 5064,
+      "sha256": "a2862cea5442bf0bc8158e2ef565d08107509fa995e290a0f91228c4230ff1b7",
+      "blob": "c019f554face2a61177fb4807afbfa2e14136808"
+    },
+    {
+      "action": "import_verified",
+      "file": "evidence/matrices/1cb1a313738bec9c7c9e.json.gz",
+      "time": "2026-12-28T00:22:55.097604+08:00",
+      "seconds": 420.1006155000068,
+      "size": 5171,
+      "sha256": "f53c88de9bff3a6d5020f9aca09aaa14a072397ceb5bcfd711deb9c860bec9b2",
+      "blob": "2c216a2cd21a8fe0d3937a74aba7d34c9f61bf2b"
+    },
+    {
+      "action": "import_verified",
+      "file": "evidence/matrices/8a90686152fcfb9b644e.json.gz",
+      "time": "2026-12-28T00:22:55.098349+08:00",
+      "seconds": 420.10135310003534,
+      "size": 5041,
+      "sha256": "6fa37164ce505d6055c06c2552da0feabcab9f27c950b9730be310ea93c7bcd8",
+      "blob": "324485b889f3d09c34b040ceccc6387937340d85"
+    },
+    {
+      "action": "import_verified",
+      "file": "evidence/matrices/1c567984536f02b30c20.json.gz",
+      "time": "2026-12-28T00:22:55.099113+08:00",
+      "seconds": 420.1021243999712,
+      "size": 5185,
+      "sha256": "105bc21306c0042aae34106c39eeef0ffadd2c4f0cc605f7bacef200fb4af0a3",
+      "blob": "9877f91cd45ca6d7cf4893600cd01d0f30a03b17"
+    },
+    {
+      "action": "import_verified",
+      "file": "evidence/matrices/c14682f611ca0ea422df.json.gz",
+      "time": "2026-12-28T00:22:55.099864+08:00",
+      "seconds": 420.1028842001688,
+      "size": 4836,
+      "sha256": "523c6623c4bd112d665996d210689a8b78efc00c99e5656a27320cb684d95c90",
+      "blob": "f8b8533b2f8a06e960f5436c8a482b0477896df5"
+    },
+    {
+      "action": "import_verified",
+      "file": "evidence/matrices/1c40f6f0716a6a69d683.json.gz",
+      "time": "2026-12-28T00:22:55.100673+08:00",
+      "seconds": 420.10367860016413,
+      "size": 4856,
+      "sha256": "698e3d593e7e73c27042829c13bbe25b71c904fc644ddfca9d3047dfb2f0b5a9",
+      "blob": "44ae989bf9041cc0b741111c7f0c7b26f71a1b14"
+    }
+  ],
+  "note": "Source verification only. Full access trace local. Before freeze only package size and SHA-256 checked.",
+  "first_cache": "2026-12-28T00:22:55.070653+08:00",
+  "package_first_read_after_freeze": "2026-12-28T00:22:55.093354+08:00",
+  "memory_reads": 27
+}

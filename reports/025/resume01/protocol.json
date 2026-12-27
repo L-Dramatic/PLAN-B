@@ -1,0 +1,231 @@
+{
+  "round": "025 resume01",
+  "start": "2026-12-28T00:15:55+08:00",
+  "base": "9cc17ef1042c02dd814daf5948b4dcab0e66a8ad",
+  "previous": "0841c008d913a260b8fa22511e08b19b84079293",
+  "previous_stage": 1,
+  "old_sha256": "29478aba32417fe7c6c1303ddd78e983d3cebcce1735e2d78f97563ab3370559",
+  "original_task": "a439b54bf2e058ebf292c87faa384a47c17e37eec23f14be568d05a69e0906f1",
+  "version": {
+    ".private/025/resume01/full/TASK.md": "a6a6ea9b77eb5cce806ff0ff5a1166d5f057a137e636211026ea5fe7b95fe325",
+    "src/025/resume01/offline.py": "a0251e7e9ed1a1e34e846ad83f5518ed8428c2cd73253cf2bbe95a9ae4602d49",
+    "src/025/resume01/private_check.py": "4da32a60ed0d5dbdf5f3566f89ce87813dfed00cdaf34286eff3485a2a39a7ee",
+    "src/025/resume01/public.py": "de4ab7a8c422833903efbd998c52551a94414ae1d6ce705475459b8c258e8493",
+    "src/025/resume01/resume.py": "130829e2aa82d614a9bb254c8e380590913514fa67aebdde5e065c22f8867478",
+    "tests/025/resume01/synthetic.py": "2b3d43b31bad7ca51d49afad7672627bb693f610589fb67a7857f2758ed9715c"
+  },
+  "at": "2026-12-28T00:22:54.817257+08:00",
+  "seconds_at_freeze": 419.81122050015256,
+  "prior_seconds": 400.162853,
+  "gap_seconds": 2384.837147,
+  "clock": "monotonic anchored to first status second, no deductions during resume",
+  "limit": 10399,
+  "legacy_tests": [
+    "outside whitelist",
+    "prefreeze guard",
+    "bad digest",
+    "config mismatch",
+    "duplicate",
+    "missing",
+    "student",
+    "wrong protocol",
+    "wrong width",
+    "invalid binary",
+    "mismatched sets",
+    "shuffled full ID alignment, no normalization",
+    "36 enumeration cases, all 17 supports and symmetry",
+    "analytic roots, signs, four cells, re-paired marginals",
+    "paired sensitivity including unidentified, supports at both endpoints",
+    "stage equality and sign tests",
+    "whole problems repeated, all four students retained"
+  ],
+  "tests": {
+    "version": {
+      ".private/025/resume01/full/TASK.md": "a6a6ea9b77eb5cce806ff0ff5a1166d5f057a137e636211026ea5fe7b95fe325",
+      "src/025/resume01/offline.py": "a0251e7e9ed1a1e34e846ad83f5518ed8428c2cd73253cf2bbe95a9ae4602d49",
+      "src/025/resume01/private_check.py": "4da32a60ed0d5dbdf5f3566f89ce87813dfed00cdaf34286eff3485a2a39a7ee",
+      "src/025/resume01/public.py": "de4ab7a8c422833903efbd998c52551a94414ae1d6ce705475459b8c258e8493",
+      "src/025/resume01/resume.py": "130829e2aa82d614a9bb254c8e380590913514fa67aebdde5e065c22f8867478",
+      "tests/025/resume01/synthetic.py": "2b3d43b31bad7ca51d49afad7672627bb693f610589fb67a7857f2758ed9715c"
+    },
+    "tests": [
+      "network blocked at socket creation",
+      "old reader disabled",
+      "old path refused",
+      "public path refused",
+      "unfrozen",
+      "missing cache",
+      "package SHA",
+      "member SHA",
+      "duplicate",
+      "missing member",
+      "traversal",
+      "link",
+      "CRC failure",
+      "not on list",
+      "wrong student",
+      "duplicate ID",
+      "nonbinary",
+      "output collision",
+      "11 + 7 inputs",
+      "reordered exact ID matches both ways",
+      "compressed paired counts",
+      "independent 10000 draws and refits",
+      "reconstruction",
+      "thresholds",
+      "original evidence unchanged"
+    ],
+    "ok": true,
+    "at": "2026-12-28T00:22:38.118976+08:00",
+    "seconds": 9.835126100108027,
+    "cpu": 9.890625,
+    "peak": 386072576,
+    "blocked": [
+      "socket.__new__"
+    ],
+    "max_draw_difference": 3.019806626980426e-14
+  },
+  "revision": "2bd66456403a55e5d8b2ea4e18717fd064142aaa",
+  "cache": {
+    "docs/RESULTS.md": {
+      "blob": "bb51917b45ac419a914629ca83b9e7c5ed47514e",
+      "sha256": "f54edfecbb66e92664d34a5c618f911ec59e1ba337d3492caeb582a35996b826",
+      "size": 3347
+    },
+    "evidence/registry.json": {
+      "blob": "c95ad6bfe6acdf5220f26e0fea276b7b34527ddf",
+      "sha256": "d432862a8c7d73ab66da6ee7bbcda2eba550b03161dfc40f8da2fd2bd50e52fa",
+      "size": 603652
+    },
+    "configs/math/t1/gemma-2-2b/sft_random.yaml": {
+      "blob": "6cbc062e26d8a49a8511c8ac85167058aa10acdd",
+      "sha256": "47e852be9401e5d1694785f78b878301be9d1979088fb8d5be8af0cbeecf1353",
+      "size": 817
+    },
+    "configs/math/t1/gemma-2-2b/sft_top1_shuffled.yaml": {
+      "blob": "c71e562f5b4b9cbf39e8d1871a49c3df10365cdc",
+      "sha256": "8c9a0c17fd2a45d19a470db93542367c0eff102fd720b1836200c7f780cfb05a",
+      "size": 772
+    },
+    "configs/math/t1/lfm2.5-1.2b/sft_random.yaml": {
+      "blob": "fbeb164be8bb4b5f3dbeec131c3a4c0b6f60d4d6",
+      "sha256": "e23ed1634187e41fdd598f7139e355df576106aa067f0dff399ecf5269930cff",
+      "size": 827
+    },
+    "configs/math/t1/lfm2.5-1.2b/sft_top1_shuffled.yaml": {
+      "blob": "5657418a6d64ca97fd2d94237e44ee3bd44b63dd",
+      "sha256": "eb8d1072fd719e2057b96ed930b11a344ec99a6c9550bea65d737230b5e9793c",
+      "size": 784
+    },
+    "configs/math/t1/qwen2.5-1.5b/sft_random.yaml": {
+      "blob": "09b03a8ab3923856a73e70c5efd197b9f24bf20c",
+      "sha256": "247aa770a308c05156410d337cf1be5dce4df8bbb3690ea7dbd9fea80a00012b",
+      "size": 816
+    },
+    "configs/math/t1/qwen2.5-1.5b/sft_top1_shuffled.yaml": {
+      "blob": "ca97f15907ab351f3a5f92f5e41df9aca0fff365",
+      "sha256": "cb6a8e0a2392e9c17fa1c5660dceda521e54a82f8725e93eacca02641c0d6684",
+      "size": 773
+    },
+    "configs/math/t1/smollm3-3b/sft_random.yaml": {
+      "blob": "266c9becc6a227fb641f8f6a68082270cec084b5",
+      "sha256": "1f121991f4197b2973b52d052ab03edd26f64ad7691c27dde086a1e6949faf84",
+      "size": 835
+    },
+    "configs/math/t1/smollm3-3b/sft_top1_shuffled.yaml": {
+      "blob": "0954d5969ec52cbb56688a970f1e27e0b44caf68",
+      "sha256": "e142d5b7d94c77b4e47fc875c5e3b2cbdb972eceb1a24c3166c81fb7e58e000b",
+      "size": 791
+    },
+    "evidence/matrices/3bc778dd43500a816f05.json.gz": {
+      "blob": "c306ea15a9661db39e30a6d1cf83a35de5149ba0",
+      "sha256": "577b71019c9f8f9fcfad737c89ecfc3662fe1f18c82d1d33e8c195bb41e9a84a",
+      "size": 5341
+    }
+  },
+  "offline_import": {
+    "evidence/matrices/b85bfdf279b6c8bfcd45.json.gz": {
+      "size": 5316,
+      "sha256": "10f8e06fd0aceafbb563753b0860c4f28a3e68a8720e69ebe3ee82d926bccf72"
+    },
+    "evidence/matrices/d395be9adf550a254407.json.gz": {
+      "size": 5064,
+      "sha256": "a2862cea5442bf0bc8158e2ef565d08107509fa995e290a0f91228c4230ff1b7"
+    },
+    "evidence/matrices/1cb1a313738bec9c7c9e.json.gz": {
+      "size": 5171,
+      "sha256": "f53c88de9bff3a6d5020f9aca09aaa14a072397ceb5bcfd711deb9c860bec9b2"
+    },
+    "evidence/matrices/8a90686152fcfb9b644e.json.gz": {
+      "size": 5041,
+      "sha256": "6fa37164ce505d6055c06c2552da0feabcab9f27c950b9730be310ea93c7bcd8"
+    },
+    "evidence/matrices/1c567984536f02b30c20.json.gz": {
+      "size": 5185,
+      "sha256": "105bc21306c0042aae34106c39eeef0ffadd2c4f0cc605f7bacef200fb4af0a3"
+    },
+    "evidence/matrices/c14682f611ca0ea422df.json.gz": {
+      "size": 4836,
+      "sha256": "523c6623c4bd112d665996d210689a8b78efc00c99e5656a27320cb684d95c90"
+    },
+    "evidence/matrices/1c40f6f0716a6a69d683.json.gz": {
+      "size": 4856,
+      "sha256": "698e3d593e7e73c27042829c13bbe25b71c904fc644ddfca9d3047dfb2f0b5a9"
+    }
+  },
+  "package": {
+    "size": 36667,
+    "sha256": "845966c3b82bd8cffa205bc0cd48f1fed298afd8e67a514db9fbb6f038c78358"
+  },
+  "network": "No upstream requests. Audit hook blocks socket and child process events. Only project Git outside.",
+  "history": "Gemma T verified in original attempt. Marginals previously seen. No prior paired decision.",
+  "publications": "Researcher restriction: only irreversible aggregates, original code and provenance. Full reconstruction private. Release limited independently of scientific stage.",
+  "unchanged": {
+    "students": [
+      "Gemma-2-2B",
+      "LFM2.5-1.2B-Base",
+      "Qwen2.5-1.5B",
+      "SmolLM3-3B-Base"
+    ],
+    "arms": {
+      "T": "SFTtop1shuf",
+      "R": "DsftRand"
+    },
+    "scope": "T1 GSM8K, selected checkpoints only, exploratory secondary analysis",
+    "evaluation": {
+      "num_repeats": 8,
+      "temperature": 0.7,
+      "top_p": 1.0,
+      "seed": 20260716,
+      "max_tokens": 3072,
+      "dp_size": 4,
+      "tp_size": 1,
+      "verl_format": true
+    },
+    "join": "1319 exact string IDs x 4 paired students x T,R x 8 binary columns. No imputation.",
+    "estimand": "h=1-C(8-c,k)/C(8,k); k=1,2,4,8. 100*mean(T-R) by problem then equal students.",
+    "reference": "P(u|t) proportional to C(8,u)C(8,t-u)exp(beta*u), t=x+y, fit E sum u=sum x separately [-40,40].",
+    "main": "D=equal mean of B8-delta8 in pp; endpoints degenerate, t only 0/16 unidentified, block degenerate full.",
+    "sensitivity": "same-column overlap b; pi=sum(x-b)/sum(t-2b); b=0,d>0 use pi^d-(1-pi)^d, else 0. Full only.",
+    "bootstrap": "lexicographic 4 triples x,y,b; PCG64 25025 int64 (10000,1319), full rows; refit, ranks 250 and 9750 one-based",
+    "tolerance": "counts exact, frequencies and mean balance 1e-10, pp 1e-8. Higher precision before decision if within 1e-8.",
+    "limits": {
+      "seconds": 10800,
+      "logical": 4,
+      "threads": 1,
+      "memoryGiB": 8,
+      "diskGiB": 1,
+      "externalMiB": 8,
+      "CNY": 0
+    },
+    "gates": [
+      "1 execution fault",
+      "2 D<0.50",
+      "3 D low<=0",
+      "4 positive students<3 or any leave<=0 or pair<=0",
+      "5 internal screen only"
+    ]
+  },
+  "prior_http": 619503,
+  "new_experiment_http_allowed": 0
+}

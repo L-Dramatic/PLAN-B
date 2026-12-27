@@ -1,5 +1,5 @@
 # PLAN-B 当前状态
 
-[025 原件](reports/025/TASK.md) · [冻结协议](reports/025/protocol.json) · [报告](reports/025/REPORT.md) · [复核](reports/025/FIELDS.md)
+[025 初次阻断](reports/025/REPORT.md) · [续跑 01 报告](reports/025/resume01/REPORT.md) · [判定](reports/025/resume01/decision.csv) · [核验范围](reports/025/resume01/FIELDS.md)
 
-研究者告知 024 独立复核维持第 3 条，停止 T1 评分预算调度。025 研究训练后 GSM8K 单次正确率与八次覆盖。Gemma R 矩阵两次请求依次返回 HTTP 503、403，按第 1 条执行阻断。仅 1/8 矩阵核准，D 和区间未计算。保留原判和证据，等待研究者与 ChatGPT 复核，未启动 026。
+025 续跑 01 已完成，原第 1 条阻断保留。四生单次正确率提高 2.113343 个百分点，八次覆盖提高 0.606520 个百分点。参照缺口 D 为 +0.609270，区间 [−0.140228, +1.372715]，按第 3 条停止。完整复算仅本地可用。等待研究者与 ChatGPT 复核，未启动 026。
