@@ -1,0 +1,910 @@
+{
+ "passed": true,
+ "scope": "Execution and public reconstruction. Scientific gate stopped at 3.",
+ "checks": [
+  {
+   "test": "task bytes",
+   "expected": "87e8433f30552ebc92aafdae32bd98da12b15940bddcd707413d37b432e1e4f1",
+   "actual": "87e8433f30552ebc92aafdae32bd98da12b15940bddcd707413d37b432e1e4f1",
+   "passed": true,
+   "evidence": "TASK.md"
+  },
+  {
+   "test": "prior pinned Git objects",
+   "expected": 7,
+   "actual": 7,
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "frozen digests",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "different synthetic score artifacts",
+   "expected": 4,
+   "actual": 4,
+   "passed": true,
+   "evidence": "tests/024/synthetic.py"
+  },
+  {
+   "test": "synthetic forbidden probes A",
+   "expected": 2,
+   "actual": 2,
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "plan invariance and changed outcomes",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "worker access probes and owner permutation",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "tests/024/synthetic.py"
+  },
+  {
+   "test": "success order",
+   "expected": [
+    "freeze",
+    "A",
+    "B0",
+    "B1",
+    "B2",
+    "B3",
+    "plans",
+    "select",
+    "C",
+    "results",
+    "rebuild"
+   ],
+   "actual": [
+    "freeze",
+    "A",
+    "B0",
+    "B1",
+    "B2",
+    "B3",
+    "plans",
+    "select",
+    "C",
+    "results",
+    "rebuild"
+   ],
+   "passed": true,
+   "evidence": "resources.json"
+  },
+  {
+   "test": "inputs after prior lock",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "seal order",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "A allowed opens",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "B0 allowed opens",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "B1 allowed opens",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "B2 allowed opens",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "B3 allowed opens",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "C allowed opens",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "files",
+   "expected": 243,
+   "actual": 243,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "bytes",
+   "expected": 926132660,
+   "actual": 926132660,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "file SHA, size, row counts vs 023 pins",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "counts",
+   "expected": [
+    239592,
+    14976,
+    11916,
+    10897,
+    139923,
+    0,
+    0
+   ],
+   "actual": [
+    239592,
+    14976,
+    11916,
+    10897,
+    139923,
+    0,
+    0
+   ],
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "teacher matches",
+   "expected": 10897,
+   "actual": 10897,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "planned files unchanged",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "support",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "plans.csv"
+  },
+  {
+   "test": "paired",
+   "expected": [
+    139923,
+    139923,
+    139923,
+    139923
+   ],
+   "actual": [
+    139923,
+    139923,
+    139923,
+    139923
+   ],
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "matches",
+   "expected": [
+    10897,
+    10897,
+    10897,
+    10897
+   ],
+   "actual": [
+    10897,
+    10897,
+    10897,
+    10897
+   ],
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "top_ties",
+   "expected": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "actual": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "unauthorized",
+   "expected": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "actual": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "requests",
+   "expected": [
+    98073,
+    98073,
+    98073,
+    98073
+   ],
+   "actual": [
+    98073,
+    98073,
+    98073,
+    98073
+   ],
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "exact table set",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "manifest.json"
+  },
+  {
+   "test": "bootstrap",
+   "expected": 10000,
+   "actual": 10000,
+   "passed": true,
+   "evidence": "bootstrap.csv"
+  },
+  {
+   "test": "public records",
+   "expected": 43588,
+   "actual": 43588,
+   "passed": true,
+   "evidence": "repeat.csv"
+  },
+  {
+   "test": "anchors",
+   "expected": [
+    [
+     92,
+     465
+    ],
+    [
+     151,
+     2807
+    ],
+    [
+     227,
+     1067
+    ],
+    [
+     310,
+     5381
+    ]
+   ],
+   "actual": [
+    [
+     92,
+     465
+    ],
+    [
+     151,
+     2807
+    ],
+    [
+     227,
+     1067
+    ],
+    [
+     310,
+     5381
+    ]
+   ],
+   "passed": true,
+   "evidence": "anchors.csv"
+  },
+  {
+   "test": "K3 hits",
+   "expected": [
+    12559,
+    24748
+   ],
+   "actual": [
+    12559,
+    24748
+   ],
+   "passed": true,
+   "evidence": "summary.csv"
+  },
+  {
+   "test": "K2 and K4 hit and J comparisons",
+   "expected": 16,
+   "actual": 16,
+   "passed": true,
+   "evidence": "metrics.py summarize assertions vs 023 aggregate table"
+  },
+  {
+   "test": "DP equality checked for all 171 x 4",
+   "expected": 684,
+   "actual": 684,
+   "passed": true,
+   "evidence": "metrics.py summarize and bounds.csv"
+  },
+  {
+   "test": "cross plan outcomes",
+   "expected": 32,
+   "actual": 32,
+   "passed": true,
+   "evidence": "cross.csv"
+  },
+  {
+   "test": "cross batch comparisons",
+   "expected": 2736,
+   "actual": 2736,
+   "passed": true,
+   "evidence": "cross_blocks.csv"
+  },
+  {
+   "test": "public batch violations",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "costs.csv"
+  },
+  {
+   "test": "public reconstruction",
+   "expected": 3,
+   "actual": 3,
+   "passed": true,
+   "evidence": "rebuild.py"
+  },
+  {
+   "test": "time RAM disk",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "resources.json"
+  },
+  {
+   "test": "ledger requests and returned depths by method",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "selection ledgers vs costs.csv"
+  },
+  {
+   "test": "depth multiplicities for X",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "plans.csv per question"
+  },
+  {
+   "test": "four-student proxy equality for X",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "charges and plan depths"
+  },
+  {
+   "test": "transfer count",
+   "expected": 99094,
+   "actual": 99094,
+   "passed": true,
+   "evidence": "transfers.csv"
+  },
+  {
+   "test": "pair ids",
+   "expected": 99094,
+   "actual": 99094,
+   "passed": true,
+   "evidence": "candidates.csv"
+  },
+  {
+   "test": "C gemma-2-2b increase extreme pairs",
+   "expected": [
+    "ff7d0702c20229d638650446",
+    "f03a86a85ed354eab1850997",
+    "ec0addd365a8bd2a5629058d",
+    "0b4bc24602d78e8e927f48f1",
+    "a9b4a51d2d490c2a01d7a1b9"
+   ],
+   "actual": [
+    "ff7d0702c20229d638650446",
+    "f03a86a85ed354eab1850997",
+    "ec0addd365a8bd2a5629058d",
+    "0b4bc24602d78e8e927f48f1",
+    "a9b4a51d2d490c2a01d7a1b9"
+   ],
+   "passed": true,
+   "evidence": "examples.csv"
+  },
+  {
+   "test": "C gemma-2-2b decrease extreme pairs",
+   "expected": [
+    "af052d926a6ec17e890c2253",
+    "eb71e6ad9a19d91204123c2f",
+    "50bf9158d5fae14ad03783eb",
+    "831dc27546ec6ac5bea18fb9",
+    "2ce1d22e0dc99975f86e9bda"
+   ],
+   "actual": [
+    "af052d926a6ec17e890c2253",
+    "eb71e6ad9a19d91204123c2f",
+    "50bf9158d5fae14ad03783eb",
+    "831dc27546ec6ac5bea18fb9",
+    "2ce1d22e0dc99975f86e9bda"
+   ],
+   "passed": true,
+   "evidence": "examples.csv"
+  },
+  {
+   "test": "C lfm2.5-1.2b increase extreme pairs",
+   "expected": [
+    "c6ecbcb1ee77111fc2c72547",
+    "77f2c1b1545efc488c6f445f",
+    "7e8190ad5148df5682f0287a",
+    "1ce65ac60efb7a053a5ef93c",
+    "739ae451f851d6a97c8c2915"
+   ],
+   "actual": [
+    "c6ecbcb1ee77111fc2c72547",
+    "77f2c1b1545efc488c6f445f",
+    "7e8190ad5148df5682f0287a",
+    "1ce65ac60efb7a053a5ef93c",
+    "739ae451f851d6a97c8c2915"
+   ],
+   "passed": true,
+   "evidence": "examples.csv"
+  },
+  {
+   "test": "C lfm2.5-1.2b decrease extreme pairs",
+   "expected": [
+    "e8a18bdcf323162e803d91bb",
+    "73c90a1c71f19a092292784d",
+    "db6fa04144ef7d7d8a901650",
+    "df811f18a790cc58027a3295",
+    "493f8c3941cc77eb47d59158"
+   ],
+   "actual": [
+    "e8a18bdcf323162e803d91bb",
+    "73c90a1c71f19a092292784d",
+    "db6fa04144ef7d7d8a901650",
+    "df811f18a790cc58027a3295",
+    "493f8c3941cc77eb47d59158"
+   ],
+   "passed": true,
+   "evidence": "examples.csv"
+  },
+  {
+   "test": "C qwen2.5-1.5b increase extreme pairs",
+   "expected": [
+    "0c4ccf9ebd9d662f385d3309",
+    "838900b1545f5f05de2660b9",
+    "289f0533f7302a7d3d2b060c",
+    "a8bab95028edafbe6bcd60c5",
+    "3e2320486a026634322c28a1"
+   ],
+   "actual": [
+    "0c4ccf9ebd9d662f385d3309",
+    "838900b1545f5f05de2660b9",
+    "289f0533f7302a7d3d2b060c",
+    "a8bab95028edafbe6bcd60c5",
+    "3e2320486a026634322c28a1"
+   ],
+   "passed": true,
+   "evidence": "examples.csv"
+  },
+  {
+   "test": "C qwen2.5-1.5b decrease extreme pairs",
+   "expected": [
+    "52d3186e4dd80fd1edbeb893",
+    "5332a0e908fb7bb76d583e42",
+    "df611a8be90622db95bfca54",
+    "08c5a67c38b5ea64e029cc36",
+    "a50ae48ff8b15d13b90ec419"
+   ],
+   "actual": [
+    "52d3186e4dd80fd1edbeb893",
+    "5332a0e908fb7bb76d583e42",
+    "df611a8be90622db95bfca54",
+    "08c5a67c38b5ea64e029cc36",
+    "a50ae48ff8b15d13b90ec419"
+   ],
+   "passed": true,
+   "evidence": "examples.csv"
+  },
+  {
+   "test": "C smollm3-3b increase extreme pairs",
+   "expected": [
+    "d4d0f7fcf00fc5585e162fd8",
+    "d61eb5fe97ebb902a72e234c",
+    "8ddf9c343a2f09305d358b85",
+    "0f0033f6b3489f75169621e8",
+    "23af71d2fd119f16d5ba89e0"
+   ],
+   "actual": [
+    "d4d0f7fcf00fc5585e162fd8",
+    "d61eb5fe97ebb902a72e234c",
+    "8ddf9c343a2f09305d358b85",
+    "0f0033f6b3489f75169621e8",
+    "23af71d2fd119f16d5ba89e0"
+   ],
+   "passed": true,
+   "evidence": "examples.csv"
+  },
+  {
+   "test": "C smollm3-3b decrease extreme pairs",
+   "expected": [
+    "dc0ad18dd65a34c8e7201fe4",
+    "dfbb7dbf5771e4bc0c1aebe4",
+    "11af5ee59a51a7cede5317ad",
+    "1c991528762ff29eb5494dd0",
+    "e72ef39f5264169b890b13b5"
+   ],
+   "actual": [
+    "dc0ad18dd65a34c8e7201fe4",
+    "dfbb7dbf5771e4bc0c1aebe4",
+    "11af5ee59a51a7cede5317ad",
+    "1c991528762ff29eb5494dd0",
+    "e72ef39f5264169b890b13b5"
+   ],
+   "passed": true,
+   "evidence": "examples.csv"
+  },
+  {
+   "test": "C band fixes and harms",
+   "expected": [
+    215,
+    99
+   ],
+   "actual": [
+    215,
+    99
+   ],
+   "passed": true,
+   "evidence": "diagnostics.csv"
+  },
+  {
+   "test": "C quart fixes and harms",
+   "expected": [
+    215,
+    99
+   ],
+   "actual": [
+    215,
+    99
+   ],
+   "passed": true,
+   "evidence": "diagnostics.csv"
+  },
+  {
+   "test": "C f fixes and harms",
+   "expected": [
+    215,
+    99
+   ],
+   "actual": [
+    215,
+    99
+   ],
+   "passed": true,
+   "evidence": "diagnostics.csv"
+  },
+  {
+   "test": "V gemma-2-2b increase extreme pairs",
+   "expected": [
+    "83411d06ad09037499be3c44",
+    "bec424c9f9e2969d06b67591",
+    "0b15228be7460b22e7d38b62",
+    "a8cb08c55649cb2e247c8c09",
+    "10fcaa422e51f24b6fb18dc4"
+   ],
+   "actual": [
+    "83411d06ad09037499be3c44",
+    "bec424c9f9e2969d06b67591",
+    "0b15228be7460b22e7d38b62",
+    "a8cb08c55649cb2e247c8c09",
+    "10fcaa422e51f24b6fb18dc4"
+   ],
+   "passed": true,
+   "evidence": "examples.csv"
+  },
+  {
+   "test": "V gemma-2-2b decrease extreme pairs",
+   "expected": [
+    "b4a02219e01f8d1e512cd868",
+    "d5fe98d15e29b40d8a5818ea",
+    "e43c707e3fd5dd280df2b7e2",
+    "79a20bade175a8984e2b6a23",
+    "69f41dbac65423fe001b3f76"
+   ],
+   "actual": [
+    "b4a02219e01f8d1e512cd868",
+    "d5fe98d15e29b40d8a5818ea",
+    "e43c707e3fd5dd280df2b7e2",
+    "79a20bade175a8984e2b6a23",
+    "69f41dbac65423fe001b3f76"
+   ],
+   "passed": true,
+   "evidence": "examples.csv"
+  },
+  {
+   "test": "V lfm2.5-1.2b increase extreme pairs",
+   "expected": [
+    "e45a2bac43c545434b30985d",
+    "e3759d53995db6bac6b7d476",
+    "595dc90135a4ca655427baa6",
+    "24dee33a9d4eee5706585ced",
+    "c3233a8be2465af0bb300889"
+   ],
+   "actual": [
+    "e45a2bac43c545434b30985d",
+    "e3759d53995db6bac6b7d476",
+    "595dc90135a4ca655427baa6",
+    "24dee33a9d4eee5706585ced",
+    "c3233a8be2465af0bb300889"
+   ],
+   "passed": true,
+   "evidence": "examples.csv"
+  },
+  {
+   "test": "V lfm2.5-1.2b decrease extreme pairs",
+   "expected": [
+    "5b63b01c6fa81ffd90ff92dd",
+    "8ea0897e1523be2e38d177b0",
+    "92e6ca1126947aadea298d3d",
+    "1e6166ecf89e5ff836ca9dbf",
+    "e5d4cba704da692f2bffd30a"
+   ],
+   "actual": [
+    "5b63b01c6fa81ffd90ff92dd",
+    "8ea0897e1523be2e38d177b0",
+    "92e6ca1126947aadea298d3d",
+    "1e6166ecf89e5ff836ca9dbf",
+    "e5d4cba704da692f2bffd30a"
+   ],
+   "passed": true,
+   "evidence": "examples.csv"
+  },
+  {
+   "test": "V qwen2.5-1.5b increase extreme pairs",
+   "expected": [
+    "a46a441354bfe1273412b242",
+    "e7e54bacef3c772e15cd1f1f",
+    "8b6de69090fbff6fb858e75d",
+    "cb58ac3b6d567c4946948234",
+    "90e8c249becae2df7a63ad95"
+   ],
+   "actual": [
+    "a46a441354bfe1273412b242",
+    "e7e54bacef3c772e15cd1f1f",
+    "8b6de69090fbff6fb858e75d",
+    "cb58ac3b6d567c4946948234",
+    "90e8c249becae2df7a63ad95"
+   ],
+   "passed": true,
+   "evidence": "examples.csv"
+  },
+  {
+   "test": "V qwen2.5-1.5b decrease extreme pairs",
+   "expected": [
+    "9ab780b2450552f182169e86",
+    "91897fa67c83debf649e46ae",
+    "02ec3382e78f90364d44b5d8",
+    "a7f31e858d32c04c5a301112",
+    "76c618f69c0991e6703a92db"
+   ],
+   "actual": [
+    "9ab780b2450552f182169e86",
+    "91897fa67c83debf649e46ae",
+    "02ec3382e78f90364d44b5d8",
+    "a7f31e858d32c04c5a301112",
+    "76c618f69c0991e6703a92db"
+   ],
+   "passed": true,
+   "evidence": "examples.csv"
+  },
+  {
+   "test": "V smollm3-3b increase extreme pairs",
+   "expected": [
+    "e73c03d137429ba39fb4b372",
+    "1e835d5d339a25509cc6088c",
+    "276d6e568669328522859a39",
+    "04628b16cb886eb14bd30620",
+    "8e5d884952af8651ebdbc2e2"
+   ],
+   "actual": [
+    "e73c03d137429ba39fb4b372",
+    "1e835d5d339a25509cc6088c",
+    "276d6e568669328522859a39",
+    "04628b16cb886eb14bd30620",
+    "8e5d884952af8651ebdbc2e2"
+   ],
+   "passed": true,
+   "evidence": "examples.csv"
+  },
+  {
+   "test": "V smollm3-3b decrease extreme pairs",
+   "expected": [
+    "fcd0ba3707c90c13ed941531",
+    "03bd962ddab71640e5fd8228",
+    "ba9192d11b6014f34512dc8a",
+    "3f3082d4d0a5d71231b43dbe",
+    "cb47e88b45b8fd3176644a91"
+   ],
+   "actual": [
+    "fcd0ba3707c90c13ed941531",
+    "03bd962ddab71640e5fd8228",
+    "ba9192d11b6014f34512dc8a",
+    "3f3082d4d0a5d71231b43dbe",
+    "cb47e88b45b8fd3176644a91"
+   ],
+   "passed": true,
+   "evidence": "examples.csv"
+  },
+  {
+   "test": "V band fixes and harms",
+   "expected": [
+    499,
+    237
+   ],
+   "actual": [
+    499,
+    237
+   ],
+   "passed": true,
+   "evidence": "diagnostics.csv"
+  },
+  {
+   "test": "V quart fixes and harms",
+   "expected": [
+    499,
+    237
+   ],
+   "actual": [
+    499,
+    237
+   ],
+   "passed": true,
+   "evidence": "diagnostics.csv"
+  },
+  {
+   "test": "V f fixes and harms",
+   "expected": [
+    499,
+    237
+   ],
+   "actual": [
+    499,
+    237
+   ],
+   "passed": true,
+   "evidence": "diagnostics.csv"
+  }
+ ],
+ "decision": {
+  "stage": "3",
+  "space": "3545/734",
+  "delta": "290/367",
+  "lo": "190/367",
+  "positive": "3",
+  "vd": "6550/7227",
+  "nonworse": "4",
+  "safe": "1",
+  "vsafe": "1",
+  "gamma": "5/367",
+  "gl": "-195/734",
+  "vg": "625/2409",
+  "own": "0",
+  "il": "-425/2784",
+  "vi": "2000/21681",
+  "delta_low": "190/367",
+  "delta_high": "1925/1814",
+  "gamma_low": "-195/734",
+  "gamma_high": "1075/3628",
+  "I_low": "-425/2784",
+  "I_high": "335/2202",
+  "J0_low": "-0.05532142133085678",
+  "J0_high": "0.005205834745102218",
+  "J1_low": "-0.15857637384187234",
+  "J1_high": "-0.046173129971954475",
+  "J2_low": "-0.26855060015830695",
+  "J2_high": "0.06742659855546727",
+  "J3_low": "-0.1111287196587605",
+  "J3_high": "-0.02015611952993904"
+ },
+ "tolerance": {
+  "exact": 0,
+  "loss": 1e-10
+ },
+ "failures": [
+  {
+   "stage": "synthetic before freeze, no real A or B data",
+   "attempt": "2026-12-27T19:30:06.722903+08:00",
+   "before": "de70af3913e1caa0a2a830c2f74801056806e7ac94ae7bdb4e47e2c81a51fe8b",
+   "after": "c97093afa16076b28c80ff00ef3afd8ec2a1a08aeeb3dc6a20cb75136a5c5fd6",
+   "issue": "Only C existed in toy batch. Empty V aggregate attempted to index first element. Skip absent domains when producing aggregate cost rows. Full regression passed before real inputs."
+  }
+ ],
+ "unresolved": [],
+ "unverified": [
+  "External confirmation, real hardware, student tokenization, training or accuracy",
+  "Public records cannot recheck raw identity, exact score gaps or per-answer lengths",
+  "Absolute system-wide peak not sampled"
+ ],
+ "sha256": {
+  "anchors.csv": "0ef7405ab69dd21430c9c0017c95d0a70b07cf3e95b09a5adb32d1be6903ed05",
+  "blocks.csv": "88d6e61bd0efb2235fc91e272c5d78754cb0cb94d66069900642ee5505849fc9",
+  "bootstrap.csv": "78483068c750b27a30ee560ad230c0b7536ae44fb38322fe6b83a63373e207a7",
+  "bounds.csv": "8cfbac0ab27373a9f1515f26a86f02fc46a40c0845475f53e42ef069d75d4a1b",
+  "candidates.csv": "da890f2962c7e4741a28066a4d2911a0ccd06a994e0fa070f16b29c059c20aea",
+  "continuous.csv": "76ba1d7968f5a076fbecbedbd372a7d77f5c32f9d5627744508b31cced46c42b",
+  "costs.csv": "2071fdf8ba3a4e423a04b05a95a75257024294bbefaee27e65faeeca5e7d6d09",
+  "cross.csv": "8f4b948edb2946e867ff153ca20b26a64d7dbc3048897f2d6fd948cbb974cb1a",
+  "cross_blocks.csv": "f449e5f43838825187f77ea1b2a486d2466a4ec2184778dff6229fce8142a40d",
+  "decision.csv": "3ad26459e3cc7d19accaa21f2df3b8fe3159e5dc712f38af230225fc95d6c82c",
+  "diagnostics.csv": "689f9abf63e890f3978252318fc7e57d660da7dc01ecd7504aed79ec0c5996b4",
+  "examples.csv": "6bc5dd94d594ce93d41e9f2841c552138df6065f8d0930a6e5062f7968f9acf8",
+  "FIELDS.md": "37009f8b4cc148d41b0cd4d0ac77b7f7343838f24991c4b5c27c3586d533ac52",
+  "flow.csv": "c1e12e46e6339f487f5f4eba30985bf1427abaa700d89fba279491ff9f5b28a1",
+  "inputs.json": "cfcfe22c4de0797504edfcf3f2d19c4985df26ec3c4e8b5430d16c6e67a5e256",
+  "manifest.json": "af9476f96b147eae8d757fb26840a5d42b1b71d1e66f7af93bdafbf2defb6224",
+  "plans.csv": "bf7bed75893e38389fdeed148e88b47aa9946090feed8b195d666633ec9e4212",
+  "protocol.json": "c34ae88d24738e91c2620e3bfe05d11987c08bae5d065d3bcab4f471f6521d86",
+  "repeat.csv": "68cda3286b15bfb1e0c6f84ebf362145c4e436b3886b3fc7a63523d3c1547a0a",
+  "REPORT.md": "8bc85e1c9220c49c7219dc8a18d06c6730958009aac693cdedda4e173e89ccbe",
+  "resources.json": "5b94967a30c19eedac1c9afe257d96120a032e7264292febbdbb90cb1160fe42",
+  "students.csv": "5ecc4b3992d09a75eb528a32f4a18bc70f972be3f5819ce28f048f10faff4ed3",
+  "summary.csv": "a1dcead7c3a54b1df49bf3e1e7368ef4127e5af8ab996d6759ce0d9b3f4978fe",
+  "TASK.md": "87e8433f30552ebc92aafdae32bd98da12b15940bddcd707413d37b432e1e4f1",
+  "transfers.csv": "5f0422746ebe83e4f6c1e2cb355170e4710139d53dbf70d560fe7e423c932910"
+ }
+}

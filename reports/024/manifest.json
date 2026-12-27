@@ -1,0 +1,92 @@
+{
+ "anchors.csv": {
+  "rows": 4,
+  "bytes": 90,
+  "sha256": "0ef7405ab69dd21430c9c0017c95d0a70b07cf3e95b09a5adb32d1be6903ed05"
+ },
+ "blocks.csv": {
+  "rows": 171,
+  "bytes": 24930,
+  "sha256": "88d6e61bd0efb2235fc91e272c5d78754cb0cb94d66069900642ee5505849fc9"
+ },
+ "bootstrap.csv": {
+  "rows": 10000,
+  "bytes": 1204267,
+  "sha256": "78483068c750b27a30ee560ad230c0b7536ae44fb38322fe6b83a63373e207a7"
+ },
+ "bounds.csv": {
+  "rows": 694,
+  "bytes": 39703,
+  "sha256": "8cfbac0ab27373a9f1515f26a86f02fc46a40c0845475f53e42ef069d75d4a1b"
+ },
+ "candidates.csv": {
+  "rows": 99094,
+  "bytes": 12853164,
+  "sha256": "da890f2962c7e4741a28066a4d2911a0ccd06a994e0fa070f16b29c059c20aea"
+ },
+ "continuous.csv": {
+  "rows": 48,
+  "bytes": 10814,
+  "sha256": "76ba1d7968f5a076fbecbedbd372a7d77f5c32f9d5627744508b31cced46c42b"
+ },
+ "costs.csv": {
+  "rows": 6920,
+  "bytes": 611703,
+  "sha256": "2071fdf8ba3a4e423a04b05a95a75257024294bbefaee27e65faeeca5e7d6d09"
+ },
+ "cross.csv": {
+  "rows": 32,
+  "bytes": 7257,
+  "sha256": "8f4b948edb2946e867ff153ca20b26a64d7dbc3048897f2d6fd948cbb974cb1a"
+ },
+ "cross_blocks.csv": {
+  "rows": 2736,
+  "bytes": 251782,
+  "sha256": "f449e5f43838825187f77ea1b2a486d2466a4ec2184778dff6229fce8142a40d"
+ },
+ "decision.csv": {
+  "rows": 1,
+  "bytes": 505,
+  "sha256": "3ad26459e3cc7d19accaa21f2df3b8fe3159e5dc712f38af230225fc95d6c82c"
+ },
+ "diagnostics.csv": {
+  "rows": 130,
+  "bytes": 20384,
+  "sha256": "689f9abf63e890f3978252318fc7e57d660da7dc01ecd7504aed79ec0c5996b4"
+ },
+ "examples.csv": {
+  "rows": 80,
+  "bytes": 16323,
+  "sha256": "6bc5dd94d594ce93d41e9f2841c552138df6065f8d0930a6e5062f7968f9acf8"
+ },
+ "flow.csv": {
+  "rows": 2,
+  "bytes": 112,
+  "sha256": "c1e12e46e6339f487f5f4eba30985bf1427abaa700d89fba279491ff9f5b28a1"
+ },
+ "plans.csv": {
+  "rows": 43588,
+  "bytes": 10266322,
+  "sha256": "bf7bed75893e38389fdeed148e88b47aa9946090feed8b195d666633ec9e4212"
+ },
+ "repeat.csv": {
+  "rows": 43588,
+  "bytes": 6110567,
+  "sha256": "68cda3286b15bfb1e0c6f84ebf362145c4e436b3886b3fc7a63523d3c1547a0a"
+ },
+ "students.csv": {
+  "rows": 88,
+  "bytes": 17019,
+  "sha256": "5ecc4b3992d09a75eb528a32f4a18bc70f972be3f5819ce28f048f10faff4ed3"
+ },
+ "summary.csv": {
+  "rows": 2,
+  "bytes": 392,
+  "sha256": "a1dcead7c3a54b1df49bf3e1e7368ef4127e5af8ab996d6759ce0d9b3f4978fe"
+ },
+ "transfers.csv": {
+  "rows": 99094,
+  "bytes": 15793285,
+  "sha256": "5f0422746ebe83e4f6c1e2cb355170e4710139d53dbf70d560fe7e423c932910"
+ }
+}

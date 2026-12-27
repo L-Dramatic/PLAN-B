@@ -1,0 +1,182 @@
+{
+ "limits": {
+  "cpu": 4,
+  "numeric_threads": 1,
+  "RAM_GiB": 8,
+  "new_disk_GiB": 3,
+  "seconds": 10800,
+  "reserve": 1200,
+  "external_except_project_git": 0,
+  "fee_CNY": 0
+ },
+ "environment": {
+  "python": "3.14.0",
+  "numpy": "2.3.5",
+  "system": "Windows"
+ },
+ "commands": [
+  "python -B src/024/run.py freeze",
+  "python -B src/024/run.py A",
+  "python -B src/024/run.py B0",
+  "python -B src/024/run.py B1",
+  "python -B src/024/run.py B2",
+  "python -B src/024/run.py B3",
+  "python -B src/024/run.py plans",
+  "python -B src/024/run.py select",
+  "python -B src/024/run.py C",
+  "python -B src/024/run.py results",
+  "python -B src/024/run.py rebuild"
+ ],
+ "start": "2026-12-27T19:22:11+08:00",
+ "as_of": "2026-12-27T19:33:28.017517+08:00",
+ "continuous_s": 677.017523,
+ "deductions": 0,
+ "stages": [
+  {
+   "at": "2026-12-27T19:30:11.499024+08:00",
+   "stage": "freeze",
+   "start": "2026-12-27T19:30:06.722903+08:00",
+   "status": "failed",
+   "seconds": 4.775545200100169,
+   "cpu": 0.609375,
+   "peak": 54063104,
+   "disk": 94607,
+   "elapsed": 480.498922
+  },
+  {
+   "at": "2026-12-27T19:30:23.661705+08:00",
+   "stage": "freeze",
+   "start": "2026-12-27T19:30:19.125624+08:00",
+   "status": "ok",
+   "seconds": 4.5352954000700265,
+   "cpu": 0.640625,
+   "peak": 55971840,
+   "disk": 363091,
+   "elapsed": 492.661631
+  },
+  {
+   "at": "2026-12-27T19:31:01.520884+08:00",
+   "stage": "A",
+   "start": "2026-12-27T19:30:30.718274+08:00",
+   "status": "ok",
+   "seconds": 30.801474099978805,
+   "cpu": 14.328125,
+   "peak": 506445824,
+   "disk": 236277429,
+   "elapsed": 530.520438
+  },
+  {
+   "at": "2026-12-27T19:31:04.511931+08:00",
+   "stage": "B0",
+   "start": "2026-12-27T19:31:01.656143+08:00",
+   "status": "ok",
+   "seconds": 2.854143900098279,
+   "cpu": 2.3125,
+   "peak": 551616512,
+   "disk": 245873981,
+   "elapsed": 533.511477
+  },
+  {
+   "at": "2026-12-27T19:31:07.586960+08:00",
+   "stage": "B1",
+   "start": "2026-12-27T19:31:04.631297+08:00",
+   "status": "ok",
+   "seconds": 2.9539255001582205,
+   "cpu": 2.421875,
+   "peak": 552570880,
+   "disk": 255421490,
+   "elapsed": 536.58636
+  },
+  {
+   "at": "2026-12-27T19:31:10.730713+08:00",
+   "stage": "B2",
+   "start": "2026-12-27T19:31:07.709209+08:00",
+   "status": "ok",
+   "seconds": 3.0196703001856804,
+   "cpu": 2.46875,
+   "peak": 552583168,
+   "disk": 264941580,
+   "elapsed": 539.730108
+  },
+  {
+   "at": "2026-12-27T19:31:13.804858+08:00",
+   "stage": "B3",
+   "start": "2026-12-27T19:31:10.847112+08:00",
+   "status": "ok",
+   "seconds": 2.956611700123176,
+   "cpu": 2.46875,
+   "peak": 552042496,
+   "disk": 274497900,
+   "elapsed": 542.804499
+  },
+  {
+   "at": "2026-12-27T19:31:16.302170+08:00",
+   "stage": "plans",
+   "start": "2026-12-27T19:31:13.923115+08:00",
+   "status": "ok",
+   "seconds": 2.378197999903932,
+   "cpu": 2.40625,
+   "peak": 248889344,
+   "disk": 313734607,
+   "elapsed": 545.30208
+  },
+  {
+   "at": "2026-12-27T19:31:33.935225+08:00",
+   "stage": "select",
+   "start": "2026-12-27T19:31:26.995342+08:00",
+   "status": "ok",
+   "seconds": 6.938867599936202,
+   "cpu": 3.3125,
+   "peak": 509435904,
+   "disk": 333136919,
+   "elapsed": 562.935122
+  },
+  {
+   "at": "2026-12-27T19:31:41.900629+08:00",
+   "stage": "C",
+   "start": "2026-12-27T19:31:34.055321+08:00",
+   "status": "ok",
+   "seconds": 7.843152299989015,
+   "cpu": 7.265625,
+   "peak": 573181952,
+   "disk": 349052668,
+   "elapsed": 570.900032
+  },
+  {
+   "at": "2026-12-27T19:31:56.050606+08:00",
+   "stage": "results",
+   "start": "2026-12-27T19:31:42.029296+08:00",
+   "status": "ok",
+   "seconds": 14.019423100166023,
+   "cpu": 13.9375,
+   "peak": 554622976,
+   "disk": 372553039,
+   "elapsed": 585.050487
+  },
+  {
+   "at": "2026-12-27T19:32:03.188289+08:00",
+   "stage": "rebuild",
+   "start": "2026-12-27T19:31:56.185612+08:00",
+   "status": "ok",
+   "seconds": 7.000769200036302,
+   "cpu": 7.015625,
+   "peak": 267407360,
+   "disk": 372553505,
+   "elapsed": 592.188209
+  }
+ ],
+ "stage_wall_s": 90.07707630074583,
+ "cpu_s": 59.1875,
+ "peak_process_bytes": 573181952,
+ "directory_bytes": 372601202,
+ "failure": {
+  "stage": "synthetic before freeze, no real A or B data",
+  "attempt": "2026-12-27T19:30:06.722903+08:00",
+  "before": "de70af3913e1caa0a2a830c2f74801056806e7ac94ae7bdb4e47e2c81a51fe8b",
+  "after": "c97093afa16076b28c80ff00ef3afd8ec2a1a08aeeb3dc6a20cb75136a5c5fd6",
+  "issue": "Only C existed in toy batch. Empty V aggregate attempted to index first element. Skip absent domains when producing aggregate cost rows. Full regression passed before real inputs."
+ },
+ "external_non_git_bytes": 0,
+ "fee_CNY": 0,
+ "notes": "No deductions. Continuous wall includes development through as_of. Final elapsed in user receipt includes publication. Stage wall times include synthetic failure. CPU and peak working set refer to stage parent processes only, excluding workers, shell, Git and post-run reporting. Directory size excludes Git objects. No GPU, model calls, installs or training."
+}
