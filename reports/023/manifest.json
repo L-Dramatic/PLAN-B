@@ -1,0 +1,87 @@
+{
+ "allocation.csv": {
+  "rows": 10897,
+  "bytes": 1005267,
+  "sha256": "e0326a88ba562484e7e16fe5145bdb3bee067e0da74a59e0e53392b42f8b8855"
+ },
+ "anchors.csv": {
+  "rows": 1,
+  "bytes": 189,
+  "sha256": "9c56bf744e6fd6b5242f9ad75f8e92c26b44e6a0c8d5e97de1a935b3111fd57b"
+ },
+ "bootstrap.csv": {
+  "rows": 10000,
+  "bytes": 211734,
+  "sha256": "12211e76e61ed197286c3649e3473a1abf0604dd1d4a80b5412a9b706198f106"
+ },
+ "bounds.csv": {
+  "rows": 10,
+  "bytes": 564,
+  "sha256": "8d559e349a19503af7b6b50d746edfbb9ac0bcbd0c0a576daef314495310aa66"
+ },
+ "costs.csv": {
+  "rows": 18,
+  "bytes": 2052,
+  "sha256": "c7b466d7d599d1e18247ab3f5181f314501d2ed7c795859f9081dec8354cf553"
+ },
+ "curve.csv": {
+  "rows": 10,
+  "bytes": 439,
+  "sha256": "c1c5dfb9d35a6e20d965698f972bc3e52752eeac81b71163629b8c6168e29270"
+ },
+ "decision.csv": {
+  "rows": 1,
+  "bytes": 216,
+  "sha256": "13e4dede545db116c12e3d5b8bbbf4e488c073a3e13d3b634ef476520e4e0e6b"
+ },
+ "decomposition.csv": {
+  "rows": 360,
+  "bytes": 28177,
+  "sha256": "12e227734deafa7eea423fe55b0e1e088bf33f05705aa917e54c70f9b9c209cc"
+ },
+ "diagnostics.csv": {
+  "rows": 120,
+  "bytes": 11846,
+  "sha256": "69d7b669ad4a6ab6d56b3079c3fe66d8b014da136df927954170255f53ca1087"
+ },
+ "examples.csv": {
+  "rows": 20,
+  "bytes": 1897,
+  "sha256": "8d8e70c63c95e8d8218d076a36d3269b96ee5cb58a318a9726b408cf458db570"
+ },
+ "exchange.csv": {
+  "rows": 4861,
+  "bytes": 466945,
+  "sha256": "462d47505afd76c7b651ee97b8811ca136bf6db648f0cebc6effc22343ef31ec"
+ },
+ "flow.csv": {
+  "rows": 2,
+  "bytes": 224,
+  "sha256": "336367e62c37cf288f55f0ab46fa47e2ab0bcc42d3a95f733450bfd3053d5c18"
+ },
+ "frequency.csv": {
+  "rows": 64,
+  "bytes": 551,
+  "sha256": "683ad8cde720f1429516218e1557454c45263b1dc9a93c28ec7bc2415e12799e"
+ },
+ "pairs.csv": {
+  "rows": 4861,
+  "bytes": 940120,
+  "sha256": "f30383e481435d69f0a5deb415a5ef10859ed701b2e8f0987999ec33cd70f1f2"
+ },
+ "repeat.csv": {
+  "rows": 43588,
+  "bytes": 9593149,
+  "sha256": "cfe10ebae24df9de44626c01a997a927c619726a08ebdf31eb15ca41db9cbe5e"
+ },
+ "students.csv": {
+  "rows": 72,
+  "bytes": 12715,
+  "sha256": "b58eeff2d06b6c4e207f57a84f0cdc4caa90a437fe7ecd53c81cdfbc40423140"
+ },
+ "summary.csv": {
+  "rows": 2,
+  "bytes": 446,
+  "sha256": "f3b151e631cfe102dd2b1f050cd739930f8836ab3008c3501413b56df8cfdb67"
+ }
+}

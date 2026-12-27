@@ -1,0 +1,680 @@
+{
+ "passed": true,
+ "scope": "Execution and reconstruction only. Stage 5 is a scientific stop.",
+ "checks": [
+  {
+   "test": "task bytes",
+   "expected": "15efb8273b6df4af281fe62aa1f565348b9c64061badd97618a1aeeb653dab43",
+   "actual": "15efb8273b6df4af281fe62aa1f565348b9c64061badd97618a1aeeb653dab43",
+   "passed": true,
+   "evidence": "TASK.md"
+  },
+  {
+   "test": "prior pinned Git objects",
+   "expected": 7,
+   "actual": 7,
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "frozen digests",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "two synthetic A artifacts identical",
+   "expected": 1,
+   "actual": 1,
+   "passed": true,
+   "evidence": "tests/023/synthetic.py"
+  },
+  {
+   "test": "distinct synthetic outcomes",
+   "expected": 2,
+   "actual": 2,
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "synthetic rejected B probes",
+   "expected": [
+    1,
+    1
+   ],
+   "actual": [
+    1,
+    1
+   ],
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "toy deltas",
+   "expected": [
+    "25",
+    "-50"
+   ],
+   "actual": [
+    "25",
+    "-50"
+   ],
+   "passed": true,
+   "evidence": "protocol.json"
+  },
+  {
+   "test": "stages",
+   "expected": [
+    "freeze",
+    "allocate",
+    "history",
+    "B0",
+    "B1",
+    "B2",
+    "B3",
+    "results",
+    "rebuild"
+   ],
+   "actual": [
+    "freeze",
+    "allocate",
+    "history",
+    "B0",
+    "B1",
+    "B2",
+    "B3",
+    "results",
+    "rebuild"
+   ],
+   "passed": true,
+   "evidence": "resources.json"
+  },
+  {
+   "test": "private inputs after locks",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "archive order",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "allocate allowed opens",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "B0 allowed opens",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "B1 allowed opens",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "B2 allowed opens",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "B3 allowed opens",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "files",
+   "expected": 243,
+   "actual": 243,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "bytes",
+   "expected": 926132660,
+   "actual": 926132660,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "file SHA, size, row counts vs fixed 022",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "isolated history",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "history.py"
+  },
+  {
+   "test": "historical stream match",
+   "expected": 1,
+   "actual": 1,
+   "passed": true,
+   "evidence": "anchors.csv"
+  },
+  {
+   "test": "counts",
+   "expected": [
+    239592,
+    14976,
+    11916,
+    10897,
+    139923,
+    0,
+    0
+   ],
+   "actual": [
+    239592,
+    14976,
+    11916,
+    10897,
+    139923,
+    0,
+    0
+   ],
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "teacher matches",
+   "expected": 10897,
+   "actual": 10897,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "A public unchanged",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "support",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "flow.csv"
+  },
+  {
+   "test": "rows",
+   "expected": [
+    139923,
+    139923,
+    139923,
+    139923
+   ],
+   "actual": [
+    139923,
+    139923,
+    139923,
+    139923
+   ],
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "verified_occurrences",
+   "expected": [
+    139923,
+    139923,
+    139923,
+    139923
+   ],
+   "actual": [
+    139923,
+    139923,
+    139923,
+    139923
+   ],
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "rank_checked",
+   "expected": [
+    10897,
+    10897,
+    10897,
+    10897
+   ],
+   "actual": [
+    10897,
+    10897,
+    10897,
+    10897
+   ],
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "ties",
+   "expected": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "actual": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "paid_verified",
+   "expected": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "actual": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "GRAPE matches",
+   "expected": [
+    10897,
+    10897,
+    10897,
+    10897
+   ],
+   "actual": [
+    10897,
+    10897,
+    10897,
+    10897
+   ],
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "V vs 022",
+   "expected": [
+    16474,
+    2087
+   ],
+   "actual": [
+    16474,
+    2087
+   ],
+   "passed": true,
+   "evidence": "inputs.json"
+  },
+  {
+   "test": "zero per-pair budget violations",
+   "expected": 0,
+   "actual": 0,
+   "passed": true,
+   "evidence": "costs.csv"
+  },
+  {
+   "test": "P23 rows K2 equivalent",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "costs.csv"
+  },
+  {
+   "test": "exact table set",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "manifest.json"
+  },
+  {
+   "test": "paired bootstrap",
+   "expected": 10000,
+   "actual": 10000,
+   "passed": true,
+   "evidence": "bootstrap.csv"
+  },
+  {
+   "test": "public records",
+   "expected": 43588,
+   "actual": 43588,
+   "passed": true,
+   "evidence": "repeat.csv"
+  },
+  {
+   "test": "anonymous identity counts",
+   "expected": 15758,
+   "actual": 15758,
+   "passed": true,
+   "evidence": "allocation.csv"
+  },
+  {
+   "test": "control V rows",
+   "expected": [
+    13840,
+    92355
+   ],
+   "actual": [
+    13840,
+    92355
+   ],
+   "passed": true,
+   "evidence": "costs.csv"
+  },
+  {
+   "test": "C best examples",
+   "expected": [
+    "1692bd39dbb8562002e41cc1",
+    "2566a41e82c26220a2cf5d07",
+    "25ca1ac6edc3596ddf0c68c5",
+    "2d99e452b2ebaa31e1daf91f",
+    "348ea2d72970fa804c5ed8c0"
+   ],
+   "actual": [
+    "1692bd39dbb8562002e41cc1",
+    "2566a41e82c26220a2cf5d07",
+    "25ca1ac6edc3596ddf0c68c5",
+    "2d99e452b2ebaa31e1daf91f",
+    "348ea2d72970fa804c5ed8c0"
+   ],
+   "passed": true,
+   "evidence": "examples.csv"
+  },
+  {
+   "test": "C worst examples",
+   "expected": [
+    "0834b2c6777c57beeedbc0cf",
+    "7f028197f39c7dbc683e7224",
+    "83b6532f57e2437c83147733",
+    "b06b826efb619a7116cf77ee",
+    "b57e0dcf11831425999cc498"
+   ],
+   "actual": [
+    "0834b2c6777c57beeedbc0cf",
+    "7f028197f39c7dbc683e7224",
+    "83b6532f57e2437c83147733",
+    "b06b826efb619a7116cf77ee",
+    "b57e0dcf11831425999cc498"
+   ],
+   "passed": true,
+   "evidence": "examples.csv"
+  },
+  {
+   "test": "C P23 net decomposition",
+   "expected": "595/367",
+   "actual": "595/367",
+   "passed": true,
+   "evidence": "pairs.csv"
+  },
+  {
+   "test": "C D net decomposition",
+   "expected": "615/367",
+   "actual": "615/367",
+   "passed": true,
+   "evidence": "pairs.csv"
+  },
+  {
+   "test": "C Dm net decomposition",
+   "expected": "1095/734",
+   "actual": "1095/734",
+   "passed": true,
+   "evidence": "pairs.csv"
+  },
+  {
+   "test": "C U net decomposition",
+   "expected": "271215/300206",
+   "actual": "271215/300206",
+   "passed": true,
+   "evidence": "pairs.csv"
+  },
+  {
+   "test": "C band marginal fixes and harms",
+   "expected": [
+    404,
+    166
+   ],
+   "actual": [
+    404,
+    166
+   ],
+   "passed": true,
+   "evidence": "diagnostics.csv"
+  },
+  {
+   "test": "C both marginal fixes and harms",
+   "expected": [
+    404,
+    166
+   ],
+   "actual": [
+    404,
+    166
+   ],
+   "passed": true,
+   "evidence": "diagnostics.csv"
+  },
+  {
+   "test": "C quart marginal fixes and harms",
+   "expected": [
+    404,
+    166
+   ],
+   "actual": [
+    404,
+    166
+   ],
+   "passed": true,
+   "evidence": "diagnostics.csv"
+  },
+  {
+   "test": "V best examples",
+   "expected": [
+    "05cdac0cff754bae0e8a993e",
+    "161bfce4bfaa4abb15d0f9e5",
+    "2b155ac1402b09166bff5c0b",
+    "33b872f37e8cb32b2698af48",
+    "346a06742ef0cb07e83925ea"
+   ],
+   "actual": [
+    "05cdac0cff754bae0e8a993e",
+    "161bfce4bfaa4abb15d0f9e5",
+    "2b155ac1402b09166bff5c0b",
+    "33b872f37e8cb32b2698af48",
+    "346a06742ef0cb07e83925ea"
+   ],
+   "passed": true,
+   "evidence": "examples.csv"
+  },
+  {
+   "test": "V worst examples",
+   "expected": [
+    "15c58c7186bd127e1f4efbbd",
+    "1c6dac962252ddcaab6d336e",
+    "31119f4f3b9f34cc7b8ab009",
+    "3357b927026134954b633b63",
+    "3f0b743a3dd841fca7570c28"
+   ],
+   "actual": [
+    "15c58c7186bd127e1f4efbbd",
+    "1c6dac962252ddcaab6d336e",
+    "31119f4f3b9f34cc7b8ab009",
+    "3357b927026134954b633b63",
+    "3f0b743a3dd841fca7570c28"
+   ],
+   "passed": true,
+   "evidence": "examples.csv"
+  },
+  {
+   "test": "V P23 net decomposition",
+   "expected": "12025/7227",
+   "actual": "12025/7227",
+   "passed": true,
+   "evidence": "pairs.csv"
+  },
+  {
+   "test": "V D net decomposition",
+   "expected": "125/73",
+   "actual": "125/73",
+   "passed": true,
+   "evidence": "pairs.csv"
+  },
+  {
+   "test": "V Dm net decomposition",
+   "expected": "3700/2409",
+   "actual": "3700/2409",
+   "passed": true,
+   "evidence": "pairs.csv"
+  },
+  {
+   "test": "V U net decomposition",
+   "expected": "27750/30149",
+   "actual": "27750/30149",
+   "passed": true,
+   "evidence": "pairs.csv"
+  },
+  {
+   "test": "V band marginal fixes and harms",
+   "expected": [
+    846,
+    365
+   ],
+   "actual": [
+    846,
+    365
+   ],
+   "passed": true,
+   "evidence": "diagnostics.csv"
+  },
+  {
+   "test": "V both marginal fixes and harms",
+   "expected": [
+    846,
+    365
+   ],
+   "actual": [
+    846,
+    365
+   ],
+   "passed": true,
+   "evidence": "diagnostics.csv"
+  },
+  {
+   "test": "V quart marginal fixes and harms",
+   "expected": [
+    846,
+    365
+   ],
+   "actual": [
+    846,
+    365
+   ],
+   "passed": true,
+   "evidence": "diagnostics.csv"
+  },
+  {
+   "test": "public reconstruction",
+   "expected": 5,
+   "actual": 5,
+   "passed": true,
+   "evidence": "rebuild.py"
+  },
+  {
+   "test": "time RAM disk",
+   "expected": true,
+   "actual": true,
+   "passed": true,
+   "evidence": "resources.json"
+  }
+ ],
+ "decision": {
+  "stage": "5",
+  "anycap": "2665/734",
+  "exact": "2665/734",
+  "delta": "595/367",
+  "dl": "450/367",
+  "pos": "4",
+  "vd": "12025/7227",
+  "nonworse": "3",
+  "safe": "0",
+  "gamma": "-20/367",
+  "gl": "-165/367",
+  "vg": "-350/7227",
+  "delta_low": "450/367",
+  "delta_high": "745/367",
+  "gamma_low": "-165/367",
+  "gamma_high": "185/734"
+ },
+ "tolerance": {
+  "exact": 0,
+  "loss": 1e-10
+ },
+ "failures": [
+  {
+   "stage": "synthetic before freeze, no real A or B opened",
+   "attempt": "2026-12-27T18:48:06.981798+08:00",
+   "before": "156e1b888a069057c7d2ed765e3f4555d4a2804518b1253023f2c19f03e43427",
+   "after": "2b90528d4d6402b5dfab6f9079f497eacea9aefafe426448607efbd5bcf2ea32",
+   "issue": "Independent per-student toy cap expected 37.5 by mistake. Within-student net values [0,1,1,0] yield 25 pp. Corrected only this assertion, added net-vector check. Full suite passed before freeze."
+  }
+ ],
+ "unresolved": [],
+ "unverified": [
+  "New batches, external generalization, model tokenization and true runtime",
+  "Training or accuracy",
+  "Exact paper calculation behind the rounded historical percentage",
+  "Raw score and length checks require local inputs"
+ ],
+ "sha256": {
+  "allocation.csv": "e0326a88ba562484e7e16fe5145bdb3bee067e0da74a59e0e53392b42f8b8855",
+  "anchors.csv": "9c56bf744e6fd6b5242f9ad75f8e92c26b44e6a0c8d5e97de1a935b3111fd57b",
+  "bootstrap.csv": "12211e76e61ed197286c3649e3473a1abf0604dd1d4a80b5412a9b706198f106",
+  "bounds.csv": "8d559e349a19503af7b6b50d746edfbb9ac0bcbd0c0a576daef314495310aa66",
+  "costs.csv": "c7b466d7d599d1e18247ab3f5181f314501d2ed7c795859f9081dec8354cf553",
+  "curve.csv": "c1c5dfb9d35a6e20d965698f972bc3e52752eeac81b71163629b8c6168e29270",
+  "decision.csv": "13e4dede545db116c12e3d5b8bbbf4e488c073a3e13d3b634ef476520e4e0e6b",
+  "decomposition.csv": "12e227734deafa7eea423fe55b0e1e088bf33f05705aa917e54c70f9b9c209cc",
+  "diagnostics.csv": "69d7b669ad4a6ab6d56b3079c3fe66d8b014da136df927954170255f53ca1087",
+  "examples.csv": "8d8e70c63c95e8d8218d076a36d3269b96ee5cb58a318a9726b408cf458db570",
+  "exchange.csv": "462d47505afd76c7b651ee97b8811ca136bf6db648f0cebc6effc22343ef31ec",
+  "FIELDS.md": "5ae5e75852b5c61d0cfe1093cc5ca12f4dc0decc42fefc566da67524dbfc6274",
+  "flow.csv": "336367e62c37cf288f55f0ab46fa47e2ab0bcc42d3a95f733450bfd3053d5c18",
+  "frequency.csv": "683ad8cde720f1429516218e1557454c45263b1dc9a93c28ec7bc2415e12799e",
+  "inputs.json": "3937fbfeb3a615fd140c90bfb9b958a04a0a0a56c670f109b5b81aaaf9dc5659",
+  "manifest.json": "2a47a56b715a6453fe916671ceea648433a1cad328490d507844709824fcf786",
+  "pairs.csv": "f30383e481435d69f0a5deb415a5ef10859ed701b2e8f0987999ec33cd70f1f2",
+  "protocol.json": "ff549cf04401b211183adb0fd27ba1114827c3a65bf828cf0e88195d88304b57",
+  "repeat.csv": "cfe10ebae24df9de44626c01a997a927c619726a08ebdf31eb15ca41db9cbe5e",
+  "REPORT.md": "b4be05d71af979c330526c48b438bc7a3a8966c2a4fccb54146f726078a02c95",
+  "resources.json": "cde7074b4d470397f836b82faee1ffe69c5bd2e2474604c5ad8dd72fb1f7ac98",
+  "students.csv": "b58eeff2d06b6c4e207f57a84f0cdc4caa90a437fe7ecd53c81cdfbc40423140",
+  "summary.csv": "f3b151e631cfe102dd2b1f050cd739930f8836ab3008c3501413b56df8cfdb67",
+  "TASK.md": "15efb8273b6df4af281fe62aa1f565348b9c64061badd97618a1aeeb653dab43"
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "limits": {
+  "cpu": 4,
+  "numeric_threads": 1,
+  "RAM_GiB": 8,
+  "new_disk_GiB": 3,
+  "seconds": 10800,
+  "reserve": 1200,
+  "external_except_project_git": 0,
+  "fee_CNY": 0
+ },
+ "environment": {
+  "python": "3.14.0",
+  "numpy": "2.3.5",
+  "system": "Windows"
+ },
+ "commands": [
+  "python -B src/023/run.py freeze",
+  "python -B src/023/run.py allocate",
+  "python -B src/023/run.py history",
+  "python -B src/023/run.py B0",
+  "python -B src/023/run.py B1",
+  "python -B src/023/run.py B2",
+  "python -B src/023/run.py B3",
+  "python -B src/023/run.py results",
+  "python -B src/023/run.py rebuild"
+ ],
+ "start": "2026-12-27T18:40:32+08:00",
+ "as_of": "2026-12-27T18:50:28.403543+08:00",
+ "continuous_s": 596.403551,
+ "deductions": 0,
+ "stages": [
+  {
+   "at": "2026-12-27T18:48:07.487215+08:00",
+   "stage": "freeze",
+   "start": "2026-12-27T18:48:06.981798+08:00",
+   "status": "failed",
+   "seconds": 0.5046654001343995,
+   "cpu": 0.203125,
+   "peak": 36630528,
+   "disk": 88621,
+   "elapsed": 455.487096
+  },
+  {
+   "at": "2026-12-27T18:48:18.007811+08:00",
+   "stage": "freeze",
+   "start": "2026-12-27T18:48:17.342625+08:00",
+   "status": "ok",
+   "seconds": 0.6645688998978585,
+   "cpu": 0.21875,
+   "peak": 41631744,
+   "disk": 348503,
+   "elapsed": 466.007752
+  },
+  {
+   "at": "2026-12-27T18:48:38.607747+08:00",
+   "stage": "allocate",
+   "start": "2026-12-27T18:48:23.553584+08:00",
+   "status": "ok",
+   "seconds": 15.052856999915093,
+   "cpu": 14.46875,
+   "peak": 495579136,
+   "disk": 234928862,
+   "elapsed": 486.607338
+  },
+  {
+   "at": "2026-12-27T18:48:42.658747+08:00",
+   "stage": "history",
+   "start": "2026-12-27T18:48:38.727104+08:00",
+   "status": "ok",
+   "seconds": 3.9298080999869853,
+   "cpu": 3.984375,
+   "peak": 588931072,
+   "disk": 234936310,
+   "elapsed": 490.658128
+  },
+  {
+   "at": "2026-12-27T18:48:54.841457+08:00",
+   "stage": "B0",
+   "start": "2026-12-27T18:48:50.906190+08:00",
+   "status": "ok",
+   "seconds": 3.9341213000006974,
+   "cpu": 3.9375,
+   "peak": 553185280,
+   "disk": 246400537,
+   "elapsed": 502.841054
+  },
+  {
+   "at": "2026-12-27T18:48:58.941472+08:00",
+   "stage": "B1",
+   "start": "2026-12-27T18:48:54.951013+08:00",
+   "status": "ok",
+   "seconds": 3.988611900014803,
+   "cpu": 3.984375,
+   "peak": 553918464,
+   "disk": 257865437,
+   "elapsed": 506.940907
+  },
+  {
+   "at": "2026-12-27T18:49:02.826779+08:00",
+   "stage": "B2",
+   "start": "2026-12-27T18:48:59.050397+08:00",
+   "status": "ok",
+   "seconds": 3.7744287999812514,
+   "cpu": 3.765625,
+   "peak": 553537536,
+   "disk": 269330235,
+   "elapsed": 510.826156
+  },
+  {
+   "at": "2026-12-27T18:49:06.799581+08:00",
+   "stage": "B3",
+   "start": "2026-12-27T18:49:02.933543+08:00",
+   "status": "ok",
+   "seconds": 3.864440199919045,
+   "cpu": 3.890625,
+   "peak": 553889792,
+   "disk": 280794874,
+   "elapsed": 514.799053
+  },
+  {
+   "at": "2026-12-27T18:49:14.683306+08:00",
+   "stage": "results",
+   "start": "2026-12-27T18:49:06.906676+08:00",
+   "status": "ok",
+   "seconds": 7.774935100227594,
+   "cpu": 7.640625,
+   "peak": 431910912,
+   "disk": 291599126,
+   "elapsed": 522.683151
+  },
+  {
+   "at": "2026-12-27T18:49:18.719093+08:00",
+   "stage": "rebuild",
+   "start": "2026-12-27T18:49:14.798647+08:00",
+   "status": "ok",
+   "seconds": 3.919466200051829,
+   "cpu": 3.953125,
+   "peak": 207089664,
+   "disk": 291599591,
+   "elapsed": 526.719038
+  }
+ ],
+ "stage_wall_s": 47.40790290012956,
+ "cpu_s": 46.046875,
+ "peak_process_bytes": 588931072,
+ "directory_bytes": 291647982,
+ "failure": {
+  "stage": "synthetic before freeze, no real A or B opened",
+  "attempt": "2026-12-27T18:48:06.981798+08:00",
+  "before": "156e1b888a069057c7d2ed765e3f4555d4a2804518b1253023f2c19f03e43427",
+  "after": "2b90528d4d6402b5dfab6f9079f497eacea9aefafe426448607efbd5bcf2ea32",
+  "issue": "Independent per-student toy cap expected 37.5 by mistake. Within-student net values [0,1,1,0] yield 25 pp. Corrected only this assertion, added net-vector check. Full suite passed before freeze."
+ },
+ "external_non_git_bytes": 0,
+ "fee_CNY": 0,
+ "notes": "No deductions. Continuous wall includes development through as_of. Final elapsed in user receipt includes publication. Sum of measured stage times including first failed assertion. CPU and peak working set of individual stage processes, excluding child test helpers, shell, Git and post-run reporting. Directories exclude Git objects. No GPU, model calls, installs or training."
+}
