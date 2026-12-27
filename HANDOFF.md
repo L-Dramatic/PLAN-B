@@ -1,10 +1,10 @@
 # PLAN-B 交接
 
-- 北京时间 2026-12-28，[029 原件](reports/029/TASK.md) · [协议](reports/029/protocol.json) · [报告](reports/029/REPORT.md) · [判定](reports/029/decision.csv) · [复算](reports/029/FIELDS.md)。
-- 029 按第 2 条停止。五区 1,763 题，P 对 R 改选 3 题，0 升、2 降、1 平。P 得 1,576 分，R 得 1,578 分，实际差 −0.113443 个百分点，簇区间 [−0.270622, 0.043736]，事后二选一相对 R 的可改善上限为零。
-- 保留 001–028 原判。[028](reports/028/REPORT.md) 独立复核维持第 3 条，结束 A、F 参考集变体和按分区切换旧方法的探索。
-- R 对 L 改对 40 题、改错 34 题，净增 6 分。P 挽回 0 分、抹掉 2 分。合成对手诊断不计作收益。36 和 216 种精确排列结果一致。私有明细仅本机，公开复算用 `python -B src/029/public.py`。
-- 停止 P 规则，等待研究者和 ChatGPT 复核，止于 029。
-- 用 `git log -1 --format=%H -- reports/029/REPORT.md` 定位成果。对话见[索引](对话记录/INDEX.md)。
+- 北京时间 2026-12-28，[030 原件](reports/030/TASK.md) · [协议](reports/030/protocol.json) · [报告](reports/030/REPORT.md) · [判定](reports/030/decision.csv) · [复算](reports/030/FIELDS.md)。
+- 030 按第 3 条停止。IF-RewardBench 单轮开发集 160 题、1,777 条唯一偏好边。C 相对 A 的按题平均准确度提高 2.757263 个百分点，配对区间 [−2.642400, 8.156926] 跨零。
+- 保留 001–029 原判。[029](reports/029/REPORT.md) 独立复核维持第 2 条，关闭 P 及旧三列上的变体搜索。
+- 新数据 IF-RewardBench，按题等权的偏好对准确度与旧四选一指标不可直接比较。仅本机有逐题、逐边与模型明细。公开复算用 `python -B src/030/public.py`，不重新执行前向。
+- 止于 030，等待研究者与 ChatGPT 复核。
+- 用 `git log -1 --format=%H -- reports/030/REPORT.md` 定位成果。对话见[索引](对话记录/INDEX.md)。
 
 最新对话（北京时间）2026-12-28 04:52:14 · [b04caafb8c5ff · 对手分数重配与实际选优得分核验](对话记录/2026-12-28/045214-b04caafb8c5ff.md)

@@ -1,0 +1,277 @@
+{
+  "as_of": "2026-12-28T05:46:42.984043+08:00",
+  "wall_seconds_to_resource_snapshot": 1445.0104142001364,
+  "wall_limit": 14400,
+  "delivery_reserve": 1200,
+  "pre_forward_estimate": {
+    "predicted": 1083.3912886870094,
+    "remaining_before_reserve": 12412.708186199889,
+    "margin": 1.25
+  },
+  "paid_CNY": 0,
+  "dependencies_bytes": 0,
+  "body_bytes": 1266773861,
+  "attempts": 9,
+  "retry": 0,
+  "hardware": {
+    "torch": "2.7.0+cu118",
+    "transformers": "4.57.3",
+    "safetensors": "0.7.0",
+    "tokenizers": "0.22.1",
+    "python": "3.13.3",
+    "cuda": "11.8",
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "threads": 1,
+    "interop": 1,
+    "deterministic": true,
+    "tf32": false,
+    "attention": "eager",
+    "dtype": "FP32"
+  },
+  "cpu_affinity_max": 4,
+  "stage_CPU_seconds": 563.59375,
+  "stage_peak_working_set": 959488000,
+  "private_current_bytes": 1295212250,
+  "devices_before_loading": [
+    {
+      "at": "2026-12-28T05:31:18.999003+08:00",
+      "phase": "preflight",
+      "index": 0,
+      "free_MiB": 6409,
+      "util": 14,
+      "state": "P8"
+    },
+    {
+      "at": "2026-12-28T05:35:45.333057+08:00",
+      "phase": "formal",
+      "index": 0,
+      "free_MiB": 6410,
+      "util": 13,
+      "state": "P8"
+    }
+  ],
+  "GPU_peak_bytes": {
+    "allocated": 2800525824,
+    "reserved": 4984930304
+  },
+  "measured": {
+    "main": {
+      "calls": 4644,
+      "tokens": 2257156,
+      "synchronized_seconds": 603.2870933960658
+    },
+    "review": {
+      "calls": 64,
+      "tokens": 26034,
+      "synchronized_seconds": 6.9289165993686765
+    },
+    "toy": {
+      "calls": 10,
+      "tokens": 7744,
+      "synchronized_seconds": 3.3243324998766184
+    }
+  },
+  "failed_forward_count": 0,
+  "extra_tokens": 33778,
+  "view_costs": [
+    {
+      "group": "cost",
+      "arm": "A",
+      "metric": "tokens",
+      "value": 647255
+    },
+    {
+      "group": "cost",
+      "arm": "A",
+      "metric": "calls",
+      "value": 1161
+    },
+    {
+      "group": "cost",
+      "arm": "A",
+      "metric": "seconds",
+      "value": 171.57574499957263
+    },
+    {
+      "group": "cost",
+      "arm": "G",
+      "metric": "tokens",
+      "value": 471968
+    },
+    {
+      "group": "cost",
+      "arm": "G",
+      "metric": "calls",
+      "value": 1161
+    },
+    {
+      "group": "cost",
+      "arm": "G",
+      "metric": "seconds",
+      "value": 128.76291610160843
+    },
+    {
+      "group": "cost",
+      "arm": "V",
+      "metric": "tokens",
+      "value": 477940
+    },
+    {
+      "group": "cost",
+      "arm": "V",
+      "metric": "calls",
+      "value": 1161
+    },
+    {
+      "group": "cost",
+      "arm": "V",
+      "metric": "seconds",
+      "value": 129.35606489796191
+    },
+    {
+      "group": "cost",
+      "arm": "E",
+      "metric": "tokens",
+      "value": 659993
+    },
+    {
+      "group": "cost",
+      "arm": "E",
+      "metric": "calls",
+      "value": 1161
+    },
+    {
+      "group": "cost",
+      "arm": "E",
+      "metric": "seconds",
+      "value": 173.59236739692278
+    },
+    {
+      "group": "cost",
+      "arm": "C",
+      "metric": "tokens",
+      "value": 1119223
+    },
+    {
+      "group": "cost",
+      "arm": "C",
+      "metric": "calls",
+      "value": 2322
+    },
+    {
+      "group": "cost",
+      "arm": "C",
+      "metric": "seconds",
+      "value": 300.33866110118106
+    },
+    {
+      "group": "cost",
+      "arm": "Cp",
+      "metric": "tokens",
+      "value": 1125195
+    },
+    {
+      "group": "cost",
+      "arm": "Cp",
+      "metric": "calls",
+      "value": 2322
+    },
+    {
+      "group": "cost",
+      "arm": "Cp",
+      "metric": "seconds",
+      "value": 300.93180989753455
+    },
+    {
+      "group": "cost",
+      "arm": "M",
+      "metric": "tokens",
+      "value": 1307248
+    },
+    {
+      "group": "cost",
+      "arm": "M",
+      "metric": "calls",
+      "value": 2322
+    },
+    {
+      "group": "cost",
+      "arm": "M",
+      "metric": "seconds",
+      "value": 345.1681123964954
+    }
+  ],
+  "stage_log": [
+    {
+      "at": "2026-12-28T05:31:29.710550+08:00",
+      "stage": "bench",
+      "status": "ok",
+      "wall": 17.93865909986198,
+      "cpu": 13.25,
+      "peak": 905285632,
+      "bytes": 1266777292,
+      "elapsed": 531.7366667999886
+    },
+    {
+      "at": "2026-12-28T05:33:07.686872+08:00",
+      "stage": "freeze",
+      "status": "ok",
+      "wall": 1.2232365999370813,
+      "cpu": 0.8125,
+      "peak": 29167616,
+      "bytes": 1266781483,
+      "elapsed": 629.7131246000063
+    },
+    {
+      "at": "2026-12-28T05:33:25.929305+08:00",
+      "stage": "select",
+      "status": "ok",
+      "wall": 18.092671599937603,
+      "cpu": 17.125,
+      "peak": 673452032,
+      "bytes": 1290689640,
+      "elapsed": 647.9555248001125
+    },
+    {
+      "at": "2026-12-28T05:35:28.887138+08:00",
+      "stage": "rebuild",
+      "status": "ok",
+      "wall": 5.8828964999411255,
+      "cpu": 5.234375,
+      "peak": 624361472,
+      "bytes": 1290962618,
+      "elapsed": 770.9133636001498
+    },
+    {
+      "at": "2026-12-28T05:46:11.114727+08:00",
+      "stage": "formal",
+      "status": "ok",
+      "wall": 626.7591953000519,
+      "cpu": 522.609375,
+      "peak": 959488000,
+      "bytes": 1292235373,
+      "elapsed": 1413.1408868001308
+    },
+    {
+      "at": "2026-12-28T05:46:18.105702+08:00",
+      "stage": "predictions",
+      "status": "ok",
+      "wall": 1.213200300000608,
+      "cpu": 1.171875,
+      "peak": 32632832,
+      "bytes": 1292639259,
+      "elapsed": 1420.1318485001102
+    },
+    {
+      "at": "2026-12-28T05:46:30.310392+08:00",
+      "stage": "score",
+      "status": "ok",
+      "wall": 3.3549150999169797,
+      "cpu": 3.390625,
+      "peak": 160231424,
+      "bytes": 1295212056,
+      "elapsed": 1432.3366517000832
+    }
+  ],
+  "scope": "CPU and working set for instrumented stages, excluding shell, downloads, ad hoc verification and Git. Wall since start, no deductions. Storage excluding Git. CUDA peaks from allocator."
+}

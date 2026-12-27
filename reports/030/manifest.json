@@ -1,0 +1,24 @@
+{
+  "files": {
+    "reports/030/checks.json": "78e9bfcff752eaa60ae734738974fb4b2bce42493638713f77071edb1da8f002",
+    "reports/030/decision.csv": "9fc074117fd87661d1b97e242eaae1a6cf877c2e1588a0890f856ef9dab8cde7",
+    "reports/030/diagnostics.csv": "325b68197e5f7397a1dca07b1aaeb373d6e1f5461304a7275c859212eae4c6c3",
+    "reports/030/FIELDS.md": "a0e39f40325820bf5c2820c12db550a919700910f164a408d73ffec8b3e841e4",
+    "reports/030/inputs.json": "4fdd042a75017f683eec0429a7ec02faea94634bdef22422c7c2fb57482c9b8f",
+    "reports/030/protocol.json": "ff0c40e240b5e1b70b7d1e1f4741013a017348a52b01fe3fbed85bd0e7434ddd",
+    "reports/030/REPORT.md": "99a06136d58a263b4cb96862836209cbacd52fda774ff1121d9e9e0810d5a582",
+    "reports/030/resources.json": "9f2721ce496854ceb4bf589bd06244c3ef0e5f19620486de754e4b42e3014712",
+    "reports/030/summary.csv": "3a38c6314995723041656a6ee5a3c43fd2d9565fb3bc79249ca2979f20ea391c",
+    "reports/030/TASK.md": "172dcf0d8ba8cba4f37d20469af62ab22bfe6cfc9929e6b793cdbd061740ec23",
+    "src/030/acquire.py": "dc4a233e37d9ae86ff546d5420652fbabef59002d2ce88605d0439f8a4ece4d7",
+    "src/030/common.py": "f0182d02581ddad0612a9ff75fcc8526732d6cdc73b4c5c11ac97aab94e5e96a",
+    "src/030/evaluate.py": "e1f80773c0a9de324c24b737b247582a5e9a41dddf0a3a0d1e0f767a008be234",
+    "src/030/forward.py": "8e89bf908ad0512eeccbc9c7953b7b909bf3334d5eff885acf5b6f7c0849c72e",
+    "src/030/freeze.py": "ae6c1ce456ba158a6de65133bda2bcf070353784a59d0fa7c81b6d0bc2b16157",
+    "src/030/metrics.py": "1d122e26bfb1f2c828efc7668811b2c56a591dacd8a4c5a73e8ce2593c41e5d6",
+    "src/030/project.py": "dd6f186ed917e2ffccd12bcc7581eb560d93d5e69a879e2d083995e95e663d8a",
+    "src/030/public.py": "2410849d7c90f8d4ee44de73b95d8601bf805f7657441a0dc325a98a45e59e26",
+    "src/030/views.py": "799a08d7cc67b1fd8d08ebe80b30e1627ffbff6c41a8e454d137a9957224e238",
+    "tests/030/synthetic.py": "8a6bca30e383ad1376c379120ba893e50eaf537987d64da05deb628c2b5507cb"
+  }
+}

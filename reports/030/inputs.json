@@ -1,0 +1,127 @@
+{
+  "model": "Skywork/Skywork-Reward-V2-Qwen3-0.6B",
+  "model_revision": "8c14a4e9e6321deaf572544339b16b8d6bbe8886",
+  "data": "thu-coai/IF-RewardBench",
+  "data_revision": "c192fe968c15520352c7e7d9a853a3900f612d06",
+  "data_blob": "db482ee5634f5be8cb17ef46fe14c51c523ebea4",
+  "body_bytes": 1266773861,
+  "dependency_bytes": 0,
+  "requests": [
+    {
+      "event": "end",
+      "name": "if_rewardbench.json",
+      "attempt": 1,
+      "http": [
+        200
+      ],
+      "bytes": 63192387,
+      "verified": true,
+      "size": 63192387,
+      "sha256": "603b5e80f57dcd7f272867bd77ee613a28b9d19f20b036c2598a3bd6a160a985",
+      "git_blob": "db482ee5634f5be8cb17ef46fe14c51c523ebea4"
+    },
+    {
+      "event": "end",
+      "name": "revision.json",
+      "attempt": 1,
+      "http": [
+        200
+      ],
+      "bytes": 6126,
+      "verified": true,
+      "size": 6126,
+      "sha256": "2331d35c9b33a26555be750281a2e1451aa249a7f648434790fbb0d5b9df7e88"
+    },
+    {
+      "event": "end",
+      "name": "config.json",
+      "attempt": 1,
+      "http": [
+        307,
+        200
+      ],
+      "bytes": 1158,
+      "verified": true,
+      "size": 846,
+      "sha256": "7102434fa8ad9f5d2e6b89d92ae811c945f7a17a6a9361a4229ddc2e804a2e64"
+    },
+    {
+      "event": "end",
+      "name": "tokenizer_config.json",
+      "attempt": 1,
+      "http": [
+        307,
+        200
+      ],
+      "bytes": 5737,
+      "verified": true,
+      "size": 5405,
+      "sha256": "d3e08cbc53421cc90a07d40da21fbac9a912f5ffa3f08263afd04f06105b0e6f"
+    },
+    {
+      "event": "end",
+      "name": "special_tokens_map.json",
+      "attempt": 1,
+      "http": [
+        307,
+        200
+      ],
+      "bytes": 836,
+      "verified": true,
+      "size": 500,
+      "sha256": "45dfef44807b97f5a7f20148bc9d55e593fbf6890393b1f8b7367fb36a2b853d"
+    },
+    {
+      "event": "end",
+      "name": "added_tokens.json",
+      "attempt": 1,
+      "http": [
+        307,
+        200
+      ],
+      "bytes": 1031,
+      "verified": true,
+      "size": 707,
+      "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680"
+    },
+    {
+      "event": "end",
+      "name": "chat_template.jinja",
+      "attempt": 1,
+      "http": [
+        307,
+        200
+      ],
+      "bytes": 4496,
+      "verified": true,
+      "size": 4168,
+      "sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8"
+    },
+    {
+      "event": "end",
+      "name": "tokenizer.json",
+      "attempt": 1,
+      "http": [
+        302,
+        200
+      ],
+      "bytes": 11423820,
+      "verified": true,
+      "size": 11422654,
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+    },
+    {
+      "event": "end",
+      "name": "model.safetensors",
+      "attempt": 1,
+      "http": [
+        302,
+        200
+      ],
+      "bytes": 1192138270,
+      "verified": true,
+      "size": 1192137232,
+      "sha256": "3d69b6b2547da609fabfe9fe21bf7f860bf7ceb5e0bb0a06fcf45005b7076988"
+    }
+  ]
+}

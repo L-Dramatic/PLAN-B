@@ -1,9 +1,9 @@
 # PLAN-B 当前状态
 
-[029 原件](reports/029/TASK.md) · [协议](reports/029/protocol.json) · [报告](reports/029/REPORT.md) · [判定](reports/029/decision.csv) · [复算](reports/029/FIELDS.md)
+[030 原件](reports/030/TASK.md) · [协议](reports/030/protocol.json) · [报告](reports/030/REPORT.md) · [判定](reports/030/decision.csv) · [复算](reports/030/FIELDS.md)
 
-029 按第 2 条停止。五区 1,763 题，P 对 R 改选 3 题，0 升、2 降、1 平。P 得 1,576 分，R 得 1,578 分，实际差 −0.113443 个百分点，簇区间 [−0.270622, 0.043736]，事后二选一相对 R 的可改善上限为零。
+030 按第 3 条停止。IF-RewardBench 单轮开发集 160 题、1,777 条唯一偏好边。C 相对 A 的按题平均准确度提高 2.757263 个百分点，配对区间 [−2.642400, 8.156926] 跨零。
 
-保留 001–028 原判。[028](reports/028/REPORT.md) 独立复核维持第 3 条，结束 A、F 参考集变体和按分区切换旧方法的探索。
+保留 001–029 原判。[029](reports/029/REPORT.md) 独立复核维持第 2 条，关闭 P 及旧三列上的变体搜索。
 
-停止 P 规则，等待研究者和 ChatGPT 复核，止于 029。
+止于 030，等待研究者与 ChatGPT 复核。

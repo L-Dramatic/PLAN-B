@@ -1,0 +1,73 @@
+{
+  "execution_ok": true,
+  "prior_029_manifest": "023f98d466d919dca37eabdc1d20ba3051ae0b83de4cb6424c23d4e81ce2a556",
+  "prior_entries_verified": 16,
+  "protocol_sha256": "ff0c40e240b5e1b70b7d1e1f4741013a017348a52b01fe3fbed85bd0e7434ddd",
+  "times_Beijing": {
+    "freeze": "2026-12-28T05:33:07.673837+08:00",
+    "first": "2026-12-28T05:33:13.731190+08:00",
+    "pool": "2026-12-28T05:33:15.172095+08:00",
+    "samples": "2026-12-28T05:33:25.842969+08:00",
+    "review": "2026-12-28T05:35:28.855925+08:00",
+    "forward": "2026-12-28T05:46:10.980739+08:00",
+    "predictions": "2026-12-28T05:46:18.050993+08:00",
+    "audit": "2026-12-28T05:46:20.533628+08:00",
+    "labels": "2026-12-28T05:46:27.920379+08:00",
+    "analysis": "2026-12-28T05:46:30.276412+08:00"
+  },
+  "synthetic": 40,
+  "prefreeze_fix": "Hand calculation in toy test corrected for tie credit. No change to scoring.",
+  "group": {
+    "types": {
+      "Single_Turn": 393,
+      "Multi_Turn": 202,
+      "System_Prompt": 247
+    },
+    "invalid_structure": 0,
+    "groups": 363,
+    "duplicate_rows": 30,
+    "pool": 240
+  },
+  "selection": {
+    "n": 160,
+    "screened": 178,
+    "reasons": {
+      "ok": 160,
+      "length": 18
+    },
+    "repeated_positions": 0,
+    "count": 4644,
+    "tokens": 2257156,
+    "longest": 1526
+  },
+  "unselected_label_access": false,
+  "model_inputs": "anonymous IDs only, four views checked against direct tokenization",
+  "audit": {
+    "at": "2026-12-28T05:46:20.533628+08:00",
+    "permutations": 160,
+    "scores_checked": 4644,
+    "exact_orderings": 1120,
+    "reversed": 64,
+    "review_tokens": 26034
+  },
+  "reverse_max_abs": 0.0,
+  "reverse_nonidentical": 0,
+  "edges": 1777,
+  "duplicates": 10,
+  "missing_or_reverse_or_self": 0,
+  "empty_graphs": 0,
+  "differing_label_positions": 2453,
+  "label_conflicts": 0,
+  "direction": "chosen over rejected, no transitive closure",
+  "rational_integer_equal_margins_and_credits": 12439,
+  "question_means_equal": 1120,
+  "paired_checks": 5,
+  "decimal_tolerance_pp": 1e-08,
+  "shared": "Same model, tokenizer, device, projected fields, graph and four raw columns.",
+  "cancellation_counts": {
+    "any_loss": 108,
+    "both": 68,
+    "both_flat": 13
+  },
+  "public_scope": "Manifest, synthetic, aggregate arithmetic, gates and cost addition only"
+}
