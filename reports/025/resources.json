@@ -1,0 +1,47 @@
+{
+  "start": "2026-12-27T23:29:30+08:00",
+  "execution_stop": "2026-12-27T23:36:10.162853+08:00",
+  "elapsed_seconds": 400.162853,
+  "git_delivery": "separate",
+  "matrix_window_seconds": 2.890976,
+  "body_bytes": 619503,
+  "verified_bytes": 618755,
+  "requests": 14,
+  "unique_requested": 12,
+  "verified_files": 11,
+  "failed_attempts": 3,
+  "reader_cache_hits": 42,
+  "initial_cache": 0,
+  "limits": {
+    "seconds": 10800,
+    "logical": 4,
+    "threads": 1,
+    "memoryGiB": 8,
+    "diskGiB": 1,
+    "externalMiB": 8,
+    "CNY": 0
+  },
+  "cost_CNY": 0,
+  "hardware": "Windows, local CPU mask 85; BLAS, OMP and MKL limited to 1 thread",
+  "versions": {
+    "Python": "3.14.0",
+    "NumPy": "2.3.5"
+  },
+  "synthetic_retest_peak_bytes": 46809088,
+  "synthetic_retest_cpu_seconds": 0.25,
+  "synthetic_retest_wall_seconds": 0.24764513969421387,
+  "experiment_peak_bytes": null,
+  "experiment_cpu_seconds": null,
+  "disk_at_block_bytes": 724529,
+  "scope": "Four round directories, excluding Git. No global peak. Response bodies exclude headers and project sync.",
+  "commands": [
+    "python tools/archive.py status",
+    "python -B src/025/source.py metadata",
+    "python -B src/025/audit.py",
+    "python -B tests/025/synthetic.py (initial and fixed)",
+    "inline toy cross-check: model.samples, rebuild.verify",
+    "python -B src/025/run.py freeze",
+    "python -B src/025/run.py execute (stopped)",
+    "python -B src/025/verify_stop.py (delivery only)"
+  ]
+}

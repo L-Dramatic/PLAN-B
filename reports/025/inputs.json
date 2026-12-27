@@ -1,0 +1,1098 @@
+{
+  "protocol": "29478aba32417fe7c6c1303ddd78e983d3cebcce1735e2d78f97563ab3370559",
+  "revision": "2bd66456403a55e5d8b2ea4e18717fd064142aaa",
+  "first_matrix": "2026-12-27T23:36:07.271877+08:00",
+  "scope": "Controlled reader only. Sanitized event fields. Reject probes did not open files. No process-wide IO trace.",
+  "files": [
+    {
+      "path": "docs/RESULTS.md",
+      "status": "verified",
+      "attempts": 1,
+      "expected": {
+        "blob": "bb51917b45ac419a914629ca83b9e7c5ed47514e"
+      },
+      "observed": {
+        "blob": "bb51917b45ac419a914629ca83b9e7c5ed47514e",
+        "sha256": "f54edfecbb66e92664d34a5c618f911ec59e1ba337d3492caeb582a35996b826",
+        "size": 3347
+      }
+    },
+    {
+      "path": "evidence/registry.json",
+      "status": "verified",
+      "attempts": 1,
+      "expected": {
+        "blob": "c95ad6bfe6acdf5220f26e0fea276b7b34527ddf",
+        "size": 603652,
+        "sha256": "d432862a8c7d73ab66da6ee7bbcda2eba550b03161dfc40f8da2fd2bd50e52fa"
+      },
+      "observed": {
+        "blob": "c95ad6bfe6acdf5220f26e0fea276b7b34527ddf",
+        "sha256": "d432862a8c7d73ab66da6ee7bbcda2eba550b03161dfc40f8da2fd2bd50e52fa",
+        "size": 603652
+      }
+    },
+    {
+      "path": "configs/math/t1/gemma-2-2b/sft_random.yaml",
+      "status": "verified",
+      "attempts": 1,
+      "expected": {
+        "blob": "6cbc062e26d8a49a8511c8ac85167058aa10acdd"
+      },
+      "observed": {
+        "blob": "6cbc062e26d8a49a8511c8ac85167058aa10acdd",
+        "sha256": "47e852be9401e5d1694785f78b878301be9d1979088fb8d5be8af0cbeecf1353",
+        "size": 817
+      }
+    },
+    {
+      "path": "configs/math/t1/gemma-2-2b/sft_top1_shuffled.yaml",
+      "status": "verified",
+      "attempts": 1,
+      "expected": {
+        "blob": "c71e562f5b4b9cbf39e8d1871a49c3df10365cdc"
+      },
+      "observed": {
+        "blob": "c71e562f5b4b9cbf39e8d1871a49c3df10365cdc",
+        "sha256": "8c9a0c17fd2a45d19a470db93542367c0eff102fd720b1836200c7f780cfb05a",
+        "size": 772
+      }
+    },
+    {
+      "path": "configs/math/t1/lfm2.5-1.2b/sft_random.yaml",
+      "status": "verified",
+      "attempts": 1,
+      "expected": {
+        "blob": "fbeb164be8bb4b5f3dbeec131c3a4c0b6f60d4d6"
+      },
+      "observed": {
+        "blob": "fbeb164be8bb4b5f3dbeec131c3a4c0b6f60d4d6",
+        "sha256": "e23ed1634187e41fdd598f7139e355df576106aa067f0dff399ecf5269930cff",
+        "size": 827
+      }
+    },
+    {
+      "path": "configs/math/t1/lfm2.5-1.2b/sft_top1_shuffled.yaml",
+      "status": "verified",
+      "attempts": 1,
+      "expected": {
+        "blob": "5657418a6d64ca97fd2d94237e44ee3bd44b63dd"
+      },
+      "observed": {
+        "blob": "5657418a6d64ca97fd2d94237e44ee3bd44b63dd",
+        "sha256": "eb8d1072fd719e2057b96ed930b11a344ec99a6c9550bea65d737230b5e9793c",
+        "size": 784
+      }
+    },
+    {
+      "path": "configs/math/t1/qwen2.5-1.5b/sft_random.yaml",
+      "status": "verified",
+      "attempts": 2,
+      "expected": {
+        "blob": "09b03a8ab3923856a73e70c5efd197b9f24bf20c"
+      },
+      "observed": {
+        "blob": "09b03a8ab3923856a73e70c5efd197b9f24bf20c",
+        "sha256": "247aa770a308c05156410d337cf1be5dce4df8bbb3690ea7dbd9fea80a00012b",
+        "size": 816
+      }
+    },
+    {
+      "path": "configs/math/t1/qwen2.5-1.5b/sft_top1_shuffled.yaml",
+      "status": "verified",
+      "attempts": 1,
+      "expected": {
+        "blob": "ca97f15907ab351f3a5f92f5e41df9aca0fff365"
+      },
+      "observed": {
+        "blob": "ca97f15907ab351f3a5f92f5e41df9aca0fff365",
+        "sha256": "cb6a8e0a2392e9c17fa1c5660dceda521e54a82f8725e93eacca02641c0d6684",
+        "size": 773
+      }
+    },
+    {
+      "path": "configs/math/t1/smollm3-3b/sft_random.yaml",
+      "status": "verified",
+      "attempts": 1,
+      "expected": {
+        "blob": "266c9becc6a227fb641f8f6a68082270cec084b5"
+      },
+      "observed": {
+        "blob": "266c9becc6a227fb641f8f6a68082270cec084b5",
+        "sha256": "1f121991f4197b2973b52d052ab03edd26f64ad7691c27dde086a1e6949faf84",
+        "size": 835
+      }
+    },
+    {
+      "path": "configs/math/t1/smollm3-3b/sft_top1_shuffled.yaml",
+      "status": "verified",
+      "attempts": 1,
+      "expected": {
+        "blob": "0954d5969ec52cbb56688a970f1e27e0b44caf68"
+      },
+      "observed": {
+        "blob": "0954d5969ec52cbb56688a970f1e27e0b44caf68",
+        "sha256": "e142d5b7d94c77b4e47fc875c5e3b2cbdb972eceb1a24c3166c81fb7e58e000b",
+        "size": 791
+      }
+    },
+    {
+      "path": "evidence/matrices/3bc778dd43500a816f05.json.gz",
+      "status": "verified",
+      "attempts": 1,
+      "expected": {
+        "sha256": "577b71019c9f8f9fcfad737c89ecfc3662fe1f18c82d1d33e8c195bb41e9a84a",
+        "student": "Gemma-2-2B",
+        "group": "T"
+      },
+      "observed": {
+        "blob": "c306ea15a9661db39e30a6d1cf83a35de5149ba0",
+        "sha256": "577b71019c9f8f9fcfad737c89ecfc3662fe1f18c82d1d33e8c195bb41e9a84a",
+        "size": 5341
+      }
+    },
+    {
+      "path": "evidence/matrices/b85bfdf279b6c8bfcd45.json.gz",
+      "status": "exhausted",
+      "attempts": 2,
+      "expected": {
+        "sha256": "10f8e06fd0aceafbb563753b0860c4f28a3e68a8720e69ebe3ee82d926bccf72",
+        "student": "Gemma-2-2B",
+        "group": "R"
+      },
+      "observed": null
+    },
+    {
+      "path": "evidence/matrices/d395be9adf550a254407.json.gz",
+      "status": "not_requested",
+      "attempts": 0,
+      "expected": {
+        "sha256": "a2862cea5442bf0bc8158e2ef565d08107509fa995e290a0f91228c4230ff1b7",
+        "student": "LFM2.5-1.2B-Base",
+        "group": "T"
+      },
+      "observed": null
+    },
+    {
+      "path": "evidence/matrices/1cb1a313738bec9c7c9e.json.gz",
+      "status": "not_requested",
+      "attempts": 0,
+      "expected": {
+        "sha256": "f53c88de9bff3a6d5020f9aca09aaa14a072397ceb5bcfd711deb9c860bec9b2",
+        "student": "LFM2.5-1.2B-Base",
+        "group": "R"
+      },
+      "observed": null
+    },
+    {
+      "path": "evidence/matrices/8a90686152fcfb9b644e.json.gz",
+      "status": "not_requested",
+      "attempts": 0,
+      "expected": {
+        "sha256": "6fa37164ce505d6055c06c2552da0feabcab9f27c950b9730be310ea93c7bcd8",
+        "student": "Qwen2.5-1.5B",
+        "group": "T"
+      },
+      "observed": null
+    },
+    {
+      "path": "evidence/matrices/1c567984536f02b30c20.json.gz",
+      "status": "not_requested",
+      "attempts": 0,
+      "expected": {
+        "sha256": "105bc21306c0042aae34106c39eeef0ffadd2c4f0cc605f7bacef200fb4af0a3",
+        "student": "Qwen2.5-1.5B",
+        "group": "R"
+      },
+      "observed": null
+    },
+    {
+      "path": "evidence/matrices/c14682f611ca0ea422df.json.gz",
+      "status": "not_requested",
+      "attempts": 0,
+      "expected": {
+        "sha256": "523c6623c4bd112d665996d210689a8b78efc00c99e5656a27320cb684d95c90",
+        "student": "SmolLM3-3B-Base",
+        "group": "T"
+      },
+      "observed": null
+    },
+    {
+      "path": "evidence/matrices/1c40f6f0716a6a69d683.json.gz",
+      "status": "not_requested",
+      "attempts": 0,
+      "expected": {
+        "sha256": "698e3d593e7e73c27042829c13bbe25b71c904fc644ddfca9d3047dfb2f0b5a9",
+        "student": "SmolLM3-3B-Base",
+        "group": "R"
+      },
+      "observed": null
+    }
+  ],
+  "events": [
+    {
+      "at": "2026-12-27T23:30:42.059173+08:00",
+      "action": "start",
+      "file": "docs/RESULTS.md",
+      "host": "raw.githubusercontent.com",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-27T23:30:43.513708+08:00",
+      "action": "response",
+      "file": "docs/RESULTS.md",
+      "status": 200,
+      "bytes": 3347,
+      "sha256": "f54edfecbb66e92664d34a5c618f911ec59e1ba337d3492caeb582a35996b826"
+    },
+    {
+      "at": "2026-12-27T23:30:43.514483+08:00",
+      "action": "verified",
+      "file": "docs/RESULTS.md",
+      "blob": "bb51917b45ac419a914629ca83b9e7c5ed47514e",
+      "size": 3347,
+      "sha256": "f54edfecbb66e92664d34a5c618f911ec59e1ba337d3492caeb582a35996b826"
+    },
+    {
+      "at": "2026-12-27T23:30:43.546575+08:00",
+      "action": "start",
+      "file": "evidence/registry.json",
+      "host": "raw.githubusercontent.com",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-27T23:30:45.874839+08:00",
+      "action": "response",
+      "file": "evidence/registry.json",
+      "status": 200,
+      "bytes": 603652,
+      "sha256": "d432862a8c7d73ab66da6ee7bbcda2eba550b03161dfc40f8da2fd2bd50e52fa"
+    },
+    {
+      "at": "2026-12-27T23:30:45.876166+08:00",
+      "action": "verified",
+      "file": "evidence/registry.json",
+      "blob": "c95ad6bfe6acdf5220f26e0fea276b7b34527ddf",
+      "size": 603652,
+      "sha256": "d432862a8c7d73ab66da6ee7bbcda2eba550b03161dfc40f8da2fd2bd50e52fa"
+    },
+    {
+      "at": "2026-12-27T23:30:45.899925+08:00",
+      "action": "start",
+      "file": "configs/math/t1/gemma-2-2b/sft_random.yaml",
+      "host": "raw.githubusercontent.com",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-27T23:30:53.813315+08:00",
+      "action": "response",
+      "file": "configs/math/t1/gemma-2-2b/sft_random.yaml",
+      "status": 200,
+      "bytes": 817,
+      "sha256": "47e852be9401e5d1694785f78b878301be9d1979088fb8d5be8af0cbeecf1353"
+    },
+    {
+      "at": "2026-12-27T23:30:53.814340+08:00",
+      "action": "verified",
+      "file": "configs/math/t1/gemma-2-2b/sft_random.yaml",
+      "blob": "6cbc062e26d8a49a8511c8ac85167058aa10acdd",
+      "size": 817,
+      "sha256": "47e852be9401e5d1694785f78b878301be9d1979088fb8d5be8af0cbeecf1353"
+    },
+    {
+      "at": "2026-12-27T23:30:53.843932+08:00",
+      "action": "start",
+      "file": "configs/math/t1/gemma-2-2b/sft_top1_shuffled.yaml",
+      "host": "raw.githubusercontent.com",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-27T23:30:54.860540+08:00",
+      "action": "response",
+      "file": "configs/math/t1/gemma-2-2b/sft_top1_shuffled.yaml",
+      "status": 200,
+      "bytes": 772,
+      "sha256": "8c9a0c17fd2a45d19a470db93542367c0eff102fd720b1836200c7f780cfb05a"
+    },
+    {
+      "at": "2026-12-27T23:30:54.861284+08:00",
+      "action": "verified",
+      "file": "configs/math/t1/gemma-2-2b/sft_top1_shuffled.yaml",
+      "blob": "c71e562f5b4b9cbf39e8d1871a49c3df10365cdc",
+      "size": 772,
+      "sha256": "8c9a0c17fd2a45d19a470db93542367c0eff102fd720b1836200c7f780cfb05a"
+    },
+    {
+      "at": "2026-12-27T23:30:54.891216+08:00",
+      "action": "start",
+      "file": "configs/math/t1/lfm2.5-1.2b/sft_random.yaml",
+      "host": "raw.githubusercontent.com",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-27T23:30:55.775590+08:00",
+      "action": "response",
+      "file": "configs/math/t1/lfm2.5-1.2b/sft_random.yaml",
+      "status": 200,
+      "bytes": 827,
+      "sha256": "e23ed1634187e41fdd598f7139e355df576106aa067f0dff399ecf5269930cff"
+    },
+    {
+      "at": "2026-12-27T23:30:55.776232+08:00",
+      "action": "verified",
+      "file": "configs/math/t1/lfm2.5-1.2b/sft_random.yaml",
+      "blob": "fbeb164be8bb4b5f3dbeec131c3a4c0b6f60d4d6",
+      "size": 827,
+      "sha256": "e23ed1634187e41fdd598f7139e355df576106aa067f0dff399ecf5269930cff"
+    },
+    {
+      "at": "2026-12-27T23:30:55.801776+08:00",
+      "action": "start",
+      "file": "configs/math/t1/lfm2.5-1.2b/sft_top1_shuffled.yaml",
+      "host": "raw.githubusercontent.com",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-27T23:30:57.223530+08:00",
+      "action": "response",
+      "file": "configs/math/t1/lfm2.5-1.2b/sft_top1_shuffled.yaml",
+      "status": 200,
+      "bytes": 784,
+      "sha256": "eb8d1072fd719e2057b96ed930b11a344ec99a6c9550bea65d737230b5e9793c"
+    },
+    {
+      "at": "2026-12-27T23:30:57.224160+08:00",
+      "action": "verified",
+      "file": "configs/math/t1/lfm2.5-1.2b/sft_top1_shuffled.yaml",
+      "blob": "5657418a6d64ca97fd2d94237e44ee3bd44b63dd",
+      "size": 784,
+      "sha256": "eb8d1072fd719e2057b96ed930b11a344ec99a6c9550bea65d737230b5e9793c"
+    },
+    {
+      "at": "2026-12-27T23:30:57.255047+08:00",
+      "action": "start",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_random.yaml",
+      "host": "raw.githubusercontent.com",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-27T23:30:57.633499+08:00",
+      "action": "cache-open",
+      "file": "evidence/registry.json"
+    },
+    {
+      "at": "2026-12-27T23:30:57.640979+08:00",
+      "action": "cache-ok",
+      "file": "evidence/registry.json",
+      "blob": "c95ad6bfe6acdf5220f26e0fea276b7b34527ddf",
+      "size": 603652,
+      "sha256": "d432862a8c7d73ab66da6ee7bbcda2eba550b03161dfc40f8da2fd2bd50e52fa"
+    },
+    {
+      "at": "2026-12-27T23:30:57.644728+08:00",
+      "action": "cache-open",
+      "file": "docs/RESULTS.md"
+    },
+    {
+      "at": "2026-12-27T23:30:57.651290+08:00",
+      "action": "cache-ok",
+      "file": "docs/RESULTS.md",
+      "blob": "bb51917b45ac419a914629ca83b9e7c5ed47514e",
+      "size": 3347,
+      "sha256": "f54edfecbb66e92664d34a5c618f911ec59e1ba337d3492caeb582a35996b826"
+    },
+    {
+      "at": "2026-12-27T23:30:57.652152+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/gemma-2-2b/sft_random.yaml"
+    },
+    {
+      "at": "2026-12-27T23:30:57.657484+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/gemma-2-2b/sft_random.yaml",
+      "blob": "6cbc062e26d8a49a8511c8ac85167058aa10acdd",
+      "size": 817,
+      "sha256": "47e852be9401e5d1694785f78b878301be9d1979088fb8d5be8af0cbeecf1353"
+    },
+    {
+      "at": "2026-12-27T23:31:00.357538+08:00",
+      "action": "failure",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_random.yaml",
+      "status": null,
+      "error": "SSLEOFError",
+      "bytes": 0
+    },
+    {
+      "at": "2026-12-27T23:31:00.374738+08:00",
+      "action": "start",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_random.yaml",
+      "host": "api.github.com",
+      "attempt": 2
+    },
+    {
+      "at": "2026-12-27T23:31:03.158366+08:00",
+      "action": "response",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_random.yaml",
+      "status": 200,
+      "bytes": 816,
+      "sha256": "247aa770a308c05156410d337cf1be5dce4df8bbb3690ea7dbd9fea80a00012b"
+    },
+    {
+      "at": "2026-12-27T23:31:03.159181+08:00",
+      "action": "verified",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_random.yaml",
+      "blob": "09b03a8ab3923856a73e70c5efd197b9f24bf20c",
+      "size": 816,
+      "sha256": "247aa770a308c05156410d337cf1be5dce4df8bbb3690ea7dbd9fea80a00012b"
+    },
+    {
+      "at": "2026-12-27T23:31:03.186783+08:00",
+      "action": "start",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_top1_shuffled.yaml",
+      "host": "raw.githubusercontent.com",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-27T23:31:05.346745+08:00",
+      "action": "response",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_top1_shuffled.yaml",
+      "status": 200,
+      "bytes": 773,
+      "sha256": "cb6a8e0a2392e9c17fa1c5660dceda521e54a82f8725e93eacca02641c0d6684"
+    },
+    {
+      "at": "2026-12-27T23:31:05.347479+08:00",
+      "action": "verified",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_top1_shuffled.yaml",
+      "blob": "ca97f15907ab351f3a5f92f5e41df9aca0fff365",
+      "size": 773,
+      "sha256": "cb6a8e0a2392e9c17fa1c5660dceda521e54a82f8725e93eacca02641c0d6684"
+    },
+    {
+      "at": "2026-12-27T23:31:05.374421+08:00",
+      "action": "start",
+      "file": "configs/math/t1/smollm3-3b/sft_random.yaml",
+      "host": "raw.githubusercontent.com",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-27T23:31:06.260653+08:00",
+      "action": "response",
+      "file": "configs/math/t1/smollm3-3b/sft_random.yaml",
+      "status": 200,
+      "bytes": 835,
+      "sha256": "1f121991f4197b2973b52d052ab03edd26f64ad7691c27dde086a1e6949faf84"
+    },
+    {
+      "at": "2026-12-27T23:31:06.261541+08:00",
+      "action": "verified",
+      "file": "configs/math/t1/smollm3-3b/sft_random.yaml",
+      "blob": "266c9becc6a227fb641f8f6a68082270cec084b5",
+      "size": 835,
+      "sha256": "1f121991f4197b2973b52d052ab03edd26f64ad7691c27dde086a1e6949faf84"
+    },
+    {
+      "at": "2026-12-27T23:31:06.288994+08:00",
+      "action": "start",
+      "file": "configs/math/t1/smollm3-3b/sft_top1_shuffled.yaml",
+      "host": "raw.githubusercontent.com",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-27T23:31:07.914050+08:00",
+      "action": "response",
+      "file": "configs/math/t1/smollm3-3b/sft_top1_shuffled.yaml",
+      "status": 200,
+      "bytes": 791,
+      "sha256": "e142d5b7d94c77b4e47fc875c5e3b2cbdb972eceb1a24c3166c81fb7e58e000b"
+    },
+    {
+      "at": "2026-12-27T23:31:07.914763+08:00",
+      "action": "verified",
+      "file": "configs/math/t1/smollm3-3b/sft_top1_shuffled.yaml",
+      "blob": "0954d5969ec52cbb56688a970f1e27e0b44caf68",
+      "size": 791,
+      "sha256": "e142d5b7d94c77b4e47fc875c5e3b2cbdb972eceb1a24c3166c81fb7e58e000b"
+    },
+    {
+      "at": "2026-12-27T23:31:08.522900+08:00",
+      "action": "cache-open",
+      "file": "evidence/registry.json"
+    },
+    {
+      "at": "2026-12-27T23:31:08.524249+08:00",
+      "action": "cache-ok",
+      "file": "evidence/registry.json",
+      "blob": "c95ad6bfe6acdf5220f26e0fea276b7b34527ddf",
+      "size": 603652,
+      "sha256": "d432862a8c7d73ab66da6ee7bbcda2eba550b03161dfc40f8da2fd2bd50e52fa"
+    },
+    {
+      "at": "2026-12-27T23:31:08.529645+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/gemma-2-2b/sft_random.yaml"
+    },
+    {
+      "at": "2026-12-27T23:31:08.530030+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/gemma-2-2b/sft_random.yaml",
+      "blob": "6cbc062e26d8a49a8511c8ac85167058aa10acdd",
+      "size": 817,
+      "sha256": "47e852be9401e5d1694785f78b878301be9d1979088fb8d5be8af0cbeecf1353"
+    },
+    {
+      "at": "2026-12-27T23:31:08.530715+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/gemma-2-2b/sft_top1_shuffled.yaml"
+    },
+    {
+      "at": "2026-12-27T23:31:08.537410+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/gemma-2-2b/sft_top1_shuffled.yaml",
+      "blob": "c71e562f5b4b9cbf39e8d1871a49c3df10365cdc",
+      "size": 772,
+      "sha256": "8c9a0c17fd2a45d19a470db93542367c0eff102fd720b1836200c7f780cfb05a"
+    },
+    {
+      "at": "2026-12-27T23:31:08.538151+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/lfm2.5-1.2b/sft_random.yaml"
+    },
+    {
+      "at": "2026-12-27T23:31:08.544750+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/lfm2.5-1.2b/sft_random.yaml",
+      "blob": "fbeb164be8bb4b5f3dbeec131c3a4c0b6f60d4d6",
+      "size": 827,
+      "sha256": "e23ed1634187e41fdd598f7139e355df576106aa067f0dff399ecf5269930cff"
+    },
+    {
+      "at": "2026-12-27T23:31:08.545748+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/lfm2.5-1.2b/sft_top1_shuffled.yaml"
+    },
+    {
+      "at": "2026-12-27T23:31:08.550145+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/lfm2.5-1.2b/sft_top1_shuffled.yaml",
+      "blob": "5657418a6d64ca97fd2d94237e44ee3bd44b63dd",
+      "size": 784,
+      "sha256": "eb8d1072fd719e2057b96ed930b11a344ec99a6c9550bea65d737230b5e9793c"
+    },
+    {
+      "at": "2026-12-27T23:31:08.550861+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_random.yaml"
+    },
+    {
+      "at": "2026-12-27T23:31:08.554459+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_random.yaml",
+      "blob": "09b03a8ab3923856a73e70c5efd197b9f24bf20c",
+      "size": 816,
+      "sha256": "247aa770a308c05156410d337cf1be5dce4df8bbb3690ea7dbd9fea80a00012b"
+    },
+    {
+      "at": "2026-12-27T23:31:08.555134+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_top1_shuffled.yaml"
+    },
+    {
+      "at": "2026-12-27T23:31:08.559477+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_top1_shuffled.yaml",
+      "blob": "ca97f15907ab351f3a5f92f5e41df9aca0fff365",
+      "size": 773,
+      "sha256": "cb6a8e0a2392e9c17fa1c5660dceda521e54a82f8725e93eacca02641c0d6684"
+    },
+    {
+      "at": "2026-12-27T23:31:08.560462+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/smollm3-3b/sft_random.yaml"
+    },
+    {
+      "at": "2026-12-27T23:31:08.565286+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/smollm3-3b/sft_random.yaml",
+      "blob": "266c9becc6a227fb641f8f6a68082270cec084b5",
+      "size": 835,
+      "sha256": "1f121991f4197b2973b52d052ab03edd26f64ad7691c27dde086a1e6949faf84"
+    },
+    {
+      "at": "2026-12-27T23:31:08.565972+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/smollm3-3b/sft_top1_shuffled.yaml"
+    },
+    {
+      "at": "2026-12-27T23:31:08.569623+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/smollm3-3b/sft_top1_shuffled.yaml",
+      "blob": "0954d5969ec52cbb56688a970f1e27e0b44caf68",
+      "size": 791,
+      "sha256": "e142d5b7d94c77b4e47fc875c5e3b2cbdb972eceb1a24c3166c81fb7e58e000b"
+    },
+    {
+      "at": "2026-12-27T23:31:13.472731+08:00",
+      "action": "cache-open",
+      "file": "evidence/registry.json"
+    },
+    {
+      "at": "2026-12-27T23:31:13.474181+08:00",
+      "action": "cache-ok",
+      "file": "evidence/registry.json",
+      "blob": "c95ad6bfe6acdf5220f26e0fea276b7b34527ddf",
+      "size": 603652,
+      "sha256": "d432862a8c7d73ab66da6ee7bbcda2eba550b03161dfc40f8da2fd2bd50e52fa"
+    },
+    {
+      "at": "2026-12-27T23:31:13.480795+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/gemma-2-2b/sft_top1_shuffled.yaml"
+    },
+    {
+      "at": "2026-12-27T23:31:13.481305+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/gemma-2-2b/sft_top1_shuffled.yaml",
+      "blob": "c71e562f5b4b9cbf39e8d1871a49c3df10365cdc",
+      "size": 772,
+      "sha256": "8c9a0c17fd2a45d19a470db93542367c0eff102fd720b1836200c7f780cfb05a"
+    },
+    {
+      "at": "2026-12-27T23:31:13.482619+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/gemma-2-2b/sft_random.yaml"
+    },
+    {
+      "at": "2026-12-27T23:31:13.483160+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/gemma-2-2b/sft_random.yaml",
+      "blob": "6cbc062e26d8a49a8511c8ac85167058aa10acdd",
+      "size": 817,
+      "sha256": "47e852be9401e5d1694785f78b878301be9d1979088fb8d5be8af0cbeecf1353"
+    },
+    {
+      "at": "2026-12-27T23:31:13.483885+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/gemma-2-2b/sft_top1_shuffled.yaml"
+    },
+    {
+      "at": "2026-12-27T23:31:13.484321+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/gemma-2-2b/sft_top1_shuffled.yaml",
+      "blob": "c71e562f5b4b9cbf39e8d1871a49c3df10365cdc",
+      "size": 772,
+      "sha256": "8c9a0c17fd2a45d19a470db93542367c0eff102fd720b1836200c7f780cfb05a"
+    },
+    {
+      "at": "2026-12-27T23:31:13.485269+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/lfm2.5-1.2b/sft_random.yaml"
+    },
+    {
+      "at": "2026-12-27T23:31:13.485747+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/lfm2.5-1.2b/sft_random.yaml",
+      "blob": "fbeb164be8bb4b5f3dbeec131c3a4c0b6f60d4d6",
+      "size": 827,
+      "sha256": "e23ed1634187e41fdd598f7139e355df576106aa067f0dff399ecf5269930cff"
+    },
+    {
+      "at": "2026-12-27T23:31:13.486698+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/lfm2.5-1.2b/sft_top1_shuffled.yaml"
+    },
+    {
+      "at": "2026-12-27T23:31:13.487177+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/lfm2.5-1.2b/sft_top1_shuffled.yaml",
+      "blob": "5657418a6d64ca97fd2d94237e44ee3bd44b63dd",
+      "size": 784,
+      "sha256": "eb8d1072fd719e2057b96ed930b11a344ec99a6c9550bea65d737230b5e9793c"
+    },
+    {
+      "at": "2026-12-27T23:31:13.488151+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_random.yaml"
+    },
+    {
+      "at": "2026-12-27T23:31:13.488636+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_random.yaml",
+      "blob": "09b03a8ab3923856a73e70c5efd197b9f24bf20c",
+      "size": 816,
+      "sha256": "247aa770a308c05156410d337cf1be5dce4df8bbb3690ea7dbd9fea80a00012b"
+    },
+    {
+      "at": "2026-12-27T23:31:13.489628+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_top1_shuffled.yaml"
+    },
+    {
+      "at": "2026-12-27T23:31:13.490133+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_top1_shuffled.yaml",
+      "blob": "ca97f15907ab351f3a5f92f5e41df9aca0fff365",
+      "size": 773,
+      "sha256": "cb6a8e0a2392e9c17fa1c5660dceda521e54a82f8725e93eacca02641c0d6684"
+    },
+    {
+      "at": "2026-12-27T23:31:13.491140+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/smollm3-3b/sft_random.yaml"
+    },
+    {
+      "at": "2026-12-27T23:31:13.491612+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/smollm3-3b/sft_random.yaml",
+      "blob": "266c9becc6a227fb641f8f6a68082270cec084b5",
+      "size": 835,
+      "sha256": "1f121991f4197b2973b52d052ab03edd26f64ad7691c27dde086a1e6949faf84"
+    },
+    {
+      "at": "2026-12-27T23:31:13.492579+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/smollm3-3b/sft_top1_shuffled.yaml"
+    },
+    {
+      "at": "2026-12-27T23:31:13.493051+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/smollm3-3b/sft_top1_shuffled.yaml",
+      "blob": "0954d5969ec52cbb56688a970f1e27e0b44caf68",
+      "size": 791,
+      "sha256": "e142d5b7d94c77b4e47fc875c5e3b2cbdb972eceb1a24c3166c81fb7e58e000b"
+    },
+    {
+      "at": "2026-12-27T23:31:50.824292+08:00",
+      "action": "cache-open",
+      "file": "docs/RESULTS.md"
+    },
+    {
+      "at": "2026-12-27T23:31:50.824766+08:00",
+      "action": "cache-ok",
+      "file": "docs/RESULTS.md",
+      "blob": "bb51917b45ac419a914629ca83b9e7c5ed47514e",
+      "size": 3347,
+      "sha256": "f54edfecbb66e92664d34a5c618f911ec59e1ba337d3492caeb582a35996b826"
+    },
+    {
+      "at": "2026-12-27T23:31:50.825484+08:00",
+      "action": "cache-open",
+      "file": "evidence/registry.json"
+    },
+    {
+      "at": "2026-12-27T23:31:50.826567+08:00",
+      "action": "cache-ok",
+      "file": "evidence/registry.json",
+      "blob": "c95ad6bfe6acdf5220f26e0fea276b7b34527ddf",
+      "size": 603652,
+      "sha256": "d432862a8c7d73ab66da6ee7bbcda2eba550b03161dfc40f8da2fd2bd50e52fa"
+    },
+    {
+      "at": "2026-12-27T23:31:50.831618+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/gemma-2-2b/sft_random.yaml"
+    },
+    {
+      "at": "2026-12-27T23:31:50.831962+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/gemma-2-2b/sft_random.yaml",
+      "blob": "6cbc062e26d8a49a8511c8ac85167058aa10acdd",
+      "size": 817,
+      "sha256": "47e852be9401e5d1694785f78b878301be9d1979088fb8d5be8af0cbeecf1353"
+    },
+    {
+      "at": "2026-12-27T23:31:50.832689+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/gemma-2-2b/sft_top1_shuffled.yaml"
+    },
+    {
+      "at": "2026-12-27T23:31:50.833050+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/gemma-2-2b/sft_top1_shuffled.yaml",
+      "blob": "c71e562f5b4b9cbf39e8d1871a49c3df10365cdc",
+      "size": 772,
+      "sha256": "8c9a0c17fd2a45d19a470db93542367c0eff102fd720b1836200c7f780cfb05a"
+    },
+    {
+      "at": "2026-12-27T23:31:50.833695+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/lfm2.5-1.2b/sft_random.yaml"
+    },
+    {
+      "at": "2026-12-27T23:31:50.834029+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/lfm2.5-1.2b/sft_random.yaml",
+      "blob": "fbeb164be8bb4b5f3dbeec131c3a4c0b6f60d4d6",
+      "size": 827,
+      "sha256": "e23ed1634187e41fdd598f7139e355df576106aa067f0dff399ecf5269930cff"
+    },
+    {
+      "at": "2026-12-27T23:31:50.834655+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/lfm2.5-1.2b/sft_top1_shuffled.yaml"
+    },
+    {
+      "at": "2026-12-27T23:31:50.834992+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/lfm2.5-1.2b/sft_top1_shuffled.yaml",
+      "blob": "5657418a6d64ca97fd2d94237e44ee3bd44b63dd",
+      "size": 784,
+      "sha256": "eb8d1072fd719e2057b96ed930b11a344ec99a6c9550bea65d737230b5e9793c"
+    },
+    {
+      "at": "2026-12-27T23:31:50.835647+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_random.yaml"
+    },
+    {
+      "at": "2026-12-27T23:31:50.836002+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_random.yaml",
+      "blob": "09b03a8ab3923856a73e70c5efd197b9f24bf20c",
+      "size": 816,
+      "sha256": "247aa770a308c05156410d337cf1be5dce4df8bbb3690ea7dbd9fea80a00012b"
+    },
+    {
+      "at": "2026-12-27T23:31:50.837028+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_top1_shuffled.yaml"
+    },
+    {
+      "at": "2026-12-27T23:31:50.837507+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_top1_shuffled.yaml",
+      "blob": "ca97f15907ab351f3a5f92f5e41df9aca0fff365",
+      "size": 773,
+      "sha256": "cb6a8e0a2392e9c17fa1c5660dceda521e54a82f8725e93eacca02641c0d6684"
+    },
+    {
+      "at": "2026-12-27T23:31:50.838464+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/smollm3-3b/sft_random.yaml"
+    },
+    {
+      "at": "2026-12-27T23:31:50.838884+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/smollm3-3b/sft_random.yaml",
+      "blob": "266c9becc6a227fb641f8f6a68082270cec084b5",
+      "size": 835,
+      "sha256": "1f121991f4197b2973b52d052ab03edd26f64ad7691c27dde086a1e6949faf84"
+    },
+    {
+      "at": "2026-12-27T23:31:50.840262+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/smollm3-3b/sft_top1_shuffled.yaml"
+    },
+    {
+      "at": "2026-12-27T23:31:50.840612+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/smollm3-3b/sft_top1_shuffled.yaml",
+      "blob": "0954d5969ec52cbb56688a970f1e27e0b44caf68",
+      "size": 791,
+      "sha256": "e142d5b7d94c77b4e47fc875c5e3b2cbdb972eceb1a24c3166c81fb7e58e000b"
+    },
+    {
+      "at": "2026-12-27T23:35:28.853463+08:00",
+      "action": "reject",
+      "file": "outside-list"
+    },
+    {
+      "at": "2026-12-27T23:35:28.853995+08:00",
+      "action": "reject",
+      "file": "evidence/matrices/1c40f6f0716a6a69d683.json.gz"
+    },
+    {
+      "at": "2026-12-27T23:35:42.275587+08:00",
+      "action": "reject",
+      "file": "outside-list"
+    },
+    {
+      "at": "2026-12-27T23:35:42.276145+08:00",
+      "action": "reject",
+      "file": "evidence/matrices/1c40f6f0716a6a69d683.json.gz"
+    },
+    {
+      "at": "2026-12-27T23:36:07.216137+08:00",
+      "action": "cache-open",
+      "file": "docs/RESULTS.md"
+    },
+    {
+      "at": "2026-12-27T23:36:07.216563+08:00",
+      "action": "cache-ok",
+      "file": "docs/RESULTS.md",
+      "blob": "bb51917b45ac419a914629ca83b9e7c5ed47514e",
+      "size": 3347,
+      "sha256": "f54edfecbb66e92664d34a5c618f911ec59e1ba337d3492caeb582a35996b826"
+    },
+    {
+      "at": "2026-12-27T23:36:07.217501+08:00",
+      "action": "cache-open",
+      "file": "evidence/registry.json"
+    },
+    {
+      "at": "2026-12-27T23:36:07.218640+08:00",
+      "action": "cache-ok",
+      "file": "evidence/registry.json",
+      "blob": "c95ad6bfe6acdf5220f26e0fea276b7b34527ddf",
+      "size": 603652,
+      "sha256": "d432862a8c7d73ab66da6ee7bbcda2eba550b03161dfc40f8da2fd2bd50e52fa"
+    },
+    {
+      "at": "2026-12-27T23:36:07.222753+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/gemma-2-2b/sft_random.yaml"
+    },
+    {
+      "at": "2026-12-27T23:36:07.223084+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/gemma-2-2b/sft_random.yaml",
+      "blob": "6cbc062e26d8a49a8511c8ac85167058aa10acdd",
+      "size": 817,
+      "sha256": "47e852be9401e5d1694785f78b878301be9d1979088fb8d5be8af0cbeecf1353"
+    },
+    {
+      "at": "2026-12-27T23:36:07.224040+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/gemma-2-2b/sft_top1_shuffled.yaml"
+    },
+    {
+      "at": "2026-12-27T23:36:07.224532+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/gemma-2-2b/sft_top1_shuffled.yaml",
+      "blob": "c71e562f5b4b9cbf39e8d1871a49c3df10365cdc",
+      "size": 772,
+      "sha256": "8c9a0c17fd2a45d19a470db93542367c0eff102fd720b1836200c7f780cfb05a"
+    },
+    {
+      "at": "2026-12-27T23:36:07.225581+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/lfm2.5-1.2b/sft_random.yaml"
+    },
+    {
+      "at": "2026-12-27T23:36:07.226069+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/lfm2.5-1.2b/sft_random.yaml",
+      "blob": "fbeb164be8bb4b5f3dbeec131c3a4c0b6f60d4d6",
+      "size": 827,
+      "sha256": "e23ed1634187e41fdd598f7139e355df576106aa067f0dff399ecf5269930cff"
+    },
+    {
+      "at": "2026-12-27T23:36:07.227159+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/lfm2.5-1.2b/sft_top1_shuffled.yaml"
+    },
+    {
+      "at": "2026-12-27T23:36:07.227638+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/lfm2.5-1.2b/sft_top1_shuffled.yaml",
+      "blob": "5657418a6d64ca97fd2d94237e44ee3bd44b63dd",
+      "size": 784,
+      "sha256": "eb8d1072fd719e2057b96ed930b11a344ec99a6c9550bea65d737230b5e9793c"
+    },
+    {
+      "at": "2026-12-27T23:36:07.228818+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_random.yaml"
+    },
+    {
+      "at": "2026-12-27T23:36:07.229312+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_random.yaml",
+      "blob": "09b03a8ab3923856a73e70c5efd197b9f24bf20c",
+      "size": 816,
+      "sha256": "247aa770a308c05156410d337cf1be5dce4df8bbb3690ea7dbd9fea80a00012b"
+    },
+    {
+      "at": "2026-12-27T23:36:07.230560+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_top1_shuffled.yaml"
+    },
+    {
+      "at": "2026-12-27T23:36:07.231105+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_top1_shuffled.yaml",
+      "blob": "ca97f15907ab351f3a5f92f5e41df9aca0fff365",
+      "size": 773,
+      "sha256": "cb6a8e0a2392e9c17fa1c5660dceda521e54a82f8725e93eacca02641c0d6684"
+    },
+    {
+      "at": "2026-12-27T23:36:07.232212+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/smollm3-3b/sft_random.yaml"
+    },
+    {
+      "at": "2026-12-27T23:36:07.232678+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/smollm3-3b/sft_random.yaml",
+      "blob": "266c9becc6a227fb641f8f6a68082270cec084b5",
+      "size": 835,
+      "sha256": "1f121991f4197b2973b52d052ab03edd26f64ad7691c27dde086a1e6949faf84"
+    },
+    {
+      "at": "2026-12-27T23:36:07.233749+08:00",
+      "action": "cache-open",
+      "file": "configs/math/t1/smollm3-3b/sft_top1_shuffled.yaml"
+    },
+    {
+      "at": "2026-12-27T23:36:07.234233+08:00",
+      "action": "cache-ok",
+      "file": "configs/math/t1/smollm3-3b/sft_top1_shuffled.yaml",
+      "blob": "0954d5969ec52cbb56688a970f1e27e0b44caf68",
+      "size": 791,
+      "sha256": "e142d5b7d94c77b4e47fc875c5e3b2cbdb972eceb1a24c3166c81fb7e58e000b"
+    },
+    {
+      "at": "2026-12-27T23:36:07.271877+08:00",
+      "action": "start",
+      "file": "evidence/matrices/3bc778dd43500a816f05.json.gz",
+      "host": "raw.githubusercontent.com",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-27T23:36:08.547366+08:00",
+      "action": "response",
+      "file": "evidence/matrices/3bc778dd43500a816f05.json.gz",
+      "status": 200,
+      "bytes": 5341,
+      "sha256": "577b71019c9f8f9fcfad737c89ecfc3662fe1f18c82d1d33e8c195bb41e9a84a"
+    },
+    {
+      "at": "2026-12-27T23:36:08.548029+08:00",
+      "action": "verified",
+      "file": "evidence/matrices/3bc778dd43500a816f05.json.gz",
+      "blob": "c306ea15a9661db39e30a6d1cf83a35de5149ba0",
+      "size": 5341,
+      "sha256": "577b71019c9f8f9fcfad737c89ecfc3662fe1f18c82d1d33e8c195bb41e9a84a"
+    },
+    {
+      "at": "2026-12-27T23:36:08.584910+08:00",
+      "action": "start",
+      "file": "evidence/matrices/b85bfdf279b6c8bfcd45.json.gz",
+      "host": "raw.githubusercontent.com",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-27T23:36:09.454462+08:00",
+      "action": "failure",
+      "file": "evidence/matrices/b85bfdf279b6c8bfcd45.json.gz",
+      "status": 503,
+      "error": "OSError",
+      "bytes": 470
+    },
+    {
+      "at": "2026-12-27T23:36:09.472448+08:00",
+      "action": "start",
+      "file": "evidence/matrices/b85bfdf279b6c8bfcd45.json.gz",
+      "host": "api.github.com",
+      "attempt": 2
+    },
+    {
+      "at": "2026-12-27T23:36:10.162853+08:00",
+      "action": "failure",
+      "file": "evidence/matrices/b85bfdf279b6c8bfcd45.json.gz",
+      "status": 403,
+      "error": "OSError",
+      "bytes": 278
+    }
+  ]
+}

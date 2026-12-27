@@ -1,0 +1,179 @@
+{
+  "version": "025 v1.0",
+  "base": "5ef157f2cf252d537396cd74c0b065ce4bf348c2",
+  "prior": "439c7186027c9858609124ab9a0f0342905270fc",
+  "prior_blob_and_copy": {
+    "reports/024/TASK.md": "87e8433f30552ebc92aafdae32bd98da12b15940bddcd707413d37b432e1e4f1",
+    "reports/024/REPORT.md": "8bc85e1c9220c49c7219dc8a18d06c6730958009aac693cdedda4e173e89ccbe",
+    "reports/024/checks.json": "d53ab61d7629d31462ddebf16891c5d1b827d1031e74408a5c0ae14ac3d1f078",
+    "reports/024/decision.csv": "3ad26459e3cc7d19accaa21f2df3b8fe3159e5dc712f38af230225fc95d6c82c"
+  },
+  "frozen": {
+    "reports/025/TASK.md": "a439b54bf2e058ebf292c87faa384a47c17e37eec23f14be568d05a69e0906f1",
+    "src/025/audit.py": "0ca4c7dd2db542dcb774aae2d478b5fc456d03ad793898c48988b56a709924a6",
+    "src/025/model.py": "cd2ad12bbb7c2939c559f516afcf10d576995b48c17a06b5900e4c7ba32e66ba",
+    "src/025/rebuild.py": "fa31c43e459ce859b4cd6f86e61011b253a64871a26f160720a7f6b793739076",
+    "src/025/run.py": "d181185054afb25a577dbcaed4feaabedc6ca24c1b74a3bea73144133bf18db9",
+    "src/025/source.py": "2400bf890f6294e7aad495251d5d82fe42951c6ad260d9a6b20b7ef5ab21af99",
+    "tests/025/synthetic.py": "3950ff20771a011978b89d581e4319ad8ed89960997615912ccb70f4e3f8ab0a"
+  },
+  "start": "2026-12-27T23:29:30+08:00",
+  "at": "2026-12-27T23:36:06.975310+08:00",
+  "repo": "vashistht/rollout_reuse",
+  "revision": "2bd66456403a55e5d8b2ea4e18717fd064142aaa",
+  "whitelist": {
+    "docs/RESULTS.md": {
+      "blob": "bb51917b45ac419a914629ca83b9e7c5ed47514e"
+    },
+    "evidence/registry.json": {
+      "blob": "c95ad6bfe6acdf5220f26e0fea276b7b34527ddf",
+      "size": 603652,
+      "sha256": "d432862a8c7d73ab66da6ee7bbcda2eba550b03161dfc40f8da2fd2bd50e52fa"
+    },
+    "configs/math/t1/gemma-2-2b/sft_random.yaml": {
+      "blob": "6cbc062e26d8a49a8511c8ac85167058aa10acdd"
+    },
+    "configs/math/t1/gemma-2-2b/sft_top1_shuffled.yaml": {
+      "blob": "c71e562f5b4b9cbf39e8d1871a49c3df10365cdc"
+    },
+    "configs/math/t1/lfm2.5-1.2b/sft_random.yaml": {
+      "blob": "fbeb164be8bb4b5f3dbeec131c3a4c0b6f60d4d6"
+    },
+    "configs/math/t1/lfm2.5-1.2b/sft_top1_shuffled.yaml": {
+      "blob": "5657418a6d64ca97fd2d94237e44ee3bd44b63dd"
+    },
+    "configs/math/t1/qwen2.5-1.5b/sft_random.yaml": {
+      "blob": "09b03a8ab3923856a73e70c5efd197b9f24bf20c"
+    },
+    "configs/math/t1/qwen2.5-1.5b/sft_top1_shuffled.yaml": {
+      "blob": "ca97f15907ab351f3a5f92f5e41df9aca0fff365"
+    },
+    "configs/math/t1/smollm3-3b/sft_random.yaml": {
+      "blob": "266c9becc6a227fb641f8f6a68082270cec084b5"
+    },
+    "configs/math/t1/smollm3-3b/sft_top1_shuffled.yaml": {
+      "blob": "0954d5969ec52cbb56688a970f1e27e0b44caf68"
+    },
+    "evidence/matrices/3bc778dd43500a816f05.json.gz": {
+      "sha256": "577b71019c9f8f9fcfad737c89ecfc3662fe1f18c82d1d33e8c195bb41e9a84a",
+      "student": "Gemma-2-2B",
+      "group": "T"
+    },
+    "evidence/matrices/b85bfdf279b6c8bfcd45.json.gz": {
+      "sha256": "10f8e06fd0aceafbb563753b0860c4f28a3e68a8720e69ebe3ee82d926bccf72",
+      "student": "Gemma-2-2B",
+      "group": "R"
+    },
+    "evidence/matrices/d395be9adf550a254407.json.gz": {
+      "sha256": "a2862cea5442bf0bc8158e2ef565d08107509fa995e290a0f91228c4230ff1b7",
+      "student": "LFM2.5-1.2B-Base",
+      "group": "T"
+    },
+    "evidence/matrices/1cb1a313738bec9c7c9e.json.gz": {
+      "sha256": "f53c88de9bff3a6d5020f9aca09aaa14a072397ceb5bcfd711deb9c860bec9b2",
+      "student": "LFM2.5-1.2B-Base",
+      "group": "R"
+    },
+    "evidence/matrices/8a90686152fcfb9b644e.json.gz": {
+      "sha256": "6fa37164ce505d6055c06c2552da0feabcab9f27c950b9730be310ea93c7bcd8",
+      "student": "Qwen2.5-1.5B",
+      "group": "T"
+    },
+    "evidence/matrices/1c567984536f02b30c20.json.gz": {
+      "sha256": "105bc21306c0042aae34106c39eeef0ffadd2c4f0cc605f7bacef200fb4af0a3",
+      "student": "Qwen2.5-1.5B",
+      "group": "R"
+    },
+    "evidence/matrices/c14682f611ca0ea422df.json.gz": {
+      "sha256": "523c6623c4bd112d665996d210689a8b78efc00c99e5656a27320cb684d95c90",
+      "student": "SmolLM3-3B-Base",
+      "group": "T"
+    },
+    "evidence/matrices/1c40f6f0716a6a69d683.json.gz": {
+      "sha256": "698e3d593e7e73c27042829c13bbe25b71c904fc644ddfca9d3047dfb2f0b5a9",
+      "student": "SmolLM3-3B-Base",
+      "group": "R"
+    }
+  },
+  "evaluation": {
+    "num_repeats": 8,
+    "temperature": 0.7,
+    "top_p": 1.0,
+    "seed": 20260716,
+    "max_tokens": 3072,
+    "dp_size": 4,
+    "tp_size": 1,
+    "verl_format": true
+  },
+  "students": [
+    "Gemma-2-2B",
+    "LFM2.5-1.2B-Base",
+    "Qwen2.5-1.5B",
+    "SmolLM3-3B-Base"
+  ],
+  "arms": {
+    "T": "SFTtop1shuf",
+    "R": "DsftRand"
+  },
+  "scope": "T1 GSM8K, selected checkpoints only, exploratory secondary analysis",
+  "join": "1319 exact string IDs x 4 paired students x T,R x 8 binary columns. No imputation.",
+  "estimand": "h=1-C(8-c,k)/C(8,k); k=1,2,4,8. 100*mean(T-R) by problem then equal students.",
+  "reference": "P(u|t) proportional to C(8,u)C(8,t-u)exp(beta*u), t=x+y, fit E sum u=sum x separately [-40,40].",
+  "main": "D=equal mean of B8-delta8 in pp; endpoints degenerate, t only 0/16 unidentified, block degenerate full.",
+  "sensitivity": "same-column overlap b; pi=sum(x-b)/sum(t-2b); b=0,d>0 use pi^d-(1-pi)^d, else 0. Full only.",
+  "bootstrap": "lexicographic 4 triples x,y,b; PCG64 25025 int64 (10000,1319), full rows; refit, ranks 250 and 9750 one-based",
+  "gates": [
+    "1 execution fault",
+    "2 D<0.50",
+    "3 D low<=0",
+    "4 positive students<3 or any leave<=0 or pair<=0",
+    "5 internal screen only"
+  ],
+  "tolerance": "counts exact, frequencies and mean balance 1e-10, pp 1e-8. Higher precision before decision if within 1e-8.",
+  "limits": {
+    "seconds": 10800,
+    "logical": 4,
+    "threads": 1,
+    "memoryGiB": 8,
+    "diskGiB": 1,
+    "externalMiB": 8,
+    "CNY": 0
+  },
+  "release": "original code, task, audit and aggregate tables only. Sorted 12 integer counts with multiplicity. No raw records.",
+  "tests": {
+    "passed": true,
+    "tests": [
+      "outside whitelist",
+      "prefreeze guard",
+      "bad digest",
+      "config mismatch",
+      "duplicate",
+      "missing",
+      "student",
+      "wrong protocol",
+      "wrong width",
+      "invalid binary",
+      "mismatched sets",
+      "shuffled full ID alignment, no normalization",
+      "36 enumeration cases, all 17 supports and symmetry",
+      "analytic roots, signs, four cells, re-paired marginals",
+      "paired sensitivity including unidentified, supports at both endpoints",
+      "stage equality and sign tests",
+      "whole problems repeated, all four students retained"
+    ],
+    "version": {
+      "reports/025/TASK.md": "a439b54bf2e058ebf292c87faa384a47c17e37eec23f14be568d05a69e0906f1",
+      "src/025/audit.py": "0ca4c7dd2db542dcb774aae2d478b5fc456d03ad793898c48988b56a709924a6",
+      "src/025/model.py": "cd2ad12bbb7c2939c559f516afcf10d576995b48c17a06b5900e4c7ba32e66ba",
+      "src/025/rebuild.py": "fa31c43e459ce859b4cd6f86e61011b253a64871a26f160720a7f6b793739076",
+      "src/025/run.py": "d181185054afb25a577dbcaed4feaabedc6ca24c1b74a3bea73144133bf18db9",
+      "src/025/source.py": "2400bf890f6294e7aad495251d5d82fe42951c6ad260d9a6b20b7ef5ab21af99",
+      "tests/025/synthetic.py": "3950ff20771a011978b89d581e4319ad8ed89960997615912ccb70f4e3f8ab0a"
+    },
+    "at": "2026-12-27T23:35:42.448162+08:00",
+    "wall": 0.24764513969421387,
+    "cpu": 0.25,
+    "peak": 46809088
+  },
+  "authoritative": "TASK.md sections 1-6 including all formulas and gates"
+}

@@ -1,0 +1,310 @@
+{
+  "execution": "blocked",
+  "stage": 1,
+  "checks": [
+    {
+      "test": "reports/024/TASK.md",
+      "expected": "87e8433f30552ebc92aafdae32bd98da12b15940bddcd707413d37b432e1e4f1",
+      "actual": "87e8433f30552ebc92aafdae32bd98da12b15940bddcd707413d37b432e1e4f1",
+      "status": "pass",
+      "evidence": "024 Git blob and working copy"
+    },
+    {
+      "test": "reports/024/REPORT.md",
+      "expected": "8bc85e1c9220c49c7219dc8a18d06c6730958009aac693cdedda4e173e89ccbe",
+      "actual": "8bc85e1c9220c49c7219dc8a18d06c6730958009aac693cdedda4e173e89ccbe",
+      "status": "pass",
+      "evidence": "024 Git blob and working copy"
+    },
+    {
+      "test": "reports/024/checks.json",
+      "expected": "d53ab61d7629d31462ddebf16891c5d1b827d1031e74408a5c0ae14ac3d1f078",
+      "actual": "d53ab61d7629d31462ddebf16891c5d1b827d1031e74408a5c0ae14ac3d1f078",
+      "status": "pass",
+      "evidence": "024 Git blob and working copy"
+    },
+    {
+      "test": "reports/024/decision.csv",
+      "expected": "3ad26459e3cc7d19accaa21f2df3b8fe3159e5dc712f38af230225fc95d6c82c",
+      "actual": "3ad26459e3cc7d19accaa21f2df3b8fe3159e5dc712f38af230225fc95d6c82c",
+      "status": "pass",
+      "evidence": "024 Git blob and working copy"
+    },
+    {
+      "test": "base",
+      "expected": "5ef157f2cf252d537396cd74c0b065ce4bf348c2",
+      "actual": "5ef157f2cf252d537396cd74c0b065ce4bf348c2",
+      "status": "pass",
+      "evidence": "remote main, local HEAD, verified dialogue receipt"
+    },
+    {
+      "test": "before first matrix",
+      "expected": "tests < freeze < open",
+      "actual": [
+        "2026-12-27T23:35:42.448162+08:00",
+        "2026-12-27T23:36:06.975310+08:00",
+        "2026-12-27T23:36:07.271877+08:00"
+      ],
+      "status": "pass",
+      "evidence": "protocol.json and inputs.json"
+    },
+    {
+      "test": "outside whitelist",
+      "expected": "pass",
+      "actual": "pass",
+      "status": "pass",
+      "evidence": "tests/025/synthetic.py"
+    },
+    {
+      "test": "prefreeze guard",
+      "expected": "pass",
+      "actual": "pass",
+      "status": "pass",
+      "evidence": "tests/025/synthetic.py"
+    },
+    {
+      "test": "bad digest",
+      "expected": "pass",
+      "actual": "pass",
+      "status": "pass",
+      "evidence": "tests/025/synthetic.py"
+    },
+    {
+      "test": "config mismatch",
+      "expected": "pass",
+      "actual": "pass",
+      "status": "pass",
+      "evidence": "tests/025/synthetic.py"
+    },
+    {
+      "test": "duplicate",
+      "expected": "pass",
+      "actual": "pass",
+      "status": "pass",
+      "evidence": "tests/025/synthetic.py"
+    },
+    {
+      "test": "missing",
+      "expected": "pass",
+      "actual": "pass",
+      "status": "pass",
+      "evidence": "tests/025/synthetic.py"
+    },
+    {
+      "test": "student",
+      "expected": "pass",
+      "actual": "pass",
+      "status": "pass",
+      "evidence": "tests/025/synthetic.py"
+    },
+    {
+      "test": "wrong protocol",
+      "expected": "pass",
+      "actual": "pass",
+      "status": "pass",
+      "evidence": "tests/025/synthetic.py"
+    },
+    {
+      "test": "wrong width",
+      "expected": "pass",
+      "actual": "pass",
+      "status": "pass",
+      "evidence": "tests/025/synthetic.py"
+    },
+    {
+      "test": "invalid binary",
+      "expected": "pass",
+      "actual": "pass",
+      "status": "pass",
+      "evidence": "tests/025/synthetic.py"
+    },
+    {
+      "test": "mismatched sets",
+      "expected": "pass",
+      "actual": "pass",
+      "status": "pass",
+      "evidence": "tests/025/synthetic.py"
+    },
+    {
+      "test": "shuffled full ID alignment, no normalization",
+      "expected": "pass",
+      "actual": "pass",
+      "status": "pass",
+      "evidence": "tests/025/synthetic.py"
+    },
+    {
+      "test": "36 enumeration cases, all 17 supports and symmetry",
+      "expected": "pass",
+      "actual": "pass",
+      "status": "pass",
+      "evidence": "tests/025/synthetic.py"
+    },
+    {
+      "test": "analytic roots, signs, four cells, re-paired marginals",
+      "expected": "pass",
+      "actual": "pass",
+      "status": "pass",
+      "evidence": "tests/025/synthetic.py"
+    },
+    {
+      "test": "paired sensitivity including unidentified, supports at both endpoints",
+      "expected": "pass",
+      "actual": "pass",
+      "status": "pass",
+      "evidence": "tests/025/synthetic.py"
+    },
+    {
+      "test": "stage equality and sign tests",
+      "expected": "pass",
+      "actual": "pass",
+      "status": "pass",
+      "evidence": "tests/025/synthetic.py"
+    },
+    {
+      "test": "whole problems repeated, all four students retained",
+      "expected": "pass",
+      "actual": "pass",
+      "status": "pass",
+      "evidence": "tests/025/synthetic.py"
+    },
+    {
+      "test": "extra toy draw cross-check, 8 rows",
+      "expected": 1e-08,
+      "actual": 6.252776074688882e-13,
+      "status": "pass",
+      "evidence": "synthetic only, 10000 draws with refit"
+    },
+    {
+      "test": "registry length and filtered unique cells",
+      "expected": [
+        565,
+        8
+      ],
+      "actual": [
+        565,
+        8
+      ],
+      "status": "pass",
+      "evidence": "audit.registry"
+    },
+    {
+      "test": "protocol, path and expected SHA matches",
+      "expected": 8,
+      "actual": 8,
+      "status": "pass",
+      "evidence": "audit.registry"
+    },
+    {
+      "test": "training config pairs",
+      "expected": 4,
+      "actual": 4,
+      "status": "pass",
+      "evidence": "audit.metadata, pre-stop audit"
+    },
+    {
+      "test": "Gemma T input & metrics",
+      "expected": 1319,
+      "actual": 1319,
+      "status": "pass",
+      "evidence": "audit.index and measures returned before second fetch, no exact discrepancy log"
+    },
+    {
+      "test": "required matrices",
+      "expected": 8,
+      "actual": 1,
+      "status": "blocked",
+      "evidence": "inputs.json"
+    },
+    {
+      "test": "paired records",
+      "expected": 5276,
+      "actual": null,
+      "status": "not_run",
+      "evidence": "no T/R pair complete"
+    },
+    {
+      "test": "four-cell contributions",
+      "expected": "complete",
+      "actual": null,
+      "status": "not_run",
+      "evidence": "stage 1"
+    },
+    {
+      "test": "reference",
+      "expected": "complete",
+      "actual": null,
+      "status": "not_run",
+      "evidence": "stage 1"
+    },
+    {
+      "test": "sensitivity",
+      "expected": "complete",
+      "actual": null,
+      "status": "not_run",
+      "evidence": "stage 1"
+    },
+    {
+      "test": "bootstrap",
+      "expected": "complete",
+      "actual": null,
+      "status": "not_run",
+      "evidence": "stage 1"
+    },
+    {
+      "test": "leave-one-out",
+      "expected": "complete",
+      "actual": null,
+      "status": "not_run",
+      "evidence": "stage 1"
+    },
+    {
+      "test": "full public reconstruction",
+      "expected": "complete",
+      "actual": null,
+      "status": "not_run",
+      "evidence": "stage 1"
+    },
+    {
+      "test": "scientific gates",
+      "expected": "complete",
+      "actual": null,
+      "status": "not_run",
+      "evidence": "stage 1"
+    }
+  ],
+  "failures": [
+    {
+      "at": "2026-12-27T23:31:00.357538+08:00",
+      "action": "failure",
+      "file": "configs/math/t1/qwen2.5-1.5b/sft_random.yaml",
+      "status": null,
+      "error": "SSLEOFError",
+      "bytes": 0
+    },
+    {
+      "at": "2026-12-27T23:36:09.454462+08:00",
+      "action": "failure",
+      "file": "evidence/matrices/b85bfdf279b6c8bfcd45.json.gz",
+      "status": 503,
+      "error": "OSError",
+      "bytes": 470
+    },
+    {
+      "at": "2026-12-27T23:36:10.162853+08:00",
+      "action": "failure",
+      "file": "evidence/matrices/b85bfdf279b6c8bfcd45.json.gz",
+      "status": 403,
+      "error": "OSError",
+      "bytes": 278
+    }
+  ],
+  "synthetic_failure": {
+    "cause": "Windows invalid process handle (6) in peak memory reader",
+    "initial": "24b1cb7d3d1b37f6609697406d8d11ad6a4400103702a0ead8f5e6bba372b177",
+    "repair": "Use c_void_p for Windows pseudo-handle result and argument",
+    "corrected": "d181185054afb25a577dbcaed4feaabedc6ca24c1b74a3bea73144133bf18db9",
+    "retest": "passed"
+  },
+  "private_evidence": "Pre-fix source, logs, frozen hash and verified downloads retained locally",
+  "privacy": "No matrix, task-level identifier, string, mapping, registry dump or per-question statistic released"
+}
