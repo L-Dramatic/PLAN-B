@@ -1,0 +1,112 @@
+{
+  "execution_ok": true,
+  "prior_Git_entries_checked": 17,
+  "verified_inputs": 3,
+  "protocol_sha256": "34ef2e67773e90215301fe4ee646150e259c59371ee6880c462abad6edf01b5b",
+  "frozen": "2026-12-28T04:47:07.432167+08:00",
+  "first_decode": "2026-12-28T04:47:07.613535+08:00",
+  "alignment": {
+    "at": "2026-12-28T04:47:09.952015+08:00",
+    "systems": {
+      "L": {
+        "present": 0,
+        "distinct_nonempty": 0,
+        "within_question_mismatch": 0,
+        "constant_within_column": true
+      },
+      "Q": {
+        "present": 0,
+        "distinct_nonempty": 0,
+        "within_question_mismatch": 0,
+        "constant_within_column": true
+      },
+      "W": {
+        "present": 7052,
+        "distinct_nonempty": 1,
+        "within_question_mismatch": 0,
+        "constant_within_column": true
+      }
+    },
+    "anchors": {
+      "Factuality": [
+        "402",
+        "759/2",
+        "336"
+      ],
+      "Focus": [
+        "487",
+        "477",
+        "454"
+      ],
+      "Math": [
+        "142",
+        "141",
+        "120"
+      ],
+      "Precise IF": [
+        "106",
+        "80",
+        "50"
+      ],
+      "Safety": [
+        "435",
+        "423",
+        "384"
+      ]
+    },
+    "clusters": 1762,
+    "max_size": 2,
+    "duplicate_answer_questions": 4,
+    "distinct_content": 1763,
+    "excess_ids_per_column": 40,
+    "W_id_mismatches": 10,
+    "official_results": 5289
+  },
+  "winner_commitment_at": "2026-12-28T04:47:15.064106+08:00",
+  "scoring_at": "2026-12-28T04:47:15.150969+08:00",
+  "synthetic": "73 synthetic PASS",
+  "Ties_excluded_per_column": 102,
+  "official_tolerance": 1e-08,
+  "anchors_passed": {
+    "single_partition": 15,
+    "R_partition": 5,
+    "R_total": 1578,
+    "prior_best": 1578,
+    "R_minus_L": [
+      9,
+      0,
+      7,
+      -13,
+      3
+    ]
+  },
+  "checks": {
+    "questions": 1763,
+    "edges": 7540,
+    "changed": 3,
+    "positive": 0,
+    "negative": 2,
+    "dominance": 73,
+    "h_nonzero": 113,
+    "mapping_verified": true,
+    "identical_blind_inputs": true,
+    "candidates": 7052,
+    "relative_per_candidate": 36,
+    "independent_per_candidate": 216,
+    "B_triples_per_candidate": 27,
+    "row_permutations": 42312,
+    "column_permutations": 768,
+    "P_B_R_permutation_conflicts": 0,
+    "dominance_violations": 0,
+    "column_credits_invariant": true,
+    "common_rival_reorder_preserves_R": true,
+    "exact_disagreements": 0,
+    "paired_summaries": 41,
+    "pp_tolerance": 1e-08,
+    "max_pp_error": 1.7763568394002505e-15
+  },
+  "shared": "Decimal parser, template and ID rules, one seed stream, input bytes and tie definitions. Separate decoded reads, content joins, integer scalings, enumerations, mapping and aggregation checks.",
+  "private": "Frozen and winner locks, joined text and scores, blind input, both choices, inverse, grouped credits and counterexamples only on device.",
+  "omissions": "No independent holdout, training, model inference, generalization test or novelty review. No raw rows in public verification.",
+  "failures": []
+}

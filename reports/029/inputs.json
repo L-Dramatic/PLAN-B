@@ -1,0 +1,25 @@
+{
+  "revision": "eb671551fe76ba6d1323fc169d4bb93b73688e65",
+  "dataset": "allenai/reward-bench-2-results",
+  "files": {
+    "L": {
+      "model": "Skywork-Reward-V2-Llama-3.1-8B",
+      "size": 16353802,
+      "sha256": "c93e6d7d064c47d2236f474d2f7733dac2716485d64c19f193b2d2b0fdd5e14a",
+      "cached": true
+    },
+    "Q": {
+      "model": "Skywork-Reward-V2-Qwen3-8B",
+      "size": 15983955,
+      "sha256": "0f8921f28f04e4449ec85f1e528dd9b326b211f8a87e3894833d8ba24d6ec574",
+      "cached": true
+    },
+    "W": {
+      "model": "WorldPM-72B",
+      "size": 16415020,
+      "sha256": "38e513df9eacd89074653cba25e792ab2dcd38dd5251ee2f0ce80873f2d3dd48",
+      "cached": true
+    }
+  },
+  "external_bytes": 0
+}

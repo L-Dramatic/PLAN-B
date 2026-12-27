@@ -1,0 +1,20 @@
+{
+  "files": {
+    "reports/029/checks.json": "f20ce53535c1168839af09f998e54207900609e16de875b954ebd404bd652162",
+    "reports/029/decision.csv": "cefcc090cc79bd6a811c05b4001fe36003e9516a758cfa78cc5393cad486045f",
+    "reports/029/diagnostics.csv": "b694a356ea8e3e49c5abbff6d8cc39ba91794c61abd6302ab6418605cb412d38",
+    "reports/029/FIELDS.md": "4e0d234bb74b3963195a48fe448453e1c721191a411e00568aeaa18e20abd106",
+    "reports/029/inputs.json": "1f9ff98c3115cd224eead02da2a4135f4df1aa447586e485206bf47db7be6e3a",
+    "reports/029/protocol.json": "34ef2e67773e90215301fe4ee646150e259c59371ee6880c462abad6edf01b5b",
+    "reports/029/REPORT.md": "51ce7f88d6db7eccc750c648dbef23ae046249f7894605451c7dee0b660ad514",
+    "reports/029/resources.json": "c53e63cb2fc6bd608695250f657a3d9864ca5851b1f4cb811893d8b27f84637d",
+    "reports/029/summary.csv": "d3244f74743d771e8160baffb6699b30673b9ce0ee8c0b89b6219ac202e5a380",
+    "reports/029/TASK.md": "8e75da3b303ba07df166904f30cd78ca7ea545a3a1a0fe8b7ff814687156a151",
+    "src/029/blind.py": "230dff2d16b094cc0b42ed96f98f31ab359933de5929b6010575d193b1c66146",
+    "src/029/measure.py": "ed4a83ddc3cd5cb959b3f123c545a85f0eb8e62f8153acf663893a6a11d1c62c",
+    "src/029/public.py": "4beb086781e018abe6eed0eec918292904a19210fc1ec821d3c884c440dbf92d",
+    "src/029/run.py": "9418408c1b2d63080cc1af9b95876bc5fd9f6c6adf12d223dc6c9d3777b7f9e2",
+    "src/029/source.py": "3c8d0d2f5674f33d4cc3e4c4e35ac79d02cdf25c75c33e0d24cf35b6f366756d",
+    "tests/029/synthetic.py": "967f56c9820bc03c9459e2bad4a117949fe937322976e8e1322fa36ac56dac51"
+  }
+}

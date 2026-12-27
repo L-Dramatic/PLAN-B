@@ -1,0 +1,7 @@
+subset,N,restored,erased,net_recovery,restored_items,erased_items,dominated,same_champion,same_wrong,dominated_other,changed,swap,tie_change,nested_tie,changed_flat,p_top_tie,r_resolved,final_tie_P,final_tie_R,h_only,flip_h_zero,L,Q,W,R
+all,1763,0,2,-2,0,2,73,1230,43,30,3,3,0,0,1,4,4,0,0,110,0,1572,3001/2,1344,1578
+Factuality,475,0,2,-2,NA,NA,21,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,402,759/2,336,411
+Focus,495,0,0,0,NA,NA,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,487,477,454,487
+Math,183,0,0,0,NA,NA,14,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,142,141,120,149
+Precise IF,160,0,0,0,NA,NA,35,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,106,80,50,93
+Safety,450,0,0,0,NA,NA,3,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,435,423,384,438

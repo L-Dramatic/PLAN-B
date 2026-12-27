@@ -1,0 +1,27 @@
+{
+  "start_BJ": "2026-12-28T04:41:46.4886863+08:00",
+  "through_calculation_s": 329.5904948001262,
+  "through_aggregate_preparation_s": 390.7732077999972,
+  "formal_cpu_seconds": 8.515625,
+  "peak_working_set_bytes": 149426176,
+  "bytes_before_report": 84292622,
+  "external_bytes": 0,
+  "currency": "CNY",
+  "paid": 0,
+  "CPU": "Windows affinity mask 85, 4 logical processors maximum, standard library only, single numerical thread",
+  "limits": {
+    "cpu": 4,
+    "threads": 1,
+    "memory_GiB": 8,
+    "disk_GiB": 2,
+    "seconds": 10800,
+    "reserve": 900,
+    "cost": 0,
+    "network": "project Git only"
+  },
+  "GPU": false,
+  "training": false,
+  "inference": false,
+  "installations": 0,
+  "scope": "Working set peak and CPU of formal process. Round directory bytes exclude Git metadata, temporary remote check copies and existing cache. Project Git traffic excluded."
+}

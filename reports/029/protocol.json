@@ -1,0 +1,45 @@
+{
+  "at": "2026-12-28T04:47:07.432167+08:00",
+  "base": "2e48a25d82b9a013790c292a8c43f477b16a0455",
+  "prior": "c587691dce871aee0ea611d2f5fef143b7ab25c9",
+  "prior_manifest": "b51ac6a034b886ab7bf03e97323b2be341e383c1c36211a6caf4fa07a3637345",
+  "python": "3.14.0",
+  "synthetic": "73 synthetic PASS",
+  "frozen": {
+    "reports/029/TASK.md": "8e75da3b303ba07df166904f30cd78ca7ea545a3a1a0fe8b7ff814687156a151",
+    "reports/029/inputs.json": "1f9ff98c3115cd224eead02da2a4135f4df1aa447586e485206bf47db7be6e3a",
+    "src/029/blind.py": "230dff2d16b094cc0b42ed96f98f31ab359933de5929b6010575d193b1c66146",
+    "src/029/measure.py": "ed4a83ddc3cd5cb959b3f123c545a85f0eb8e62f8153acf663893a6a11d1c62c",
+    "src/029/public.py": "4beb086781e018abe6eed0eec918292904a19210fc1ec821d3c884c440dbf92d",
+    "src/029/run.py": "9418408c1b2d63080cc1af9b95876bc5fd9f6c6adf12d223dc6c9d3777b7f9e2",
+    "src/029/source.py": "3c8d0d2f5674f33d4cc3e4c4e35ac79d02cdf25c75c33e0d24cf35b6f366756d",
+    "tests/029/synthetic.py": "967f56c9820bc03c9459e2bad4a117949fe937322976e8e1322fa36ac56dac51"
+  },
+  "task": "TASK.md v1.0 sections 1-8 binding",
+  "question": "Does P improve designated-answer credit over raw sum R?",
+  "pairing": "Exact partition, stripped prompt, ordered reply bodies. Per-column constant system. Skip Ties. L order, 1763 rows. Cluster identical user text across partitions.",
+  "shuffle": "Single Python Random(29029), fresh four indices each question, synchronized columns. No other RNG.",
+  "blind": "Two fresh input reads. New content hash join and sorted join. Freeze both winner vectors, all candidate statistics, mapping and anonymous matrices before label scoring.",
+  "selectors": "R=sum. P=max lexicographic (432p,R), exact 36 relative permutations. B=max (54b,R), 27 triples. L Q W LQ LW QW. Exact ties retained. Independent 216 permutations. 24 row permutations each. Six column permutations for first 128 and all synthetic matrices.",
+  "metric": "Actual credit 1/k if designated in winners. d=P-R. U and H from positive and negative parts times 100/N. delta=U-H. SE=100/N sqrt(G/(G-1) sum(Dg-ng*mean(d))^2). CI +/-1.96 SE and paired question interval. h=p_target-R diagnostic only.",
+  "diagnostics": "TASK section 5, exact fractions. All recoveries capped by original loss or gain. Separate winner changes with ties vs unique swaps. No removal of repeated answers.",
+  "stop": [
+    "execution failure",
+    "U<1",
+    "delta<1 or low<=0",
+    "positive groups<3 or P<=max(L,Q,W,LQ,LW,QW,B)",
+    "independent review only"
+  ],
+  "tolerance_pp": 1e-08,
+  "resources": {
+    "cpu": 4,
+    "threads": 1,
+    "memory_GiB": 8,
+    "disk_GiB": 2,
+    "seconds": 10800,
+    "reserve": 900,
+    "cost": 0,
+    "network": "project Git only"
+  },
+  "publication": "Reviewed original implementation, synthetic tests, assigned task and safe aggregates only."
+}
