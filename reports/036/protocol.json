@@ -1,0 +1,61 @@
+{
+  "version": "036 v1.0",
+  "frozen": {
+    "reports/036/TASK.md": "63be2fd76d099738c0d6d262f31eb43780022f7bd4e662cf4101a82bf8fcbf7f",
+    "reports/036/inputs.json": "40c5cd39588906c3f61bc83a6d146e1e26596500e7ce4b43c88c1553a110fa79",
+    "src/036/baseline.py": "c4ba16c7f33faaf464337c2d64d909990fa9ba79686b931e5267131ab9473b78",
+    "src/036/control.py": "04a7309717264f78de3a5f13330236cc11f1aac5da9a93902140dc4f0af51a85",
+    "src/036/exact.py": "5f633d0dd3b700dbbfbf85c0b2f22fed1c0b1c3300c05f20af442f0adcdad6e5",
+    "src/036/freeze.py": "61cb330c0fea3d2c4418b44dd320c7b35a9550873f9918cafdf3dc7c358479a0",
+    "src/036/public.py": "6311c9b51572764cb8616af7092fce4bcaa618a8dd4e440009e760c9442bde2a",
+    "src/036/run.py": "c5fab76b631de43004602d42ef2eb2e882963c22e0acdd24d5fc1cdb0cba4d0b",
+    "src/036/tables.py": "37ea1c9f65f2c621391d592711804d107a0a9eeb62c9b3629e17d1fae70e1244",
+    "tests/036/synthetic.py": "6d7922e3bc83333b0daf65ab9058aefa35e41e08a1b157b3255c808bbe1c38dc"
+  },
+  "base": "63b7df43f27e5ec64bbaf775a8fe7fa18068db8d",
+  "previous": "00d71ff511ea7620bb6b04c1872efe4a983f0242",
+  "at": "2026-12-28T23:20:13.987659+08:00",
+  "tests": "PASS fixed examples, 625 symmetry and exact stress checks, classifications, bounds, key joins, invalid records, moments, priority, full toy analysis and independent aggregates",
+  "budget": {
+    "seconds": 7200,
+    "reserve": 1200,
+    "ram_GiB": 4,
+    "disk_MiB": 512,
+    "cores": 4,
+    "charge": 0,
+    "download": 0,
+    "gpu": 0
+  },
+  "environment": {
+    "python": "3.14.0",
+    "seed": 36036,
+    "random_sampling": false,
+    "stdlib": true,
+    "device": "CPU",
+    "processes": 1
+  },
+  "authority": "Frozen TASK.md sections 1-7 in full. Seen development set, retrospective diagnostic only. No fit or threshold estimation.",
+  "order": [
+    "inputs bytes and locks",
+    "fiction tests",
+    "freeze",
+    "read projected 033 and 035 gaps only",
+    "seal 035 baseline",
+    "primary and diagnostics",
+    "independent aggregate checks and publication"
+  ],
+  "join": "key, 035 hash confirmed in blocks of 256, no reassignment. 8 values of answer length per question, tokens only check shape and validity.",
+  "definitions": "U=KS=SS=0. J=1010. V=both fixed same S answer. T=J intersect V separately by scale. Kx,Ky,Sx,Sy all a minus b. Shared B_S g only primary.",
+  "primary": "On T count min(a,c)>max(b,d) minus min(a,d)>max(b,c). Other rows zero. E=100s/n n=1024 or 256. q=plus+minus. Q=E +/-1.96*100sqrt((q-s^2/n)/(n(n-1))).",
+  "sensitivity": "Four independent factors [1/2,2], both directions. Native B_S on shared/native common only for decision. Far zeros any raw margin, S slot difference or absolute gap <=1e-5 in magnitude. Direct repeats all tests on own near flags.",
+  "groups": "P/O/U by strict double pass then x>y then rest. S status groups 00 01 10 11. Fold 2 and complement. Single layers: side in T, 10|a-b|<=max(a,b), length order, cross-fold criterion overlap, A status, fold.",
+  "audit": "FP64 Fraction vs integer denominator, strict pair relations and 16 endpoints. Count audit within 1e-8 pp, exact integers and fractions.",
+  "branches": [
+    "block unresolved anomaly",
+    "E<=0",
+    "0<E<3 or lower<=0 or positive folds<3",
+    "stress/common/far/a/b/close nonpositive or direct fails own conditions",
+    "direction for independent review only"
+  ],
+  "publication": "Aggregate counts, moments, diagnostics and controls only per sections 5 and 7. Private details and up to 5 per class sorted by key. Stop at 036."
+}

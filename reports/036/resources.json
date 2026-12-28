@@ -1,0 +1,40 @@
+{
+  "python": "3.14.0",
+  "start": "2026-12-28T23:13:49.729+08:00",
+  "entry": {
+    "at": "2026-12-28T23:20:17.246587+08:00",
+    "elapsed": 387.4482658000197,
+    "mask": 85,
+    "peak_ws": 23457792,
+    "peak_commit": 14254080,
+    "bytes": 72542,
+    "cpu": 0.078125
+  },
+  "end": {
+    "at": "2026-12-28T23:20:17.886480+08:00",
+    "elapsed": 388.08772509987466,
+    "mask": 85,
+    "peak_ws": 40325120,
+    "peak_commit": 31391744,
+    "bytes": 4386527,
+    "cpu": 0.625
+  },
+  "analysis_seconds": 0.6394592998549342,
+  "cpu_increment": 0.546875,
+  "training": 0,
+  "inference": 0,
+  "gpu": 0,
+  "download": 0,
+  "cost": 0,
+  "limits": {
+    "seconds": 7200,
+    "reserve": 1200,
+    "ram_GiB": 4,
+    "disk_MiB": 512,
+    "cores": 4,
+    "charge": 0,
+    "download": 0,
+    "gpu": 0
+  },
+  "exclusions": "Analysis process only. Git, documentation and prior preflight processes excluded from CPU and peak. Wall starts at repository check."
+}

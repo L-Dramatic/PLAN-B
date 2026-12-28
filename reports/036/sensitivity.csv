@@ -1,0 +1,9 @@
+scale,arm,path,T,correct,equal,reverse,correct_block,reverse_block,near,order_changed,raw_changed,stress_changed,near_changed,true_edge,reverse_edge,cd,any_slot
+shared,K,g,151,140,0,11,8,0,0,0,0,0,0,0,0,0,0
+shared,K,direct,151,140,0,11,8,0,0,0,0,0,0,0,0,0,0
+shared,S,g,151,141,0,10,7,1,0,0,0,0,0,0,0,0,0
+shared,S,direct,151,141,0,10,7,1,0,0,0,0,0,0,0,0,0
+native,K,g,147,136,0,11,7,0,0,0,0,0,0,0,0,0,0
+native,K,direct,147,136,0,11,7,0,0,0,0,0,0,0,0,0,0
+native,S,g,147,137,0,10,9,1,0,0,0,0,0,0,0,0,0
+native,S,direct,147,137,0,10,9,1,0,0,0,0,0,0,0,0,0

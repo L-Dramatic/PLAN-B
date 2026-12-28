@@ -1,0 +1,20 @@
+{
+  "questions.jsonl": {
+    "round": "035",
+    "size": 1786730,
+    "sha256": "9d77aed82290511f71f10334fbfac8108d6af7bfe610fd42cfa5944f11cc1659",
+    "protocol": "0c88247b2302e5f4ffe163ccfddffc6c7e3998242cd29ca0737627b1bccc37ce",
+    "root": "37507a72b8e8641e58ff1179e6459a313b2d4beba6d8f2394191594da9c93d6c",
+    "stage": "analysis",
+    "seal": "cacc0bc9ff3835738ceb40d6b13137df706b6d4b576f6d16413e5936694afc80"
+  },
+  "new.map": {
+    "round": "033",
+    "size": 1811134,
+    "sha256": "71b43056409e7d956d6d986c3bade0e26ca308fe95a606bde1d01ebf64ffbe35",
+    "protocol": "4cfc0995e48cdf6905b4ab3e4de55277984be6670012a57fffd3a6f750a83f6c",
+    "root": "fd8baa0828fc01276af768e96cc0b7edd97667b9ed2b297b0fe64f969c9c39a6",
+    "stage": "new_map",
+    "seal": "fec372ffb0f5b5c15f5595970989eead45b559c0eeb78cef1e6df91081c878aa"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "protocol": "97a3bd34fd7d086ea46a2988509e5903d596ff2db8ac3f6e829162a127efa8cd",
+  "baseline": "5206f30ebd6a8f579adf52accd372cd76ca037a95bf2ff242798748a41e22dc7",
+  "main": "c9face0b88e0365339f4ccc07a67ce0e7a5fbb023fd45fadcf73526796b90cbd",
+  "times": {
+    "lock.json": "2026-12-28T23:20:13.994478+08:00",
+    "baseline.lock": "2026-12-28T23:20:17.410180+08:00",
+    "main.lock": "2026-12-28T23:20:17.799589+08:00",
+    "first": "2026-12-28T23:20:17.246587+08:00"
+  },
+  "historical": "035 Git manifest 37/37 and protocol 15/15. Two root locks, two stage locks and both files matched.",
+  "input": {
+    "overlap": [
+      8,
+      13,
+      10,
+      11
+    ],
+    "worst": 1.7763568394002505e-14,
+    "records": 5120,
+    "per_path": 20480,
+    "reconstructed": {
+      "counts": 25,
+      "frequency": 128,
+      "patterns": 100,
+      "cross": 27,
+      "transitions": 64,
+      "diagnostics": 8,
+      "repeat": 8,
+      "summary": 2
+    }
+  },
+  "expected": {
+    "n": 1024,
+    "rows": 5120,
+    "per_path": 20480,
+    "criterion_overlap": [
+      8,
+      13,
+      10,
+      11
+    ],
+    "A": [
+      689,
+      453,
+      408
+    ]
+  },
+  "actual_A": [
+    689,
+    453,
+    408
+  ],
+  "groups": [
+    {
+      "scale": "shared",
+      "U": 325,
+      "J": 171,
+      "V": 289,
+      "T": 151,
+      "wide": 154,
+      "common": 146,
+      "union": 152,
+      "exclusive": 5,
+      "Va": 172,
+      "Vb": 117,
+      "Ta": 91,
+      "Tb": 60
+    },
+    {
+      "scale": "native",
+      "U": 319,
+      "J": 168,
+      "V": 283,
+      "T": 147,
+      "wide": 150,
+      "common": 146,
+      "union": 152,
+      "exclusive": 1,
+      "Va": 169,
+      "Vb": 114,
+      "Ta": 89,
+      "Tb": 58
+    }
+  ],
+  "predicate_comparisons": 1192,
+  "integer": "common integer denominator, four strict inequalities, all 16 endpoint combinations per orientation. Exact membership, signs, margins, classifications and cross-checks passed",
+  "intervals": "independent centered second moments from counts within 1e-8 pp, two transition identities verified",
+  "trigger": 5,
+  "unverified": [
+    "independent population",
+    "deployment",
+    "semantic mechanism",
+    "IF not authorized"
+  ]
+}

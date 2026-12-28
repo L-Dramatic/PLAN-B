@@ -1,0 +1,5 @@
+stage,issue,status
+synthetic,none,passed before freeze
+baseline,none,all required historical checks matched
+analysis,none,independent checks passed without retry
+scope,IF and external evaluation,not authorized and not performed

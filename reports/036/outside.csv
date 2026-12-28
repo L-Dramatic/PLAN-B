@@ -1,0 +1,17 @@
+BK,BS,n,common_wrong,opposite
+a,a,0,0,0
+a,b,10,0,10
+a,reverse,1,1,0
+a,tie,0,0,0
+b,a,7,0,7
+b,b,0,0,0
+b,reverse,0,0,0
+b,tie,0,0,0
+reverse,a,0,0,0
+reverse,b,1,1,0
+reverse,reverse,1,1,0
+reverse,tie,0,0,0
+tie,a,0,0,0
+tie,b,0,0,0
+tie,reverse,0,0,0
+tie,tie,0,0,0
