@@ -1,0 +1,107 @@
+{
+  "version": "037 v1.0",
+  "at": "2026-12-29T00:48:32.038562+08:00",
+  "base": "0bed0dbf423695df379595c76b65e410689f396b",
+  "frozen": {
+    "reports/037/TASK.md": "be6293c67c2a6e12f6367b38c7d831e3b607cefc407bf34ac59d51a01a560e13",
+    "reports/037/inputs.json": "72b22560f038902df1724e0e246ea68b10f21fec8031470f64fd0eeabd437379",
+    "src/037/baseline.py": "83abc0f15b068e37cc4bfe0db6768a4f351b4741f83fd3e3bcd8be3accb02deb",
+    "src/037/common.py": "a864bc521ea9ea5f143184086545ffc28609e3ff63329b427247b979868d3b2f",
+    "src/037/control.py": "7bef7c9071e5cc2ef79ea6f174bfb5d9d2db63b79f0a91794ab3c1d1da994525",
+    "src/037/edges.py": "54336cd614093d516b2e9cf423e3d3de91b6232ce4b6e4a8fb4723b2ee29e570",
+    "src/037/evaluate.py": "5a3eec73f93bb8386287be18c42fa828541c243b85a86daf833ad5600e7a8072",
+    "src/037/export.py": "1507f998d122eace0e592ef1ce27111df6467b45249c87d8a0466d1885917e83",
+    "src/037/freeze.py": "0617b2cac71c0f554c4359bae14935ab157efae08678c2a4c61f3586d49600ca",
+    "src/037/metrics.py": "e6d636aebe119a4b6c06b566b7c9c16a20bdc8fbe5819a5d0fc37fd6a636c119",
+    "src/037/predict.py": "5549a70b040d00402a0adcc067d1c166528da12ef6d7e8fe7d5da85c890c16ce",
+    "src/037/prepare.py": "af3f86e7c8841096ac62117ee55c01afcfe284fc982b634e93028cf7428940be",
+    "src/037/public.py": "6c157fb98ac31c7bec28f970f330646b6c599196ef6e83ca7051312d39e9d0c7",
+    "src/037/solver.py": "417f7b33c53e016b5f1b11392ff3473f5080cda12e398a92f54c97e3b858fe5d",
+    "tests/037/numeric.py": "0fef8b434cbd394d6f794c78fb7f781b9e9d004e08e92444c230e284d5a0b463",
+    "tests/037/synthetic.py": "b3f7223bdb5764ff09e7acd38656c4748444f3ea0d0e6810c398abef486d6a12"
+  },
+  "tests": {
+    "synthetic": "PASS 81 signs, strict/tiny/ties, limits and priority, joins, different old T and B, tables",
+    "numeric": "PASS projections, isolation, inverses, IF, literal M/X derivatives, symmetries, Newton, signs and locks"
+  },
+  "history": {
+    "033": [
+      42,
+      18
+    ],
+    "035": [
+      37,
+      15
+    ],
+    "036": [
+      30,
+      10
+    ]
+  },
+  "authority": "Archived TASK.md sections 1-8. Earlier public results known. Seen RPR train only, never a test split.",
+  "fix": "Pre-freeze toy plan recorded input overlap without locally rejecting it. Added explicit assertion and retested before any real parsing.",
+  "environment": {
+    "python": "3.13.3",
+    "numpy": "2.1.2",
+    "backend": "scipy-openblas",
+    "threads": 1,
+    "hashseed": 37037,
+    "python_seed": 37037,
+    "numpy_seed": 37037,
+    "CUDA_VISIBLE_DEVICES": "-1",
+    "device": "CPU",
+    "dtype": "FP64"
+  },
+  "budget": {
+    "wall": 10800,
+    "reserve": 1200,
+    "logical_cores": 4,
+    "memory_GiB": 8,
+    "disk_GiB": 2,
+    "charge": 0,
+    "backbone": 0,
+    "downloads": 0
+  },
+  "phases": [
+    "hashes and locks",
+    "fiction tests",
+    "freeze",
+    "new 033 order and fold S projections only",
+    "8 isolated fits",
+    "independent fit audit and scale check",
+    "route anonymous new and IF",
+    "blind scalar seal",
+    "open directions, 033 A edges and authorized 035 projections",
+    "seal restored A R B",
+    "M X main seal",
+    "predefined diagnostics and counterexamples",
+    "export"
+  ],
+  "layout": "035 fixed SHA256 rank, 4 blocks of 256, native-S only. No training on K. Shuffle checks 33034/33035. 3 train uses, one OOF per question.",
+  "order": [
+    "0_M",
+    "0_X",
+    "1_M",
+    "1_X",
+    "2_M",
+    "2_X",
+    "3_M",
+    "3_X"
+  ],
+  "model": "score=s/r+h.w/k, training RMS from 1536 S rows for d and all D entries. No intercept.",
+  "hypothesis": "Same-question grouping must beat both ordinary B (035 native-S, 650) and complete cross-question X.",
+  "objective": "mean 4 log((2+exp(-mx_i)+exp(-my_j))/2)+w.w/8, signed x positive, y negative. M 768 diagonal, X 589056 off-diagonal. Equal marginal mass, never mix candidates across prompts.",
+  "optimizer": "Zero start. FP64 full Newton, Cholesky explicit substitutions, residual <=1e-9(1+grad_inf), Armijo 1e-4, 30 halvings, <=60 updates, grad_inf<=1e-7. No retries.",
+  "audit": "Independent max-shift row sums excluding self for X, loss and grad within 1e-8, scales 1e-12. All 25672 scores and 22408 gaps 1e-9(1+max magnitude), exact signs and ties. IF 160 equal groups from 1777 edges after averaging 4 fold credits. No edge pooling.",
+  "main": "1024 OOF strict S both signs. D=min(M-B,M-X) in pp. Exact integer or Fraction differences. SE=100 sqrt((q-s^2/n)/(n(n-1))). Q +/-1.96 SE. Q* only on two full primary differences +/-2.2414 SE.",
+  "risks": "M-B K,H,IF plus M-R K and M-A IF. Point < -2 and Q lower < -2 separately. Preserve 035 warning.",
+  "diagnostics": "After main seal only. K/S P/O/U, weak and strong by reference signed margins. S t, absC, minimum. Old shared T=151 and rest. 10*abs(la-lb)<=max(la,lb) and complement. No selection.",
+  "trigger": [
+    "block integrity, numerical, consistency or resource failure",
+    "either primary difference <=0",
+    "D<2, either Q* lower<=0 or either <3 wins",
+    "any point alarm",
+    "independent review only"
+  ],
+  "publication": "Anonymous frequency and moment tables only, no item keys, edges, parameters or raw logs. Stop at 037."
+}

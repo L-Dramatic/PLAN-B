@@ -1,0 +1,3 @@
+stage,issue,action
+before freeze,toy duplicate input accepted by route planner alone,"added immediate rejection, preserved original, retested before decoding"
+formal,none,all stages completed once

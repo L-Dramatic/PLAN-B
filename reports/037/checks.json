@@ -1,0 +1,104 @@
+{
+  "protocol": "fdf6ca17b1b8d209cec99f8dd348d21014438a8b9318d876dd8a0fd6d2c5981e",
+  "times": {
+    "lock.json": "2026-12-29T00:48:32.057138+08:00",
+    "first.json": "2026-12-29T00:48:36.013824+08:00",
+    "design.lock": "2026-12-29T00:48:36.543976+08:00",
+    "fits.lock": "2026-12-29T00:48:54.888489+08:00",
+    "scales.lock": "2026-12-29T00:48:54.901326+08:00",
+    "blind.lock": "2026-12-29T00:49:00.110124+08:00",
+    "opened.json": "2026-12-29T00:49:04.602888+08:00",
+    "reference.lock": "2026-12-29T00:49:04.999797+08:00",
+    "main.lock": "2026-12-29T00:49:06.351824+08:00",
+    "analysis.lock": "2026-12-29T00:49:07.095133+08:00"
+  },
+  "seals": {
+    "design": "092ee1fdd9792d2a0736e50b4fddeafb8b1683f82f9ff56afedadb0546b6c8ab",
+    "fits": "fde7d7de1227627682e5a9da140dce8b70a8215150a58653a6bd8489fcfea7d1",
+    "scales": "6aaf4561961e8df1af4a4246d56bc8df0d195f4bb3399386b84c882500fdb5f5",
+    "feeds": "0512dfa3bf7a6662b9306477e261deb2bc9b47b42b9e26fcb2fb023a71e54657",
+    "routing": "91084b790b44fcccf5449aafdd2aba17c1227058f8bdbffee57c57daca4636a7",
+    "blind": "1803a2b17b74a80dc9f7e1e8dee608318afe2dc42c60ab259d64aec0aae98cd1",
+    "reference": "5e7bb464fec773a32a44002d33c689f560e1525262a7fb61e09b2dc687cabc26",
+    "main": "f54d001194dec5639ec2d46b0381c35a6674600bbe6d31fa2e794c35b68a3fbc",
+    "analysis": "7ba8268860d00ddbbfe8cb403fa28b87e8f8d5b06e24b8cbe4980a07ae3ab973"
+  },
+  "scope": "033 42/18, 035 37/15, 036 30/10 Git checks. 9 input byte hashes, 2 roots, 6 stage locks. No new source rows.",
+  "access": {
+    "preflight": "f93aab1e5a3bf6be0b34ef2f029c75a4c6218845aa97f66c9cca8d995270bd7d",
+    "synthetic": "8a53e9093cf51d288b983a2660750be0a68ae137f99f918c84c914a92c1c50a5",
+    "numeric": "c728fc780964f2ba9deab45f2e0a82d7e84e06b921e2c14ef68be04b390663f4",
+    "freeze": "943a30fca63c5a3f45abfe48d42de288d1b7b7e2b0cf8cd3e13f7b9c2e8d970b",
+    "build": "b6e9d90c8a7e76bca5abc5319922b8202cb26238e110348bf69648886746a7e1",
+    "fit_0_M": "18e0d90e9c775bfebc840a812a51a881e7f57143fb1cbc60964456e7c0542031",
+    "fit_0_X": "9d31303f61aa3f3eedba62b48b76af8aed24634c0e272b3d556fcff4ff752e0f",
+    "fit_1_M": "b30cb45f104a87eec08a189c25a4d69579b1e276dd82609c4b346a9f55ab8b1e",
+    "fit_1_X": "4472715e59adf2e0cb15bdeee5e4e194599bada0fe07f7fe3d02d0a2d84ece00",
+    "fit_2_M": "98a5d76579b11ce17513548fdcfdf9dfa3e401c1ad958b37f0684d996d366946",
+    "fit_2_X": "2352efae8317b4fedf3afdf670ef3a66a101974f0ae42d8e672b5299f1ff8eeb",
+    "fit_3_M": "231362985a24b907573f13b2fd7bfcbe4306143387c0e14066941f4d98d1d8a8",
+    "fit_3_X": "90059422186c901520974d136112ff70365e3e082dfaaaa8f4ffee5b5413c35d",
+    "audit": "6192633148281dd6d8a265ca45c1b3b0591a2969019000ae8d67b984c856dd8f",
+    "route": "4ce1708cc51cdb1d91f7c744aa5488bedb940c3d436b124e19ba0efc275e2dc5",
+    "predict": "88f3037593c76eb49ecd5b7a32648a4628a983980cff7d75fd3453d2cf63e5e6",
+    "score": "89e20008737dd9e12b83b79f947c21ac6a577cec72385e5030f77c0175e36780"
+  },
+  "restored": {
+    "overlap": [
+      8,
+      13,
+      10,
+      11
+    ],
+    "worst": 1.7763568394002505e-14,
+    "records": 5120,
+    "per_path": 20480,
+    "reconstructed": {
+      "counts": 25,
+      "frequency": 128,
+      "patterns": 100,
+      "cross": 27,
+      "transitions": 64,
+      "diagnostics": 8,
+      "repeat": 8,
+      "summary": 2
+    },
+    "A": [
+      689,
+      453,
+      408
+    ],
+    "B": [
+      837,
+      650,
+      612
+    ],
+    "R_K": 858,
+    "A_IF": "995461721/1773657600",
+    "B_IF": "84542749747/148987238400"
+  },
+  "fits": 8,
+  "max_grad": 2.300523726378456e-09,
+  "max_loss_diff": 4.440892098500626e-16,
+  "max_grad_diff": 5.48172618408671e-16,
+  "scales_native": true,
+  "score_count": 25672,
+  "gap_count": 22408,
+  "score_error": 3.375077994860476e-14,
+  "gap_error": 1.5765166949677223e-14,
+  "near": 0,
+  "discrete_conflicts": 0,
+  "interval_tolerance": 1e-08,
+  "expected": {
+    "fits": 8,
+    "scores": 25672,
+    "gaps": 22408,
+    "IF_edges": 1777,
+    "IF_groups": 160,
+    "T": 151,
+    "near_length": 421
+  },
+  "verified": "Direct differences, centered moments, strict bits, T and transitions agree. No raw-input audit from public tables.",
+  "trigger": 3,
+  "blocked": false
+}

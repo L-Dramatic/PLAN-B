@@ -1,0 +1,3 @@
+path,trigger,dB,dX,D,wins_B,wins_X,nonpos_B,nonpos_X,small,lower_B,lower_X,few_B,few_X,alarm,risk,MB_K_alarm,MB_K_risk,MB_H_alarm,MB_H_risk,MB_IF_alarm,MB_IF_risk,MR_K_alarm,MR_K_risk,MA_IF_alarm,MA_IF_risk
+g,3,0.390625,0.29296875,0.29296875,2,1,0,0,1,1,1,1,1,1,1,0,0,0,0,0,0,1,1,0,1
+direct,3,0.390625,0.29296875,0.29296875,2,1,0,0,1,1,1,1,1,1,1,0,0,0,0,0,0,1,1,0,1

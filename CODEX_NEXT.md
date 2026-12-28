@@ -1,9 +1,9 @@
 # PLAN-B 当前状态
 
-[036 原件](reports/036/TASK.md) · [协议](reports/036/protocol.json) · [报告](reports/036/REPORT.md) · [判读](reports/036/decision.csv) · [复算](reports/036/FIELDS.md)
+[037 原件](reports/037/TASK.md) · [协议](reports/037/protocol.json) · [报告](reports/037/REPORT.md) · [判读](reports/037/decision.csv) · [复算](reports/037/FIELDS.md)
 
-036 首触发第 5 条。两头共同错误的目标交集 151 题，真实与反向对应可行数 134 对 9。按 1,024 题计 E 为 +12.207031 点，Q [+10.042650, +14.371413]。压力检查 +6.933594 点。仅说明有值得独立复核的方向信号。
+037 首触发第 3 条，效应偏小且折间不稳。情境双对 B 650、M 654、X 651，D 为 +0.292969 点。两项 Q* 均跨零。K 相对 R 触发点警报，实质损害未排除。
 
-保留 001–035 原判。[035](reports/035/REPORT.md) 已复核，维持第 4 条。
+保留 001–036 原判。[036](reports/036/REPORT.md) 维持第 5 条，035 退步警报保留。
 
-限已见开发题，不估计部署收益。止于 036，等待研究者与 ChatGPT 复核。
+停止本缓存上这版目标的温度、权重和正则搜索。止于 037，等待研究者与 ChatGPT 复核。
