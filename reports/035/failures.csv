@@ -1,0 +1,4 @@
+stage,issue,action,real_rows
+pre-freeze numeric fixture,mock clock KeyError during simulated denial,"mocked both lock entry points and verified denial at the blind seal, reran all synthetic checks",0
+pre-freeze supervisor,virtual environment launcher counters excluded Python worker,"added worker CPU and peak working set, retained original evidence",0
+formal,none,all 16 fits and all checks completed without retries,see counts

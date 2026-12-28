@@ -1,0 +1,2 @@
+trigger,delta,lo,hi,wins,native,C,H,IF,IF_A,delta_nonpositive,below_three,interval,too_few,native_nonpositive,gap_nonpositive,shared_K_alarm,shared_K_risk,shared_H_alarm,shared_H_risk,shared_IF_alarm,shared_IF_risk,shared_IF_A_alarm,shared_IF_A_risk,shared_risk,native_K_alarm,native_K_risk,native_H_alarm,native_H_risk,native_IF_alarm,native_IF_risk,native_IF_A_alarm,native_IF_A_risk,native_risk
+4,5.37109375,2.9484444507523766,7.793743049247624,4,5.6640625,2.05078125,5.078125,-0.49984129848801867,0.5837417918070492,0,0,0,0,0,0,1,1,0,0,0,1,0,1,1,1,1,0,0,0,1,0,1,1

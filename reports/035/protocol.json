@@ -1,0 +1,109 @@
+{
+  "version": "035 v1.0",
+  "authority": "TASK.md original bytes, sections 1 through 8",
+  "at": "2026-12-28T22:14:56.888675+08:00",
+  "base": "cb457629389f012d6939e3a5873cb3701f9b2309",
+  "previous": "4b76d5c24a19c907ed13287c027107861ce34b01",
+  "prior_objects": {
+    "033": [
+      42,
+      18
+    ],
+    "034": [
+      47,
+      21
+    ]
+  },
+  "frozen": {
+    "reports/035/TASK.md": "f4e9c4f6caa2502aa2458135fe083d08c1375fe3a57a8038286e22600c31e249",
+    "reports/035/inputs.json": "ae09d1e4783d6b729e9d31ed23f1de164942f970520d5f581a49a1248391813f",
+    "src/035/audit.py": "b043bdab1daece412711b987df2a83423f2bc7cf083cc589295a964da920b1f6",
+    "src/035/common.py": "adac7e1ce32d66fa0f42bd4449ba66ae61d65d6cf91aa999471ea3407b1c8beb",
+    "src/035/control.py": "183240d4592e21fdf56f7fb9270ee80d403c0a67c9d9982ad7233f7ea40d883f",
+    "src/035/evaluate.py": "5fc3a0d6a8b6dfc91ebc1811f4e60f56af458e58f8faad0d3d5a3e12ec4854b5",
+    "src/035/freeze.py": "3db069b17c29607edeac9fd30ecd27ad723040895a87be32b9d75a9ec19f7789",
+    "src/035/metrics.py": "9dcd289cac20cac99d1cfff55ee59231f8a0f5c3a816a7f33caeb847d2906375",
+    "src/035/predict.py": "83db2854c2179e4f3b25beb8fb13e5ba913da6f282fe457b9ec31505cbfa970a",
+    "src/035/prepare.py": "397e484a17d421b4821550a84f2ee9c9383f325569cbba7479719412323f9bda",
+    "src/035/public.py": "ed774f275d9b77b6dbb3dfeee485d7bd77e97212185c72132b4a250024989269",
+    "src/035/solver.py": "d98a4ae202eb8ecc61212e4b6e5e17d94a9288392c2a12e1d3092fa6983cec08",
+    "src/035/tables.py": "6075493022f4c00c5a16ed9ee711627339c14c3f1a1b47380e62ad1567cac3f0",
+    "tests/035/numeric.py": "a64e767228f02fd30bb71cbac527437915f30667a5e928d0f90ab56da8894b55",
+    "tests/035/synthetic.py": "4e1331814871994103c1d1084d4a87a0717089006a43bc9eacb08161848c892d"
+  },
+  "tests": {
+    "synthetic": "PASS 81 classifications, tiny signs, 16-cell moments, identities, paired exact IF, degenerate SE, thresholds",
+    "numeric": "PASS isolation, permutations, projections, folds, scale separation, optimizer, scoring, edges, full synthetic tables"
+  },
+  "correction": "Before real data: repaired toy lock mock and captured worker accounting separately from launcher. Original test evidence retained. Both suites repeated.",
+  "environment": {
+    "python": "3.13.3",
+    "numpy": "2.1.2",
+    "backend": "scipy-openblas",
+    "dtype": "FP64",
+    "device": "cpu",
+    "CUDA_VISIBLE_DEVICES": "-1",
+    "OMP": 1,
+    "MKL": 1,
+    "OpenBLAS": 1,
+    "Rayon": 1,
+    "python_seed": 35035,
+    "numpy_seed": 35035,
+    "hashseed": 35035
+  },
+  "cache": "seven 033 files and five stage locks plus protocol anchor, no raw input, no old training pool",
+  "phases": [
+    "digests only",
+    "new data for fixed training projections and sealed routes",
+    "16 isolated fits plus separate derivative checks",
+    "route new held-fold feeds and IF after fit seal",
+    "blind 60697 scores",
+    "open directions and A IF graph only after joint score seal"
+  ],
+  "folds": "sort SHA256(b\"plan-b-035-v1|\"+key.encode(\"utf8\")), break ties on raw key bytes; consecutive blocks of 256. Preserve canonical order within train and OOF.",
+  "shuffle_checks": [
+    33034,
+    33035
+  ],
+  "order": [
+    "0_shared_K",
+    "0_shared_S",
+    "0_native_K",
+    "0_native_S",
+    "1_shared_K",
+    "1_shared_S",
+    "1_native_K",
+    "1_native_S",
+    "2_shared_K",
+    "2_shared_S",
+    "2_native_K",
+    "2_native_S",
+    "3_shared_K",
+    "3_shared_S",
+    "3_native_K",
+    "3_native_S"
+  ],
+  "training": "768 questions per arm x 2 rows, x +1, y -1, always a minus b. 1024 weights start at zero, no bias",
+  "scale": "shared RMS of d and of all elements of D over both training materials, native over supervised material only. fixed per fold. independent scale check abs or rel 1e-12",
+  "loss": "4 mean logaddexp(0,-u*(d/r+Z@theta)) + norm(theta)^2/8. Full Newton lambda 1/4, lower Cholesky with explicit substitutions, residual 1e-9*(1+norm_inf(grad)), Armijo 1e-4 from 1, halve at most 30, gradient <=1e-7 before and after up to 60 updates",
+  "verification": "independent signed block einsum and fsum objective and derivative discrepancies <=1e-8. scalar and gap tolerance 1e-9*(1+max(abs(x),abs(y))) plus exact signs/ties. 20480 new gaps and 30209 IF",
+  "metrics": "M train by evaluation. shared delta SS-KS only, C KK-SK, I delta+C, G KK-KS, R KK-SS. paired question Q +/-1.96 SE, 1024 pooled, 256 per fold, IF 160 question means after averaging 4 heads. native sensitivity. No selection.",
+  "stops": [
+    "block any unresolved anomaly or any real native crash, incomplete fit, leak or verification failure. No retry after such events.",
+    "delta<=0",
+    "delta<3 or Q lower<=0 or <3 positive folds or native<=0",
+    "C>2 or H S-K, IF S-K, IF S-A below -2",
+    "independent-source review only. Both scales flag any corresponding favorable lower below -2, also G<=0"
+  ],
+  "budget": {
+    "seconds": 10800,
+    "reserve": 1200,
+    "logical_cores_max": 4,
+    "ram_GiB": 8,
+    "disk_GiB": 2,
+    "gpu": 0,
+    "charge": 0,
+    "download_bytes": 0
+  },
+  "publication": "aggregate only, no per-item hashes. All data are previously seen development data. Stop at 035."
+}

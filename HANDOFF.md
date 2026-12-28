@@ -1,10 +1,10 @@
 # PLAN-B 交接
 
-- 北京时间 2026-12-28，[034 原件](reports/034/TASK.md) · [协议](reports/034/protocol.json) · [报告](reports/034/REPORT.md) · [判读](reports/034/decision.csv) · [复算](reports/034/FIELDS.md)。
-- 034 首触发第 3 条，优势不足且不稳定。残差 BT 头 B 的情境双对率 D 56.143188%、U 56.082153%，差 +0.06103515625 点。Q [−0.305314, +0.427385]，Rng [−0.298768, +0.420839]，正向 8/16。
-- 保留 001–033 原判。[033](reports/033/REPORT.md) 已复核，维持第 2 条，停止 P。
-- 128 个有效头已核验。T 差 +0.09765625 点，IF 相对 A 仍无法排除实质损害。三次原生中断和修复见[异常表](reports/034/failures.csv)。公开复算用 `python -B src/034/public.py`。权重及逐题信息仅本机。
-- 仅为已见数据开发实验，止于 034，等待研究者与 ChatGPT 复核。
-- 用 `git log -1 --format=%H -- reports/034/REPORT.md` 定位成果。对话见[索引](对话记录/INDEX.md)。
+- 北京时间 2026-12-28，[035 原件](reports/035/TASK.md) · [协议](reports/035/protocol.json) · [报告](reports/035/REPORT.md) · [判读](reports/035/decision.csv) · [复算](reports/035/FIELDS.md)。
+- 035 首触发第 4 条。shared 情境双对率从 590/1024 提高到 645/1024，主差 +5.371094 点，Q [+2.948444, +7.793743]，四折均正。明示标准净损失 21 题，代价 2.050781 点。实质损害未排除。
+- 保留 001–034 原判。[034](reports/034/REPORT.md) 已复核，维持第 3 条。
+- 16 个 B 头均核验通过。native 差 +5.664063 点。H 上升 5.078125 点，IF 相对 K 训练下降 0.499841 点、相对 A 上升 0.583742 点。冻结前测试修复见[异常表](reports/035/failures.csv)。公开复算用 `python -B src/035/public.py`。权重及逐题信息仅本机。
+- 限已见开发题的内部诊断，止于 035，等待研究者与 ChatGPT 复核。
+- 用 `git log -1 --format=%H -- reports/035/REPORT.md` 定位成果。对话见[索引](对话记录/INDEX.md)。
 
 最新对话（北京时间）2026-12-28 21:41:56 · [bf8a84d520bf2 · 等行数下同题双向与分散单向训练比较](对话记录/2026-12-28/214156-bf8a84d520bf2.md)
