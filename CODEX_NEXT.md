@@ -1,9 +1,9 @@
 # PLAN-B 当前状态
 
-[031 原件](reports/031/TASK.md) · [协议](reports/031/protocol.json) · [报告](reports/031/REPORT.md) · [判读](reports/031/decision.csv) · [复算](reports/031/FIELDS.md)
+[032 原件](reports/032/TASK.md) · [协议](reports/032/protocol.json) · [报告](reports/032/REPORT.md) · [判读](reports/032/decision.csv) · [复算](reports/032/FIELDS.md)
 
-031 为 030 缓存的事后审计。667 对改判中 487 对转短，贡献 +4.107447 点，转长与同长合计 −1.350184 点。全体 160 题 C−D 为 −1.646144 点，C−B 为 +1.344196 点。
+032 首触发第 4 条，仅建议机制复核。Microsoft RPR 训练划分 512 个交换组、1,024 题，真实与错配 W 为 503 和 171，Δ_W 为 +32.421875 个百分点，组级区间 [28.345305, 36.498445]。
 
-保留 001–030 原判。[030](reports/030/REPORT.md) 独立复核维持第 3 条停止，结束该固定公式开发。
+保留 001–031 原判。[031](reports/031/REPORT.md) 已独立复核，030 维持第 3 条停止，旧通用差分公式及其变体关闭。
 
-未用留出，止于 031，等待研究者与 ChatGPT 复核。
+未用测试集，止于 032，等待研究者与 ChatGPT 复核。

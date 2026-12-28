@@ -1,0 +1,73 @@
+{
+  "at": "2026-12-28T19:23:44.762241+08:00",
+  "execution_ok": true,
+  "max_SE_interval_error": 2.220446049250313e-16,
+  "exact_equal": 2048,
+  "groups": 512,
+  "tokens_RP": [
+    1781890,
+    1781890
+  ],
+  "context_tokens_RP": [
+    158082,
+    158082
+  ],
+  "total_delta": 0,
+  "different_totals": 1016,
+  "input_delta_abs_sum": 62780,
+  "protocol_sha256": "149dd1ea17f91d5ef23e0935a3d44ab54a06804097d9df2837d4c69d03b9a08b",
+  "times": {
+    "freeze": "2026-12-28T19:06:12.502999+08:00",
+    "first": "2026-12-28T19:06:13.300673+08:00",
+    "pool": "2026-12-28T19:06:13.817958+08:00",
+    "sample": "2026-12-28T19:06:37.800912+08:00",
+    "scores": "2026-12-28T19:23:23.584798+08:00",
+    "mapped": "2026-12-28T19:23:37.503398+08:00",
+    "restore": "2026-12-28T19:23:44.470037+08:00",
+    "results": "2026-12-28T19:23:44.764332+08:00"
+  },
+  "previous": {
+    "031": {
+      "manifest": "8a4408820d1ce032925344861ccca554254385bc099c1a1fb1e22843c41accf6",
+      "entries": 16
+    },
+    "030": {
+      "manifest": "002b7302f8eff30274354c05ca26b19f773121dc2ddf46bf9006c861b5ebb407",
+      "entries": 20
+    }
+  },
+  "synthetic": [
+    "188 synthetic PASS",
+    "Parquet projection PASS 22.0.0 3.14.0",
+    "Native template, all 32 slots PASS"
+  ],
+  "selection": {
+    "screened": 513,
+    "reasons": {
+      "ok": 512,
+      "length": 1
+    },
+    "questions": 1024,
+    "answer_pairs": 1024,
+    "calls": 16384,
+    "tokens": 3563780,
+    "longest": 1042,
+    "native_leading_LF_answers": 0,
+    "review_tokens": 12120
+  },
+  "projection_rows": 10167,
+  "excluded_initial_rows": 256,
+  "development_groups": 2048,
+  "paired_before_screening": true,
+  "reverse_sequences": 64,
+  "reverse_max_abs": 0.0,
+  "reverse_nonidentical": 0,
+  "coverage": 16384,
+  "template_verified": true,
+  "slot_hashes_verified": true,
+  "permutations": 1024,
+  "group_context_multisets_equal": 512,
+  "all_calls_registered": true,
+  "shared": "Single training split, selected fields, tokenizer and scoring model. No independent verification of reference preferences.",
+  "prefreeze_fix": "Explicit PATH resolution for standalone Arrow reader in Windows child. No training records parsed during failed attempt."
+}

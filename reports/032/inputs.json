@@ -1,0 +1,55 @@
+{
+  "data": "microsoft/rpr",
+  "license_per_task": "CDLA-Permissive-2.0",
+  "source": "https://huggingface.co/datasets/microsoft/rpr/resolve/ae256f4aecbce50694d13ec6b5a1726fe3c4972b/data/train-00000-of-00001.parquet",
+  "revision": "ae256f4aecbce50694d13ec6b5a1726fe3c4972b",
+  "sha256": "a7f66dc407da77e9c4b54b07b807761f6e7ac8906810c30352074c390f8377c1",
+  "bytes": 13220800,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http": [
+        302,
+        200
+      ],
+      "bytes": 13221894,
+      "verified": true,
+      "size": 13220800,
+      "sha256": "a7f66dc407da77e9c4b54b07b807761f6e7ac8906810c30352074c390f8377c1"
+    }
+  ],
+  "body_bytes": 13221894,
+  "dependency_bytes": 0,
+  "model": "Skywork/Skywork-Reward-V2-Qwen3-0.6B",
+  "model_revision": "8c14a4e9e6321deaf572544339b16b8d6bbe8886",
+  "model_files": {
+    "config.json": {
+      "size": 846,
+      "sha256": "7102434fa8ad9f5d2e6b89d92ae811c945f7a17a6a9361a4229ddc2e804a2e64"
+    },
+    "tokenizer_config.json": {
+      "size": 5405,
+      "sha256": "d3e08cbc53421cc90a07d40da21fbac9a912f5ffa3f08263afd04f06105b0e6f"
+    },
+    "special_tokens_map.json": {
+      "size": 500,
+      "sha256": "45dfef44807b97f5a7f20148bc9d55e593fbf6890393b1f8b7367fb36a2b853d"
+    },
+    "added_tokens.json": {
+      "size": 707,
+      "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680"
+    },
+    "chat_template.jinja": {
+      "size": 4168,
+      "sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8"
+    },
+    "tokenizer.json": {
+      "size": 11422654,
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+    },
+    "model.safetensors": {
+      "size": 1192137232,
+      "sha256": "3d69b6b2547da609fabfe9fe21bf7f860bf7ceb5e0bb0a06fcf45005b7076988"
+    }
+  }
+}

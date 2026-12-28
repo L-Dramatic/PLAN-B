@@ -1,0 +1,145 @@
+{
+  "at": "2026-12-28T19:23:50.279656+08:00",
+  "wall_to_snapshot": 1508.6313706999645,
+  "CNY": 0,
+  "downloads": 13221894,
+  "dependencies": 0,
+  "cpu_affinity": 4,
+  "measured_CPU_s": 1015.40625,
+  "peak_working_set": 905990144,
+  "private_bytes": 49895199,
+  "CUDA_peak_bytes": {
+    "allocated": 2800525824,
+    "reserved": 3172990976
+  },
+  "pre_load": [
+    {
+      "at": "2026-12-28T19:01:47.658008+08:00",
+      "phase": "preflight",
+      "index": 0,
+      "free_MiB": 6547,
+      "util": 10,
+      "state": "P8"
+    },
+    {
+      "at": "2026-12-28T19:06:44.799755+08:00",
+      "phase": "formal",
+      "index": 0,
+      "free_MiB": 6532,
+      "util": 7,
+      "state": "P8"
+    }
+  ],
+  "forecast": {
+    "predicted": 2156.643167383969,
+    "counts": {
+      "256": 12780,
+      "768": 3579,
+      "1536": 89
+    },
+    "required": 4915.803959229961,
+    "remaining": 13916.924990099855
+  },
+  "stages": [
+    {
+      "at": "2026-12-28T19:01:57.796571+08:00",
+      "stage": "bench",
+      "status": "ok",
+      "wall": 33.29050680017099,
+      "cpu": 14.046875,
+      "peak": 905990144,
+      "bytes": 13228083,
+      "elapsed": 196.14793900004588
+    },
+    {
+      "at": "2026-12-28T19:05:56.175561+08:00",
+      "stage": "freeze",
+      "status": "CalledProcessError",
+      "wall": 0.29419180005788803,
+      "cpu": 0.125,
+      "peak": 27594752,
+      "bytes": 13229381,
+      "elapsed": 434.5270843000617
+    },
+    {
+      "at": "2026-12-28T19:06:12.516485+08:00",
+      "stage": "freeze",
+      "status": "ok",
+      "wall": 6.502679999917746,
+      "cpu": 0.78125,
+      "peak": 27447296,
+      "bytes": 13233935,
+      "elapsed": 450.8679953000974
+    },
+    {
+      "at": "2026-12-28T19:06:13.845195+08:00",
+      "stage": "project",
+      "status": "ok",
+      "wall": 1.1902447000611573,
+      "cpu": 1.09375,
+      "peak": 179351552,
+      "bytes": 17827015,
+      "elapsed": 452.19674549996853
+    },
+    {
+      "at": "2026-12-28T19:06:37.850573+08:00",
+      "stage": "choose",
+      "status": "ok",
+      "wall": 20.784831600030884,
+      "cpu": 20.15625,
+      "peak": 566321152,
+      "bytes": 38914378,
+      "elapsed": 476.2021254999563
+    },
+    {
+      "at": "2026-12-28T19:23:23.647504+08:00",
+      "stage": "formal",
+      "status": "ok",
+      "wall": 1000.0325946998782,
+      "cpu": 971.296875,
+      "peak": 878776320,
+      "bytes": 47042928,
+      "elapsed": 1481.9989167000167
+    },
+    {
+      "at": "2026-12-28T19:23:37.532536+08:00",
+      "stage": "verify",
+      "status": "ok",
+      "wall": 8.05446010013111,
+      "cpu": 6.703125,
+      "peak": 573497344,
+      "bytes": 47043555,
+      "elapsed": 1495.88404000015
+    },
+    {
+      "at": "2026-12-28T19:23:44.841628+08:00",
+      "stage": "evaluate",
+      "status": "ok",
+      "wall": 1.155372500186786,
+      "cpu": 1.203125,
+      "peak": 58183680,
+      "bytes": 49895006,
+      "elapsed": 1503.1931402999908
+    }
+  ],
+  "counts": {
+    "toy": {
+      "calls": 10,
+      "tokens": 7744,
+      "seconds": 2.7129501001909375
+    },
+    "main": {
+      "calls": 16384,
+      "tokens": 3563780,
+      "seconds": 958.0376570806839
+    },
+    "review": {
+      "calls": 64,
+      "tokens": 12120,
+      "seconds": 3.312612700043246
+    }
+  },
+  "extra_tokens": 19864,
+  "failed_forwards": 0,
+  "scope": "CPU and working set cover instrumented processes only. Wall starts at initial checks, no deductions. Storage excludes Git objects."
+}

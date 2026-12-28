@@ -1,0 +1,106 @@
+{
+  "at": "2026-12-28T19:06:12.490460+08:00",
+  "base": "68100807347cf38ba187b916053e27bef8e8fdf1",
+  "prior": "a061684b44bf15a4b94199c175bfb5435a951ac1",
+  "frozen": {
+    "reports/032/TASK.md": "9f5911432bc119b5dd0211bda64f29a6cfce85687c7f90dbed4cd93f3b77a710",
+    "reports/032/inputs.json": "9eb4855123f8751050c0ca1ca8a0e0341da3006eec1c9f71aa0abc1683c530a2",
+    "src/032/acquire.py": "f927c6f3ccf9c7b6102d441c45b6edd83be0cb193a7481f5b707cb5ba84c9a93",
+    "src/032/common.py": "9a9caa1b8254519d6e55b97289ef0cdda4ecb723754fedc9996445c6dadb96a2",
+    "src/032/evaluate.py": "52fd851e1176bd232b16367a3e8b3e794aef8bb12f8316c4ef0569e18ef3d771",
+    "src/032/forward.py": "4a9591417451f17a2bc7315fa2e64401189b430a1d3b2cdd2704b4b20fb8dd34",
+    "src/032/freeze.py": "e38cf0612e4654f4a38e05ad40afd9c41de65f0d560a9841b1a2167a4d140baf",
+    "src/032/independent.py": "4b676b11f5eb55f1fe735a2be8407ead479eb51b0ee43d93f35ef65d9067e194",
+    "src/032/metrics.py": "596a2b2f120406f21ecf2e5f5f07bb757720e7900cffbb60a918b0e7c49f91a4",
+    "src/032/prepare.py": "f35fdb7b953efa0c18aab01bdfe936f61352391d61e84c815ad513df2385f099",
+    "src/032/project.py": "363e443b68d46255880afbe2b98dc11a144fa5e4c2cd7b7133c1b0600e46a1ce",
+    "src/032/public.py": "2f7819b0a41a94d61d903e93fbeb237545b71685a411652c0d690ffef0324223",
+    "src/032/views.py": "8dcbb8d6049489621b07288a1ef3fa928ee268ca694a24c6e78a575ac12cce0b",
+    "tests/032/synthetic.py": "d7087d5466f347062b7521ce98a477effffa3ddf90f6810e61cf98cbd6fb4301"
+  },
+  "task": "Original TASK.md v1.0 all sections binding, 031 reviewed, 030 stop 3 retained.",
+  "synthetic": [
+    "188 synthetic PASS",
+    "Parquet projection PASS 22.0.0 3.14.0",
+    "Native template, all 32 slots PASS"
+  ],
+  "preflight": {
+    "env": {
+      "torch": "2.7.0+cu118",
+      "transformers": "4.57.3",
+      "safetensors": "0.7.0",
+      "tokenizers": "0.22.1",
+      "python": "3.13.3",
+      "cuda": "11.8",
+      "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "threads": 1,
+      "interop": 1,
+      "deterministic": true,
+      "tf32": false,
+      "attention": "eager",
+      "dtype": "FP32"
+    },
+    "load": {
+      "keys": 311,
+      "params": 596050944,
+      "dtypes": [
+        "BF16"
+      ],
+      "head": [
+        1,
+        1024
+      ],
+      "missing": 0,
+      "extra": 0,
+      "verified_all_blocks": true,
+      "pad": 151654,
+      "eos": 151645
+    },
+    "usage": {
+      "allocated": 2800525824,
+      "reserved": 2868903936
+    },
+    "max_s": {
+      "64": 0.662239900091663,
+      "256": 0.11777650006115437,
+      "768": 0.17094990005716681,
+      "1536": 0.44527869997546077
+    },
+    "tokenizer": "Qwen2TokenizerFast",
+    "template_hash": "41d5929bf73796beb66809ac700b2cf3ff81694f933e5c14d52b7fd6963c947d",
+    "calls": 10,
+    "tokens": 7744
+  },
+  "seed": 32032,
+  "pool": "Only Microsoft RPR pinned train 10167 rows. Project id,prompt first. NFC LF outer trim. Exclude all groups in first 256 physical rows. Representative min numeric id then row. Rank by SHA256 UTF8 of plan-b-032-v1 then LF then normalized prompt, UTF8 tie. First 2048 groups only.",
+  "pairing": "Adjacent fixed pairs. Both directions exchange only context keeping slot, own prompt and answers. Reject whole pair if empty, same normalized answers or opposite contexts, matched slots identical across questions, normalized answer pair repeated within pair or among retained, template boundary, body rewrite beyond native leading LF or any >1536 tokens. Stop at 512 qualifying pairs.",
+  "wrapper": "Answer the request below in a way that best fits the following criterion or user situation.\n\n{context}\\n\\nRequest:\\n{prompt}",
+  "layout": "R P / Kx Ky Sx Sy / a b. One Random(32032) stream, 16 permuted per receiver. Anonymous model input only. Score, seal and verify before restoring direction.",
+  "forward": "Single unpadded all ones, final position scalar. Built-in classifier, local only, FP32 deterministic eager, no cache/training/TF32. Bucket maxima at 256/768/1536 times counts including review, 1.25x +120+900+1200. Rebuild first two pairs, reverse 64. Nonzero requires review, tolerance 1e-5.",
+  "measure": "d=a-b for every slot. H=max(y)<0<min(x). W=max(y)<min(x) excluding H. X=neither, both Kx>Ky and Sx>Sy. F=other. J=H+W. Unique primary W(R)-W(P) pp over 512 exchange group means. Paired SE and +/-1.96SE. Integer denominator check, four cross comparisons, five bins of 2v for W,J,H,X,F. Exact except SE and limits tolerance 1e-8.",
+  "diagnostics": "4x4 R to P. R K/S x+, y-, tie half, strict double and reverse, same choice, ties, joint and either reversal. Robust W on [1/2,2]^4. Near min abs gap <=1e-5 including cross boundary and within-expression gaps. a shorter/equal/longer, close if 10*abs diff<=max. Original standalone token lengths. Context multisets and per-receiver token differences.",
+  "decision": [
+    "execution blocked",
+    "W delta <10 pp or lower <=0",
+    "J delta <=0 or robust W all delta <=0",
+    "review only. No further experiment in any branch."
+  ],
+  "limits": {
+    "seconds": 14400,
+    "delivery_s": 1200,
+    "analysis_s": 900,
+    "logical_cores": 4,
+    "RAM_GiB": 12,
+    "disk_GiB": 5,
+    "CUDA_reserved_GiB": 6,
+    "formal_calls": 16384,
+    "formal_tokens": 25165824,
+    "extra_tokens": 131072,
+    "preflight_tokens": 32768,
+    "review_tokens": 98304,
+    "download_MiB": 40,
+    "dependencies_MiB": 128,
+    "CNY": 0
+  },
+  "release": "Reviewed original code, task, tests, anonymous aggregates only. No examples or identifiers. Suppress subgroup breakdowns if fewer than five receivers. No test split."
+}
