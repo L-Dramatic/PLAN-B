@@ -1,0 +1,101 @@
+{
+  "version": "034 v1.0",
+  "authority": "TASK.md sections 1 through 7 inclusive, original bytes",
+  "at": "2026-12-28T21:23:39.178502+08:00",
+  "base": "c552da870283cbb24db9b8da05e1ca1f614ffc3d",
+  "prior": "6aedf47e251640c3a7d5979fbc74e2eab638fc64",
+  "frozen": {
+    "reports/034/TASK.md": "c48f4bef13f309dd4dca429efbf566015cd0756060bef6d5d0912b3465944e75",
+    "reports/034/inputs.json": "9e4167a17cfabf07d11ea61079519daf61820b7ec887b234973a2f6eab025b71",
+    "src/034/analysis34.py": "6f3a36e7e1477ebf19b8209e7e16de3b8e6d4ebd4b1d61ca34b8309fe9ac68bc",
+    "src/034/blind.py": "5d804b4df8d681817acbd04f92a877c93343ecd177824f4c1175bbbc1a3ef7f5",
+    "src/034/cache.py": "94ab8772a14be21af5d9dcddb7ab1a5278d851389707b594198a08f4442aa16c",
+    "src/034/common.py": "11a877eb90f921bd75c5f0a6722346273dbe976fece364b52e8011e66b81001a",
+    "src/034/design.py": "e000c5ff158ea0363e600363f1a503af490bf8efed15d59dd3e3c13410120eff",
+    "src/034/evaluate.py": "699f1cd0c3bec349bafc0c715850d0c8f64feaf75afb8710ba50135ae0f97f73",
+    "src/034/fit.py": "0c4640f2195bd2f76b2b51557e29e9a02385921dc92d58b9a80b7c0ce16d480e",
+    "src/034/freeze.py": "940c8e29dc86f87d030805befb03d846a3bff5d9821ba0b832f3e92b801a2af0",
+    "src/034/portable.py": "83ec15f6dd7c6e7ba468f34fd490b2a944e50d35988c183802160353805c2f3f",
+    "src/034/public.py": "3a9d3b9b7a1a9026499d01ce0d14edbf4b95badc7dcad9641002a1d5c31cbd65",
+    "src/034/resume.py": "843c95b219d0001bb637b25fa41d37f2dd569ce19953831f331bacff1fb83ef0",
+    "src/034/second.py": "331d29f635a27c500037594085eaa0d6487ef8a9424bfa83235504fc44128b03",
+    "src/034/statistics34.py": "d4482cd9e654367484184d8f8c1c8b1bcaf0c033135087422753c4869f3636a8",
+    "tests/034/numeric.py": "61f42bfa3f49282fbb60e8f1103aaa597d8a3ad6446a802b99b17d49922a3758",
+    "tests/034/portable_cpu.py": "f225ae0acc9091af82765830f16744fc691fc9a75ae1ca133c1e320909f7d50d",
+    "tests/034/synthetic.py": "f9804cd0240434e0d66c76d40d08fdc04d8da7ed6c367b262f4fcf70c0703d41"
+  },
+  "environment": {
+    "python": "3.13.3",
+    "torch": "2.7.0+cu118",
+    "hashseed": 34034,
+    "python_seed": 34034,
+    "torch_seed": 34034,
+    "CUDA_VISIBLE_DEVICES": "-1",
+    "device": "cpu",
+    "dtype": "float64",
+    "threads": 1,
+    "interop": 1
+  },
+  "preflight": "Two legacy synthetic PASS lines inadvertently displayed by wrapper. No research records. Fixed before freeze and checked both 034 tests again.",
+  "tests": {
+    "test_public": "PASS complementary design swap balance 625 directions loss identity unequal IF weights repetition units degenerate intervals stop gates",
+    "test_cpu": "PASS CPU inverse isolation gradients Hessian optimizer autograd exact noise expectation IF question weighting"
+  },
+  "cache_order": [
+    "033 byte digests only",
+    "old after protocol",
+    "new guard and A/B/T weights after all fits and diagnostics",
+    "questions and edges after all predictions"
+  ],
+  "design": "512 adjacent groups, 16 repeats, bit = SHA256(ASCII plan-b-034-v1|{b}|{g}|{strategy})[0] & 1, decimal unpadded, xor half. D 01/23 U 03/12. sorted row order. 1024 rows per fit, 512 x and 512 y. Each complement covers full pool. Repeat is the unit.",
+  "shuffle_checks": [
+    33033,
+    33034,
+    33035
+  ],
+  "scales": "all 2048 old K rows only, r=rms(d), k=rms(D entries); fixed, replay tolerance 1e-12",
+  "heads": "B primary s/r + dot(h,w)/k, T sensitivity dot(h,w)/k. No intercept or tuning. Zero start 1024 weights. No backbone.",
+  "fits": 128,
+  "order": "b,half,D/U,B/T",
+  "loss": "mean 4 softplus(-u*g) + ||w||^2/8, lambda .25. Newton Cholesky Armijo 1e-4 step 1 halve <=30, <=60 updates. gradient infinity <=1e-7. autograd and objective diff <=1e-8",
+  "diagnosis": "theta zero gradient variance, direct and sign sum, 1e-9 scaled tolerance. 033 flow, joint and A subgroups per section 6 only.",
+  "predictions": "physical order, single candidate; restore only after seal. compare direct g to 1e-8*(1+abs(g)) with exact signs and ties.",
+  "metrics": "B D-U S strict double pp, 1024 seen questions. Average hard indicators over complements then 16 draws. Q +/-1.96 paired question SE and Rng +/-2.132 repeat SE separate. IF 1777 edges then 160 equal questions. T same, K H mean and IF checks. A and full B/T reference only.",
+  "stops": [
+    "block unresolved integrity isolation budget convergence or verification failures; no replacements",
+    "delta<=0",
+    "delta<2 or either lower<=0 or <12 positive draws",
+    "T<=0 or B H or mean decline or IF DU or DA below -2 pp",
+    "external review only; flag any IF lower below -2"
+  ],
+  "resources": {
+    "seconds": 10800,
+    "reserve": 1200,
+    "cores": 4,
+    "RAM_GiB": 8,
+    "disk_GiB": 2,
+    "fee": 0,
+    "download": 0,
+    "gpu": 0
+  },
+  "privacy": "aggregate only. No datasets or holdouts. No 035.",
+  "recovery": {
+    "at": "2026-12-28T21:25:05.821010+08:00",
+    "initial_sha": "cfd5f43e841ce036db1df6022b39074a73dbd6f5c979ed035fdc452c72074b55",
+    "exit": "0xC0000005",
+    "reason": "Process exited during fit 17 after update 5, no parameter output. Native cause undetermined. Preserve logs and first 16 heads. Check sealed outputs with autograd. Isolate remaining fits in processes of at most 8, same solver from zero for unfinished slot. No change to estimand, inputs or thresholds. Both synthetic suites repeated.",
+    "evidence": "3d41b6f7d8717d7a61c24f1d21e1ef15a94a969f0967cfe232aa6ed738f96e25"
+  },
+  "recovery2": {
+    "at": "2026-12-28T21:26:27.857710+08:00",
+    "previous_sha": "67906eece60c43013921a35360840174723aedc3096a845ee440dc2382f027e4",
+    "exit": "0xC0000005",
+    "reason": "Native access violation within torch Cholesky solve at fit 35 after update 6. No parameter. Preserve and verify first 34, finish missing slots only. FP64 NumPy 2.1.2 Cholesky lower plus triangular substitutions, check equation residual. Original regression and optimizer logic unchanged. Full synthetic and 1024-d test passed.",
+    "evidence": "18e33ef4536fe11ba62430121871ae0b4ac5d4ef66fbf77860fe7e1e3d1dbaed"
+  },
+  "correction": {
+    "at": "2026-12-28T21:26:51.297589+08:00",
+    "previous": "65244d027f31ce78df3efe1eedc0df510eb0efb37f9020ace1fa2ac1c397b4d9",
+    "reason": "Pre-fit audit rejected incorrect loop bound copied from the checkpoint count (34). Restored 16 draws in audit, plan bytes unchanged. No fit started. Synthetic tests repeated."
+  }
+}

@@ -1,0 +1,7 @@
+stage,completed,issue,action
+preflight,0,Log reader pointed to prior synthetic PASS messages,"Corrected output path, preserved evidence and repeated 034 tests before freeze"
+fit_17,16,"0xC0000005 after update 5, no weight, native cause not identified","Saved trace, checked first 16 by autograd, isolated processes"
+fit_35,34,"0xC0000005 within Cholesky solve after update 6, no weight","Retained first 34, FP64 NumPy Cholesky with explicit triangular solves and residual check"
+fit_96,95,"0xC0000005 during Hessian product after update 1, no weight","Verified 95 parameter files with autograd, continued with FP64 OpenBLAS Hessian product"
+reference,128,String and byte key mismatch before scoring,"Encoded fixed A B T keys in ASCII, tested projection and re-froze before blind prediction"
+resume_audit,34,Assertion caught 34 instead of 16 in schedule check,"Only loop bound corrected before any update, re-tested and re-frozen"

@@ -1,0 +1,79 @@
+{
+  "source": "033 CPU cache only",
+  "protocol": "4cfc0995e48cdf6905b4ab3e4de55277984be6670012a57fffd3a6f750a83f6c",
+  "stages": {
+    "old_map": "3a8976bcb825ac3204232c57ef24ce09214e6fc8589adbd2a1fdc341f74f115d",
+    "new_map": "fec372ffb0f5b5c15f5595970989eead45b559c0eeb78cef1e6df91081c878aa",
+    "guard_map": "41adbf1a0937918ddc4ea280f1a4213ace73f2a8c2d40dc3ee931d73348891d9",
+    "old_features": "814f6d10441b68247f939bc04b9050a89750efb18a7307eb62e875c36fcf2643",
+    "new_features": "09e0b621d027e97233a4db5858836d6485ee6475fe5005d6752c5774b011a104",
+    "guard_features": "524ff9c7d445bbeba918339947a9d572381567899ca82650381dc8c205b8f80c",
+    "final": "5ee34bc5582d0d6b015543820b803053cea903b93742b0b6ea483cbd3ecbf5a0",
+    "analysis": "feff301658fd075cb631bac31fdaa022163733edca784bd6d873d5452645b4cf"
+  },
+  "files": {
+    "old.map": {
+      "stage": "old_map",
+      "size": 726738,
+      "sha256": "e7862bde2d8f61841814abebab9231e270bb359cfaac4352a270b20c7d1e3789"
+    },
+    "new.map": {
+      "stage": "new_map",
+      "size": 1811134,
+      "sha256": "71b43056409e7d956d6d986c3bade0e26ca308fe95a606bde1d01ebf64ffbe35"
+    },
+    "guard.map": {
+      "stage": "guard_map",
+      "size": 210507,
+      "sha256": "390b4e5949e133aaecd9b034cbd09ea705abd59cf2fdd61c19923f7f28aa988d"
+    },
+    "old.scores": {
+      "stage": "old_features",
+      "size": 1377614,
+      "sha256": "1c312f30cf99e36bcbba1870577b17edf3bd9c6c40bca84cc2f45895a4ca9f8a"
+    },
+    "old.f32": {
+      "stage": "old_features",
+      "size": 16777216,
+      "sha256": "c53107259839ebd96ccc9765ffccacf29b56d3407d14790792a98f2ca5f45672"
+    },
+    "new.scores": {
+      "stage": "new_features",
+      "size": 2754842,
+      "sha256": "71347dbfcaeee57d38c1b48223225de2a945f25e8231c3fe5c93199ed5ffc659"
+    },
+    "new.f32": {
+      "stage": "new_features",
+      "size": 33554432,
+      "sha256": "ff90511fd6177dffb6227b83ca77f4b834316404fe6a27698611081d2f8dd174"
+    },
+    "guard.scores": {
+      "stage": "guard_features",
+      "size": 388883,
+      "sha256": "2d5094d395cb1c0b37a4db65ece6d0817500cfe98f417f9b2f380484668dbe9f"
+    },
+    "guard.f32": {
+      "stage": "guard_features",
+      "size": 4755456,
+      "sha256": "3e9e06ee1d3613155d6a5aaf29b2e008e507c6e36b0c1b0287c19024a1744242"
+    },
+    "weights.json": {
+      "stage": "final",
+      "size": 147621,
+      "sha256": "35bc50d2e34ff843a57e114d33bad50de4d223e802e2cbd95a05f6b1d41beab6"
+    },
+    "questions.jsonl": {
+      "stage": "analysis",
+      "size": 2065833,
+      "sha256": "3927c53c3adb47ce6995739009de3cb4f6f885bebc7bd587486dcdf1d53a5605"
+    },
+    "edges.jsonl": {
+      "stage": "analysis",
+      "size": 875986,
+      "sha256": "c83f177ef32a839e0b92dff3f38e275971f8b0cd977e17c7d8f384771b87d0f6"
+    }
+  },
+  "manifest": "396ffdb297fad4cff9f80207eaefc1898a6a25da4353e0eedc64d6226077a2ce",
+  "public_objects": 42,
+  "frozen_objects": 18
+}

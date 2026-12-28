@@ -1,0 +1,89 @@
+{
+  "final_recheck": {
+    "n": 128,
+    "maxima": [
+      4.2971924940279904e-08,
+      2.220446049250313e-16
+    ],
+    "at": "2026-12-28T21:37:40.886021+08:00"
+  },
+  "initial_protocol": "cfd5f43e841ce036db1df6022b39074a73dbd6f5c979ed035fdc452c72074b55",
+  "protocol": "3fdffc6b8af3d4ad298e02075a84ca45447723506e01465a4ad25c607e5b1b33",
+  "at": {
+    "initial.lock": "2026-12-28T21:23:39.187345+08:00",
+    "opened.json": "2026-12-28T21:23:44.868919+08:00",
+    "design.lock": "2026-12-28T21:23:45.233283+08:00",
+    "interrupted.lock": "2026-12-28T21:24:28.182906+08:00",
+    "resume.lock": "2026-12-28T21:25:05.823178+08:00",
+    "interrupted2.lock": "2026-12-28T21:25:58.525602+08:00",
+    "audit_protocol.lock": "2026-12-28T21:26:27.861122+08:00",
+    "portable.lock": "2026-12-28T21:26:51.300740+08:00",
+    "interrupted3.lock": "2026-12-28T21:34:31.616604+08:00",
+    "fitprotocol.lock": "2026-12-28T21:35:06.802099+08:00",
+    "fits.lock": "2026-12-28T21:35:49.448666+08:00",
+    "lock.json": "2026-12-28T21:36:28.155895+08:00",
+    "blind.lock": "2026-12-28T21:36:38.378333+08:00",
+    "scoring.json": "2026-12-28T21:36:44.960764+08:00",
+    "analysis.lock": "2026-12-28T21:37:16.997388+08:00"
+  },
+  "prior": {
+    "files": 42,
+    "frozen": 18,
+    "cache_files": 12,
+    "stages": 8,
+    "matched": true
+  },
+  "seals": {
+    "design": "4c3576529fadc0bee3f76d2c5ebc1d3ac83c38eb91dcecac25d6f872a950b7aa",
+    "fits": "d9376183d8efef926155c94f1f808f220a2e8384727c2419dc9db93a7a1ee51a",
+    "blind": "a993bc03318fcd0e410e07fad65df44486f015b2d2d03313af67b7d506015a79",
+    "analysis": "9fda110f264a92ce0e8084e3b353dc3c20cf1a92349b45a4b24f8429cd2ca94d",
+    "interrupted": "3d41b6f7d8717d7a61c24f1d21e1ef15a94a969f0967cfe232aa6ed738f96e25",
+    "interrupted2": "18e33ef4536fe11ba62430121871ae0b4ac5d4ef66fbf77860fe7e1e3d1dbaed",
+    "interrupted3": "bdc46d58a22af49cf810f14ee7213c87aae48f85e6435057f097bcfbe0b8d35f"
+  },
+  "subsets": 64,
+  "paired_schedules": 16,
+  "group_intersection": 1,
+  "train_rows": 1024,
+  "per_direction": 512,
+  "complement_tokens": 789738,
+  "valid_fits": 128,
+  "interrupted_without_parameters": 3,
+  "torch_solves": 34,
+  "numpy_solves": 94,
+  "openblas_hessians": 33,
+  "max_grad": 4.297192489170765e-08,
+  "max_autograd": 4.2971924940279904e-08,
+  "max_objective_difference": 2.220446049250313e-16,
+  "max_grad_difference": 1.734723475976807e-16,
+  "gradient_complement_error": 2.220446049250313e-15,
+  "max_noise_error": 1.7763568394002505e-15,
+  "blind_scores": 1225243,
+  "max_score_error": 6.394884621840902e-14,
+  "gap_count": 769363,
+  "max_margin_error": 3.730349362740526e-14,
+  "sign_mismatches": 0,
+  "near": 0,
+  "IF_questions": 160,
+  "IF_edges": 1777,
+  "IF_anchors_verified": true,
+  "reference_K": [
+    689,
+    857,
+    858
+  ],
+  "reference_S": [
+    453,
+    598,
+    597
+  ],
+  "reference_H": [
+    408,
+    566,
+    565
+  ],
+  "dual_statistics": "exact transitions, per-question values, paired means and repeat effects; SE and interval tolerance 1e-8 pp",
+  "first_trigger": 3,
+  "exceptions": "failures.csv. Native crash root cause and terminal memory unknown. Synthetic log display touched two out-of-list PASS lines. No real rows exposed."
+}
