@@ -1,0 +1,2 @@
+head,n,Kx,Kx_ok,Kx_tie,Ky,Ky_ok,Ky_tie,K_avg,K_both,K_reverse,K_a,K_b,K_tie,Sx,Sx_ok,Sx_tie,Sy,Sy_ok,Sy_tie,S_avg,S_both,S_reverse,S_a,S_b,S_tie,H,W,X,F,mean,W_a,W_b,W_K,W_S,W_errors,same_errors
+A,1024,0.8916015625,913,0,0.7861328125,805,0,0.8388671875,694,0,219,111,0,0.810546875,830,0,0.6474609375,663,0,0.72900390625,472,3,358,191,0,425,503,23,73,0.783935546875,164,65,230,44,732,879

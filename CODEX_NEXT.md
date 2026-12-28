@@ -1,9 +1,9 @@
 # PLAN-B 当前状态
 
-[032 原件](reports/032/TASK.md) · [协议](reports/032/protocol.json) · [报告](reports/032/REPORT.md) · [判读](reports/032/decision.csv) · [复算](reports/032/FIELDS.md)
+[033 原件](reports/033/TASK.md) · [协议](reports/033/protocol.json) · [报告](reports/033/REPORT.md) · [判读](reports/033/decision.csv) · [复算](reports/033/FIELDS.md)
 
-032 首触发第 4 条，仅建议机制复核。Microsoft RPR 训练划分 512 个交换组、1,024 题，真实与错配 W 为 503 和 171，Δ_W 为 +32.421875 个百分点，组级区间 [28.345305, 36.498445]。
+033 首触发第 2 条，停止本版配对目标的独立优势主张。RPR train 内部新题 1,024 道，P 的情境双对为 593，原模型 A 为 453，最强对照 B 为 598。D 为 −0.48828125 点，近似同时界 [−3.254070, +2.277507]。
 
-保留 001–031 原判。[031](reports/031/REPORT.md) 已独立复核，030 维持第 3 条停止，旧通用差分公式及其变体关闭。
+保留 001–032 原判。[032](reports/032/REPORT.md) 已独立复核，维持第 4 条。030 第 3 条停止，031 旧差分路线关闭。
 
-未用测试集，止于 032，等待研究者与 ChatGPT 复核。
+未用官方测试集，止于 033，等待研究者与 ChatGPT 复核。

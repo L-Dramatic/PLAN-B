@@ -1,0 +1,154 @@
+{
+  "round": "033",
+  "version": "1.0",
+  "issued": "2026-12-28",
+  "release_date": "2026-12-28",
+  "base": "680f8222e1c1b2900f5c8c91357965f2ddcaff33",
+  "frozen": {
+    "reports/033/TASK.md": "43bb957cbcdbef62cf324f224c07fe978363603bac097518ed81d45d97b9fccb",
+    "reports/033/inputs.json": "856abe4114e9981678d06be2fc2d3abd0b540903dd7ae8d762148cefbd5c65e2",
+    "src/033/audit.py": "02f495161318ffd54c97c0b2da973de5387a32ea990aa88fca0c5b72f7bf1747",
+    "src/033/common.py": "03f199aa3bcfa789289f92a478797f53c60e849d879493e0ccbb311f7b57e817",
+    "src/033/diagnostics.py": "14455ad791bacebb1a7ec8d54e6f042e30501da1139ff22d8ab322c9e108ebe8",
+    "src/033/evaluate.py": "5a515047b2266298648c5a5e60882027fb4b4c1c26f5421f2c39bdfd6d92db07",
+    "src/033/fitcheck.py": "713a16d74f4f2eb1f456ae05364e3f129bafaacfdbb214510987f789001ed03e",
+    "src/033/forward.py": "6246fe89ab1419d611ced982c10cb36d43dfb41f8c017095a0fca0f9b1f96f06",
+    "src/033/freeze.py": "5b5536a7c6673cb04ce6aed4274da359486e0f4d8b9ba083d57ee57faadd1dc0",
+    "src/033/heads.py": "4c904f7e6d7e18c59d2d87186be659d495c50568d8a5f28db75537e44b6b0066",
+    "src/033/metrics.py": "9239808aec0eff5ed2aceccee07eefe282fe8049272218a2db6369416f337e30",
+    "src/033/prepare.py": "462d5f78e6b512953b09214f9bdac8ca4b30a91ace71f8b1a82049a90259aa8e",
+    "src/033/project.py": "daf7c76ff171bbcbd86cd5fd4a25eac1309cae8c4e2fb22102f220146b8cc2f7",
+    "src/033/public.py": "3aff8ce003cb8423748e8f77cb7677824e08e29ab4a53f8f7d535be736d8b866",
+    "src/033/train.py": "775dda690ee4e55ac6d93b9b15307a66ab106982ab03a2c5f6284e79c318f66a",
+    "src/033/views.py": "8dcbb8d6049489621b07288a1ef3fa928ee268ca694a24c6e78a575ac12cce0b",
+    "tests/033/numeric.py": "8f491ed6f50ace850cd4b05b949b6f014f3e77cf0b2fad7eba62c8e21040ab7b",
+    "tests/033/synthetic.py": "76da02587ca33a5dd7d84d83cc7764e739420edddc32affb75d4af53b862b2c9"
+  },
+  "at": "2026-12-28T20:02:17.911070+08:00",
+  "authority": "TASK.md §§1–8 including exceptions, loss table, diagnostics, publication and stops",
+  "hypothesis": "P exceeds every fixed control on unseen train situations S strict double",
+  "sample": "032 pool rebuilt after 256 prompt isolation, NFC LF strip min integer id then row, plan-b-032-v1 LF SHA256. Exclude first 2048, screen next 2048 in rank order, first 1024 complete unique valid pairs, all eight <=1536. No test.",
+  "wrapper": "Answer the request below in a way that best fits the following criterion or user situation.\n\n{context}\n\nRequest:\n{prompt}",
+  "native_template": "032 real LF, no generation, no truncation, original A IDs",
+  "seeds": {
+    "python": 33033,
+    "torch": 33033,
+    "old": 33033,
+    "new": 33034,
+    "guard": 33035
+  },
+  "isolation": [
+    "projection and anonymous feeds",
+    "old K only: groups 384/128",
+    "choice lock",
+    "1024 old K refit lock",
+    "new and IF features",
+    "single-candidate predictions lock",
+    "recover new directions, old R, IF chosen-rejected only"
+  ],
+  "features": "FP32 scalar + final 1024-vector from same forward + reply tokens. CPU FP64 RMS fitted on training rows only, no intercept.",
+  "targets": {
+    "A": "s/r",
+    "P": "u*t",
+    "L": "u*t length only",
+    "Y": "u",
+    "Z": "0",
+    "B": "4 softplus(-ug)",
+    "T": "4 softplus(-ug), no baseline"
+  },
+  "loss": "mean half squared or listed logistic + lambda/2 times squared norm. signed t=(fx-fy)/2. residual except T. Cholesky or damped Newton 60 updates Armijo 1e-4 at most 30 halvings. gradient infinity <=1e-7.",
+  "grid": [
+    0.015625,
+    0.25,
+    4,
+    64
+  ],
+  "fits": [
+    24,
+    6
+  ],
+  "selection": "max K double then total half-tie credit then larger lambda",
+  "checks": "reverse 16/32/16 bit exact, old K/A exact. score dot 1e-4*(1+abs(s)), alternate margins 1e-8*(1+abs(g)), exact signs, alternate SE/CI within 1e-8 pp",
+  "main": "1024 equal questions. D=min P-control S double pp over ABTYZL, minima of paired +/-2.64 SE endpoints",
+  "damage": "P-A K S H single mean and 160 equal IF questions +/-1.96 SE, paired",
+  "stop": [
+    "block immediately on unresolved anomaly, no substitution",
+    "D<=0",
+    "D<2 or lower<=0 or S gain<5",
+    "H gain<=0 or single gain<0 or K gain< -2 or IF gain< -2",
+    "external review only. Flag IF lower < -2"
+  ],
+  "resources": {
+    "wall": 14400,
+    "reserve": 1200,
+    "charge": 0,
+    "cores": 4,
+    "threads": 1,
+    "cards": 1,
+    "GiB": {
+      "vram": 6,
+      "process": 12,
+      "disk": 5
+    },
+    "main_calls": 13449,
+    "tokens": 20657664,
+    "extra": [
+      32768,
+      98304,
+      32768
+    ],
+    "forecast": "1.25 * sum bucket maxima + 3240"
+  },
+  "public": "original code, tests, protocol, aggregate only. No examples, weights or links between records",
+  "tests": {
+    "synthetic": "PASS isolation template permutation 625 classifications identities ties thresholds",
+    "numeric": "PASS dimensions isolation interchange gradients Hessians ridge optimality"
+  },
+  "bench": {
+    "env": {
+      "torch": "2.7.0+cu118",
+      "transformers": "4.57.3",
+      "safetensors": "0.7.0",
+      "tokenizers": "0.22.1",
+      "python": "3.13.3",
+      "cuda": "11.8",
+      "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "threads": 1,
+      "interop": 1,
+      "deterministic": true,
+      "tf32": false,
+      "attention": "eager",
+      "dtype": "FP32"
+    },
+    "load": {
+      "keys": 311,
+      "params": 596050944,
+      "dtypes": [
+        "BF16"
+      ],
+      "head": [
+        1,
+        1024
+      ],
+      "missing": 0,
+      "extra": 0,
+      "verified_all_blocks": true,
+      "pad": 151654,
+      "eos": 151645
+    },
+    "usage": {
+      "allocated": 2800525824,
+      "reserved": 2868903936
+    },
+    "max_s": {
+      "64": 0.6734424999449402,
+      "256": 0.10479980008676648,
+      "768": 0.1734229999128729,
+      "1536": 0.45089660002849996
+    },
+    "tokenizer": "Qwen2TokenizerFast",
+    "template_hash": "41d5929bf73796beb66809ac700b2cf3ff81694f933e5c14d52b7fd6963c947d",
+    "calls": 10,
+    "tokens": 7744
+  }
+}

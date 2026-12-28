@@ -1,0 +1,99 @@
+{
+  "base": "680f8222e1c1b2900f5c8c91357965f2ddcaff33",
+  "prior": "c527f50220852a98899848c5f3eb1514569f4e7b",
+  "prior_git": {
+    "032": [
+      25,
+      14
+    ],
+    "030": [
+      20,
+      12
+    ]
+  },
+  "protocol": "4cfc0995e48cdf6905b4ab3e4de55277984be6670012a57fffd3a6f750a83f6c",
+  "timestamp": {
+    "lock.json": "2026-12-28T20:02:17.911925+08:00",
+    "first.json": "2026-12-28T20:02:21.927624+08:00",
+    "projection.lock": "2026-12-28T20:02:22.736887+08:00",
+    "budget.lock": "2026-12-28T20:02:43.512096+08:00",
+    "old_features.lock": "2026-12-28T20:06:32.179454+08:00",
+    "choice.lock": "2026-12-28T20:06:50.786125+08:00",
+    "final.lock": "2026-12-28T20:06:53.072077+08:00",
+    "new_features.lock": "2026-12-28T20:15:51.642068+08:00",
+    "guard_features.lock": "2026-12-28T20:18:53.868080+08:00",
+    "predictions.lock": "2026-12-28T20:19:02.103592+08:00",
+    "opened.json": "2026-12-28T20:19:08.011899+08:00",
+    "analysis.lock": "2026-12-28T20:19:10.216525+08:00"
+  },
+  "stage_hashes": {
+    "projection": "e580396407863dcc139343a5e9c0322f7e3e36b2186f3959786561a31a7e2f61",
+    "budget": "99192a734e9469e4b398515ccda51b02729f1541343ce3704080ff394a839348",
+    "screen": "d01cbbb1c0b92f3529d600b77e615238d320ea5e094841e6b06b7bc4d707f340",
+    "choice": "1bdf1ad3572a34942d91a5024b90c449ee8f12ddf178c6097c8282f2f468cca2",
+    "final": "5ee34bc5582d0d6b015543820b803053cea903b93742b0b6ea483cbd3ecbf5a0",
+    "predictions": "7621fcc5ed89c08feecef0404e2a13e389d9705cd8403b2c879c6fc7872776b5",
+    "analysis": "feff301658fd075cb631bac31fdaa022163733edca784bd6d873d5452645b4cf",
+    "old_feed": "1da08e098fab2cc1a218e45a8c2ef79c09be185d0d2dfba042377ea4f1557a92",
+    "old_map": "3a8976bcb825ac3204232c57ef24ce09214e6fc8589adbd2a1fdc341f74f115d",
+    "old_features": "814f6d10441b68247f939bc04b9050a89750efb18a7307eb62e875c36fcf2643",
+    "new_feed": "12da3a3b098972ea5fbed88e9ce21649153de152d758ea12f2e5d4c9382eacda",
+    "new_map": "fec372ffb0f5b5c15f5595970989eead45b559c0eeb78cef1e6df91081c878aa",
+    "new_features": "09e0b621d027e97233a4db5858836d6485ee6475fe5005d6752c5774b011a104",
+    "guard_feed": "053c4ecb56b583ec56128d220869a9df05b027971b8df99304bd312048351e3c",
+    "guard_map": "41adbf1a0937918ddc4ea280f1a4213ace73f2a8c2d40dc3ee931d73348891d9",
+    "guard_features": "524ff9c7d445bbeba918339947a9d572381567899ca82650381dc8c205b8f80c"
+  },
+  "verified_inputs": true,
+  "screen": {
+    "reasons": {
+      "ok": 1024
+    },
+    "screened": 1024,
+    "overlaps": {
+      "answer": {
+        "overlap_occurrences": 0,
+        "shared_distinct": 0,
+        "within_extra": 0
+      },
+      "scenario": {
+        "overlap_occurrences": 0,
+        "shared_distinct": 0,
+        "within_extra": 0
+      }
+    },
+    "prompt_overlap": 0,
+    "pair_overlap": 0
+  },
+  "old_pool_positions": 2048,
+  "old_K_exact": 4096,
+  "old_A_exact": 1161,
+  "reversed_bit_exact": [
+    16,
+    32,
+    16
+  ],
+  "split_groups": [
+    384,
+    128
+  ],
+  "overlap": 0,
+  "all_scalar_dot": true,
+  "anonymous_maps": true,
+  "validation_gaps": 12288,
+  "new_gaps": 28672,
+  "IF_gaps": 12439,
+  "IF_edge_projection": 1777,
+  "IF_A": "995461721/1773657600",
+  "fits": 30,
+  "max_gradient": 9.579899529210678e-08,
+  "objective_error": 1.6653345369377348e-16,
+  "max_gap_error": 6.039613253960852e-14,
+  "signs_equal": true,
+  "old_cross": true,
+  "strict_and_moments": true,
+  "SE_tolerance_pp": 1e-08,
+  "trigger_verified": true,
+  "shared": "same upstream checkpoint, fields, anonymous inputs, features and fitted parameters",
+  "private_reconstruction_required": true
+}
