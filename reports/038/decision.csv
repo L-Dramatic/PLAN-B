@@ -1,0 +1,3 @@
+path,trigger,D,blocked,nonpos,small,unstable,alarm,risk,passed,JB_K_alarm,JB_K_risk,JB_H_alarm,JB_H_risk,JB_IF_alarm,JB_IF_risk,JR_K_alarm,JR_K_risk,JA_IF_alarm,JA_IF_risk,JB_d,JB_wins,JB_lower,JB_nonpos,JB_few,JM_d,JM_wins,JM_lower,JM_nonpos,JM_few,JP_d,JP_wins,JP_lower,JP_nonpos,JP_few,JL_d,JL_wins,JL_lower,JL_nonpos,JL_few
+g,2,-0.78125,0,1,1,1,0,1,0,0,0,0,0,0,1,0,0,0,1,0.5859375,2,1,0,1,0.1953125,3,1,0,0,1.3671875,2,1,0,1,-0.78125,1,1,1,1
+direct,2,-0.78125,0,1,1,1,0,1,0,0,0,0,0,0,1,0,0,0,1,0.5859375,2,1,0,1,0.1953125,3,1,0,0,1.3671875,2,1,0,1,-0.78125,1,1,1,1

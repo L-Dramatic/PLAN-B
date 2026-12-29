@@ -1,0 +1,114 @@
+{
+  "version": "038 v1.0",
+  "at": "2026-12-30T06:48:59.992937+08:00",
+  "base": "2ad2a3d33e9c9e49474db7e4001fb43b45ba5e0c",
+  "frozen": {
+    "reports/038/TASK.md": "073a5fe2902df72b152ee647da3605ee40be90406e329bad8c374f93d9f22434",
+    "reports/038/inputs.json": "e19721274be2593622a0c31bfdd86a9fa496ea3893018983dbd3f09ad0b95275",
+    "src/038/baseline.py": "83abc0f15b068e37cc4bfe0db6768a4f351b4741f83fd3e3bcd8be3accb02deb",
+    "src/038/common.py": "3fdd4822b120fb01653b48fae7879794bc2fb107b1d0c6b3e775aee039d207a9",
+    "src/038/control.py": "2b8480a48d315fec3cc32b88444913488b31f50ee08112e25bafadefbf337bec",
+    "src/038/edges.py": "0221d2e5f5532eda0f1010b4e6046efbcd9b29fa8767c16c9c46b9b015f8927c",
+    "src/038/evaluate.py": "2246fbd8e0ad2caa4d740ad63f0dcbd9a1ffd103861259c43a1448e40a090f56",
+    "src/038/export.py": "afb18ffd94b631c485b1cea76b67342cab02c02b40299f838970b2c9206d63d0",
+    "src/038/freeze.py": "79a1d5ed4ff86ed5ecf0afde863d64057ba51f3847b18218e5fa19a798277389",
+    "src/038/metrics.py": "d5fb3bea3f1fd17addb847c1cf9afb4ce9c2f51683832b2bd764991de1074900",
+    "src/038/predict.py": "e249a18c6a3253415fc21a0980bd04556271c4cc0306fbc26b692fed18ed1ffe",
+    "src/038/prepare.py": "09d09c71225ad724c9de72a374f4fa8a4cc095542c3b7017d78d0ce5b93ff6d4",
+    "src/038/public.py": "5f8757fc829115bafd2220c323747a36cd3ff4f3e749db3203d8568f4628ba5f",
+    "src/038/solver.py": "b768c658a871548728339b95f9fa5a871a5f2607a3c4189b007a0e057860ac72",
+    "tests/038/numeric.py": "2f441d7c293549922bf32e17e8cf1a20c6a7fc669541c41c5c83800f5024d659",
+    "tests/038/synthetic.py": "2586ff7049bdebdfc0d8fe1f88d80f809089836a4fdc13d37ce54e140daeae85"
+  },
+  "tests": {
+    "synthetic": "PASS 81 signs, strict/tiny/ties, limits and priority, joins, fold and pooled alarms, tables",
+    "numeric": "PASS projections, isolation, inverses, IF, literal P/J/L derivatives, symmetries, Newton, signs and locks"
+  },
+  "history": {
+    "033": [
+      42,
+      18
+    ],
+    "035": [
+      37,
+      15
+    ],
+    "036": [
+      30,
+      10
+    ],
+    "037": [
+      39,
+      16
+    ]
+  },
+  "authority": "Archived TASK.md sections 1-7. Earlier public results known. Seen RPR train only, never a test split.",
+  "environment": {
+    "python": "3.13.3",
+    "numpy": "2.1.2",
+    "backend": "scipy-openblas",
+    "threads": 1,
+    "hashseed": 38038,
+    "python_seed": 38038,
+    "numpy_seed": 38038,
+    "CUDA_VISIBLE_DEVICES": "-1",
+    "device": "CPU",
+    "dtype": "FP64"
+  },
+  "budget": {
+    "wall": 10800,
+    "reserve": 1200,
+    "logical_cores": 4,
+    "memory_GiB": 8,
+    "disk_GiB": 2,
+    "charge": 0,
+    "backbone": 0,
+    "downloads": 0
+  },
+  "phases": [
+    "hashes and locks only",
+    "fiction tests",
+    "freeze",
+    "new 033 order, train K/S projections and length blocks",
+    "12 isolated fits",
+    "independent fit audit and shared scale check",
+    "route anonymous new and IF",
+    "blind scalar seal",
+    "open directions, A edges and restricted 035/037 fields",
+    "seal restored A R B M X",
+    "P J L main seal",
+    "predefined diagnostics and counterexamples",
+    "export"
+  ],
+  "layout": "035 SHA256 rank four folds of 256. 33034/33035 permutation checks. K then S, x then y. Each training fold set sorted per TASK 3.1.4, 8 groups of 96, 48 blocks of 16. Each question in 3 training sets and 1 evaluation set.",
+  "order": [
+    "0_P",
+    "0_J",
+    "0_L",
+    "1_P",
+    "1_J",
+    "1_L",
+    "2_P",
+    "2_J",
+    "2_L",
+    "3_P",
+    "3_J",
+    "3_L"
+  ],
+  "model": "score=s/r+h.w/k, shared RMS of d and all D entries on 3072 training rows. No intercept.",
+  "hypothesis": "K to S matched alignment J must beat both mixed controls P,L and known B=650 M=654 on S.",
+  "objective": "4 mean softplus(-m) + w.w/8 plus mean squared signed K-S difference/8 for J (1536 matched) or L (23040 distinct ordered within-block same-direction pairs). No extra term for P. No tuning.",
+  "optimizer": "Zero start. FP64 full Newton, Cholesky explicit substitutions, residual <=1e-9(1+grad_inf), Armijo 1e-4, 30 halvings, <=60 updates, grad_inf<=1e-7. No retries.",
+  "audit": "Explicit independent per-block loss and gradient within 1e-8, scales 1e-12. All 38508 scores and 33612 gaps within 1e-9(1+max magnitude), exact signs and ties. IF 160 equal groups from 1777 edges after averaging 4 fold credits.",
+  "main": "1024 OOF strict S both signs. D=min(J-B,J-M,J-P,J-L) pp. Exact integer or Fraction. SE=100 sqrt((q-s^2/n)/(n(n-1))). Q +/-1.96 SE. Q* only four primary differences +/-2.498 SE.",
+  "risks": "J-B K,H,IF plus J-R K and J-A IF. Point < -2 and Q lower < -2 separately. Preserve 035 and 037 warnings.",
+  "diagnostics": "After main seal. K/S shifts, P/O/U transitions, alignment and energy, old 198/157/669 and separately 421/603 as known in advance. No selection.",
+  "trigger": [
+    "block integrity, numerical, consistency or resource failure, no retries",
+    "D<=0",
+    "D<2, any Q* lower<=0 or any <3 wins",
+    "any point alarm",
+    "independent review only"
+  ],
+  "publication": "Anonymous frequency and moment tables only, no item keys, edges, parameters or raw logs. Stop at 038."
+}
