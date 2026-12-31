@@ -1,0 +1,77 @@
+{
+  "version": "039 v1.0",
+  "base": "119855667e3079f6036df9f3604a6b3004952204",
+  "at": "2026-12-31T14:20:48.585673+08:00",
+  "env": {
+    "python": "3.14.0",
+    "unicode": "16.0.0",
+    "affinity": 85,
+    "threads": 1,
+    "hash_seed": 39039,
+    "cuda": -1
+  },
+  "arrow": "22.0.0",
+  "frozen": {
+    "reports/039/TASK.md": "f34d547ba08baff92af2025639829295c447176ef653a7dbf8a1605c43343640",
+    "reports/039/inputs.json": "24535ab66786e82a9c60b80bdf6bf72c5ad798dea51cc35b5256da06e19a6fb9",
+    "src/039/build.py": "057e37f9a9b78194b50593fb9184b5e44760cef06e8888890e870d4e49433579",
+    "src/039/control.py": "d6930c50331b68914036d973077c860f87303f85b52ba965e3f1f5c3007139a7",
+    "src/039/core.py": "3de3d5aeaa0e93679f645ff63ad307e01aee8ae2452c0445312e78c47b2095d6",
+    "src/039/finish.py": "ecfd0ee5abee29277a461d9c44505022c8a2f6bcc77e7849dba76a681dacc782",
+    "src/039/history.py": "33d4ce858cc0d71924472d48b3be1f5639f8614ed0030a96d1094426b8d847ce",
+    "src/039/predict.py": "a8ab2aa593d804bfc6aa36f54495fbcb4435a093fec33aefa32126fca9245f5c",
+    "src/039/public.py": "dc71428427ca0d72601db13b66fdfb76cfc946b8d2a2925ba1edbb68b26ea98c",
+    "src/039/stats.py": "b4dcbd53719e6c7c15db080cd57618658e548b358bf7e3a405fd07794505580e",
+    "tests/039/synthetic.py": "8a687b55b4f47461446828d30dff2cb213904b73721e85ef96cbd64cad757da3"
+  },
+  "tested": "7d8b841fee341efe681d15e4335149ca472ab3d391f3fe017c2b70e281162de3",
+  "git_objects": {
+    "033": [
+      42,
+      18
+    ],
+    "037": [
+      39,
+      16
+    ],
+    "038": [
+      40,
+      16
+    ]
+  },
+  "scope": "Repeatedly viewed RPR train only. Prior 038 and estimated subgroup bounds known. No new data, models or rule changes.",
+  "limits": {
+    "seconds": 7200,
+    "reserve": 1200,
+    "processing": 600,
+    "memory_GiB": 4,
+    "disk_MiB": 512,
+    "cost": 0,
+    "cores": 4,
+    "network": "project Git only"
+  },
+  "order": [
+    "preflight",
+    "test",
+    "freeze",
+    "build",
+    "predict",
+    "main",
+    "history",
+    "release"
+  ],
+  "inputs": "Pinned 033 map and 032 Parquet. Seven columns, Arrow take 1024 authorized physical indices before Python conversion. 7168 original hashes and normalized question and answer pair.",
+  "split": "plan-b-035-v1| plus key bytes SHA256 rank //256. Four fixed folds. Exact 421 near and 603 remaining.",
+  "words": "NFKC then casefold then Unicode alphanumeric runs excluding underscore. Distinct sets. Dice=2|intersection|/(|U|+|V|), both empty zero.",
+  "views": "A answer minus prompt words, A0 unmasked answers, K standards minus prompt, K0 standards minus union of prompt and both answers. Same mask on scenario. Only A primary.",
+  "blind": "Condition, map order, x then y, slot 0 then 1. Single Random(39039) shuffle. Anonymous pairs only. Merge vs set, integers vs Fraction. Seal all 16384 before undo.",
+  "statistics": "z=sign(gx-gy), w=strict double correct minus double reverse. Net per 1024 or 256 including ties. z,w,z-w and paired A-A0 and K-K0 z. D=100s/n, SE=100 sqrt((q-s*s/n)/(n*(n-1))), Q=D +/-1.96 SE. Squared rational boundary.",
+  "decision": [
+    "any failure blocks and stops",
+    "A z >=10pp and lower>0 with 3+ positive folds",
+    "A z <=-10pp and upper<0 with 3+ negative folds",
+    "otherwise stop lexical extensions"
+  ],
+  "after_main": "Only after frozen prediction, tables and temporary decision open 038 gaps, match six heads, reconstruct groups, JL, K to B two-way bridge and predefined cross-tabs per TASK section 6. No extra tests or selection.",
+  "publish": "Original implementation and anonymous aggregate only, no row data. Stop at 039."
+}

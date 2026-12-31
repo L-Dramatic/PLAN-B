@@ -1,0 +1,30 @@
+{
+  "files": {
+    "033/lock.json": {
+      "sha256": "fd8baa0828fc01276af768e96cc0b7edd97667b9ed2b297b0fe64f969c9c39a6",
+      "size": 127
+    },
+    "033/new_map.lock": {
+      "sha256": "fec372ffb0f5b5c15f5595970989eead45b559c0eeb78cef1e6df91081c878aa",
+      "size": 236
+    },
+    "038/main.lock": {
+      "sha256": "5cbf99451e9a7b0c4b7a9e4e4e82e4370ef7ed8490d785fe1af5a4cf8c73d5f2",
+      "size": 1172
+    },
+    "032/train-00000-of-00001.parquet": {
+      "sha256": "a7f66dc407da77e9c4b54b07b807761f6e7ac8906810c30352074c390f8377c1",
+      "size": 13220800
+    },
+    "033/new.map": {
+      "sha256": "71b43056409e7d956d6d986c3bade0e26ca308fe95a606bde1d01ebf64ffbe35",
+      "size": 1811134
+    },
+    "038/scored.json": {
+      "sha256": "df1a0a4b3d25d2412a85f2ada8b1ce2d08f6cfce2d32a64466787738820b1756",
+      "size": 7774941
+    }
+  },
+  "revision": "ae256f4aecbce50694d13ec6b5a1726fe3c4972b",
+  "source": "Microsoft RPR train, CDLA-Permissive-2.0 per archived 032 and 033. No row redistribution."
+}

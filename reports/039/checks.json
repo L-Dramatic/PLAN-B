@@ -1,0 +1,85 @@
+{
+  "protocol": "cd6ed421f7d958a19d777ce01aff6fa019124508d4a20f3f070a544a9fccc6d6",
+  "times": {
+    "freeze.lock": "2026-12-31T14:20:48.588676+08:00",
+    "first.json": "2026-12-31T14:20:55.043465+08:00",
+    "build.lock": "2026-12-31T14:20:56.900874+08:00",
+    "predict.lock": "2026-12-31T14:20:57.565332+08:00",
+    "main.lock": "2026-12-31T14:20:57.890725+08:00",
+    "opened.json": "2026-12-31T14:21:02.013744+08:00",
+    "history.lock": "2026-12-31T14:21:02.352665+08:00",
+    "release.lock": "2026-12-31T14:21:07.191336+08:00"
+  },
+  "first": 2,
+  "blocked": false,
+  "seals": {
+    "freeze.lock": "437515359e7836b4e74b12fef75bc06db5be859848db2295263af729f509da67",
+    "first.json": "468a0bbce1c01c6cbaa8f42a8ae27f4a15e262499d095a1b82c095202d998691",
+    "build.lock": "5111b93a7603e66a5e5ce2f6ffd5af85d6918cbd2d6ff577439ada56de5701ac",
+    "predict.lock": "47681c3fea7d1bf80322975280d12c75144a660d6265f8857539695f2da14f2d",
+    "main.lock": "a16b58e9e2979fca6069d60996a8261a18996d5d98024969d8c17b196b3f1662",
+    "opened.json": "311b26ded3f3c95434dafb3932b4684543a622d9f58feedca1696850c13789a2",
+    "history.lock": "134d9035967695c6c737ae684630b51d938b702a40b835479a20706834a08c1e",
+    "release.lock": "05894fc0beaf68e866c28ab35f3a68169ad82271c85f529ddfa596c17635696f"
+  },
+  "history": {
+    "totals": {
+      "B": [
+        837,
+        650,
+        612
+      ],
+      "M": [
+        833,
+        654,
+        618
+      ],
+      "X": [
+        832,
+        651,
+        613
+      ],
+      "P": [
+        862,
+        642,
+        612
+      ],
+      "J": [
+        858,
+        656,
+        624
+      ],
+      "L": [
+        868,
+        664,
+        633
+      ]
+    },
+    "first_group": 151,
+    "only_J": 7,
+    "R": 354,
+    "C": 304,
+    "bound": 357,
+    "all_fail": 287,
+    "JL_disagree": 72,
+    "both_order": 71,
+    "J_O": 328
+  },
+  "n": 1024,
+  "folds": [
+    256,
+    256,
+    256,
+    256
+  ],
+  "unique_pairs": 1024,
+  "original_hashes": 7168,
+  "compared_scores": 16384,
+  "history_gaps_per_path": 24576,
+  "token_differences": 0,
+  "discrete_differences": 0,
+  "interval_tolerance": 1e-08,
+  "aggregate_check": true,
+  "tests": "PASS Unicode, masks, Dice, swaps, 25 states, 81 bridges, moments, gates, joins and stage checks",
+  "limitations": "Known train sample. No external evaluation or causal test."
+}

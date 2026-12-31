@@ -1,0 +1,3 @@
+phase,event,response
+implementation,app update before freeze,rechecked state and continued with original clock
+formal,none,all checks passed without retry
