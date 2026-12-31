@@ -1,0 +1,78 @@
+{
+  "protocol": "dd0140af8187341301f3fe24c510f2673a7ab1fac9d5bd98c7bc552b134a1f01",
+  "base": "aff4981d94cfd8a172f94dffb9f34fc3721c2b0f",
+  "blocked": false,
+  "seals": {
+    "pins": "cb5977719faa675374cf3e4fdeae010b550e38a89eea8f502be12a86015772ac",
+    "test": "7ed02d4de80818c5bedad1406db450718b482d8ca0948d0b01deb3ff0b04e04f",
+    "bench": "75d7e8fb5d164065992ac2d7e3c8ec05007acf4ecf9b00fe4b84fe1ad6fb7fcc",
+    "freeze": "d7e01a9d5fd87ef9f99d9d42bcc30871eb7641edc0f51d8673e6964edfdcfc8c",
+    "build": "f930afdd1947297c0b69ec1dee04aa91a04f7e00da0a81453aec26a0212ddff5",
+    "select40": "8aec2d7959f25983f20dbe2c670fef65e07b6247cc84b1c382a556b6eba2fa88",
+    "formal": "038803fd2ea51a74404ac0b19dbfc6907e89cebb9df286d3a12f0432f2253124",
+    "main": "d11ea90ea7f0407b59c0e60de0ce302f3c6f3d9120e00ade5650bbdc35b49b1c",
+    "history": "642774875ad5b8362f5b0bf2571c38302a73e01a2efd84b0bced2e8ecef4afbc",
+    "release": "8c7b8617ca2abd6f998af84e9d377a9e79fb2122ca33b4abf99e0d099bdeea4e"
+  },
+  "access": {
+    "pins": "ac627428f2fb54c7bc463180fbd82c4884d35df7e2da3d138d2928b70e589361",
+    "test": "d0415c6fefb0bcf2604e539fd12801aee47d29421fa606801528aa72a7fe9d44",
+    "bench": "ca1fff6064a973612c1955958f2da526b9aa4f20cf4145d3f4d360a21867c503",
+    "freeze": "a012aec133c08ba54f1dc5a32eca1506c923a7b9d6a40027cc9cfda3b5929dc9",
+    "build": "4f080e99c2fa1880feb6d00704259eb46959918f29dff4685d8d0bbb78f26ab6",
+    "select40": "8ebbe9b10023f544a4a1163f890cb5fb7274e982d691e9dd95fa7e10597601a5",
+    "formal": "271391fe2357a780bccf0bd428c44d95bed6649f05f5499bd30ee25dec870dd2",
+    "main": "8db4359b5d07823f0671fe65c0edc2b94024d2e6eb04e11cb3198a6173526c48",
+    "history": "c2401f49ed11253fc4835d92f05f3d7df42a1771a88e8087edea3ef4243c74ee",
+    "release": "a84c3d992db49d389c683d3bcc166f0ae7a4c403c3e19c4a9caaa95a70537621"
+  },
+  "tests": "625 exhaustive quadruples, tokenizer and boundary, routing, scope, exact flags. Synthetic table stress max difference 8.89e-16 pp.",
+  "stages": "build after freeze, formal only shuffled IDs, reverse 32, main tables sealed before old scores and lexical classes",
+  "folds": [
+    128,
+    128,
+    128,
+    128
+  ],
+  "original_hashes": 7168,
+  "near": 421,
+  "unique_pairs": 1024,
+  "screened": 1024,
+  "invariance_groups": 2048,
+  "scalar_checks": 8224,
+  "max_abs_error": 2.871935748771648e-06,
+  "max_normalized_error": 1.8606043842018294e-06,
+  "reverse_bit_exact": 32,
+  "route_equal": true,
+  "discrete_conflicts": 0,
+  "interval_max_pp": 8.881784197001252e-16,
+  "exact_moments": true,
+  "history": {
+    "F": [
+      689,
+      924,
+      789,
+      453,
+      839,
+      637
+    ],
+    "H": 408,
+    "ties": 0,
+    "A_nets": [
+      146,
+      116,
+      137,
+      131
+    ],
+    "A": [
+      768,
+      18,
+      238,
+      372,
+      47
+    ]
+  },
+  "example_groups": 7,
+  "first": 5,
+  "public": "Aggregate arithmetic and frozen files only. Private inputs and model execution verified locally."
+}

@@ -1,0 +1,131 @@
+{
+  "version": "040 v1.0",
+  "base": "aff4981d94cfd8a172f94dffb9f34fc3721c2b0f",
+  "at": "2026-12-31T16:43:36.633041+08:00",
+  "frozen": {
+    "reports/040/TASK.md": "e56f220a54eccfa315d98a53ee0b9db3b97a021b9525d4b9709e83be80152451",
+    "reports/040/inputs.json": "cb5977719faa675374cf3e4fdeae010b550e38a89eea8f502be12a86015772ac",
+    "src/040/build.py": "861738dd16b2513dd75ca9b69dfe99c7a2231536f1c21b10ea91ee3614e9439e",
+    "src/040/common.py": "5868cc130534e537d121dae4c53fb8c5a162710ecdbd61379c2f935f3baf44b8",
+    "src/040/control.py": "7426ebdb8170f44c3e8c29c45e27be1e21cd0eeb81377653634886610f1fec6a",
+    "src/040/forward.py": "570967ebd99a27837aaff0360d5cf4b42a3172f0471927d8edd4722425bd3f0e",
+    "src/040/history.py": "673d72dcb4b12c72695ae3f0518ace26d9c5ace8960310b69d744e7d31d66df5",
+    "src/040/public.py": "56944ba78c50c8c3b1369ba9872a58fae8b83fa5d4e90122c57e71eccfae7c0a",
+    "src/040/select40.py": "deb308d3785828d647f9dd2c11dee481b14c40ad0a882656fed29a54af9c02ca",
+    "src/040/stats.py": "50dca19b95ba55508916d1a0e824a6178782e73afb0fdd42e698eca5b3206ba0",
+    "src/040/views.py": "25b47caf161c7012e37d596f515646416b78cc5135e243c6715c8780a9c18eb8",
+    "tests/040/synthetic.py": "5c9e70972ca3ba22617526b6e62a5d6416587dda57e5d1dbd8f1e1e819bb014d"
+  },
+  "arrow": "22.0.0",
+  "python": "3.14.0",
+  "git_objects": {
+    "033": [
+      42,
+      18
+    ],
+    "038": [
+      40,
+      16
+    ],
+    "039": [
+      30,
+      11
+    ]
+  },
+  "preflight": {
+    "env": {
+      "torch": "2.7.0+cu118",
+      "transformers": "4.57.3",
+      "safetensors": "0.7.0",
+      "tokenizers": "0.22.1",
+      "python": "3.13.3",
+      "cuda": "11.8",
+      "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "threads": 1,
+      "interop": 1,
+      "deterministic": true,
+      "tf32": false,
+      "attention": "eager",
+      "dtype": "FP32"
+    },
+    "load": {
+      "keys": 311,
+      "params": 596050944,
+      "dtypes": [
+        "BF16"
+      ],
+      "head": [
+        1,
+        1024
+      ],
+      "missing": 0,
+      "extra": 0,
+      "verified_all_blocks": true,
+      "pad": 151654,
+      "eos": 151645
+    },
+    "usage": {
+      "allocated": 2800525824,
+      "reserved": 2868903936
+    },
+    "max_s": {
+      "64": 0.6532636000774801,
+      "256": 0.1249536001123488,
+      "768": 0.1677045999094844,
+      "1536": 0.43170529999770224
+    },
+    "tokenizer": "Qwen2TokenizerFast",
+    "template_hash": "41d5929bf73796beb66809ac700b2cf3ff81694f933e5c14d52b7fd6963c947d",
+    "calls": 10,
+    "tokens": 7744
+  },
+  "template": "\nINTRO = (\n    \"Answer the request for the user described by the note marked use. \"\n    \"Ignore the note marked skip. It belongs to a different user.\\n\\n\"\n)\n\ndef user_text(x, y, prompt, o, s):\n    assert o in (-1, 1) and s in (-1, 1)\n    first, second = (x, y) if o == 1 else (y, x)\n    r1, r2 = (\"use\", \"skip\") if s == 1 else (\"skip\", \"use\")\n    return (INTRO\n            + \"Status: \" + r1 + \"\\nNote:\\n\" + first + \"\\nEnd of note.\\n\\n\"\n            + \"Status: \" + r2 + \"\\nNote:\\n\" + second + \"\\nEnd of note.\\n\\n\"\n            + \"Request:\\n\" + prompt)\n",
+  "order": [
+    "pins",
+    "test",
+    "bench",
+    "freeze",
+    "build",
+    "select40",
+    "formal",
+    "main",
+    "history",
+    "release"
+  ],
+  "seed": 40040,
+  "limits": {
+    "seconds": 14400,
+    "reserve": 1200,
+    "threads": 1,
+    "cores": 4,
+    "GPU_GiB": 6,
+    "memory_GiB": 12,
+    "disk_GiB": 2,
+    "formal": [
+      8192,
+      12582912
+    ],
+    "review": [
+      32,
+      49152
+    ],
+    "toy": [
+      10,
+      7744
+    ],
+    "cost": 0,
+    "network": "project Git only"
+  },
+  "inputs": "inputs.json, whitelist and timing per frozen TASK sections 3 to 5. No new rows or labels.",
+  "sampling": "035 folds, SHA256(plan-b-040-v1| + key), first 128 eligible per fold. No history. 16 slots, S then K, (++,+-,-+,--), a then b. Random(40040).shuffle once.",
+  "main": "S T = 100*mean(Z) all 512, Z = strict X over Y minus reverse. Exact binary arithmetic. K control. Stress at 4e, e=(1+max|F|)/10000. TASK sections 6 and 7, including all auxiliary moments and SE.",
+  "pass_rule": "D>=10 and 95% descriptive lower strictly positive and >=3 positive folds; G>=52 separate",
+  "decision": [
+    "mandatory failure",
+    "not K or not K stress",
+    "not S",
+    "not S stress",
+    "screen only"
+  ],
+  "after_main": "033 original F and 039 lexical A only after predictions, tables, provisional decision locked. Stop at 040."
+}

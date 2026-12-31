@@ -1,0 +1,68 @@
+{
+  "files": {
+    "033/lock.json": {
+      "sha256": "fd8baa0828fc01276af768e96cc0b7edd97667b9ed2b297b0fe64f969c9c39a6",
+      "size": 127
+    },
+    "033/new_map.lock": {
+      "sha256": "fec372ffb0f5b5c15f5595970989eead45b559c0eeb78cef1e6df91081c878aa",
+      "size": 236
+    },
+    "033/new.map": {
+      "sha256": "71b43056409e7d956d6d986c3bade0e26ca308fe95a606bde1d01ebf64ffbe35",
+      "size": 1811134
+    },
+    "032/train-00000-of-00001.parquet": {
+      "sha256": "a7f66dc407da77e9c4b54b07b807761f6e7ac8906810c30352074c390f8377c1",
+      "size": 13220800
+    },
+    "030/model/config.json": {
+      "size": 846,
+      "sha256": "7102434fa8ad9f5d2e6b89d92ae811c945f7a17a6a9361a4229ddc2e804a2e64"
+    },
+    "030/model/tokenizer_config.json": {
+      "size": 5405,
+      "sha256": "d3e08cbc53421cc90a07d40da21fbac9a912f5ffa3f08263afd04f06105b0e6f"
+    },
+    "030/model/special_tokens_map.json": {
+      "size": 500,
+      "sha256": "45dfef44807b97f5a7f20148bc9d55e593fbf6890393b1f8b7367fb36a2b853d"
+    },
+    "030/model/added_tokens.json": {
+      "size": 707,
+      "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680"
+    },
+    "030/model/chat_template.jinja": {
+      "size": 4168,
+      "sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8"
+    },
+    "030/model/tokenizer.json": {
+      "size": 11422654,
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+    },
+    "030/model/model.safetensors": {
+      "size": 1192137232,
+      "sha256": "3d69b6b2547da609fabfe9fe21bf7f860bf7ceb5e0bb0a06fcf45005b7076988"
+    },
+    "033/new_features.lock": {
+      "size": 495,
+      "sha256": "09e0b621d027e97233a4db5858836d6485ee6475fe5005d6752c5774b011a104"
+    },
+    "033/new.scores": {
+      "size": 2754842,
+      "sha256": "71347dbfcaeee57d38c1b48223225de2a945f25e8231c3fe5c93199ed5ffc659"
+    },
+    "039/main.lock": {
+      "size": 1017,
+      "sha256": "a16b58e9e2979fca6069d60996a8261a18996d5d98024969d8c17b196b3f1662"
+    },
+    "039/lexical.json": {
+      "size": 4309123,
+      "sha256": "ad735284f12de44448697c5268b704391a551ec9e2829be848fcdc2aa393cea5"
+    }
+  },
+  "revision": "ae256f4aecbce50694d13ec6b5a1726fe3c4972b",
+  "source": "Microsoft RPR train, CDLA-Permissive-2.0 per archived 032 and 033. No row redistribution.",
+  "model": "Skywork/Skywork-Reward-V2-Qwen3-0.6B",
+  "model_revision": "8c14a4e9e6321deaf572544339b16b8d6bbe8886"
+}

@@ -1,0 +1,5 @@
+stage,observation,effect,resolution
+test_before_freeze,Windows launcher peaks initially missed the interpreter,First synthetic child peak unavailable,Preserved prior version and receipts then metered the actual interpreter and repeated synthetic tests before any forward
+pins_before_freeze,Exclusive inputs write refused existing identical precheck file,One exit 1 with no model calls and no real text parsed,Archived earlier file separately and verified byte equality
+synthetic_table_smoke,Exact float equality check differed by 8.89e-16 pp,Within fixed interval tolerance 1e-8 pp,Confirmed exact discrete and rational agreement without changing protocol
+formal,No failed attempts or replacements,All planned calls complete,No retry

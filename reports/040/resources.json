@@ -1,0 +1,299 @@
+{
+  "start": "2026-12-31T16:34:42+08:00",
+  "asof": "2026-12-31T16:54:25.638771+08:00",
+  "elapsed": 1183.8456847998314,
+  "GPU": [
+    {
+      "at": "2026-12-31T16:43:18.809293+08:00",
+      "phase": "preflight",
+      "index": 0,
+      "free_MiB": 6611,
+      "util": 8,
+      "state": "P8"
+    },
+    {
+      "at": "2026-12-31T16:44:28.901743+08:00",
+      "phase": "formal",
+      "index": 0,
+      "free_MiB": 6611,
+      "util": 6,
+      "state": "P8"
+    }
+  ],
+  "preflight": {
+    "env": {
+      "torch": "2.7.0+cu118",
+      "transformers": "4.57.3",
+      "safetensors": "0.7.0",
+      "tokenizers": "0.22.1",
+      "python": "3.13.3",
+      "cuda": "11.8",
+      "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "threads": 1,
+      "interop": 1,
+      "deterministic": true,
+      "tf32": false,
+      "attention": "eager",
+      "dtype": "FP32"
+    },
+    "load": {
+      "keys": 311,
+      "params": 596050944,
+      "dtypes": [
+        "BF16"
+      ],
+      "head": [
+        1,
+        1024
+      ],
+      "missing": 0,
+      "extra": 0,
+      "verified_all_blocks": true,
+      "pad": 151654,
+      "eos": 151645
+    },
+    "usage": {
+      "allocated": 2800525824,
+      "reserved": 2868903936
+    },
+    "max_s": {
+      "64": 0.6532636000774801,
+      "256": 0.1249536001123488,
+      "768": 0.1677045999094844,
+      "1536": 0.43170529999770224
+    },
+    "tokenizer": "Qwen2TokenizerFast",
+    "template_hash": "41d5929bf73796beb66809ac700b2cf3ff81694f933e5c14d52b7fd6963c947d",
+    "calls": 10,
+    "tokens": 7744
+  },
+  "formal": {
+    "peak": {
+      "allocated": 2710460416,
+      "reserved": 3376414720
+    },
+    "calls": 8192,
+    "review": 32
+  },
+  "calls": {
+    "toy": {
+      "calls": 10,
+      "tokens": 7744,
+      "max_tokens": 1536,
+      "synchronized_seconds": 2.6586711006239057
+    },
+    "main": {
+      "calls": 8192,
+      "tokens": 2436288,
+      "max_tokens": 1322,
+      "synchronized_seconds": 553.585040492937
+    },
+    "review": {
+      "calls": 32,
+      "tokens": 9078,
+      "max_tokens": 500,
+      "synchronized_seconds": 2.173649800242856
+    }
+  },
+  "forecast": {
+    "buckets": {
+      "768": 4552,
+      "256": 3540,
+      "1536": 132
+    },
+    "need": 4218.39022848173,
+    "remaining": 13822.31846830016,
+    "tokens": 2436288,
+    "extra": 9078
+  },
+  "process_peak_bound_bytes": 4865818624,
+  "peak_scope": "Final supervised stages. Sum of per-process peaks of max(working set, pagefile). First superseded test observed launcher and supervisor only. No whole-desktop or Git memory claim.",
+  "stages": [
+    {
+      "stage": "pins",
+      "start": "2026-12-31T16:42:43.546213+08:00",
+      "end": "2026-12-31T16:42:44.296809+08:00",
+      "exit": 0,
+      "limit": "",
+      "wall": 0.7506031000521034,
+      "cpu": 0.6875,
+      "peak": 23961600,
+      "parent_peak": 23908352,
+      "elapsed": 482.5037255999632,
+      "bytes": 159756,
+      "worker_peak": 0
+    },
+    {
+      "stage": "test",
+      "start": "2026-12-31T16:42:44.312755+08:00",
+      "end": "2026-12-31T16:42:50.374228+08:00",
+      "exit": 0,
+      "limit": "",
+      "wall": 6.061475499998778,
+      "cpu": 5.359375,
+      "peak": 5513216,
+      "parent_peak": 24432640,
+      "elapsed": 488.5811383998953,
+      "bytes": 161293,
+      "worker_peak": 779010048
+    },
+    {
+      "stage": "bench",
+      "start": "2026-12-31T16:43:13.341877+08:00",
+      "end": "2026-12-31T16:43:28.994264+08:00",
+      "exit": 0,
+      "limit": "",
+      "wall": 15.652393399970606,
+      "cpu": 12.765625,
+      "peak": 5509120,
+      "parent_peak": 24526848,
+      "elapsed": 527.2011798999738,
+      "bytes": 174297,
+      "worker_peak": 4238307328
+    },
+    {
+      "stage": "freeze",
+      "start": "2026-12-31T16:43:36.279763+08:00",
+      "end": "2026-12-31T16:43:36.703558+08:00",
+      "exit": 0,
+      "limit": "",
+      "wall": 0.42379669984802604,
+      "cpu": 0.21875,
+      "peak": 44498944,
+      "parent_peak": 24211456,
+      "elapsed": 534.9104690998793,
+      "bytes": 180162,
+      "worker_peak": 0
+    },
+    {
+      "stage": "build",
+      "start": "2026-12-31T16:43:42.167370+08:00",
+      "end": "2026-12-31T16:43:43.335235+08:00",
+      "exit": 0,
+      "limit": "",
+      "wall": 1.1678713001310825,
+      "cpu": 0.734375,
+      "peak": 162787328,
+      "parent_peak": 23879680,
+      "elapsed": 541.5421511998866,
+      "bytes": 3634538,
+      "worker_peak": 0
+    },
+    {
+      "stage": "select40",
+      "start": "2026-12-31T16:43:43.359188+08:00",
+      "end": "2026-12-31T16:44:20.085644+08:00",
+      "exit": 0,
+      "limit": "",
+      "wall": 36.72645790013485,
+      "cpu": 35.4375,
+      "peak": 5509120,
+      "parent_peak": 24543232,
+      "elapsed": 578.292556699831,
+      "bytes": 16497775,
+      "worker_peak": 779948032
+    },
+    {
+      "stage": "formal",
+      "start": "2026-12-31T16:44:27.872518+08:00",
+      "end": "2026-12-31T16:54:10.953909+08:00",
+      "exit": 0,
+      "limit": "",
+      "wall": 583.0814048999455,
+      "cpu": 548.078125,
+      "peak": 5218304,
+      "parent_peak": 24694784,
+      "elapsed": 1169.16084879986,
+      "bytes": 57091912,
+      "worker_peak": 4835905536
+    },
+    {
+      "stage": "main",
+      "start": "2026-12-31T16:54:15.793134+08:00",
+      "end": "2026-12-31T16:54:16.633027+08:00",
+      "exit": 0,
+      "limit": "",
+      "wall": 0.8398841999005526,
+      "cpu": 0.609375,
+      "peak": 46628864,
+      "parent_peak": 23760896,
+      "elapsed": 1174.839939699974,
+      "bytes": 58947813,
+      "worker_peak": 0
+    },
+    {
+      "stage": "history",
+      "start": "2026-12-31T16:54:21.524376+08:00",
+      "end": "2026-12-31T16:54:21.868355+08:00",
+      "exit": 0,
+      "limit": "",
+      "wall": 0.3439795000012964,
+      "cpu": 0.234375,
+      "peak": 37220352,
+      "parent_peak": 24121344,
+      "elapsed": 1180.0752667000052,
+      "bytes": 59872633,
+      "worker_peak": 0
+    },
+    {
+      "stage": "release",
+      "start": "2026-12-31T16:54:21.890577+08:00",
+      "end": "2026-12-31T16:54:22.236111+08:00",
+      "exit": 0,
+      "limit": "",
+      "wall": 0.3455413000192493,
+      "cpu": 0.171875,
+      "peak": 25165824,
+      "parent_peak": 24145920,
+      "elapsed": 1180.4430274998304,
+      "bytes": 59911802,
+      "worker_peak": 0
+    }
+  ],
+  "superseded": [
+    {
+      "stage": "pins",
+      "start": "2026-12-31T16:41:42.798238+08:00",
+      "end": "2026-12-31T16:41:43.539760+08:00",
+      "exit": 0,
+      "limit": "",
+      "wall": 0.7415193999186158,
+      "cpu": 0.65625,
+      "peak": 24068096,
+      "parent_peak": 23916544,
+      "elapsed": 421.7466721998062,
+      "bytes": 90464
+    },
+    {
+      "stage": "test",
+      "start": "2026-12-31T16:41:43.618467+08:00",
+      "end": "2026-12-31T16:42:07.095281+08:00",
+      "exit": 0,
+      "limit": "",
+      "wall": 23.476817399961874,
+      "cpu": 0.015625,
+      "peak": 5513216,
+      "parent_peak": 24473600,
+      "elapsed": 445.3021938998718,
+      "bytes": 91892
+    },
+    {
+      "stage": "pins",
+      "start": "2026-12-31T16:42:34.303631+08:00",
+      "end": "2026-12-31T16:42:35.136314+08:00",
+      "exit": 1,
+      "limit": "",
+      "wall": 0.8326990001369268,
+      "cpu": 0.71875,
+      "peak": 24043520,
+      "parent_peak": 23822336,
+      "elapsed": 473.3432410999667,
+      "bytes": 155560,
+      "worker_peak": 0
+    }
+  ],
+  "cpu_mask": 85,
+  "threads": 1,
+  "cost_yuan": 0,
+  "experiment_download_bytes": 0
+}
